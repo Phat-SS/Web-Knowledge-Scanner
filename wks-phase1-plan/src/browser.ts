@@ -103,7 +103,7 @@ export async function openBrowser(
     }
     const issues = new Set<string>(),
       tabs = new Tabs(ctx, c.discovery.maxTabs, issues);
-    if (!nativeNetwork) await guard(ctx, c, mode !== "reuse", issues);
+    if (!nativeNetwork) await guard(ctx, c, mode !== "reuse", issues, settings.allowApiRead);
     const page =
       ctx.pages().find((existing) => existing.url() === "about:blank") ??
       (await ctx.newPage());

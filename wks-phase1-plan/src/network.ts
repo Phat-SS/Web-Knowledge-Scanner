@@ -1,7 +1,8 @@
 import type { Request, Route, BrowserContext } from "playwright";
 import type { Config } from "./contracts.js";
 import { routeUrl, under } from "./policy.js";
-function approved(c: Config, r: Request, login: boolean) {
+type ApiRead = (url: URL, method: string) => boolean;
+function approved(c: Config, r: Request, login: boolean, allowApiRead?: ApiRead) {
   const u = new URL(r.url());
   if (
     u.username ||
@@ -23,6 +24,7 @@ function approved(c: Config, r: Request, login: boolean) {
     /\.(?:js|css|woff2?|png|jpg|svg|ico|webp)$/i.test(u.pathname)
   )
     return true;
+  if (["fetch", "xhr"].includes(r.resourceType()) && allowApiRead?.(u, method)) return true;
   return c.security.allowedReadRequests.some((rule) => {
     if (
       rule.origin !== u.origin ||
@@ -49,6 +51,7 @@ export async function guard(
   c: Config,
   login: boolean,
   issues: Set<string>,
+  allowApiRead?: ApiRead,
 ) {
   await ctx.routeWebSocket("**/*", (ws) => {
     issues.add("websocket_blocked");
@@ -61,7 +64,7 @@ export async function guard(
   await ctx.route("**/*", async (route) => {
     try {
       const r = route.request();
-      if (!approved(c, r, login)) return await deny(route, "request_blocked");
+      if (!approved(c, r, login, allowApiRead)) return await deny(route, "request_blocked");
       // Chromium can follow redirects outside a Playwright route handler. Stop at
       // the first response before returning any redirect to the browser.
       const res = await route.fetch({

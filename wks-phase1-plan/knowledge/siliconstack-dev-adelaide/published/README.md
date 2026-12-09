@@ -41,3 +41,15 @@ Bản KB dùng khi clone repo. [Mục lục atlas](atlas/index.json) sắp xếp
 Trỏ trình đọc KB vào tệp [current](current) trong thư mục này. [Index YAML](runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/index.yaml) và [báo cáo của lần quét](runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/report.yaml) thuộc cùng một revision. Atlas JSON có thêm kết quả kiểm tra thủ công sau lần tạo snapshot.
 
 URL chứa `{id}` là mẫu đường dẫn. Khi chạy lại thao tác, lấy ID từ bản ghi được phép xem. `[redacted]` biểu thị văn bản đã lược bỏ; `filled` trong các ca thử cho biết trường có giá trị. Với locator theo vị trí, xác minh lại phần tử trên giao diện hiện hành. Trạng thái nút và số dòng phản ánh thời điểm quét.
+
+## Tra cứu trang đã gom và quét bù
+
+[Mục lục theo trang](atlas/page-groups.json) gom đường dẫn trùng, mẫu ID bản ghi và các cách sắp xếp tham số truy vấn. Mỗi trang giữ riêng từng biến thể tab, view hoặc preset. `qaPages` trỏ đến bằng chứng YAML của QA, `atlasFiles` trỏ đến kết quả khảo sát bổ sung và `pilotStates` đếm trạng thái đã lưu của super-admin. Một trạng thái đã lưu vẫn có thể thiếu locator hoặc thao tác chưa được kiểm chứng.
+
+Tại thư mục `wks-phase1-plan`, chạy `npm run build` rồi `node scripts/sync-page-groups.mjs` để cập nhật mục lục từ atlas và snapshot pilot cục bộ. Danh sách `missingPilotRoutesInScope` chỉ chứa URL cụ thể trong policy hiện hành đã có bằng chứng trong atlas và còn thiếu snapshot pilot.
+
+Chạy `node --env-file-if-exists=.env scripts/sync-page-groups.mjs --scan` để dùng lại phiên hoặc đăng nhập tự động bằng `WKS_EMAIL` và `WKS_PASSWORD`. Lệnh quét thụ động danh sách thiếu và cập nhật mục lục sau khi scanner lưu revision mới. Git nhận mục lục cùng các tham chiếu đã công bố. Cấu hình local, secret, phiên đăng nhập và snapshot pilot thô nằm trong các đường dẫn được Git bỏ qua.
+
+Lượt [quét bù 5 URL của super-admin](atlas/pilot-gap-scan.json) ghi URL yêu cầu, URL thực tế và số phần tử quan sát được. Trường `pilotRedirect` trong mục lục liên kết đường dẫn chuyển hướng với trạng thái đích. Để kiểm tra đăng nhập mới vào Adelaide Mini Garage, chạy `node --env-file=../wks-phase1-plan.env scripts/crm-login.mjs auto` tại thư mục `wks-phase1-plan`. Lệnh quét bù cũng nhận cùng tùy chọn `--env-file` khi thông tin đăng nhập nằm ở thư mục cha.
+
+[Đợt quét bổ sung theo thành phần](atlas/partial-components.json) đối chiếu 5 trạng thái gốc với giao diện đang hiển thị. Mỗi locator trong `verified` và `additionalControls` đã khớp duy nhất đúng DOM node khi kiểm tra. `unresolved` đếm node hiện tại trong nhóm còn mơ hồ. Số node của một nhóm có thể thay đổi khi dữ liệu tải xong. Thông tin canvas, custom element và số lựa chọn dropdown chỉ phản ánh phần trình duyệt quan sát được. Xem `componentScan` trong mục lục để tra theo biến thể URL.

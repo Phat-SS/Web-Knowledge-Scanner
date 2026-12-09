@@ -1,0 +1,1658 @@
+{
+  "pilotRunId": "c188c588-9db8-435a-b7ad-8bd23f461ea7",
+  "excludedPilotPages": 0,
+  "pages": [
+    {
+      "route": "/auth/login",
+      "variants": [
+        {
+          "query": "",
+          "atlasFiles": [
+            "01-login.json"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/automations/touchpoints",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c54e3fb1a32940380d35ba1c.yaml"
+          ],
+          "atlasFiles": [
+            "12-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/automations/touchpoints/{id}",
+      "variants": [
+        {
+          "query": "tab=Settings",
+          "pilotStates": 8
+        }
+      ]
+    },
+    {
+      "route": "/call-centre",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-736f0a0721d38e7084a3b5da.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8290740c0613b1c3481fb8db.yaml"
+          ],
+          "atlasFiles": [
+            "20-0.json"
+          ],
+          "pilotStates": 4
+        },
+        {
+          "query": "tab=completed-call",
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/call-centre/manage-reps",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 3
+        },
+        {
+          "query": "tab=settings",
+          "pilotStates": 4
+        }
+      ]
+    },
+    {
+      "route": "/communication-hub",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9566ddd6ada1494ea4b3be18.yaml"
+          ],
+          "atlasFiles": [
+            "03-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-683e00fdbdb492e97b893de8.yaml"
+          ],
+          "atlasFiles": [
+            "04-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list/{id}/change-log",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e07297fa41dee4a383b30cbd.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list/{id}/details",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2980eef01617f01e17a8ffd7.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-98a38641505f31cc1e3c04e4.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list/{id}/history",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-13f734225f394c2cdc3eed63.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4f316648a96de6b87231cd68.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list/{id}/overview",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4e2c1b2835759a4d40ee3309.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9d1cb078a2dee918cec7729b.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/customers/customer-list/{id}/vehicles",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1037a7652ae56c32a816c919.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9a4094877be4c3d13bdc10b9.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/customers/transient-customer",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-09d859fb07a6ffde1b3d936f.yaml"
+          ],
+          "atlasFiles": [
+            "05-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/dashboard",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-39f9df5f907ef02f2deadd56.yaml"
+          ],
+          "atlasFiles": [
+            "02-0.json"
+          ],
+          "pilotRedirect": {
+            "to": "/dashboard?view=lms",
+            "observedRunId": "c188c588-9db8-435a-b7ad-8bd23f461ea7"
+          }
+        },
+        {
+          "query": "tab=kpi-leaderboard&view=lms",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-f59bb0a2c9c768e87cbc61cb.yaml"
+          ],
+          "atlasFiles": [
+            "02-3.json"
+          ],
+          "pilotStates": 4
+        },
+        {
+          "query": "tab=lead-allocation&view=lms",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a766e0d9d595b5b2c7b080a4.yaml"
+          ],
+          "atlasFiles": [
+            "02-2.json"
+          ],
+          "pilotStates": 5
+        },
+        {
+          "query": "tab=lead-overall-report&view=lms",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6dc1141bd89839ecd2f94182.yaml"
+          ],
+          "atlasFiles": [
+            "02-1.json"
+          ],
+          "pilotStates": 1,
+          "componentScan": {
+            "file": "partial-components.json",
+            "stateId": "p-6dc1141bd89839ecd2f94182.6eb2363dbebcf26e1c8ff5c5",
+            "verifiedLocators": 3,
+            "additionalControls": 0,
+            "unresolvedLiveNodes": 60
+          }
+        },
+        {
+          "query": "view=lms",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-615462dc1df6279648b40200.yaml"
+          ],
+          "pilotStates": 6,
+          "componentScan": {
+            "file": "partial-components.json",
+            "stateId": "p-615462dc1df6279648b40200.6eb2363dbebcf26e1c8ff5c5",
+            "verifiedLocators": 3,
+            "additionalControls": 0,
+            "unresolvedLiveNodes": 60
+          }
+        }
+      ]
+    },
+    {
+      "route": "/lead-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b212a1046fbb1479356d6803.yaml"
+          ],
+          "atlasFiles": [
+            "13-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/lead-management/create-by-vn",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-eba8345878be1996fa331218.yaml"
+          ],
+          "pilotStates": 1,
+          "componentScan": {
+            "file": "partial-components.json",
+            "stateId": "p-eba8345878be1996fa331218.fbf5d10348a1a23ab8e68d39",
+            "verifiedLocators": 5,
+            "additionalControls": 9,
+            "unresolvedLiveNodes": 53
+          }
+        }
+      ]
+    },
+    {
+      "route": "/marketing/campaign-calendar",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c79e0557bf483fe6a6897fd4.yaml"
+          ],
+          "atlasFiles": [
+            "08-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/campaign-gallery",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-21cf1995cf9e2a788a3bdda7.yaml"
+          ],
+          "atlasFiles": [
+            "06-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/campaign-manager",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b92d45f7393c7bd20e6ead69.yaml"
+          ],
+          "atlasFiles": [
+            "07-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/campaign-manager/campaign-request/{id}",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c7d17b1d3c2a54a4d6eb550.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/marketing/campaign-pipeline",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9dffe6e5db0f72611b672077.yaml"
+          ],
+          "atlasFiles": [
+            "09-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/list-builder",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c3134ea0508ab7e76ae8835c.yaml"
+          ],
+          "atlasFiles": [
+            "10-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/list-builder/{id}",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-86a45a2b95c2426898e6c7eb.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/marketing/setup-campaign",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8d3c1e17393db636961032d6.yaml"
+          ],
+          "pilotStates": 4
+        }
+      ]
+    },
+    {
+      "route": "/marketing/setup-campaign-quick",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 11
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-39b426a6196d3469b5c45eb0.yaml"
+          ],
+          "atlasFiles": [
+            "11-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/add",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2d29f6b2b14225b16b227101.yaml"
+          ],
+          "pilotStates": 1,
+          "componentScan": {
+            "file": "partial-components.json",
+            "stateId": "p-2d29f6b2b14225b16b227101.02c4f87eb2ef706797d1e8e2",
+            "verifiedLocators": 7,
+            "additionalControls": 8,
+            "unresolvedLiveNodes": 19
+          }
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/call-script/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/email/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 4
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/internal/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/sms/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/whats-app/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/reports/agent-leaderboard-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-0b443ea867ea541a2ca55658.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/campaign-count",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-09894cccfd7725a8160f132e.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/campaign-roi",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ae230b38a20a8230cd14ab9f.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/click-through",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6ec07b2650000a11dff4ffd6.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/click-through-dashboard",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c5a1816547aa8a1505f0e4d5.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/customer-recovery",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7add13442e020419b90ce197.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/declined-repair",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-59c9b1f2835544243f6bc6c7.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/dials-per-hour",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-edb333d5af7dd87b020edb0c.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/full-roi",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1186d42be70a660c237d9dfc.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4a043ea8841ec14e62678edd.yaml"
+          ],
+          "atlasFiles": [
+            "19-0.json"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/agent-leaderboard-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-35177fd4640c32b8adac1eef.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/click-through-dashboard",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2cabfc54ea6cbcbece3147da.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/contact-centre-results",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7ad648718e41548f5fda3cbb.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/dials-per-hour-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5832e43a169726c309bfbe9e.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/email-sms-tracking-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1a74c02b4c764a7c32f08be9.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/full-roi",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7bdbfa76bdbed57d872398c8.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/global-campaign-count",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7fd8ad9855a84157ada5bda4.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/lms-global-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5acad8c2bd32063a7cfc6edb.yaml"
+          ]
+        },
+        {
+          "query": "tab=lead-allocation",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-d12eba018698ce9d4688d404.yaml"
+          ]
+        },
+        {
+          "query": "tab=lead-overall-report",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ab63bd95f139cbc380471e2b.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/outstanding-cases",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-725aad559ebf41c56427a0b0.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/survey-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-3948d8f26d1b24bd937d4e69.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/task-management-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b8022903b7336d6e36d4a402.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/teleservice-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b600c8ba892249be858bf79a.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/historical",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ee713876be7b65fe51d5c7d8.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/kpi-leaderboard",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-94d4707cc59632d694c88c32.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/lms-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b355a3f427db1000a7b9e802.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/opt-out",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ba71fb404f2a760723d88e86.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/organisation-reports",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-fc3973554272a7fe27ecdba8.yaml"
+          ],
+          "atlasFiles": [
+            "18-0.json"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/report-detail",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-75ba42f5ed7e3fa07d13dd09.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/survey-results",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-222f85a2c26e8166b3d90ab0.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/teleservice-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5e9d8a36f228c29cef96f7a1.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/vehicle-ownership-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-852ad3c7343243f6c42a27e1.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/review-management",
+      "variants": [
+        {
+          "query": "",
+          "atlasFiles": [
+            "17-0.json"
+          ],
+          "pilotStates": 1
+        }
+      ]
+    },
+    {
+      "route": "/review-management/start-connecting",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-05d69c188c5b021fd285951b.yaml"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-df3766255f24cce7378286c8.yaml"
+          ],
+          "atlasFiles": [
+            "22-0.json"
+          ],
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/accessories",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-658275628ce806926299ad8b.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/add-remove-user",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 1
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/automation-list-approval-queue",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-298a7ff2d40469d0983ef057.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/automation-monitoring",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e8629c98b231dba18bff2608.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/automations",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-85a5a0b74a1177a2ff85aaef.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/banner-settings",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-56762512d709aa7992975d1c.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/campaign-launch-blackouts",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-0cfc0dfbcd24f4fbf07b729d.yaml"
+          ],
+          "pilotStates": 1
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/coupon",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-3602e91241ca1843616be438.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/coupon/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/crc-call-type",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-678cdb906e3622e95dcb40fa.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/crc-disposition",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a9a93eb3bdf8a84bb50d06aa.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/emergency-plan",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-86c68924f7a628a5fb462488.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/exclusion-customers",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4b337dfb2b56573f147875f7.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/global-amenities",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4980be3710f5fdd064b6cd70.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/global-assets",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8f9e3b9b9547d19cefbad7a0.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/global-weblinks",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c4408b2cc7bff1c3b24fc75.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/lead-appointment-type",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-60de77de74bc3b0409a83fda.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/list-builder-components",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2d3b6138526a7930b22f6d53.yaml"
+          ],
+          "pilotStates": 1,
+          "componentScan": {
+            "file": "partial-components.json",
+            "stateId": "p-2d3b6138526a7930b22f6d53.ab702258d360ce7a5f00e25d",
+            "verifiedLocators": 3,
+            "additionalControls": 0,
+            "unresolvedLiveNodes": 1
+          }
+        },
+        {
+          "query": "preset=0",
+          "pilotStates": 23
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/notification-permissions",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7915ac2e731999bf63deaa43.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/organisation-groups",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-35eb93d03fe9a76957249444.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/organisation-groups/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/organisation-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-17c7be28ccaa9510b6c6bd62.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/role-customisation",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-079263228446fc797e9eec99.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/service-plans",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-682e29995474e19f8050ce91.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/service-plans/{id}",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/survey-metric-thresholds",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-211a529bc2010ecce0f01476.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/survey-questions",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-869b08ab989345cd97f857aa.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/tag-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2a671bd7bdbd1a75bd2587d0.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/task-permissions",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-fc46299b9a22358a1c10702e.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/teleservice-ticket",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8bb7acd2ccfa6742291a371a.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/unsatisfaction-reason",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6f47f37a1a27a4c4894f5f2c.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/variable-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-914fe37f99641e2549bb5481.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/vehicle-pricing",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b258e4e92f101821eb457446.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/vehicles",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b2b6a255c7cf63d2e1710333.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6cfaf6fede0b6ea491c7c3fc.yaml"
+          ],
+          "atlasFiles": [
+            "21-0.json"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/ai-agent-auto-reply",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e8f189b7fc72f0e6c3966301.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/appearance-settings",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2be0a7932243bbb5993ac07c.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/cc-alert-email-configuration",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5471d0a906dbed83c8be915a.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealer-unsatisfaction-reason",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9c281edf7b4dca295e72aee3.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-amenities",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7ddbd4c5e246d96c10c477c8.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-crc-dispositions",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-3f9d4142db9124c8420caf5b.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-weblinks",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-81968edb5ef3aa73a891abb2.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/kpi-setup",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ff80c52bb6c0f5915d0c85d7.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/kpi-weights",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-0632c70a3787fbf0dd89eb36.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/loyalty-settings",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9a2de7820c1a8949f1048035.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/organisation-template-assets",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-947b8fe569563d01f14ca67a.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/reason-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c49eedfec3b33cafe9c6e4c.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/reviews-configuration",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-85ac2f50f879d22ffca1336a.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/reviews-template",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2ef8882ac9904b3915a9d2ed.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/satisfaction-service-link",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c79115dfb2df0eca2b1ca606.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/setup-default-sale-owner",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ce91543dfd04190333dc8099.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/setup-wizard/information",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a1bdb471efbdfc26164178cb.yaml"
+          ],
+          "pilotStates": 4
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/sss-alert-email-configuration",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5547b631a3ea13548819c335.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/store-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7682f4de8f73ae5ed88e0666.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/task-outcome",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-bef53ca521a78b4d3ad96bc8.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/third-party-integrations",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4eba0b2abff88145966535cb.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/type-of-customer",
+      "variants": [
+        {
+          "query": "",
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/user-group-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-71251b78f6c2af02fefd3abd.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/user-management/users",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-debf4659ba75b3805ad2f46e.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/wep-email-configuration",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-cb3c1eb29ebe9df22fc85355.yaml"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/{route}",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-407e60fd7feb6fdd12923965.yaml"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/task-management",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5a725687f03219c9cca8356c.yaml",
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8df3e1890cb17c8362530098.yaml"
+          ],
+          "atlasFiles": [
+            "16-0.json"
+          ],
+          "pilotStates": 3
+        },
+        {
+          "query": "tab=board",
+          "pilotStates": 3
+        }
+      ]
+    },
+    {
+      "route": "/teleservice/teleservice-report",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7c2674e168c7012587a11a48.yaml"
+          ],
+          "atlasFiles": [
+            "15-0.json"
+          ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/teleservice/ticket-review",
+      "variants": [
+        {
+          "query": "",
+          "qaPages": [
+            "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e1289c367f55ece631f90190.yaml"
+          ],
+          "atlasFiles": [
+            "14-0.json"
+          ],
+          "pilotStates": 8
+        }
+      ]
+    }
+  ],
+  "missingPilotRoutesInScope": []
+}

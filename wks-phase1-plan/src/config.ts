@@ -134,4 +134,6 @@ export async function loadConfig(file: string, root = process.cwd()) {
     privateRoot: path.join(privateBase, hash(scopeOf(data))),
   };
 }
-export type Settings = Awaited<ReturnType<typeof loadConfig>>;
+export type Settings = Awaited<ReturnType<typeof loadConfig>> & {
+  allowApiRead?: (url: URL, method: string) => boolean;
+};

@@ -1,0 +1,414 @@
+{
+  "baselineRunId": "c188c588-9db8-435a-b7ad-8bd23f461ea7",
+  "entries": [
+    {
+      "stateId": "p-615462dc1df6279648b40200.6eb2363dbebcf26e1c8ff5c5",
+      "resolved": "/dashboard?view=lms",
+      "observedAt": "2026-12-09T13:41:30.995Z",
+      "baselineUnverified": 43,
+      "matchedUnverifiedGroupNodes": 63,
+      "verified": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        }
+      ],
+      "unresolved": 60,
+      "additionalControls": [],
+      "dropdowns": [
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        }
+      ],
+      "charts": [
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        },
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        }
+      ],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/common/organization",
+        "/report/report-list/execution"
+      ],
+      "dashboardOptions": {
+        "status": "control_changed"
+      }
+    },
+    {
+      "stateId": "p-6dc1141bd89839ecd2f94182.6eb2363dbebcf26e1c8ff5c5",
+      "resolved": "/dashboard?tab=lead-overall-report&view=lms",
+      "observedAt": "2026-12-09T13:41:41.113Z",
+      "baselineUnverified": 43,
+      "matchedUnverifiedGroupNodes": 63,
+      "verified": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        }
+      ],
+      "unresolved": 60,
+      "additionalControls": [],
+      "dropdowns": [
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        }
+      ],
+      "charts": [
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        },
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        }
+      ],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/common/organization",
+        "/report/report-list/execution"
+      ],
+      "dashboardOptions": {
+        "status": "control_changed"
+      }
+    },
+    {
+      "stateId": "p-eba8345878be1996fa331218.fbf5d10348a1a23ab8e68d39",
+      "resolved": "/lead-management/create-by-vn",
+      "observedAt": "2026-12-09T13:41:55.180Z",
+      "baselineUnverified": 9,
+      "matchedUnverifiedGroupNodes": 58,
+      "verified": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "div.ant-row.ant-row-space-between.ant-row-middle span.anticon-close-circle.ant-input-clear-icon"
+        },
+        {
+          "baselineGroup": "34486eef5072ccd14c34738e",
+          "css": "button .anticon-close"
+        }
+      ],
+      "unresolved": 53,
+      "additionalControls": [
+        {
+          "tag": "button",
+          "css": "div > div > div > div > div.ant-space.ant-space-horizontal.ant-space-align-center > div.ant-space-item > div.ant-space.ant-space-horizontal.ant-space-align-center > div.ant-space-item > button[type=\"button\"]"
+        },
+        {
+          "tag": "button",
+          "css": "button.ant-btn.ant-btn-primary.ant-btn-sm"
+        },
+        {
+          "tag": "input",
+          "css": "div.ant-col > div > div > div > span.ant-input-affix-wrapper > input[type=\"text\"]"
+        },
+        {
+          "tag": "button",
+          "css": "div.ant-col > div > div > button[type=\"button\"]"
+        },
+        {
+          "tag": "button",
+          "css": "button:has(svg[data-icon=\"filter\"])"
+        },
+        {
+          "tag": "button",
+          "css": "div.ant-space-item button.ant-btn.ant-btn-text"
+        },
+        {
+          "tag": "input",
+          "css": "input[type=\"checkbox\"]"
+        },
+        {
+          "tag": "button",
+          "css": "button.ant-btn.ant-btn-default.ant-btn-lg"
+        },
+        {
+          "tag": "textarea",
+          "css": "textarea.ant-input"
+        }
+      ],
+      "dropdowns": [
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        }
+      ],
+      "charts": [
+        {
+          "width": 200,
+          "height": 170,
+          "labelled": false,
+          "hasFallback": false
+        }
+      ],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/common/countries",
+        "/lms/common/sales-owner",
+        "/lms/common/source",
+        "/lms/common/stage"
+      ]
+    },
+    {
+      "stateId": "p-2d29f6b2b14225b16b227101.02c4f87eb2ef706797d1e8e2",
+      "resolved": "/marketing/templates/add",
+      "observedAt": "2026-12-09T13:42:09.927Z",
+      "baselineUnverified": 7,
+      "matchedUnverifiedGroupNodes": 26,
+      "verified": [
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "header .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "div.ant-space-item span.anticon-close-circle.ant-input-clear-icon"
+        },
+        {
+          "baselineGroup": "34486eef5072ccd14c34738e",
+          "css": "span.ant-select-selection-item-remove span[role=\"img\"]"
+        },
+        {
+          "baselineGroup": "34486eef5072ccd14c34738e",
+          "css": "button .anticon-close"
+        }
+      ],
+      "unresolved": 19,
+      "additionalControls": [
+        {
+          "tag": "button",
+          "css": "div.ant-spin-container button.ant-btn.ant-btn-primary"
+        },
+        {
+          "tag": "input",
+          "css": "span > div > span.ant-input-affix-wrapper > input[type=\"text\"]"
+        },
+        {
+          "tag": "input",
+          "css": "label:has(svg[data-icon=\"appstore\"]) input[type=\"radio\"]"
+        },
+        {
+          "tag": "input",
+          "css": "label:has(svg[data-icon=\"menu\"]) input[type=\"radio\"]"
+        },
+        {
+          "tag": "button",
+          "css": "button.ant-dropdown-trigger.ant-btn"
+        },
+        {
+          "tag": "button",
+          "css": "button:has(svg[data-icon=\"filter\"])"
+        },
+        {
+          "tag": "input",
+          "css": "div.ant-select.ant-select-multiple.ant-select-show-search input[role=\"combobox\"]"
+        },
+        {
+          "tag": "button",
+          "css": "div.ant-col button[type=\"button\"]"
+        }
+      ],
+      "dropdowns": [
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        },
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        }
+      ],
+      "charts": [],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/user-preset",
+        "/marketing/common/template-types",
+        "/marketing/common/trigger-categories"
+      ]
+    },
+    {
+      "stateId": "p-2d3b6138526a7930b22f6d53.ab702258d360ce7a5f00e25d",
+      "resolved": "/settings/global-settings/list-builder-components",
+      "observedAt": "2026-12-09T13:42:19.028Z",
+      "baselineUnverified": 4,
+      "matchedUnverifiedGroupNodes": 4,
+      "verified": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        }
+      ],
+      "unresolved": 1,
+      "additionalControls": [],
+      "dropdowns": [],
+      "charts": [],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/query-preset"
+      ]
+    }
+  ]
+}
