@@ -1,0 +1,6 @@
+schemaVersion: '1.0.0'
+kind: transitions
+edges:
+  - {fromStateId: customers.list.default, elementId: customers.list.button.filter, action: click, type: opens_dialog, toStateId: customers.list.filter, status: observed}
+  - {fromStateId: customers.list.default, elementId: customers.list.button.details, action: click, type: opens_new_tab, toStateId: customers.details.default, status: observed}
+  - {fromStateId: customers.list.default, elementId: customers.list.button.add_new, action: click, type: unknown, toStateId: null, status: blocked, reason: action_not_approved}

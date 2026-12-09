@@ -1,0 +1,11 @@
+import type { Config as ConfigSchema } from "./generated/config.js";
+import type { WKSKnowledgeDocumentV1 } from "./generated/knowledge.js";
+export type Config = ConfigSchema;
+export type Doc = WKSKnowledgeDocumentV1;
+export type Kind<K extends Doc["kind"]> = Extract<Doc, { kind: K }>;
+export type Selector = Config["auth"]["successMarker"];
+export type State = Kind<"state">;
+export type ElementInfo = State["elements"][number];
+export type Candidate = ElementInfo["locators"][number];
+export type Edge = Kind<"transitions">["edges"][number];
+export const version = "1.0.0" as const;

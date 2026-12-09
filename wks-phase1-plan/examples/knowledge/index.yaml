@@ -1,0 +1,13 @@
+schemaVersion: '1.0.0'
+kind: index
+runId: demo-run-001
+scope: {appId: demo-crm, environment: staging, role: qa, locale: en-US, accountAlias: qa-test}
+observedAt: '2026-12-08T08:00:00Z'
+files:
+  - pages/customers.list.yaml
+  - pages/customers.details.yaml
+  - states/customers.list.default.yaml
+  - states/customers.list.filter.yaml
+  - states/customers.details.default.yaml
+  - transitions.yaml
+  - report.yaml

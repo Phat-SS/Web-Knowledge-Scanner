@@ -1,0 +1,59 @@
+schemaVersion: '1.0.0'
+application:
+  id: demo-crm
+  environment: staging
+  role: qa
+  locale: en-US
+  accountAlias: qa-test
+  allowedOrigins: ['https://crm.example.test']
+  allowedPathPrefixes: ['/customers', '/reports']
+  seedUrls: ['https://crm.example.test/customers']
+  semanticQueryKeys: ['status', 'tab']
+  routeTemplates: ['/customers/:customerId']
+auth:
+  mode: manual
+  storage: storage_state
+  loginUrl: https://crm.example.test/login
+  checkUrl: https://crm.example.test/customers
+  allowedLoginOrigins: ['https://crm.example.test']
+  successMarker: {strategy: testId, value: authenticated-shell}
+  loginMarker: {strategy: role, role: button, name: Sign in, exact: true}
+  emailSelector: {strategy: label, value: Email}
+  passwordSelector: {strategy: label, value: Password}
+  submitSelector: {strategy: role, role: button, name: Sign in, exact: true}
+  emailEnv: WKS_EMAIL
+  passwordEnv: WKS_PASSWORD
+  timeoutMs: 180000
+  sessionStorageKeys: []
+browser:
+  mode: launch
+  channel: chromium
+  headless: false
+  timeoutMs: 15000
+  readinessMarker: {strategy: testId, value: authenticated-shell}
+discovery:
+  followDiscoveredRoutes: false # enable after approving route allowlist
+  exploreActions: false # enable after fixture/policy validation
+  maxPages: 100
+  maxDepth: 4
+  maxStatesPerPage: 20
+  maxActions: 200
+  maxTabs: 8
+  maxOptions: 100
+  maxScrolls: 10
+  maxPaginationSteps: 3
+  maxRunMs: 900000
+  settleMs: 300
+  actionRules: []
+  # Example rule after manual approval:
+  # - {route: /customers, stateId: customers.list.default, strategy: testId, value: customer-filter, action: click, intent: open_filter}
+security:
+  deniedPathPrefixes: ['/logout', '/delete', '/payment']
+  allowedAssetOrigins: ['https://crm.example.test']
+  allowedReadRequests: [] # explicit POST read endpoint/operation if required
+  screenshots: false
+  allowExternalAI: false
+output:
+  root: knowledge
+  privateRoot: .wks/private
+  logLevel: info

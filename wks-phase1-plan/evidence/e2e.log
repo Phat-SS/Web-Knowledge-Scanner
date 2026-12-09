@@ -1,0 +1,100 @@
+
+> @wks/core@1.0.0 pretest:e2e
+> npm run build
+
+
+> @wks/core@1.0.0 build
+> tsc -p tsconfig.build.json
+
+
+> @wks/core@1.0.0 test:e2e
+> vitest run --config vitest.e2e.config.ts
+
+
+ RUN  v3.2.6 C:/Users/trant/AppData/Local/Temp/wks-release-06589ecaa58449b9a13f94a4285bc36c
+
+(node:1276) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730715676,"event":"action_intent","runId":"local","tabId":2,"stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","actionId":"af0a0526907042dfe9ef139e","result":"approved"}
+{"level":30,"time":1796730717673,"event":"action_intent","runId":"local","tabId":3,"stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","actionId":"2d3829cd8a1ca00b67beb4af","result":"approved"}
+{"level":30,"time":1796730720077,"event":"action_intent","runId":"local","tabId":4,"stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","actionId":"ef95401d3c4a813eed769975","result":"approved"}
+{"level":30,"time":1796730722764,"event":"action_intent","runId":"local","tabId":5,"stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","actionId":"980f56c475d319fc12dbddc0","result":"approved"}
+{"level":30,"time":1796730724861,"event":"action_intent","runId":"local","tabId":7,"stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","actionId":"b44fe2cabf56bb9e0f5b3db6","result":"approved"}
+{"level":30,"time":1796730725757,"event":"scan_state","runId":"local","stateId":"p-8eb3e1b2eba9abfa3170dff0.58bdd5be4e174d2b27eef170","tabId":1,"durationMs":12138,"result":"captured"}
+ ✓ tests/explore.e2e.test.ts (1 test) 16408ms
+   ✓ T04–T07/T10 verified restoration, popup, dialog, tab, portal and pagination  16406ms
+(node:21248) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730732287,"event":"action_intent","runId":"local","tabId":2,"stateId":"p-35375a2df3f7be4a83ef5c32.997a66a4b45a03adb39d4f0d","actionId":"2dc7a2468f358a4be1b4c521","result":"approved"}
+{"level":30,"time":1796730733984,"event":"action_intent","runId":"local","tabId":5,"stateId":"p-35375a2df3f7be4a83ef5c32.997a66a4b45a03adb39d4f0d","actionId":"08e5a53f94df2d1991f4c41a","result":"approved"}
+{"level":30,"time":1796730735257,"event":"action_intent","runId":"local","tabId":7,"stateId":"p-35375a2df3f7be4a83ef5c32.997a66a4b45a03adb39d4f0d","actionId":"8ea837e47f8c0a846cebc31a","result":"approved"}
+{"level":30,"time":1796730736837,"event":"action_intent","runId":"local","tabId":9,"stateId":"p-35375a2df3f7be4a83ef5c32.997a66a4b45a03adb39d4f0d","actionId":"b0eade07636bcd0ad74c567a","result":"approved"}
+{"level":30,"time":1796730738381,"event":"action_intent","runId":"local","tabId":10,"stateId":"p-35375a2df3f7be4a83ef5c32.bbff707427b8d2f5f041dc79","actionId":"b5d07bf32b8ba8ad960e9eb9","result":"approved"}
+{"level":30,"time":1796730738880,"event":"scan_state","runId":"local","stateId":"p-35375a2df3f7be4a83ef5c32.997a66a4b45a03adb39d4f0d","tabId":1,"durationMs":8021,"result":"captured"}
+{"level":30,"time":1796730741411,"event":"scan_state","runId":"local","stateId":"p-ca1691dbb7c3e9889cc21d66.a065cd7ba5a21bbfcc19145f","tabId":1,"durationMs":832,"result":"captured"}
+{"level":30,"time":1796730741428,"event":"scan_state","runId":"local","tabId":1,"durationMs":17,"result":"RUNTIME_ERROR"}
+{"level":30,"time":1796730741510,"event":"scan_state","runId":"local","tabId":1,"durationMs":81,"result":"RUNTIME_ERROR"}
+{"level":30,"time":1796730744409,"event":"action_intent","runId":"local","tabId":2,"stateId":"p-2c406a28eb21db9ebf00530d.a073dcaeeb2210ee45a277d6","actionId":"6e4a2a28694c2e456236b464","result":"approved"}
+{"level":30,"time":1796730744765,"event":"scan_state","runId":"local","stateId":"p-2c406a28eb21db9ebf00530d.a073dcaeeb2210ee45a277d6","tabId":1,"durationMs":1314,"result":"captured"}
+stdout | tests/hardening.e2e.test.ts > M6 independently labeled actionable inventory, live locator identity, approved-state recall and timings
+{"benchmark":"gold","matched":10,"goldInstances":10,"goldStates":2,"states":2,"correct":28,"verified":28,"totalMs":2031,"captureP50Ms":225,"captureP95Ms":367,"processPeakRssKiB":162248,"optionalModelCalls":0,"pages":1,"elements":14,"blockedActions":7,"actions":1,"visited":1}
+
+ ✓ tests/hardening.e2e.test.ts (3 tests) 17256ms
+   ✓ T04/T05 multiple, delayed, blank-target popups and nested drawer state  10883ms
+   ✓ T09–T11/T15 approved nested frame, denied frame, secrets, unsafe requests, polling, readiness and closed tab  2432ms
+   ✓ M6 independently labeled actionable inventory, live locator identity, approved-state recall and timings  3939ms
+(node:11288) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730749562,"event":"action_intent","runId":"local","tabId":2,"stateId":"p-ba346cc56844503749ea4229.42550011f17e52bfd8768194","actionId":"21eb5a02f8cc52e6cf144e2b","result":"approved"}
+{"level":30,"time":1796730749904,"event":"scan_state","runId":"local","stateId":"p-ba346cc56844503749ea4229.42550011f17e52bfd8768194","tabId":1,"durationMs":1044,"result":"captured"}
+ ✓ tests/remote.e2e.test.ts (1 test) 2983ms
+   ✓ T06/T07 approved remote read populates a portal beside a virtual grid  2982ms
+(node:11716) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730756271,"event":"scan_state","runId":"af551a63-536c-4382-b584-ec8f5c039ac2","stateId":"p-bc29716f5c010e0c6e987ab0.58bdd5be4e174d2b27eef170","tabId":1,"durationMs":1305,"result":"captured"}
+ ✓ tests/interfaces.e2e.test.ts (1 test) 10650ms
+   ✓ T14 stdio, CLI, SDK parity on published live KB, live resolve  10648ms
+(node:17588) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730767351,"event":"action_intent","runId":"local","tabId":2,"stateId":"p-3a959140b5c278be2b8e98e3.2bcf5139a80515f148aa5d9b","actionId":"a28dcbb3e4cc6375a9a686b4","result":"approved"}
+{"level":30,"time":1796730767546,"event":"scan_state","runId":"local","stateId":"p-3a959140b5c278be2b8e98e3.2bcf5139a80515f148aa5d9b","tabId":1,"durationMs":907,"result":"captured"}
+ ✓ tests/components.e2e.test.ts (2 tests) 8524ms
+   ✓ T06/T07/T08 virtual remote options, capped scroll, table reorder/empty and unstable ID  3855ms
+   ✓ T01/T02/T15 dedicated persistent profile with scoped sessionStorage, interactive challenge and bounded readiness  4667ms
+(node:19868) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730780256,"event":"scan_state","runId":"3f644cef-fd06-4261-a6fe-3b8c44eb830e","stateId":"p-5ccff89c00adfa3fd10b1f43.58bdd5be4e174d2b27eef170","tabId":1,"durationMs":1067,"result":"captured"}
+{"level":30,"time":1796730784946,"event":"scan_state","runId":"0d7f6bdd-d73a-4210-9306-31c6ae72c91d","stateId":"p-5ccff89c00adfa3fd10b1f43.58bdd5be4e174d2b27eef170","tabId":1,"durationMs":929,"result":"captured"}
+{"level":30,"time":1796730787182,"event":"scan_state","runId":"c5e6c575-18a3-4849-a396-11edc7d78c60","stateId":"p-5ccff89c00adfa3fd10b1f43.a385889b2a4ce030f8b52055","tabId":1,"durationMs":911,"result":"captured"}
+ ✓ tests/resume.e2e.test.ts (1 test) 13836ms
+   ✓ T12/T16 reopen journal, interrupted intent, resume, stable incremental and changed component  13835ms
+(node:25472) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/auth.e2e.test.ts (1 test) 5420ms
+   ✓ T01/T02/T04 ownership, manual and automatic login, restart, popup, expiry and clear  5419ms
+(node:20748) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730799132,"event":"scan_state","runId":"local","stateId":"p-c1c4f1f809ab8fbfd5fbf053.1e3357da369babe995b10c77","tabId":1,"durationMs":332,"result":"captured"}
+{"level":30,"time":1796730799253,"event":"scan_state","runId":"local","stateId":"p-42f478c5e02272b600f8deb3.1e3357da369babe995b10c77","tabId":1,"durationMs":121,"result":"captured"}
+{"level":30,"time":1796730799461,"event":"scan_state","runId":"local","stateId":"p-83612a3036d045b9d8bbad1b.1e3357da369babe995b10c77","tabId":1,"durationMs":208,"result":"captured"}
+{"level":30,"time":1796730799563,"event":"scan_state","runId":"local","stateId":"p-b479dd2872f88fadf4f08eba.1e3357da369babe995b10c77","tabId":1,"durationMs":101,"result":"captured"}
+ ✓ tests/navigation.e2e.test.ts (2 tests) 3805ms
+   ✓ T02 real fixture MFA screen stops automatic login after one submit  1494ms
+   ✓ T03 SPA hash and semantic queries are separate states, repeated links deduplicate  2310ms
+(node:12608) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730808501,"event":"scan_state","runId":"c69fca42-1a15-449a-b665-70c14eff80c8","stateId":"p-d4bab0abc95d0b191cad5b1d.819445276bc74bbe186ce01b","tabId":1,"durationMs":254,"result":"captured"}
+ ✓ tests/crash.e2e.test.ts (1 test) 7671ms
+   ✓ T12 terminate CLI after an approved action reaches fixture, resume once in another process owner  7669ms
+(node:12032) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"level":30,"time":1796730813063,"event":"scan_state","runId":"local","stateId":"p-5fd0c18509ed92735bc87163.58bdd5be4e174d2b27eef170","tabId":1,"durationMs":1359,"result":"captured"}
+{"level":30,"time":1796730813305,"event":"scan_state","runId":"local","stateId":"p-f09794219033c339c02f7f6a.060f0ae9c3faea1ff617176c","tabId":1,"durationMs":242,"result":"captured"}
+ ✓ tests/discovery.e2e.test.ts (1 test) 3104ms
+   ✓ T03/T06/T08/T09 passive scan, scoped identity, dedup and privacy  3103ms
+
+ Test Files  10 passed (10)
+      Tests  14 passed (14)
+   Start at  18:51:48
+   Duration  104.97s (transform 370ms, setup 0ms, collect 11.77s, tests 89.66s, environment 3ms, prepare 1.44s)
+

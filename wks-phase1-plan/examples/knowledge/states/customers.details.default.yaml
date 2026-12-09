@@ -1,0 +1,24 @@
+schemaVersion: '1.0.0'
+kind: state
+stateId: customers.details.default
+pageId: customers.details
+fingerprint: demo-details-v1
+observedAt: '2026-12-08T08:00:05Z'
+revision: 1
+coverage: complete
+headings: [Customer Details]
+elements:
+  - elementId: customers.details.input.code
+    semanticName: Customer Code
+    role: textbox
+    accessibleName: Customer Code
+    text: ''
+    aliases: []
+    attributes: {tag: input, name: code, readOnly: true}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: "//input[@name='code']"
+    preferredLocatorId: code-label
+    locators: [{id: code-label, strategy: label, value: Customer Code, status: VERIFIED, count: 1, identityMatch: true}]
+components: []

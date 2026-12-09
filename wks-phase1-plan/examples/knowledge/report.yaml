@@ -1,0 +1,9 @@
+schemaVersion: '1.0.0'
+kind: report
+runId: demo-run-001
+status: partial
+counts: {pages: 2, states: 3, elements: 8, blockedActions: 1}
+limitations:
+  - Synthetic example only; no real site scanned.
+  - Add New and pagination traversal not approved.
+errors: []

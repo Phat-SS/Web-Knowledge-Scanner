@@ -1,0 +1,23 @@
+
+> @wks/core@1.0.0 test
+> vitest run --exclude '**/*.e2e.test.ts'
+
+
+ RUN  v3.2.6 C:/Users/trant/AppData/Local/Temp/wks-release-06589ecaa58449b9a13f94a4285bc36c
+
+(node:6984) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/policy.test.ts (1 test) 88ms
+ ✓ tests/config.test.ts (4 tests) 148ms
+ ✓ tests/knowledge.test.ts (1 test) 652ms
+   ✓ T11/T13 published checksum, cross refs, traversal, preserve last good  649ms
+ ✓ tests/publication.test.ts (2 tests) 860ms
+   ✓ T13 interruption between immutable revision and pointer replacement preserves readable previous bundle  849ms
+
+ Test Files  4 passed (4)
+      Tests  8 passed (8)
+   Start at  18:51:33
+   Duration  2.44s (transform 348ms, setup 0ms, collect 3.35s, tests 1.75s, environment 2ms, prepare 1.03s)
+

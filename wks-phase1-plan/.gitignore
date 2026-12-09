@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.wks/
+config/*.local.yaml
+playwright/.auth/
+node_modules/
+dist/
+knowledge/
+!examples/knowledge/
+!examples/knowledge/**

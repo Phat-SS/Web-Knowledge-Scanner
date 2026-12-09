@@ -1,0 +1,25 @@
+npm.cmd ci --no-audit --no-fund --prefer-offline => 0
+npm.cmd audit --omit=dev => 0
+npx.cmd --no-install playwright install chromium => 0
+npm.cmd run lint => 0
+npm.cmd run typecheck => 0
+npm.cmd test => 0
+npm.cmd run build => 0
+npm.cmd run lint => 0
+npm.cmd run typecheck => 0
+npm.cmd test => 0
+npm.cmd run test:e2e => 0
+node dist/cli/main.js validate --knowledge examples/knowledge => 0
+node dist/cli/main.js validate --knowledge knowledge/fixture/current => 0
+npm.cmd exec --yes --package=@modelcontextprotocol/inspector@0.17.2 -- mcp-inspector --cli --config inspector.json --server wks --method tools/list => 0
+git check-ignore --no-index .wks/private/scope/session.json .wks/private/scope/journal.sqlite playwright/.auth/session.json config/scanner.local.yaml .env knowledge/fixture/current => 0
+npm.cmd run lint => 0
+npm.cmd run typecheck => 0
+npm.cmd test => 0
+npm.cmd run build => 0
+npm.cmd pack --dry-run --json => 0 (53 entries)
+npm.cmd run test:e2e => 0
+node dist/cli/main.js validate --knowledge examples/knowledge => 0
+node dist/cli/main.js validate --knowledge knowledge/fixture/current => 0
+npm.cmd exec --yes --package=@modelcontextprotocol/inspector@0.17.2 -- mcp-inspector --cli --config inspector.json --server wks --method tools/list => 0
+git check-ignore --no-index .wks/private/scope/session.json .wks/private/scope/journal.sqlite playwright/.auth/session.json config/scanner.local.yaml .env knowledge/fixture/current => 0

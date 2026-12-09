@@ -1,0 +1,31 @@
+schemaVersion: '1.0.0'
+kind: state
+stateId: customers.list.filter
+pageId: customers.list
+fingerprint: demo-filter-v1
+observedAt: '2026-12-08T08:00:02Z'
+revision: 1
+coverage: complete
+headings: [Customer Management, Filter Customers]
+elements:
+  - elementId: customers.filter.select.status
+    semanticName: Customer Status
+    role: combobox
+    accessibleName: Status
+    text: ''
+    aliases: [Filter Status]
+    attributes: {tag: select, name: status, id: customer-status}
+    scope: {frameChain: [], containerChain: [{strategy: role, role: dialog, name: Filter Customers, exact: true}]}
+    visible: true
+    enabled: true
+    xpath: "//select[@id='customer-status']"
+    preferredLocatorId: status-label
+    locators: [{id: status-label, strategy: label, value: Status, status: VERIFIED, count: 1, identityMatch: true}]
+components:
+  - type: dropdown
+    elementId: customers.filter.select.status
+    coverage: complete
+    options:
+      - {label: All, value: all, disabled: false}
+      - {label: Active, value: active, disabled: false}
+      - {label: Inactive, value: inactive, disabled: false}

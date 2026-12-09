@@ -1,0 +1,102 @@
+schemaVersion: '1.0.0'
+kind: state
+stateId: customers.list.default
+pageId: customers.list
+fingerprint: demo-list-v1
+observedAt: '2026-12-08T08:00:00Z'
+revision: 1
+coverage: complete
+headings: [Customer Management]
+elements:
+  - elementId: customers.list.button.add_new
+    semanticName: Add New Customer
+    role: button
+    accessibleName: Add New
+    text: Add New
+    aliases: [Create Customer, Them khach hang]
+    attributes: {tag: button, id: add-new, name: addCustomer, testId: customer-add-new, title: Add New Customer}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: "//button[@id='add-new']"
+    preferredLocatorId: add-testid
+    locators:
+      - {id: add-testid, strategy: testId, value: customer-add-new, status: VERIFIED, count: 1, identityMatch: true}
+      - {id: add-role, strategy: role, role: button, name: Add New, exact: true, status: VERIFIED, count: 1, identityMatch: true}
+      - {id: add-xpath, strategy: xpath, value: "//button[@id='add-new']", status: VERIFIED, count: 1, identityMatch: true}
+  - elementId: customers.list.button.filter
+    semanticName: Filter
+    role: button
+    accessibleName: Filter
+    text: Filter
+    aliases: []
+    attributes: {tag: button, testId: customer-filter}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: filter-testid
+    locators: [{id: filter-testid, strategy: testId, value: customer-filter, status: VERIFIED, count: 1, identityMatch: true}]
+  - elementId: customers.list.input.search
+    semanticName: Search Customers
+    role: searchbox
+    accessibleName: Search Customers
+    text: ''
+    aliases: [Search]
+    attributes: {tag: input, name: search, type: search, placeholder: Search customers}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: "//input[@name='search']"
+    preferredLocatorId: search-role
+    locators: [{id: search-role, strategy: role, role: searchbox, name: Search Customers, exact: true, status: VERIFIED, count: 1, identityMatch: true}]
+  - elementId: customers.list.table
+    semanticName: Customers table
+    role: table
+    accessibleName: Customers
+    text: ''
+    aliases: []
+    attributes: {tag: table, testId: customers-table}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: table-id
+    locators: [{id: table-id, strategy: testId, value: customers-table, status: VERIFIED, count: 1, identityMatch: true}]
+  - elementId: customers.list.button.details
+    semanticName: Open Details
+    role: button
+    accessibleName: Open Details
+    text: Open Details
+    aliases: []
+    attributes: {tag: button, testId: open-demo-details}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: details-id
+    locators: [{id: details-id, strategy: testId, value: open-demo-details, status: VERIFIED, count: 1, identityMatch: true}]
+  - elementId: customers.list.button.next_page
+    semanticName: Next Page
+    role: button
+    accessibleName: Next page
+    text: Next
+    aliases: []
+    attributes: {tag: button, testId: next-page}
+    scope: {frameChain: [], containerChain: []}
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: next-id
+    locators: [{id: next-id, strategy: testId, value: next-page, status: VERIFIED, count: 1, identityMatch: true}]
+components:
+  - type: table
+    elementId: customers.list.table
+    columns: [{name: Customer Code, sortable: true}, {name: Name, sortable: true}, {name: Status, sortable: false}, {name: Actions, sortable: false}]
+    rowKeyColumn: Customer Code
+    rowActionTemplates:
+      - {name: Edit, rowKeyParameter: customerCode, actionRole: button, status: UNVERIFIED}
+  - type: pagination
+    elementId: customers.list.button.next_page
+    coverage: partial
+    reason: traversal_not_approved

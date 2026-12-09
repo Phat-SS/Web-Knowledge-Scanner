@@ -1,0 +1,701 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "application": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "environment": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "accountAlias": {
+          "type": "string"
+        },
+        "allowedOrigins": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowedPathPrefixes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "seedUrls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "semanticQueryKeys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "routeTemplates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "environment",
+        "role",
+        "locale",
+        "accountAlias",
+        "allowedOrigins",
+        "allowedPathPrefixes",
+        "seedUrls",
+        "semanticQueryKeys",
+        "routeTemplates"
+      ],
+      "additionalProperties": false
+    },
+    "auth": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "manual",
+            "auto",
+            "reuse"
+          ]
+        },
+        "storage": {
+          "enum": [
+            "storage_state",
+            "persistent_profile"
+          ]
+        },
+        "loginUrl": {
+          "type": "string"
+        },
+        "checkUrl": {
+          "type": "string"
+        },
+        "allowedLoginOrigins": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "successMarker": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "loginMarker": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "emailSelector": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "passwordSelector": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "submitSelector": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "emailEnv": {
+          "type": "string"
+        },
+        "passwordEnv": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sessionStorageKeys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "mode",
+        "storage",
+        "loginUrl",
+        "checkUrl",
+        "allowedLoginOrigins",
+        "successMarker",
+        "loginMarker",
+        "emailSelector",
+        "passwordSelector",
+        "submitSelector",
+        "emailEnv",
+        "passwordEnv",
+        "timeoutMs",
+        "sessionStorageKeys"
+      ],
+      "additionalProperties": false
+    },
+    "browser": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "launch",
+            "cdp_attach"
+          ]
+        },
+        "channel": {
+          "enum": [
+            "chromium",
+            "chrome",
+            "msedge"
+          ]
+        },
+        "headless": {
+          "type": "boolean"
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "readinessMarker": {
+          "type": "object",
+          "properties": {
+            "strategy": {
+              "enum": [
+                "testId",
+                "role",
+                "label",
+                "css",
+                "xpath",
+                "text",
+                "placeholder"
+              ]
+            },
+            "value": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "exact": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "strategy"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "strategy": {
+                    "const": "role"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "role",
+                  "name",
+                  "exact"
+                ]
+              },
+              "else": {
+                "required": [
+                  "value"
+                ]
+              }
+            }
+          ]
+        },
+        "cdpEndpoint": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "mode",
+        "channel",
+        "headless",
+        "timeoutMs",
+        "readinessMarker"
+      ],
+      "additionalProperties": false
+    },
+    "discovery": {
+      "type": "object",
+      "properties": {
+        "followDiscoveredRoutes": {
+          "type": "boolean"
+        },
+        "exploreActions": {
+          "type": "boolean"
+        },
+        "maxPages": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxDepth": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxStatesPerPage": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxActions": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxTabs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxOptions": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxScrolls": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxPaginationSteps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxRunMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "settleMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "actionRules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "route": {
+                "type": "string"
+              },
+              "stateId": {
+                "type": "string"
+              },
+              "strategy": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "action": {
+                "enum": [
+                  "click",
+                  "hover",
+                  "scroll",
+                  "select",
+                  "fill"
+                ]
+              },
+              "intent": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "route",
+              "stateId",
+              "strategy",
+              "value",
+              "action",
+              "intent"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "followDiscoveredRoutes",
+        "exploreActions",
+        "maxPages",
+        "maxDepth",
+        "maxStatesPerPage",
+        "maxActions",
+        "maxTabs",
+        "maxOptions",
+        "maxScrolls",
+        "maxPaginationSteps",
+        "maxRunMs",
+        "settleMs",
+        "actionRules"
+      ],
+      "additionalProperties": false
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "deniedPathPrefixes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowedAssetOrigins": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowedReadRequests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "origin": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "operation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "origin",
+              "path",
+              "method"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "screenshots": {
+          "type": "boolean"
+        },
+        "allowExternalAI": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "deniedPathPrefixes",
+        "allowedAssetOrigins",
+        "allowedReadRequests",
+        "screenshots",
+        "allowExternalAI"
+      ],
+      "additionalProperties": false
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "root": {
+          "type": "string"
+        },
+        "privateRoot": {
+          "type": "string"
+        },
+        "logLevel": {
+          "enum": [
+            "debug",
+            "info",
+            "warn",
+            "error"
+          ]
+        }
+      },
+      "required": [
+        "root",
+        "privateRoot",
+        "logLevel"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "application",
+    "auth",
+    "browser",
+    "discovery",
+    "security",
+    "output"
+  ],
+  "additionalProperties": false
+}
