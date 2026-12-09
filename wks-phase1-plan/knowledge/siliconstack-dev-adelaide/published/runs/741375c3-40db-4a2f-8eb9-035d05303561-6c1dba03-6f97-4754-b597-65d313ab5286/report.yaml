@@ -1,0 +1,30 @@
+kind: report
+schemaVersion: 1.0.0
+runId: 741375c3-40db-4a2f-8eb9-035d05303561
+status: partial
+counts:
+  captureP50Ms: 0
+  captureP95Ms: 0
+  processPeakRssKiB: 129124
+  optionalModelCalls: 0
+  pages: 127
+  states: 251
+  elements: 9402
+  blockedActions: 0
+  actions: 210
+  visited: 24
+limitations:
+- business_changes_not_executed
+- canvas_unsupported
+- detached_or_changed
+- frame_blocked_or_unresolved
+- indistinguishable_elements
+- opaque_custom_element
+- partial_feature_coverage
+- positional_locators_require_revalidation
+- readiness_timeout
+- '[redacted]'
+- remote_options_not_exhaustive
+- route_blocked
+errors:
+- detached_or_changed

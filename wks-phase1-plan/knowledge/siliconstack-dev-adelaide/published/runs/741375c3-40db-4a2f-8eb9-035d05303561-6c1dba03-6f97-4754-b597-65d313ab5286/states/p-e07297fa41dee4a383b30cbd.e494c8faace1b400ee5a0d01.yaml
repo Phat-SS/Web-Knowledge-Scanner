@@ -1,0 +1,171 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-e07297fa41dee4a383b30cbd
+stateId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01
+fingerprint: e494c8faace1b400ee5a0d01
+revision: 1
+observedAt: '2026-12-09T04:23:46.538Z'
+coverage: partial
+headings: []
+elements:
+- elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.0f75071bbc7a97f515a672b5
+  semanticName: Overview
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: unknown
+    observedLabel: Overview
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: e1e23aa3e8ec4a1d1bd98251
+  locators:
+  - strategy: css
+    value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)
+    id: e1e23aa3e8ec4a1d1bd98251
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.10b40fc406edf270f1b9348a
+  semanticName: Details
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: unknown
+    observedLabel: Details
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: abdb06c6126f14cffbfdf910
+  locators:
+  - strategy: css
+    value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)
+    id: abdb06c6126f14cffbfdf910
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.e30736c2a75a28c3e779b39a
+  semanticName: History
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: unknown
+    observedLabel: History
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: b75ac1c0ad16ff875578a75c
+  locators:
+  - strategy: css
+    value: div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)
+    id: b75ac1c0ad16ff875578a75c
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.c59cca5f9e675a71379524b8
+  semanticName: Vehicles
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: unknown
+    observedLabel: Vehicles
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 4b14fdd1dd680a8d8e600495
+  locators:
+  - strategy: css
+    value: div > div:nth-of-type(1) > div:nth-of-type(4)
+    id: 4b14fdd1dd680a8d8e600495
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.b21c0f06fa8b3070a0a3265d
+  semanticName: Change Log
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: unknown
+    observedLabel: Change Log
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: cf174d17eb63403058f2951e
+  locators:
+  - strategy: css
+    value: div:nth-of-type(1) > div:nth-of-type(5)
+    id: cf174d17eb63403058f2951e
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+components:
+- type: tabs
+  elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.0f75071bbc7a97f515a672b5
+  coverage: partial
+- type: tabs
+  elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.10b40fc406edf270f1b9348a
+  coverage: partial
+- type: tabs
+  elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.e30736c2a75a28c3e779b39a
+  coverage: partial
+- type: tabs
+  elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.c59cca5f9e675a71379524b8
+  coverage: partial
+- type: tabs
+  elementId: p-e07297fa41dee4a383b30cbd.e494c8faace1b400ee5a0d01.b21c0f06fa8b3070a0a3265d
+  coverage: partial

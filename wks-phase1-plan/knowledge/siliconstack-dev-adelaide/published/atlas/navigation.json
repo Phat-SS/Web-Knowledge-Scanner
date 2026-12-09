@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "name": "Customers",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Customers"
+      },
+      "status": "observed",
+      "leaves": [
+        {
+          "name": "Customers Customer Search Transient Customer",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Customer Search",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Transient Customer",
+          "url": null,
+          "target": null
+        }
+      ]
+    },
+    {
+      "name": "Marketing",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Marketing"
+      },
+      "status": "observed",
+      "leaves": [
+        {
+          "name": "Campaign Gallery",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Campaign Manager",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Campaign Calendar",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Campaign Pipeline",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "List Builder",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Templates",
+          "url": null,
+          "target": null
+        }
+      ]
+    },
+    {
+      "name": "Automations",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Automations"
+      },
+      "status": "submenu_unresolved",
+      "leaves": []
+    },
+    {
+      "name": "Teleservice",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Teleservice"
+      },
+      "status": "observed_in_prior_pass",
+      "leaves": [
+        {
+          "name": "Ticket Review",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Teleservice Report",
+          "url": null,
+          "target": null
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Reports"
+      },
+      "status": "observed",
+      "leaves": [
+        {
+          "name": "Reports Organisation Reports Global Reports",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Organisation Reports",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Global Reports",
+          "url": null,
+          "target": null
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "trigger": {
+        "role": "menuitem",
+        "text": "Settings"
+      },
+      "status": "observed",
+      "leaves": [
+        {
+          "name": "Settings Organisation Settings Global Settings",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Organisation Settings",
+          "url": null,
+          "target": null
+        },
+        {
+          "name": "Global Settings",
+          "url": null,
+          "target": null
+        }
+      ]
+    }
+  ]
+}

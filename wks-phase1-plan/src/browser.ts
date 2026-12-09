@@ -62,8 +62,9 @@ export async function openBrowser(
       headless: mode === "manual" ? false : c.browser.headless,
       channel: c.browser.channel === "chromium" ? undefined : c.browser.channel,
     };
+    const nativeNetwork = c.browser.networkMode === "native";
     const contextOptions = {
-      serviceWorkers: "block" as const,
+      serviceWorkers: nativeNetwork ? ("allow" as const) : ("block" as const),
       acceptDownloads: false,
       locale: c.application.locale,
     };
@@ -102,7 +103,7 @@ export async function openBrowser(
     }
     const issues = new Set<string>(),
       tabs = new Tabs(ctx, c.discovery.maxTabs, issues);
-    await guard(ctx, c, mode !== "reuse", issues);
+    if (!nativeNetwork) await guard(ctx, c, mode !== "reuse", issues);
     const page =
       ctx.pages().find((existing) => existing.url() === "about:blank") ??
       (await ctx.newPage());

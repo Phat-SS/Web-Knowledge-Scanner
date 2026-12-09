@@ -1,0 +1,1065 @@
+[
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list",
+        "name": "Customer record",
+        "locator": "div:nth-of-type(2) > div > div > table > tbody > tr:nth-of-type(1) > td > div > div:nth-of-type(1) > div > div > span > strong > a"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/details",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+        "name": "Details",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "First Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Last Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Customer Type",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Business Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Gender",
+        "role": "label",
+        "locator": "div:nth-of-type(8) > form > form > div > div:nth-of-type(1) > label",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Email",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Mobile",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Mail Address",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Notes",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS Notes",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Email",
+        "role": "columnheader",
+        "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > table > thead > tr > th:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Phone",
+        "role": "columnheader",
+        "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > table > thead > tr > th:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Merge Date",
+        "role": "columnheader",
+        "locator": "div:nth-of-type(2) > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Cancel",
+        "role": "button",
+        "locator": "div:nth-of-type(7) > button:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Save",
+        "role": "button",
+        "locator": "div:nth-of-type(7) > button:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/history",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+        "name": "History",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Start date",
+        "role": "textbox",
+        "locator": "input[placeholder=\"Start date\"]",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "End date",
+        "role": "textbox",
+        "locator": "input[placeholder=\"End date\"]",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+        "name": "Vehicles",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add Vehicle",
+        "role": "button",
+        "locator": "div:nth-of-type(2) > button",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Search",
+        "role": "textbox",
+        "locator": "input[placeholder=\"Search\"]",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Clear Filter",
+        "role": "button",
+        "locator": "div:nth-of-type(4) > div > div > button",
+        "enabled": false,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/{id}",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+        "name": "Record link",
+        "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a"
+      },
+      {
+        "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+        "name": "Campaign Name - record",
+        "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a"
+      }
+    ],
+    "controls": [
+      {
+        "name": "View",
+        "role": "button",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Campaign ID",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Campaign Gallery Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Campaign Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Launch Date",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Email From Address",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Email From Name",
+        "role": "label",
+        "locator": null,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Edit",
+        "role": "button",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "View",
+        "role": "button",
+        "locator": "div:nth-of-type(3) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Unsubscribed Customer",
+        "role": "label",
+        "locator": "div > div:nth-of-type(1) > div:nth-of-type(1) > label",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Unsubscribed Customer",
+        "role": "checkbox",
+        "locator": "div:nth-of-type(1) > div:nth-of-type(1) > label > span:nth-of-type(1) > input",
+        "enabled": false,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Edit",
+        "role": "button",
+        "locator": "div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Start date",
+        "role": "textbox",
+        "locator": "input[placeholder=\"Start date\"]",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "End date",
+        "role": "textbox",
+        "locator": "input[placeholder=\"End date\"]",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/marketing/list-builder/{id}",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": "Record link",
+        "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a"
+      },
+      {
+        "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": "Lists - record",
+        "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Contact List",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "[redacted]",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Queue Report",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Export",
+        "role": "button",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div > button",
+        "enabled": false,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+        "name": "Customer (record link)",
+        "locator": "tr:nth-of-type(1) > td:nth-of-type(1) > div > div:nth-of-type(1) > span > strong > a"
+      },
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/change-log",
+        "name": "Overview",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Change Log",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Enrol",
+        "role": "button",
+        "locator": "div:nth-of-type(4) > div > div > div > div > div > button",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured",
+    "evidenceFile": "transient-customer.json"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/details",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+        "name": "Details",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Change Log",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "First Name",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Last Name",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS ID",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Customer Type",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Business Name",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Title",
+        "role": "label",
+        "locator": "div:nth-of-type(6) > form > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Gender",
+        "role": "label",
+        "locator": "div:nth-of-type(8) > form > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Email",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Preferred Number",
+        "role": "label",
+        "locator": "div:nth-of-type(11) > form > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Mobile",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Home",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Work",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Country",
+        "role": "label",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "State/ Territory",
+        "role": "label",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Suburb",
+        "role": "label",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Postcode",
+        "role": "label",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(4) > div > form > div > div:nth-of-type(1) > label",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Notes",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS Notes",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Dms ID",
+        "role": "columnheader",
+        "locator": "th:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Action",
+        "role": "columnheader",
+        "locator": "th:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "DMS Inserted On",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS Last Updated On",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Created on",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Created By",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Source",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS Entry Date",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "DMS Provider",
+        "role": "label",
+        "locator": null,
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "redacted"
+      },
+      {
+        "name": "Cancel",
+        "role": "button",
+        "locator": "div:nth-of-type(7) > button:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Save",
+        "role": "button",
+        "locator": "button:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured",
+    "evidenceFile": "transient-customer.json"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/history",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/details",
+        "name": "History",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Change Log",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured",
+    "evidenceFile": "transient-customer.json"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/history",
+        "name": "Vehicles",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Change Log",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add Vehicle",
+        "role": "button",
+        "locator": "div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Search",
+        "role": "textbox",
+        "locator": "input[placeholder=\"Search\"]",
+        "verified": true,
+        "positional": false,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Clear Filter",
+        "role": "button",
+        "locator": "div:nth-of-type(4) > div > div > button",
+        "verified": true,
+        "positional": true,
+        "enabled": false,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured",
+    "evidenceFile": "transient-customer.json"
+  },
+  {
+    "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/change-log",
+    "reachedFrom": [
+      {
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+        "name": "Change Log",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Overview",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Details",
+        "role": "tab",
+        "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "History",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Vehicles",
+        "role": "tab",
+        "locator": "div > div:nth-of-type(1) > div:nth-of-type(4)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Change Log",
+        "role": "tab",
+        "locator": "div:nth-of-type(1) > div:nth-of-type(5)",
+        "verified": true,
+        "positional": true,
+        "enabled": true,
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "status": "captured",
+    "evidenceFile": "transient-customer.json"
+  }
+]

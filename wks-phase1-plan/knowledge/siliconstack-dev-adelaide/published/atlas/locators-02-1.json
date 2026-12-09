@@ -1,0 +1,4203 @@
+{
+  "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-overall-report&view=lms",
+  "state": {
+    "kind": "state",
+    "schemaVersion": "1.0.0",
+    "pageId": "p-6dc1141bd89839ecd2f94182",
+    "stateId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17",
+    "fingerprint": "341e4acb74c419ccd2963f17",
+    "observedAt": "2026-12-09T03:59:48.883Z",
+    "revision": 1,
+    "coverage": "partial",
+    "headings": [
+      "[redacted]",
+      "[redacted]",
+      "[redacted]",
+      "No Data",
+      "Select a province/city to view lead acquisition by ward",
+      "No Data"
+    ],
+    "elements": [
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.011339aab3e8d65e476c7e5f",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.0291f018059eedfea98d6a80",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.02bbe748db6e3a105a5307be",
+        "role": "presentation",
+        "semanticName": "presentation",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "6e6075991c88ac2285f5132f",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.03d7f1b9685d5aa15fa1089d",
+        "role": "switch",
+        "semanticName": "switch",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "aria-checked": "true"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b537684671ba0800591c1604",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".header-page button",
+            "id": "b537684671ba0800591c1604",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.06ddc2563f867903ec7137bb",
+        "role": "menuitem",
+        "semanticName": "Dashboard",
+        "accessibleName": "appstore Dashboard",
+        "text": "Dashboard",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Dashboard",
+            "exact": true,
+            "id": "97b9e7dd4fc4353ebe143024",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Dashboard",
+            "id": "edbe1a73751c23625f3dab6d",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.07a77704bcbacc2c65fdac10",
+        "role": "img",
+        "semanticName": "caret-up",
+        "accessibleName": "caret-up",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-up",
+          "legacyElementKey": "7283e8e705a0a894a1239d38",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-up",
+            "exact": true,
+            "id": "4766912e07634a92ec6bca6a",
+            "count": 5,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.0f971bda06a8c3efa19a503b",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "down",
+            "exact": true,
+            "id": "c806ebe08fd86a9a769c5109",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.0fe60dcad36b45848c397750",
+        "role": "img",
+        "semanticName": "swap-right",
+        "accessibleName": "swap-right",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "swap-right"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "20cfe16d701348d8c21dd0f6",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "swap-right",
+            "exact": true,
+            "id": "20cfe16d701348d8c21dd0f6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.10ee1f7ef6c52fbcc87c959a",
+        "role": "presentation",
+        "semanticName": "presentation",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "6e6075991c88ac2285f5132f",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.1441ca6b41a0de746c44b2c3",
+        "role": "img",
+        "semanticName": "caret-up",
+        "accessibleName": "caret-up",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-up",
+          "legacyElementKey": "7283e8e705a0a894a1239d38",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-up",
+            "exact": true,
+            "id": "4766912e07634a92ec6bca6a",
+            "count": 5,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.14cdb3fb7fb0ebbaba7425b7",
+        "role": "table",
+        "semanticName": "table",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "table",
+          "legacyElementKey": "122ca16be3ca70e497a5ffcf",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.160e4f105f11b7ef814e77e4",
+        "role": "li",
+        "semanticName": "Next Page",
+        "accessibleName": "Next Page",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "li",
+          "title": "Next Page",
+          "aria-disabled": "false"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.1afb3e21ec2127d02b89d9e2",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.1ba5c85597e92491a0664bbf",
+        "role": "img",
+        "semanticName": "search",
+        "accessibleName": "search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "search"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "eab15c9f729a38d5c5070375",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "search",
+            "exact": true,
+            "id": "eab15c9f729a38d5c5070375",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.1e9641ee0ad3e2e003e44412",
+        "role": "img",
+        "semanticName": "calendar",
+        "accessibleName": "calendar",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "calendar",
+          "legacyElementKey": "69330f7dc2be63b7997baf37"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "098f6889bf27d80e66b2e10f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "calendar",
+            "exact": true,
+            "id": "098f6889bf27d80e66b2e10f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.21046e0830ab29316f30be5f",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2857d3f7949958b961a5dfa0",
+        "role": "div",
+        "semanticName": "Sort",
+        "accessibleName": "Sort",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "title": "Sort",
+          "legacyElementKey": "27e261241549caa3343171b0"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.290f237e32a5cd2400adcae2",
+        "role": "li",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "li",
+          "title": "[redacted]"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2b0afbdbcf292094b8592cc4",
+        "role": "heading",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "[redacted]",
+        "aliases": [],
+        "attributes": {
+          "tag": "h3"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2c21e4e406f6fb1800307b1a",
+        "role": "img",
+        "semanticName": "star",
+        "accessibleName": "star",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "star"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "77e6dd1fa75a2acc94a9d844",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "star",
+            "exact": true,
+            "id": "77e6dd1fa75a2acc94a9d844",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2d59ba7b2ee539d2965b97d4",
+        "role": "div",
+        "semanticName": "Sort",
+        "accessibleName": "Sort",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "title": "Sort",
+          "legacyElementKey": "27e261241549caa3343171b0",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2d8b9043e867a76331e2feaf",
+        "role": "img",
+        "semanticName": "apartment",
+        "accessibleName": "apartment",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "apartment"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "339a5e143ab2877d3891dacb",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "apartment",
+            "exact": true,
+            "id": "339a5e143ab2877d3891dacb",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.2f6a58cc232e1e59a9218ab0",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.30523d24d72791da0debd8f3",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.319845319060e792fefd49a0",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.3250f3238eaa0762ed544860",
+        "role": "tablist",
+        "semanticName": "tablist",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.35e2093dd98a53a6811d6577",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.390a16da3f8282f7242ea53b",
+        "role": "li",
+        "semanticName": "Previous Page",
+        "accessibleName": "Previous Page",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "li",
+          "title": "Previous Page",
+          "aria-disabled": "true"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.3c5556ae863e1335a3537645",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "687028e913ae987e078ae47c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "message",
+            "exact": true,
+            "id": "687028e913ae987e078ae47c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.401808ceac337e922e46f23b",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.41c65493e920f0b579e9e475",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.42a751f5451ae6041c4118d3",
+        "role": "img",
+        "semanticName": "rise",
+        "accessibleName": "rise",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "rise"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0aab73ac0616bdb21cf9a941",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "rise",
+            "exact": true,
+            "id": "0aab73ac0616bdb21cf9a941",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.4330b43774798656db655624",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.44b2f0f3002c92e0444fd8f9",
+        "role": "tab",
+        "semanticName": "KPI leaderboard",
+        "accessibleName": "KPI leaderboard",
+        "text": "KPI leaderboard",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "aria-disabled": "false",
+          "aria-selected": "false"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9abd4aa54d4fada53b6d1d66",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "tab",
+            "name": "KPI leaderboard",
+            "exact": true,
+            "id": "9abd4aa54d4fada53b6d1d66",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "KPI leaderboard",
+            "id": "44378b5bb71d4f8573dc111f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.451283b6d9f595c616d67428",
+        "role": "img",
+        "semanticName": "right",
+        "accessibleName": "right",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "right",
+          "legacyElementKey": "231a5ca5630f8d10c47ad317"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "right",
+            "exact": true,
+            "id": "5328ab5b18042676dd7c01db",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.46faef78615cdb551d827d74",
+        "role": "img",
+        "semanticName": "info-circle",
+        "accessibleName": "info-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "info-circle",
+          "legacyElementKey": "3c1c17e55e4851cb353abe94",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "info-circle",
+            "exact": true,
+            "id": "86f3e5aa4558a69f9d999e81",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.4b40003b35077d61f08848fb",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.4c564a46feb739099dd8549e",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.4e94b8144ee8f35838e53552",
+        "role": "menuitem",
+        "semanticName": "Leads",
+        "accessibleName": "filter Leads",
+        "text": "Leads",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Leads",
+            "exact": true,
+            "id": "8a00b80872e1a99e115014d3",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Leads",
+            "id": "a9366795c025e594d765cb56",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.511f912ea34b1a81e51fbdbf",
+        "role": "img",
+        "semanticName": "caret-up",
+        "accessibleName": "caret-up",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-up",
+          "legacyElementKey": "7283e8e705a0a894a1239d38",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-up",
+            "exact": true,
+            "id": "4766912e07634a92ec6bca6a",
+            "count": 5,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.51af6f9315347290dc05fe24",
+        "role": "img",
+        "semanticName": "customer-service",
+        "accessibleName": "customer-service",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "customer-service"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "93b528d669dc043072c8f796",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "customer-service",
+            "exact": true,
+            "id": "93b528d669dc043072c8f796",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.554931865be553794b023112",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.597fbef0054a7de85c0366de",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.59924da60add7291008c20b6",
+        "role": "table",
+        "semanticName": "table",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "table",
+          "legacyElementKey": "122ca16be3ca70e497a5ffcf",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.59b94cf6edb21da4d925b444",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.59ed6e83972d7f095bd3c765",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.5d20c55789d2673bbf536255",
+        "role": "img",
+        "semanticName": "fall",
+        "accessibleName": "fall",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "fall",
+          "legacyElementKey": "2364011745e980869323f11d"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "fall",
+            "exact": true,
+            "id": "560dc77be41c217e8d8278f3",
+            "count": 11,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.5fe9b47806b0535bcae0b343",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.60f81e2ce2fb1101eed7c791",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.626ecd728746bd87c5b6b051",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.6284e069d1aa6c40917fd7f6",
+        "role": "menuitem",
+        "semanticName": "Task Management",
+        "accessibleName": "snippets Task Management",
+        "text": "Task Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Task Management",
+            "exact": true,
+            "id": "25c08e15f27cd855d21fabfd",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Task Management",
+            "id": "8449d7a4cfc9bdb648acfaf5",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.65e9a406a86e2538281f9038",
+        "role": "header",
+        "semanticName": "header",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "header"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.67e8234b4fe6d01b3116883f",
+        "role": "textbox",
+        "semanticName": "Start Date",
+        "accessibleName": "Start Date",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Start Date",
+          "required": false,
+          "readOnly": true,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "82577d66acf0042154f3b818",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Start Date",
+            "exact": true,
+            "id": "63d7a8e71bd978475350ef65",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Start Date",
+            "id": "82577d66acf0042154f3b818",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.68e2cbeafafb61a52e65e34a",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.6a480e81e736458d5091e3d8",
+        "role": "menuitem",
+        "semanticName": "Review Management",
+        "accessibleName": "star Review Management",
+        "text": "Review Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Review Management",
+            "exact": true,
+            "id": "19acfb64aab3c48dc2e8f047",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Review Management",
+            "id": "0f2b355ea09e9c7ec9354127",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.6a8b91d06ee96d600b1cc864",
+        "role": "img",
+        "semanticName": "caret-up",
+        "accessibleName": "caret-up",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-up",
+          "legacyElementKey": "7283e8e705a0a894a1239d38",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-up",
+            "exact": true,
+            "id": "4766912e07634a92ec6bca6a",
+            "count": 5,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.6c166809bada81fdab33745a",
+        "role": "menuitem",
+        "semanticName": "Call Centre",
+        "accessibleName": "customer-service Call Centre",
+        "text": "Call Centre",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Call Centre",
+            "exact": true,
+            "id": "b9010fabb9f68d1a0b0004ba",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Call Centre",
+            "id": "f8792fe3e9d6e214e0809316",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.6c32af24bfe9a2f7df10908b",
+        "role": "img",
+        "semanticName": "file-text",
+        "accessibleName": "file-text",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "file-text"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8b5182b4b441842dbfc71a9c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "file-text",
+            "exact": true,
+            "id": "8b5182b4b441842dbfc71a9c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.7039cb2ebcd2dbe208733d7a",
+        "role": "img",
+        "semanticName": "message",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "message"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "429532dbbb0e5b39dd3d92f5",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "message",
+            "exact": true,
+            "id": "429532dbbb0e5b39dd3d92f5",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.744dddaf657d7b63592da364",
+        "role": "img",
+        "semanticName": "filter",
+        "accessibleName": "filter",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "filter"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "703a826eac4f25fb7c88dd9d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "filter",
+            "exact": true,
+            "id": "703a826eac4f25fb7c88dd9d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.747de8472f2051f6bff6b6a0",
+        "role": "menuitem",
+        "semanticName": "Customers",
+        "accessibleName": "team Customers",
+        "text": "Customers",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Customers",
+            "exact": true,
+            "id": "960050e7b2a8638916ad8fe6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Customers",
+            "id": "09d3741b333938de3350b9a2",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.7666f7cb81c6105137b552c7",
+        "role": "div",
+        "semanticName": "Sort",
+        "accessibleName": "Sort",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "title": "Sort",
+          "legacyElementKey": "27e261241549caa3343171b0",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.77d4f08eab009aee4fc8d242",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.7aa547ac589b79f9afd1599a",
+        "role": "menuitem",
+        "semanticName": "Settings",
+        "accessibleName": "setting Settings",
+        "text": "Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Settings",
+            "exact": true,
+            "id": "f13362705bf70534e42351c0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Settings",
+            "id": "e4c7b2b7f48af72af51619ac",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.7acf3133b0e4f82e391c2dbd",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.80d539588aa3b290ab14ba36",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0938480289e25740fd657641",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "right-circle",
+            "exact": true,
+            "id": "0938480289e25740fd657641",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.818b2b2608788ceb4fbd8b36",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.826e021879a5b063e1df7a1c",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.857d74f9f99a858a542a5597",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.86ecd63365d962e16cf7f667",
+        "role": "img",
+        "semanticName": "left",
+        "accessibleName": "left",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "left",
+          "legacyElementKey": "322e4cdbb39624b2525cd904"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "left",
+            "exact": true,
+            "id": "5a78bfcd6fbb1438cd0c69f8",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.890564b44f3d98676e42b796",
+        "role": "tabpanel",
+        "semanticName": "tabpanel",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "bcc28fdba9a7d2a32caa7c7b",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.894633a52b74440ec67d93c9",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8474aa9d06ab4cda0b8f27b7",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "body > main",
+            "id": "8474aa9d06ab4cda0b8f27b7",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.89a4c1bf886d1a13da93df29",
+        "role": "div",
+        "semanticName": "Sort",
+        "accessibleName": "Sort",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "title": "Sort",
+          "legacyElementKey": "27e261241549caa3343171b0",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.8be06735e5e93a7e7231360a",
+        "role": "img",
+        "semanticName": "left",
+        "accessibleName": "left",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "left",
+          "legacyElementKey": "322e4cdbb39624b2525cd904"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "left",
+            "exact": true,
+            "id": "5a78bfcd6fbb1438cd0c69f8",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.9043bfac8bc99177376ae9a4",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.93e9ec3366e18988800af857",
+        "role": "img",
+        "semanticName": "img",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "legacyElementKey": "0f4d8e209d791eacaa6f2431",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.94126fa8979272bd46a5cba1",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.96b339627b2417bb36e5f618",
+        "role": "presentation",
+        "semanticName": "presentation",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "6e6075991c88ac2285f5132f",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.9b5f9c9fb04d59ee1f062687",
+        "role": "img",
+        "semanticName": "right",
+        "accessibleName": "right",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "right",
+          "legacyElementKey": "231a5ca5630f8d10c47ad317"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "right",
+            "exact": true,
+            "id": "5328ab5b18042676dd7c01db",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.9cc5e49f907a0b2edb6e3bf4",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.9ed7b14d1183c2e552f7bf17",
+        "role": "img",
+        "semanticName": "team",
+        "accessibleName": "team",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "team"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "1e422caa8c253f8818e055a2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "team",
+            "exact": true,
+            "id": "1e422caa8c253f8818e055a2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a4c5b9ed6e45ef562ac0b833",
+        "role": "menu",
+        "semanticName": "menu",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "ul"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a543aaec01d475fc507de376",
+        "role": "img",
+        "semanticName": "calendar",
+        "accessibleName": "calendar",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "calendar",
+          "legacyElementKey": "69330f7dc2be63b7997baf37",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "calendar",
+            "exact": true,
+            "id": "098f6889bf27d80e66b2e10f",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a757872b98cb184aa3625256",
+        "role": "img",
+        "semanticName": "fall",
+        "accessibleName": "fall",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "fall",
+          "legacyElementKey": "2364011745e980869323f11d",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "fall",
+            "exact": true,
+            "id": "560dc77be41c217e8d8278f3",
+            "count": 11,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a88d7b113e52b9e325a2962f",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a956725375ba460e974e841d",
+        "role": "sup",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "sup",
+          "title": "[redacted]"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a956bba9e3f42bd1ef0370b4",
+        "role": "li",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "li",
+          "title": "[redacted]"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a98263ed8271b02a6656f7f5",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9b56977d70ef1f4386191642",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "bell",
+            "exact": true,
+            "id": "9b56977d70ef1f4386191642",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a9b235e42cb208dcd9dc44a0",
+        "role": "tabpanel",
+        "semanticName": "tabpanel",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "bcc28fdba9a7d2a32caa7c7b",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.affeb4ca9a56d80da30d30d7",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b14a7863cbb2644f88ebbb1d",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b23d69efbf76f62021976503",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b26c52b6bcc8a80625df0963",
+        "role": "table",
+        "semanticName": "table",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "table",
+          "legacyElementKey": "122ca16be3ca70e497a5ffcf"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b6d2b40819e6f08fda9e7190",
+        "role": "presentation",
+        "semanticName": "presentation",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "6e6075991c88ac2285f5132f",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b76251f5f9a342dc4ec88cc6",
+        "role": "heading",
+        "semanticName": "Select a province/city to view lead acquisition by ward",
+        "accessibleName": "Select a province/city to view lead acquisition by ward",
+        "text": "Select a province/city to view lead acquisition by ward",
+        "aliases": [],
+        "attributes": {
+          "tag": "h5"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "1227b3b8ba4046a3d2118b8e",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Select a province/city to view lead acquisition by ward",
+            "exact": true,
+            "id": "1227b3b8ba4046a3d2118b8e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Select a province/city to view lead acquisition by ward",
+            "id": "7eedb7d4b4efeb7206a1a8a1",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b94ee9fd51494509da305799",
+        "role": "tab",
+        "semanticName": "Lead Allocation",
+        "accessibleName": "Lead Allocation",
+        "text": "Lead Allocation",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "aria-disabled": "false",
+          "aria-selected": "false"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "99a634e77c891e2320b50da6",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Lead Allocation",
+            "exact": true,
+            "id": "99a634e77c891e2320b50da6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Lead Allocation",
+            "id": "0bcab8c34ca8c5ffac0b4477",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b9aab2fc47123bc5283b58c5",
+        "role": "img",
+        "semanticName": "info-circle",
+        "accessibleName": "info-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "info-circle",
+          "legacyElementKey": "3c1c17e55e4851cb353abe94",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "info-circle",
+            "exact": true,
+            "id": "86f3e5aa4558a69f9d999e81",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.be7373f1bf7b2b11239a681b",
+        "role": "img",
+        "semanticName": "bell",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "bell"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "40128d8ea1e870e5ac696831",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "bell",
+            "exact": true,
+            "id": "40128d8ea1e870e5ac696831",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.be75caf65e146adabf3ab339",
+        "role": "div",
+        "semanticName": "Sort",
+        "accessibleName": "Sort",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "title": "Sort",
+          "legacyElementKey": "27e261241549caa3343171b0",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.be912b7546ca6a51d0f3f774",
+        "role": "img",
+        "semanticName": "inbox",
+        "accessibleName": "inbox",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "inbox"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "e6327ea19e8966b34f34e7d0",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "inbox",
+            "exact": true,
+            "id": "e6327ea19e8966b34f34e7d0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.c1dcf90868fea0b495de5ad7",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c93c7df936b8be64d1c989af",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.c1e7e0af52a6932cd568133f",
+        "role": "menuitem",
+        "semanticName": "Automations",
+        "accessibleName": "apartment Automations",
+        "text": "Automations",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Automations",
+            "exact": true,
+            "id": "7f1090ef89ef1f7a71f87f48",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automations",
+            "id": "6f81b300bf9089df8867ce1a",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.c56958baec1ba453084bb003",
+        "role": "menuitem",
+        "semanticName": "Communication Hub",
+        "accessibleName": "inbox Communication Hub",
+        "text": "Communication Hub",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Communication Hub",
+            "exact": true,
+            "id": "264af7bcdfc9b2c8b12d78d4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Communication Hub",
+            "id": "29ebc47cdf98fd168f0ec4ef",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.c6a5a97d73ee512baa648d56",
+        "role": "menuitem",
+        "semanticName": "Teleservice",
+        "accessibleName": "Teleservice",
+        "text": "Teleservice",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "2a0a505d445d87b820b37581",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Teleservice",
+            "exact": true,
+            "id": "2a0a505d445d87b820b37581",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Teleservice",
+            "id": "e30967e29c1e6fcfe3973ef6",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.cc70effbdf9129611e35cc22",
+        "role": "img",
+        "semanticName": "appstore",
+        "accessibleName": "appstore",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "appstore"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8c46ff739352d758e52e9f9f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "appstore",
+            "exact": true,
+            "id": "8c46ff739352d758e52e9f9f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.cd80c164a001166ded50e2ce",
+        "role": "complementary",
+        "semanticName": "complementary",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "aside"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.cf4702eb54fe3a9fc9797fec",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.cffcc22986de9fe8ccba9f5f",
+        "role": "heading",
+        "semanticName": "No Data",
+        "accessibleName": "No Data",
+        "text": "No Data",
+        "aliases": [],
+        "attributes": {
+          "tag": "h5",
+          "legacyElementKey": "a7d1313574ff1f74b899dcb5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "No Data",
+            "exact": true,
+            "id": "e29bdd70fe53ecd538fc7c18",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "text",
+            "value": "No Data",
+            "id": "04ee6ee8576aa6abb5625f63",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d2677c7bab062864fe4404d0",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d28e6c0bcd4832df7a10d5c1",
+        "role": "menuitem",
+        "semanticName": "Marketing",
+        "accessibleName": "notification Marketing",
+        "text": "Marketing",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Marketing",
+            "exact": true,
+            "id": "0d181a65696f67e5cb1f9a2f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Marketing",
+            "id": "2bcd88737b469ea5a4d9f00e",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d38d209a80b44f88bf351917",
+        "role": "tab",
+        "semanticName": "Lead Overall Report",
+        "accessibleName": "Lead Overall Report",
+        "text": "Lead Overall Report",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "aria-disabled": "false",
+          "aria-selected": "true"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d0bcf8db74924c2259d3d909",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Lead Overall Report",
+            "exact": true,
+            "id": "d0bcf8db74924c2259d3d909",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Lead Overall Report",
+            "id": "0ff3c42b5fe33836c96f989f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d544fd0e63b7b3dc5bb8ba4b",
+        "role": "canvas",
+        "semanticName": "canvas",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "canvas",
+          "legacyElementKey": "7aa48760a7fda699a3a2aea5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d5f4c283a32aa803156ce634",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d78521af0c549c51287aaa98",
+        "role": "table",
+        "semanticName": "table",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "table",
+          "legacyElementKey": "122ca16be3ca70e497a5ffcf",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d8967d4f07cecab656148bec",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d931db9bc0df43afbbf70e00",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.dd018769b236ee8516fe1ada",
+        "role": "textbox",
+        "semanticName": "Search Customer",
+        "accessibleName": "Search Customer",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Search Customer",
+          "type": "text",
+          "maxlength": "[redacted]",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a9e1385de664af7785342632",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Search Customer",
+            "exact": true,
+            "id": "a9e1385de664af7785342632",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Search Customer",
+            "id": "704e079eeeca9c4e17b42a42",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ddcfbf7b8b640a651cd4811d",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e0c4023cf021668440402471",
+        "role": "img",
+        "semanticName": "fall",
+        "accessibleName": "fall",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "fall",
+          "legacyElementKey": "2364011745e980869323f11d",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "fall",
+            "exact": true,
+            "id": "560dc77be41c217e8d8278f3",
+            "count": 11,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e0d7124bc8a074a8a75b1ffb",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e13dbf6bfb6a6881bce1a6cd",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e2299199c88061d6b051b516",
+        "role": "textbox",
+        "semanticName": "End Date",
+        "accessibleName": "End Date",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "End Date",
+          "required": false,
+          "readOnly": true,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "1bc7d841835d59dd97776dd2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "End Date",
+            "exact": true,
+            "id": "efe1464b42771f55750e17f7",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "End Date",
+            "id": "1bc7d841835d59dd97776dd2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e23c4018130a4072f3269fae",
+        "role": "heading",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "[redacted]",
+        "aliases": [],
+        "attributes": {
+          "tag": "h3"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e6bdb98aa746ed111c6f5bba",
+        "role": "img",
+        "semanticName": "caret-up",
+        "accessibleName": "caret-up",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-up",
+          "legacyElementKey": "7283e8e705a0a894a1239d38"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-up",
+            "exact": true,
+            "id": "4766912e07634a92ec6bca6a",
+            "count": 5,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e82ebc963b3982bd4a563c2c",
+        "role": "img",
+        "semanticName": "snippets",
+        "accessibleName": "snippets",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "snippets"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8fbb8d65a0b589879096d4ea",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "snippets",
+            "exact": true,
+            "id": "8fbb8d65a0b589879096d4ea",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e8a6ee4800951b55901966bd",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 7,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e94a8269d48013921d80e573",
+        "role": "td",
+        "semanticName": "td",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "td",
+          "legacyElementKey": "4f97a2903f86559e9ec07a2e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e988116c9fd45bc7b9be233d",
+        "role": "img",
+        "semanticName": "fall",
+        "accessibleName": "fall",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "fall",
+          "legacyElementKey": "2364011745e980869323f11d",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "fall",
+            "exact": true,
+            "id": "560dc77be41c217e8d8278f3",
+            "count": 11,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.e9a0f03d25213361f2b74b93",
+        "role": "heading",
+        "semanticName": "[redacted]",
+        "accessibleName": "21 down",
+        "text": "[redacted]",
+        "aliases": [],
+        "attributes": {
+          "tag": "h3"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ea0db83371c76a9518724f48",
+        "role": "img",
+        "semanticName": "calendar",
+        "accessibleName": "calendar",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "calendar",
+          "legacyElementKey": "69330f7dc2be63b7997baf37",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "calendar",
+            "exact": true,
+            "id": "098f6889bf27d80e66b2e10f",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ea10709df8cc2fbd43c8c65f",
+        "role": "combobox",
+        "semanticName": "combobox",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "id": "[redacted]",
+          "type": "search",
+          "aria-controls": "[redacted]",
+          "aria-haspopup": "listbox",
+          "aria-owns": "[redacted]",
+          "autocomplete": "[redacted]",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": "[redacted]",
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ead3a6e96a5664a1d9152532",
+        "role": "tabpanel",
+        "semanticName": "tabpanel",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "bcc28fdba9a7d2a32caa7c7b",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ecbed3a9ce19d9ea36488a69",
+        "role": "img",
+        "semanticName": "notification",
+        "accessibleName": "notification",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "notification"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "da5e588208ad6d68af4f0fde",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "notification",
+            "exact": true,
+            "id": "da5e588208ad6d68af4f0fde",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ef438f560a2d5d65660ab80b",
+        "role": "i",
+        "semanticName": "[redacted]",
+        "accessibleName": "[redacted]",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "i",
+          "title": "[redacted]"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.f3b6487669669b2204e719cf",
+        "role": "img",
+        "semanticName": "right-circle",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "right-circle"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d5a2df72250e6c133f288f85",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "right-circle",
+            "exact": true,
+            "id": "d5a2df72250e6c133f288f85",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.f5c04f8ee5ab3b2f6ccd14c6",
+        "role": "menuitem",
+        "semanticName": "Reports",
+        "accessibleName": "file-text Reports",
+        "text": "Reports",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Reports",
+            "exact": true,
+            "id": "3ceb39b6677f08477c2589e8",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Reports",
+            "id": "d3b8aec5aabcb9b28c7e6b13",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.fd04740d0a18560ebf456ae5",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.fefcfae7cc4796b46a925ae3",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.feff0abf40651c2cde4f0d94",
+        "role": "heading",
+        "semanticName": "No Data",
+        "accessibleName": "No Data",
+        "text": "No Data",
+        "aliases": [],
+        "attributes": {
+          "tag": "h5",
+          "legacyElementKey": "a7d1313574ff1f74b899dcb5",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "No Data",
+            "exact": true,
+            "id": "e29bdd70fe53ecd538fc7c18",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "text",
+            "value": "No Data",
+            "id": "04ee6ee8576aa6abb5625f63",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "menu",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.a4c5b9ed6e45ef562ac0b833",
+        "coverage": "unknown"
+      },
+      {
+        "type": "switch",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.03d7f1b9685d5aa15fa1089d",
+        "coverage": "unknown"
+      },
+      {
+        "type": "tabs",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.3250f3238eaa0762ed544860",
+        "coverage": "unknown"
+      },
+      {
+        "type": "tabs",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d38d209a80b44f88bf351917",
+        "coverage": "unknown"
+      },
+      {
+        "type": "tabs",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b94ee9fd51494509da305799",
+        "coverage": "unknown"
+      },
+      {
+        "type": "tabs",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.44b2f0f3002c92e0444fd8f9",
+        "coverage": "unknown"
+      },
+      {
+        "type": "dropdown",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.ea10709df8cc2fbd43c8c65f",
+        "coverage": "partial",
+        "reason": "rendered_options_only",
+        "observedOptionCount": 0,
+        "options": []
+      },
+      {
+        "type": "table",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.14cdb3fb7fb0ebbaba7425b7",
+        "columns": [
+          {
+            "name": "Rank",
+            "sortable": false
+          },
+          {
+            "name": "Sales Representative",
+            "sortable": false
+          },
+          {
+            "name": "Lead Count",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          }
+        ],
+        "rowCount": 5,
+        "rowActionTemplates": []
+      },
+      {
+        "type": "table",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.59924da60add7291008c20b6",
+        "columns": [
+          {
+            "name": "Rank",
+            "sortable": false
+          },
+          {
+            "name": "Sales Representative",
+            "sortable": false
+          },
+          {
+            "name": "Revenue",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          }
+        ],
+        "rowCount": 2,
+        "rowActionTemplates": []
+      },
+      {
+        "type": "table",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.d78521af0c549c51287aaa98",
+        "columns": [
+          {
+            "name": "Lead Type / Sales Owner",
+            "sortable": false
+          },
+          {
+            "name": "[redacted]",
+            "sortable": false
+          },
+          {
+            "name": "5–10 Days",
+            "sortable": false
+          },
+          {
+            "name": "[redacted]",
+            "sortable": false
+          }
+        ],
+        "rowCount": 1,
+        "rowActionTemplates": []
+      },
+      {
+        "type": "table",
+        "elementId": "p-6dc1141bd89839ecd2f94182.341e4acb74c419ccd2963f17.b26c52b6bcc8a80625df0963",
+        "columns": [
+          {
+            "name": "Model",
+            "sortable": false
+          },
+          {
+            "name": "Leads",
+            "sortable": false
+          },
+          {
+            "name": "Converted",
+            "sortable": false
+          },
+          {
+            "name": "Conversion Rate",
+            "sortable": false
+          },
+          {
+            "name": "Trend",
+            "sortable": false
+          }
+        ],
+        "rowCount": 10,
+        "rowActionTemplates": []
+      }
+    ]
+  },
+  "limitations": [
+    "opaque_custom_element",
+    "canvas_unsupported",
+    "remote_options_not_exhaustive",
+    "indistinguishable_elements"
+  ],
+  "links": []
+}

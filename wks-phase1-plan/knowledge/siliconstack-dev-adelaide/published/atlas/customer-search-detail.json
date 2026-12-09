@@ -1,0 +1,1798 @@
+{
+  "observedAt": "2026-12-09T08:04:47.228Z",
+  "query": "filled",
+  "renderedRows": 10,
+  "newTabs": [
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list",
+      "name": "Customer record (first displayed row)",
+      "locator": "div:nth-of-type(2) > div > div > table > tbody > tr:nth-of-type(1) > td > div > div:nth-of-type(1) > div > div > span > strong > a",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview"
+    }
+  ],
+  "states": [
+    {
+      "name": "Overview",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+      "tabLocator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+      "elements": [
+        {
+          "name": "Enrol",
+          "feature": "Enrolment action",
+          "locator": "div:nth-of-type(4) > div > div > div > div > div > button",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Customer Value",
+          "feature": "Overview metric",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Total ROs (0)",
+          "feature": "Overview metric",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Total Deals (0)",
+          "feature": "Overview metric",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div > div > div:nth-of-type(2) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Loyalty Points",
+          "feature": "Overview metric",
+          "locator": "div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Activity summary",
+          "feature": "Overview section",
+          "locator": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Loyalty enrolment",
+          "feature": "Overview section",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(4) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle summary",
+          "feature": "Overview section",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(6) > div > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        }
+      ],
+      "opensNewTab": false
+    },
+    {
+      "name": "Details",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/overview",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/details",
+      "tabLocator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+      "elements": [
+        {
+          "name": "First Name",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Last Name",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "DMS ID",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Customer Type",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(4) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Business Name",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(5) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Title",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(6) > form > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Gender",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(8) > form > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Birthday",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(9) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Email",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(10) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Preferred Number",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(11) > form > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Mobile",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(12) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Home",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(13) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Work",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(14) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Mail Address",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(15) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Country",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "State/ Territory",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Suburb",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Postcode",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(4) > div > form > div > div:nth-of-type(2) > div > span > div > div > span:nth-of-type(1) > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Notes",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > div > span > textarea",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "DMS Notes",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > div > span > textarea",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Facebook",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(1) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Twitter",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(2) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Instagram",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Google",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(4) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Categories / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Categories / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Categories / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Categories / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Service Marketing / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(2) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Service Marketing / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(2) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Service Marketing / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(2) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Service Marketing / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(2) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminders / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(3) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminders / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(3) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminders / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(3) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminders / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(3) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Technical Update / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(4) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Technical Update / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(4) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Technical Update / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(4) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Technical Update / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(4) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Aftersales Marketing / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(5) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Aftersales Marketing / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(5) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Aftersales Marketing / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(5) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Aftersales Marketing / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(5) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Parts Marketing / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(6) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Parts Marketing / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(6) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Parts Marketing / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(6) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "General Parts Marketing / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(6) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Promotion / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(7) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Promotion / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(7) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Promotion / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(7) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Promotion / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(7) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminder / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(8) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminder / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(8) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminder / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(8) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Service Reminder / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(8) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Aftersales Promotion / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(9) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Aftersales Promotion / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(9) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Aftersales Promotion / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(9) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Aftersales Promotion / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(9) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Promotion / Email",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(10) > td:nth-of-type(2) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Promotion / SMS",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(10) > td:nth-of-type(3) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Promotion / Phone",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(10) > td:nth-of-type(4) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Vehicle Promotion / WhatsApp",
+          "feature": "Communication preference",
+          "locator": "tr:nth-of-type(10) > td:nth-of-type(5) > label > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "DMS Inserted On",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(1) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "DMS Last Updated On",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(2) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Internal ID",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(5) > div > form > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Created on",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(4) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Created By",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(5) > div > form > div > div:nth-of-type(5) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Modified On",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(6) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Modified By",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(7) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Source",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(8) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "DMS Entry Date",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(5) > div > form > div > div:nth-of-type(9) > div > form > div > div:nth-of-type(2) > div > span > span > div > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "DMS Provider",
+          "feature": "Profile field",
+          "locator": "div:nth-of-type(5) > div > form > div > div:nth-of-type(10) > div > form > div > div:nth-of-type(2) > div > span > span > input",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "Merge Entity",
+          "feature": "Button",
+          "locator": "div:nth-of-type(4) > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > button",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Cancel",
+          "feature": "Button",
+          "locator": "div:nth-of-type(7) > button:nth-of-type(1)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Save",
+          "feature": "Button",
+          "locator": "div:nth-of-type(7) > button:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        }
+      ],
+      "opensNewTab": false
+    },
+    {
+      "name": "History",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/details",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/history",
+      "tabLocator": "div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+      "elements": [
+        {
+          "name": "All Notifications",
+          "feature": "History filter",
+          "locator": "div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Vehicles",
+          "feature": "History filter",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Start date",
+          "feature": "History date range",
+          "locator": "input[placeholder=\"Start date\"]",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": false
+        },
+        {
+          "name": "End date",
+          "feature": "History date range",
+          "locator": "input[placeholder=\"End date\"]",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": false
+        }
+      ],
+      "notificationTypes": [],
+      "opensNewTab": false
+    },
+    {
+      "name": "Vehicles",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/history",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+      "tabLocator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+      "elements": [
+        {
+          "name": "Add Vehicle",
+          "feature": "Vehicle action",
+          "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button > span",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Filters",
+          "feature": "Vehicle action",
+          "locator": "button > span:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "View Vehicle Raw Data",
+          "feature": "Vehicle action",
+          "locator": "div:nth-of-type(9) > div:nth-of-type(1) > button > span",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Search",
+          "feature": "Search vehicles",
+          "locator": "input[placeholder=\"Search\"]",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": false
+        },
+        {
+          "name": "Clear Filter",
+          "feature": "Reset vehicle filters",
+          "locator": "div:nth-of-type(4) > div > div > button > span",
+          "locatorEvidence": "unique_same_node",
+          "enabled": false,
+          "positional": true
+        },
+        {
+          "name": "All Statuses",
+          "feature": "Vehicle filter",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Makes",
+          "feature": "Vehicle filter",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Models",
+          "feature": "Vehicle filter",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        }
+      ],
+      "opensNewTab": false
+    },
+    {
+      "name": "Change Log",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/change-log",
+      "tabLocator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+      "elements": [
+        {
+          "name": "All Changes",
+          "feature": "Change log filter",
+          "locator": "div:nth-of-type(5) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "All Users",
+          "feature": "Change log filter",
+          "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "10 / page",
+          "feature": "Change log filter",
+          "locator": "div > ul > li:nth-of-type(5) > div",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Start date",
+          "feature": "Change log date range",
+          "locator": "input[placeholder=\"Start date\"]",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": false
+        },
+        {
+          "name": "End date",
+          "feature": "Change log date range",
+          "locator": "input[placeholder=\"End date\"]",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": false
+        },
+        {
+          "name": "What Changed",
+          "feature": "Change log column",
+          "locator": "th:nth-of-type(1)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Event",
+          "feature": "Change log column",
+          "locator": "th:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Change Details",
+          "feature": "Change log column",
+          "locator": "th:nth-of-type(3)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Performed By",
+          "feature": "Change log column",
+          "locator": "th:nth-of-type(4)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        }
+      ],
+      "opensNewTab": false
+    },
+    {
+      "name": "Upcoming Activities",
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/change-log",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/{id}/upcoming-activities",
+      "tabLocator": "div:nth-of-type(1) > div:nth-of-type(6)",
+      "elements": [
+        {
+          "name": "Vehicle Information",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(1) > div > table > thead > tr > th:nth-of-type(1)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Batch",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(1) > div > table > thead > tr > th:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Created At",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(1) > div > table > thead > tr > th:nth-of-type(3)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Expiration Date",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(1) > div > table > thead > tr > th:nth-of-type(4)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Rescheduled Date",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div > div > div:nth-of-type(1) > div > table > thead > tr > th:nth-of-type(5)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Disposition",
+          "feature": "Upcoming activity table column",
+          "locator": "th:nth-of-type(6)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Type",
+          "feature": "Upcoming activity table column",
+          "locator": "th:nth-of-type(7)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Status",
+          "feature": "Upcoming activity table column",
+          "locator": "th:nth-of-type(8)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Action",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > table > thead > tr > th",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Task ID",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(1)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Task Name",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Assignee",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(3)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Created Date",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(4)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Due Date",
+          "feature": "Upcoming activity table column",
+          "locator": "div:nth-of-type(2) > div > div > div > div > div > div > div > div:nth-of-type(1) > table > thead > tr > th:nth-of-type(5)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "List view",
+          "feature": "Activity view switch",
+          "locator": "label:nth-of-type(1)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        },
+        {
+          "name": "Calendar view",
+          "feature": "Activity view switch",
+          "locator": "label:nth-of-type(2)",
+          "locatorEvidence": "unique_same_node",
+          "enabled": true,
+          "positional": true
+        }
+      ],
+      "calendarVerified": true,
+      "listVerified": true,
+      "opensNewTab": false
+    }
+  ],
+  "method": "Opened each detail tab. Captured named fields and controls without changing customer data. Vehicle filters and activity calendar/list were opened.",
+  "organisation": "Adelaide Mini Garage",
+  "vehicleFeatureScan": {
+    "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+    "observedAt": "2026-12-09T08:09:42.754Z",
+    "elements": [
+      {
+        "name": "Filters",
+        "feature": "Show vehicle filters",
+        "state": "Vehicles",
+        "locator": "button > span:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Clear Filter",
+        "feature": "Restore default filters",
+        "state": "Vehicles filters",
+        "locator": "div:nth-of-type(4) > div > div > button > span",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "All Statuses",
+        "feature": "Filter selector",
+        "state": "Vehicles filters",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Disposed",
+        "feature": "Filter option",
+        "state": "All Statuses",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "All Makes",
+        "feature": "Filter selector",
+        "state": "Vehicles filters",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "RENAULT",
+        "feature": "Filter option",
+        "state": "All Makes",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "All Models",
+        "feature": "Filter selector",
+        "state": "Vehicles filters",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div > div",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "10",
+        "feature": "Filter option",
+        "state": "All Models",
+        "locator": "div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "All Statuses",
+        "feature": "Filter selector",
+        "state": "Vehicles filters",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Owned",
+        "feature": "Filter option",
+        "state": "All Statuses",
+        "locator": "div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "View Vehicle Raw Data",
+        "feature": "Open View Vehicle Raw Data",
+        "state": "Vehicles",
+        "locator": "div:nth-of-type(9) > div:nth-of-type(1) > button > span",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add Vehicle",
+        "feature": "Open Add Vehicle",
+        "state": "Vehicles",
+        "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button > span",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Search by REGO",
+        "feature": "Find vehicle by registration",
+        "state": "Add Vehicle",
+        "locator": "input[placeholder=\"Search by REGO\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Search",
+        "feature": "Submit vehicle lookup",
+        "state": "Add Vehicle",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Cancel",
+        "feature": "Dismiss form",
+        "state": "Add Vehicle",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Save",
+        "feature": "Save selected vehicle",
+        "state": "Add Vehicle",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Close",
+        "feature": "Dismiss form",
+        "state": "Add Vehicle",
+        "locator": "button[aria-label=\"Close\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "No data found",
+        "feature": "REGO lookup result or follow-up",
+        "state": "No match",
+        "locator": "h5",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add Vehicle Manually",
+        "feature": "REGO lookup result or follow-up",
+        "state": "No match",
+        "locator": "div:nth-of-type(3) > button > span:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Search By Lens API (Paid LookUp)",
+        "feature": "Paid registration lookup option",
+        "state": "No match",
+        "locator": "div:nth-of-type(4) > button > span:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "REGO",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "input[placeholder=\"REGO\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "VIN",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "input[placeholder=\"VIN\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Make",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "input[placeholder=\"Make\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Model",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "input[placeholder=\"Model\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Year",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "span > div > div > span:nth-of-type(1) > input",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Color",
+        "feature": "Manual vehicle field",
+        "state": "Add Vehicle Manually",
+        "locator": "input[placeholder=\"Color\"]",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Cancel",
+        "feature": "Close manual form",
+        "state": "Add Vehicle Manually",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Save",
+        "feature": "Submit manual form",
+        "state": "Add Vehicle Manually",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "filters": [
+      {
+        "filter": "All Statuses",
+        "value": "Disposed",
+        "displayedCards": 0
+      },
+      {
+        "filter": "All Makes",
+        "value": "RENAULT",
+        "displayedCards": 1
+      },
+      {
+        "filter": "All Models",
+        "value": "10",
+        "displayedCards": 0,
+        "withMake": "RENAULT"
+      },
+      {
+        "filter": "All Statuses",
+        "value": "Owned",
+        "displayedCards": 1
+      }
+    ],
+    "newTabs": [],
+    "actions": [
+      {
+        "name": "View Vehicle Raw Data",
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+        "locator": "div:nth-of-type(9) > div:nth-of-type(1) > button > span",
+        "currentUrl": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+        "observation": "Browser download observed; export response HTTP 200",
+        "downloads": 1,
+        "response": {
+          "path": "/dealer/vehicles/{id}/export-raw-data",
+          "status": 200
+        }
+      },
+      {
+        "name": "Add Vehicle",
+        "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+        "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button > span",
+        "currentUrl": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+        "surface": "modal",
+        "initialSaveEnabled": false,
+        "regoTrial": {
+          "value": "[redacted]",
+          "result": "No data found",
+          "saveEnabled": false
+        },
+        "closedBy": "Cancel"
+      }
+    ],
+    "initial": {
+      "cards": 1,
+      "filters": [
+        "All Statuses",
+        "All Makes",
+        "All Models",
+        "Owned"
+      ]
+    }
+  },
+  "manualVehicleValidation": {
+    "observedAt": "2026-12-09T08:14:52.638Z",
+    "source": "https://crm.siliconstack.com.au/customers/customer-list/{id}/vehicles",
+    "elements": [
+      {
+        "name": "REGO",
+        "feature": "Manual vehicle field",
+        "locator": "input[placeholder=\"REGO\"]",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "VIN",
+        "feature": "Manual vehicle field",
+        "locator": "input[placeholder=\"VIN\"]",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "Make",
+        "feature": "Manual vehicle field",
+        "locator": "input[placeholder=\"Make\"]",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "Model",
+        "feature": "Manual vehicle field",
+        "locator": "input[placeholder=\"Model\"]",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "Year",
+        "feature": "Manual vehicle field",
+        "locator": "span > div > div > span:nth-of-type(1) > input",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "Color",
+        "feature": "Manual vehicle field",
+        "locator": "input[placeholder=\"Color\"]",
+        "locatorEvidence": "unique_same_node",
+        "requiredLabel": true
+      },
+      {
+        "name": "Save",
+        "feature": "Submit vehicle",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Cancel",
+        "feature": "Dismiss draft",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "2024",
+        "feature": "Year option tested",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(4)",
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "trials": [
+      {
+        "stage": "Empty form",
+        "filled": {
+          "REGO": "",
+          "VIN": "",
+          "Make": "",
+          "Model": "",
+          "Year": "",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": []
+      },
+      {
+        "stage": "Only REGO",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "",
+          "Make": "",
+          "Model": "",
+          "Year": "",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": []
+      },
+      {
+        "stage": "Only VIN",
+        "filled": {
+          "REGO": "",
+          "VIN": "filled",
+          "Make": "",
+          "Model": "",
+          "Year": "",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required"
+        ]
+      },
+      {
+        "stage": "Only Make",
+        "filled": {
+          "REGO": "",
+          "VIN": "",
+          "Make": "filled",
+          "Model": "",
+          "Year": "",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required",
+          "The Make field is required"
+        ]
+      },
+      {
+        "stage": "Only Model",
+        "filled": {
+          "REGO": "",
+          "VIN": "",
+          "Make": "",
+          "Model": "filled",
+          "Year": "",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required",
+          "The Make field is required",
+          "The Model field is required"
+        ]
+      },
+      {
+        "stage": "Only Color",
+        "filled": {
+          "REGO": "",
+          "VIN": "",
+          "Make": "",
+          "Model": "",
+          "Year": "",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required",
+          "The Make field is required",
+          "The Model field is required"
+        ]
+      },
+      {
+        "stage": "Only Year",
+        "filled": {
+          "REGO": "",
+          "VIN": "",
+          "Make": "",
+          "Model": "",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required",
+          "The Make field is required",
+          "The Model field is required",
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Cumulative: added REGO",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "",
+          "Make": "",
+          "Model": "",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required",
+          "The VIN field is required",
+          "The Make field is required",
+          "The Model field is required",
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Cumulative: added VIN",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "",
+          "Model": "",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The VIN field is required",
+          "The Make field is required",
+          "The Model field is required",
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Cumulative: added Make",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The Make field is required",
+          "The Model field is required",
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Cumulative: added Model",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The Model field is required",
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Cumulative: added Color",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": [
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Full form settled",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing REGO",
+        "filled": {
+          "REGO": "",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The REGO field is required"
+        ]
+      },
+      {
+        "stage": "Restored REGO",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing VIN",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The VIN field is required"
+        ]
+      },
+      {
+        "stage": "Restored VIN",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing Make",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The Make field is required"
+        ]
+      },
+      {
+        "stage": "Restored Make",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing Model",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The Model field is required"
+        ]
+      },
+      {
+        "stage": "Restored Model",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing Color",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": ""
+        },
+        "saveEnabled": false,
+        "errors": [
+          "The Color field is required"
+        ]
+      },
+      {
+        "stage": "Restored Color",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      },
+      {
+        "stage": "Missing Year",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "",
+          "Color": "filled"
+        },
+        "saveEnabled": false,
+        "errors": []
+      },
+      {
+        "stage": "Restored Year",
+        "filled": {
+          "REGO": "filled",
+          "VIN": "filled",
+          "Make": "filled",
+          "Model": "filled",
+          "Year": "filled",
+          "Color": "filled"
+        },
+        "saveEnabled": true,
+        "errors": []
+      }
+    ],
+    "fieldResults": {
+      "REGO": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": [
+          "The REGO field is required"
+        ]
+      },
+      "VIN": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": [
+          "The VIN field is required"
+        ]
+      },
+      "Make": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": [
+          "The Make field is required"
+        ]
+      },
+      "Model": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": [
+          "The Model field is required"
+        ]
+      },
+      "Year": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": []
+      },
+      "Color": {
+        "requiredToEnableSave": true,
+        "errorsWhenMissing": [
+          "The Color field is required"
+        ]
+      }
+    },
+    "saveClicked": false,
+    "dismissedBy": "Cancel",
+    "method": "Single-field, cumulative and all-but-one trials. Year omission tested in a fresh draft. Result concerns button state before submission. Errors on early cumulative trials were captured during validation transitions."
+  }
+}

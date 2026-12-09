@@ -1,0 +1,143 @@
+{
+  "source": "https://crm.siliconstack.com.au/customers/customer-list",
+  "observedAt": "2026-12-09T08:01:11.340Z",
+  "organisation": "Adelaide Mini Garage",
+  "controls": [
+    {
+      "name": "Search criterion",
+      "feature": "Choose lookup field",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "Enter a keyword",
+      "feature": "Enter query",
+      "locator": "input[placeholder=\"Enter a keyword\"]",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "Search",
+      "feature": "Run search",
+      "locator": "div > div > button",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By Name, Email or Phone",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By DMS ID",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By VIN",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By RO Number",
+      "feature": "Search criterion option",
+      "locator": "div > div > div:nth-of-type(4)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By Deal Number",
+      "feature": "Search criterion option",
+      "locator": "div > div > div:nth-of-type(5)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By Appointment Number",
+      "feature": "Search criterion option",
+      "locator": "div > div > div:nth-of-type(6)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By Stock Number",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(7)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By REGO",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(8)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "By Note",
+      "feature": "Search criterion option",
+      "locator": "div:nth-of-type(9)",
+      "locatorEvidence": "unique_same_node"
+    },
+    {
+      "name": "No Data",
+      "feature": "Empty results for the note query",
+      "locator": "div:nth-of-type(2) > div > p",
+      "locatorEvidence": "unique_same_node"
+    }
+  ],
+  "trials": [
+    {
+      "criterion": "By Name, Email or Phone",
+      "sample": "filled",
+      "renderedRows": 10
+    },
+    {
+      "criterion": "By DMS ID",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By VIN",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By RO Number",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By Deal Number",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By Appointment Number",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By Stock Number",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By REGO",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    },
+    {
+      "criterion": "By Note",
+      "sample": "filled",
+      "renderedRows": 0,
+      "emptyLabel": []
+    }
+  ],
+  "newTabs": [],
+  "rowCountMeaning": "[redacted]",
+  "customerDetailEvidence": "customer-search-detail.json"
+}

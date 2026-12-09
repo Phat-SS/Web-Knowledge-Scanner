@@ -1,0 +1,1227 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-94d4707cc59632d694c88c32
+stateId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142
+fingerprint: 762a0c00781080d7b595f142
+revision: 1
+observedAt: '2026-12-09T03:42:01.585Z'
+coverage: partial
+headings:
+- Organisation Reports/KPI leaderboard
+elements:
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.0db51421c4a7807459b710d6
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: false
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: f350d8ca49537461337e58c0
+  locators:
+  - strategy: css
+    value: section > div > button
+    id: f350d8ca49537461337e58c0
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.06dd22f1a687281a526dba31
+  semanticName: Dashboard
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Dashboard
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a43c02f1b36d5dda974276be
+  locators:
+  - strategy: css
+    value: li:nth-of-type(1) > ul > li:nth-of-type(1)
+    id: a43c02f1b36d5dda974276be
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.8ebee6fd8833d63677161e31
+  semanticName: Communication Hub
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Communication Hub
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 078f228e38ac1b7c6daed792
+  locators:
+  - strategy: css
+    value: li:nth-of-type(1) > ul > li:nth-of-type(2)
+    id: 078f228e38ac1b7c6daed792
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.06bb097391a925e5133b6d67
+  semanticName: Customers
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Customers
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 24d48afb689d2535d02e9686
+  locators:
+  - strategy: css
+    value: li:nth-of-type(3)
+    id: 24d48afb689d2535d02e9686
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.b3b76701e37805cb40fad368
+  semanticName: Marketing
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Marketing
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 852b6609e657255e83283e4a
+  locators:
+  - strategy: css
+    value: li:nth-of-type(4)
+    id: 852b6609e657255e83283e4a
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.9586ea1454de43a1e951b9ee
+  semanticName: Automations
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Automations
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: acbed92588cfc3d0b59af37c
+  locators:
+  - strategy: css
+    value: li:nth-of-type(5)
+    id: acbed92588cfc3d0b59af37c
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.f63d6496435fe55fa67cd8b6
+  semanticName: Leads
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Leads
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a5be004b4860a3df0ba9d8de
+  locators:
+  - strategy: css
+    value: li:nth-of-type(6)
+    id: a5be004b4860a3df0ba9d8de
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.b3cb5e13cbbe34ebaed3bcf8
+  semanticName: Teleservice
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Teleservice
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 1a2bf924d685712784608251
+  locators:
+  - strategy: css
+    value: li:nth-of-type(7)
+    id: 1a2bf924d685712784608251
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.2cc500aba31512df386a23ce
+  semanticName: Task Management
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Task Management
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: ee0628b26d5ff594b68873f6
+  locators:
+  - strategy: css
+    value: li:nth-of-type(8)
+    id: ee0628b26d5ff594b68873f6
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.34457e60c1932be6b0550ada
+  semanticName: Review Management
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Review Management
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 3138803ae86a72000ce933e8
+  locators:
+  - strategy: css
+    value: li:nth-of-type(9)
+    id: 3138803ae86a72000ce933e8
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a672816d88a428b8b0fa9ec0
+  semanticName: Reports
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Reports
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 72d17c64e5fc4cd884ea7c3a
+  locators:
+  - strategy: css
+    value: li:nth-of-type(10)
+    id: 72d17c64e5fc4cd884ea7c3a
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.39088f00af99cc267a0b00d4
+  semanticName: Call Centre
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Call Centre
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a36ae7cedfc925c04994fa5b
+  locators:
+  - strategy: css
+    value: li:nth-of-type(11)
+    id: a36ae7cedfc925c04994fa5b
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.cb0d39629c1fade205fc82cc
+  semanticName: Settings
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Settings
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 29ed2502e9378340532e4b02
+  locators:
+  - strategy: css
+    value: li:nth-of-type(2) > ul > li
+    id: 29ed2502e9378340532e4b02
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.808aa32a5bbbf67462b2f0d0
+  semanticName: Search Customer
+  role: textbox
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: input
+    observedLabel: Search Customer
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: de045794bb36f37a22ec5647
+  locators:
+  - strategy: css
+    value: input[placeholder="Search Customer"]
+    id: de045794bb36f37a22ec5647
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.da7e32a0c4592fee98bb1d35
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 24cc1332c474c8f07c933cc0
+  locators:
+  - strategy: css
+    value: span:nth-of-type(1) > button
+    id: 24cc1332c474c8f07c933cc0
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.5bdb6a862714695d106dffba
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 4491febcdf6e62903dbdcdeb
+  locators:
+  - strategy: css
+    value: span:nth-of-type(2) > button
+    id: 4491febcdf6e62903dbdcdeb
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.9a55da42da45e360928bdc60
+  semanticName: Monthly
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: Monthly
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: 'true'
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 83a3b88c506f10c4148775eb
+  locators:
+  - strategy: css
+    value: div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)
+    id: 83a3b88c506f10c4148775eb
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a12ef504f735582428643219
+  semanticName: Quarterly
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: Quarterly
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: 'false'
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: be5a0258400ab6db5fdf37d1
+  locators:
+  - strategy: css
+    value: div:nth-of-type(1) > button:nth-of-type(2)
+    id: be5a0258400ab6db5fdf37d1
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.fdc298f79cf366812674ab8c
+  semanticName: Yearly
+  role: tab
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: Yearly
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: 'false'
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 3e443374294f30027e99bf44
+  locators:
+  - strategy: css
+    value: button:nth-of-type(3)
+    id: 3e443374294f30027e99bf44
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.46ce7adc2c7cb36cc4d6905f
+  semanticName: Previous Period
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: Previous Period
+    positional: false
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a5dd838ad20866493a11a886
+  semanticName: textbox
+  role: textbox
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: input
+    observedLabel: null
+    positional: false
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: d0e0ba6430119174902a957e
+  locators:
+  - strategy: css
+    value: div > input
+    id: d0e0ba6430119174902a957e
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a152a819b2eb3d820dc497c4
+  semanticName: Next period
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: Next period
+    positional: false
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.51097dbbb6620f745d68354d
+  semanticName: columnheader
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: null
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: b747c18b7cb2e544c6ffe669
+  locators:
+  - strategy: css
+    value: div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > table > thead > tr:nth-of-type(1) > th:nth-of-type(1)
+    id: b747c18b7cb2e544c6ffe669
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.b9d08e6908d8308304039417
+  semanticName: columnheader
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: null
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: f6a7cd1d9992f457e57f5a37
+  locators:
+  - strategy: css
+    value: div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > table > thead > tr:nth-of-type(1) > th:nth-of-type(2)
+    id: f6a7cd1d9992f457e57f5a37
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a7f3433e178d7cc0c3d44d7c
+  semanticName: '[redacted]'
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: '[redacted]'
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 6343f46040d6a540fb35e39b
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(1) > th:nth-of-type(3)
+    id: 6343f46040d6a540fb35e39b
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.2b644fd9e71158463f28f23a
+  semanticName: '[redacted]'
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: '[redacted]'
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 26db80639cf7a067151d6ea8
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(1) > th:nth-of-type(4)
+    id: 26db80639cf7a067151d6ea8
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.b3ccea415b758a2df2f7eb6d
+  semanticName: '[redacted]'
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: '[redacted]'
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 84be6f065787768fcc383a87
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(1) > th:nth-of-type(5)
+    id: 84be6f065787768fcc383a87
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.8cf76df400f1056bd56ec023
+  semanticName: columnheader
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: null
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: dbf84dc15bb9aed854c35673
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(1) > th:nth-of-type(6)
+    id: dbf84dc15bb9aed854c35673
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.ecb243fe6cace785f04e643a
+  semanticName: columnheader
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: null
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 39809072613c6b585e99ab21
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(1) > th:nth-of-type(7)
+    id: 39809072613c6b585e99ab21
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.b5babc98ff5e4f1ea9151642
+  semanticName: Target
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Target
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 5f230b1ce81ccb685bb2c5af
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(1)
+    id: 5f230b1ce81ccb685bb2c5af
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.366add052cb40b881a64392b
+  semanticName: Actual
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Actual
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 55103cafb9146010268a0dc1
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(2)
+    id: 55103cafb9146010268a0dc1
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.6c8e28c59f75ccb9adeb8b2c
+  semanticName: KPI pts
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: KPI pts
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 452380755f29cb43fb0d5a58
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(3)
+    id: 452380755f29cb43fb0d5a58
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.2fb0113fefe757ebfbb2d9bc
+  semanticName: Target
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Target
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: f39a99f66e96a7ede0e5a439
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(4)
+    id: f39a99f66e96a7ede0e5a439
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.81ba064848a288ca4028b13c
+  semanticName: Actual
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Actual
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 3cd25d02643dcdf828a62ca6
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(5)
+    id: 3cd25d02643dcdf828a62ca6
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.af842fab14d3d06b0d99db4a
+  semanticName: KPI pts
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: KPI pts
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: ccee037fe1d17320cbdf5413
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(6)
+    id: ccee037fe1d17320cbdf5413
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.3cbf4427f2f5c492c47ff6b2
+  semanticName: Target
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Target
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 1ef5da7cff49206d7b59934c
+  locators:
+  - strategy: css
+    value: tr:nth-of-type(2) > th:nth-of-type(7)
+    id: 1ef5da7cff49206d7b59934c
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.42793c0b7909904dd596d67f
+  semanticName: Actual
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Actual
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 7aef19b2278d9e6e90053bdc
+  locators:
+  - strategy: css
+    value: th:nth-of-type(8)
+    id: 7aef19b2278d9e6e90053bdc
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.95072b989b44181e845e4fec
+  semanticName: KPI pts
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: KPI pts
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 208516f2f5b642860d662216
+  locators:
+  - strategy: css
+    value: th:nth-of-type(9)
+    id: 208516f2f5b642860d662216
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.09f03f7afbe49de2f53913b7
+  semanticName: Rank
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Rank
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 5b137c618dd3e0d461a409f3
+  locators:
+  - strategy: css
+    value: div:nth-of-type(2) > div > div > table > thead > tr > th:nth-of-type(1)
+    id: 5b137c618dd3e0d461a409f3
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.d02d98f17a2860e7e18ec53b
+  semanticName: Sales Owner
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Sales Owner
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 3d6d800ea5d83fab32cbc662
+  locators:
+  - strategy: css
+    value: div:nth-of-type(2) > div > div > table > thead > tr > th:nth-of-type(2)
+    id: 3d6d800ea5d83fab32cbc662
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.13e64c8c88d6ba9a575cbcd6
+  semanticName: Overall KPI
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Overall KPI
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: c6f1c6d9af654735fcde750b
+  locators:
+  - strategy: css
+    value: div:nth-of-type(3) > div > div > table > thead > tr > th:nth-of-type(1)
+    id: c6f1c6d9af654735fcde750b
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.1f44de302a797218deca6384
+  semanticName: Result
+  role: columnheader
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: th
+    observedLabel: Result
+    positional: true
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 9237dfe8d1b6a4de67811a67
+  locators:
+  - strategy: css
+    value: div:nth-of-type(3) > div > div > table > thead > tr > th:nth-of-type(2)
+    id: 9237dfe8d1b6a4de67811a67
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+components:
+- type: tabs
+  elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.9a55da42da45e360928bdc60
+  coverage: partial
+- type: tabs
+  elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.a12ef504f735582428643219
+  coverage: partial
+- type: tabs
+  elementId: p-94d4707cc59632d694c88c32.762a0c00781080d7b595f142.fdc298f79cf366812674ab8c
+  coverage: partial

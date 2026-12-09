@@ -1,0 +1,1332 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-df3766255f24cce7378286c8
+stateId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3
+fingerprint: 08e067428f72061be2dadee3
+revision: 1
+observedAt: '2026-12-09T03:36:08.467Z'
+coverage: partial
+headings: []
+elements:
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.fc77254eecced13160fa9822
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: false
+    sidebar: false
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 9e2d4b782171c15e75eeda72
+  locators:
+  - strategy: css
+    value: div > button
+    id: 9e2d4b782171c15e75eeda72
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.06dd22f1a687281a526dba31
+  semanticName: Dashboard
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Dashboard
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a43c02f1b36d5dda974276be
+  locators:
+  - strategy: css
+    value: li:nth-of-type(1) > ul > li:nth-of-type(1)
+    id: a43c02f1b36d5dda974276be
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.8ebee6fd8833d63677161e31
+  semanticName: Communication Hub
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Communication Hub
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 078f228e38ac1b7c6daed792
+  locators:
+  - strategy: css
+    value: li:nth-of-type(1) > ul > li:nth-of-type(2)
+    id: 078f228e38ac1b7c6daed792
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.06bb097391a925e5133b6d67
+  semanticName: Customers
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Customers
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 24d48afb689d2535d02e9686
+  locators:
+  - strategy: css
+    value: li:nth-of-type(3)
+    id: 24d48afb689d2535d02e9686
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.b3b76701e37805cb40fad368
+  semanticName: Marketing
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Marketing
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 852b6609e657255e83283e4a
+  locators:
+  - strategy: css
+    value: li:nth-of-type(4)
+    id: 852b6609e657255e83283e4a
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.9586ea1454de43a1e951b9ee
+  semanticName: Automations
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Automations
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: acbed92588cfc3d0b59af37c
+  locators:
+  - strategy: css
+    value: li:nth-of-type(5)
+    id: acbed92588cfc3d0b59af37c
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.f63d6496435fe55fa67cd8b6
+  semanticName: Leads
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Leads
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a5be004b4860a3df0ba9d8de
+  locators:
+  - strategy: css
+    value: li:nth-of-type(6)
+    id: a5be004b4860a3df0ba9d8de
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.b3cb5e13cbbe34ebaed3bcf8
+  semanticName: Teleservice
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Teleservice
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 1a2bf924d685712784608251
+  locators:
+  - strategy: css
+    value: li:nth-of-type(7)
+    id: 1a2bf924d685712784608251
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.2cc500aba31512df386a23ce
+  semanticName: Task Management
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Task Management
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: ee0628b26d5ff594b68873f6
+  locators:
+  - strategy: css
+    value: li:nth-of-type(8)
+    id: ee0628b26d5ff594b68873f6
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.34457e60c1932be6b0550ada
+  semanticName: Review Management
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Review Management
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 3138803ae86a72000ce933e8
+  locators:
+  - strategy: css
+    value: li:nth-of-type(9)
+    id: 3138803ae86a72000ce933e8
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.a672816d88a428b8b0fa9ec0
+  semanticName: Reports
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Reports
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 72d17c64e5fc4cd884ea7c3a
+  locators:
+  - strategy: css
+    value: li:nth-of-type(10)
+    id: 72d17c64e5fc4cd884ea7c3a
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.39088f00af99cc267a0b00d4
+  semanticName: Call Centre
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Call Centre
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: a36ae7cedfc925c04994fa5b
+  locators:
+  - strategy: css
+    value: li:nth-of-type(11)
+    id: a36ae7cedfc925c04994fa5b
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.cb0d39629c1fade205fc82cc
+  semanticName: Settings
+  role: menuitem
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: li
+    observedLabel: Settings
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 29ed2502e9378340532e4b02
+  locators:
+  - strategy: css
+    value: li:nth-of-type(2) > ul > li
+    id: 29ed2502e9378340532e4b02
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.808aa32a5bbbf67462b2f0d0
+  semanticName: Search Customer
+  role: textbox
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: input
+    observedLabel: Search Customer
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: de045794bb36f37a22ec5647
+  locators:
+  - strategy: css
+    value: input[placeholder="Search Customer"]
+    id: de045794bb36f37a22ec5647
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.da7e32a0c4592fee98bb1d35
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 24cc1332c474c8f07c933cc0
+  locators:
+  - strategy: css
+    value: span:nth-of-type(1) > button
+    id: 24cc1332c474c8f07c933cc0
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.5bdb6a862714695d106dffba
+  semanticName: button
+  role: button
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: button
+    observedLabel: null
+    positional: true
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: 4491febcdf6e62903dbdcdeb
+  locators:
+  - strategy: css
+    value: span:nth-of-type(2) > button
+    id: 4491febcdf6e62903dbdcdeb
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.da31dc7c4e26414c2f282f20
+  semanticName: Search
+  role: textbox
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: input
+    observedLabel: Search
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: fcbd6a50f3f46335782cd691
+  locators:
+  - strategy: css
+    value: input[placeholder="Search"]
+    id: fcbd6a50f3f46335782cd691
+    status: VERIFIED
+    count: 1
+    identityMatch: true
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.5e15062507f49e5d6b115322
+  semanticName: Installations
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Installations
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.1bb0b65ac1bc7246be64675a
+  semanticName: Vehicle Settings
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Vehicle Settings
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.885ef76f1a832aceed40e5e0
+  semanticName: System Configuration
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: System Configuration
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.8daf44a57dac4577ce3dc5a0
+  semanticName: Templates
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Templates
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.d166568794ff2a72f02f0061
+  semanticName: Automation
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Automation
+    positional: false
+    sidebar: true
+    target: null
+    href: null
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.cc5ffbd5e77f9cc1bc530b50
+  semanticName: Organisation Group Settings Configure Organisation Group Settings
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Organisation Group Settings Configure Organisation Group Settings
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/organisation-groups
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.79f69e70ff035526cfc2b621
+  semanticName: Global Template Assets (Images) Manage Global Template Assets
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Global Template Assets (Images) Manage Global Template Assets
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/global-assets
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.fd4e1a754fe659b6b6698473
+  semanticName: '[redacted]'
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: '[redacted]'
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/global-amenities
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.18e4d8dcf8be4fdd36fc5508
+  semanticName: Global Coupon Management Global Coupon Management
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Global Coupon Management Global Coupon Management
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/coupon
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.3a96f092d684a616716c3b5a
+  semanticName: Organisation Management Manage and create new organisation via Setup Wizard
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Organisation Management Manage and create new organisation via Setup Wizard
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/organisation-management
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.cd3dd35fef1e5be0f3477f97
+  semanticName: Global Weblinks Manage and create new weblinks
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Global Weblinks Manage and create new weblinks
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/global-weblinks
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.60622c00b2142cf4c76e28e6
+  semanticName: '[redacted]'
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: '[redacted]'
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/vehicles
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.9c0d912b0a5238b76ed52e58
+  semanticName: '[redacted]'
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: '[redacted]'
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/service-plans
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.ec2bc803babcfa6dfb64cb98
+  semanticName: Vehicle Pricing Configure the Vehicle Pricing
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Vehicle Pricing Configure the Vehicle Pricing
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/vehicle-pricing
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.52468d135a59209465876fd1
+  semanticName: Accessories Configure the Accessories
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Accessories Configure the Accessories
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/accessories
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.67add5ada7e20d7b3c96bc23
+  semanticName: Global User Management
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Global User Management
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/add-remove-user
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.79c574da94a6ded7726baacd
+  semanticName: Role Customisation
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Role Customisation
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/role-customisation
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.51cdc33b42c66fa3fd9a4545
+  semanticName: Variable Management Configure Variable Management
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Variable Management Configure Variable Management
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/variable-management
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.e543b189305378dab9a3ca2b
+  semanticName: Master Call Centre Call Types
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Master Call Centre Call Types
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/crc-call-type
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.3cd293d53282e591f3691845
+  semanticName: Master Call Centre Disposition
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Master Call Centre Disposition
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/crc-disposition
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.60e3a86f8b6248c4dec00816
+  semanticName: Tag Management Manage all Campaign tags
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Tag Management Manage all Campaign tags
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/tag-management
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.4f889e838ba1ed11b1eda321
+  semanticName: Campaign Launch Blackouts Blackout Period Management
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Campaign Launch Blackouts Blackout Period Management
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/campaign-launch-blackouts
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.137455e495736c1f6910127f
+  semanticName: Banner Settings Upload the image banner for the Campaign Gallery & Touchpoint List
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Banner Settings Upload the image banner for the Campaign Gallery & Touchpoint List
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/banner-settings
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.58a47d05c5e68bd213fcb9e6
+  semanticName: Exclusion Customers
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Exclusion Customers
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/exclusion-customers
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.dcd82a4685270fa984bd4339
+  semanticName: Emergency Plan
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Emergency Plan
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/emergency-plan
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.eb884dd3a70be749da1b4963
+  semanticName: link
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: null
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/list-builder-components
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.4d239dd781c3952cdb39c1d6
+  semanticName: link
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: null
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/teleservice-ticket
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.62e98828d5446ce9f8711f8d
+  semanticName: Service Unsatisfaction Reason
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Service Unsatisfaction Reason
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/unsatisfaction-reason
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.031dabe59c496f0093d6e084
+  semanticName: Lead Appointment Event Type
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Lead Appointment Event Type
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/lead-appointment-type
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.f354c8685c2fb5fa2253842b
+  semanticName: Survey Metric Thresholds Configure survey metric thresholds
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Survey Metric Thresholds Configure survey metric thresholds
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/survey-metric-thresholds
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.3e6b01333854dc29b08ba6d9
+  semanticName: Notification Permissions Manage notification subscribers and delivery.
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Notification Permissions Manage notification subscribers and delivery.
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/notification-permissions
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.144a749063a49fd02d7a7f62
+  semanticName: Task Permissions Manage who can access each task type.
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Task Permissions Manage who can access each task type.
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/task-permissions
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.2a44f4b77738eeb700ffe4c3
+  semanticName: Survey Questions Manage Survey Questions
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Survey Questions Manage Survey Questions
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/survey-questions
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.4ca3a8dfbae26fca1ae5c5da
+  semanticName: Automation Configuration Manage and configure the touchpoints
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Automation Configuration Manage and configure the touchpoints
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/automations
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.8b927b171c0d12f8589c9927
+  semanticName: Automation List Approval Queue Manage the batches that are generated and require Approval queue
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Automation List Approval Queue Manage the batches that are generated and require Approval queue
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/automation-list-approval-queue
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+- elementId: p-df3766255f24cce7378286c8.08e067428f72061be2dadee3.80fcf9077c3974df41370a69
+  semanticName: Automation Monitoring Monitoring daily automation batch generation and delivery failures
+  role: link
+  accessibleName: ''
+  text: ''
+  aliases: []
+  attributes:
+    tag: a
+    observedLabel: Automation Monitoring Monitoring daily automation batch generation and delivery failures
+    positional: false
+    sidebar: false
+    target: null
+    href: /settings/global-settings/automation-monitoring
+    selected: null
+    expanded: null
+  scope:
+    frameChain: []
+    containerChain: []
+  visible: true
+  enabled: true
+  xpath: null
+  preferredLocatorId: null
+  locators: []
+components: []

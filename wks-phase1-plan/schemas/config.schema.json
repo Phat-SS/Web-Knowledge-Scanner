@@ -422,6 +422,10 @@
             "msedge"
           ]
         },
+        "networkMode": {
+          "type": "string",
+          "enum": ["guarded", "native"]
+        },
         "headless": {
           "type": "boolean"
         },

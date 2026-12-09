@@ -68,6 +68,7 @@ export interface Config {
   browser: {
     mode: "launch" | "cdp_attach";
     channel: "chromium" | "chrome" | "msedge";
+    networkMode?: "guarded" | "native";
     headless: boolean;
     timeoutMs: number;
     readinessMarker: {

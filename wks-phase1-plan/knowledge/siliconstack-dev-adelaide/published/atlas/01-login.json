@@ -1,0 +1,97 @@
+{
+  "section": 1,
+  "label": "Login",
+  "url": "https://crm.siliconstack.com.au/auth/login",
+  "organisation": "Adelaide Mini Garage",
+  "workflow": [
+    {
+      "state": "email",
+      "control": "Email",
+      "role": "textbox",
+      "locator": {
+        "strategy": "placeholder",
+        "value": "Enter your email"
+      },
+      "action": "fill from local credential"
+    },
+    {
+      "state": "email",
+      "control": "Continue",
+      "role": "button",
+      "locator": {
+        "strategy": "role",
+        "role": "button",
+        "name": "Continue",
+        "exact": true
+      },
+      "action": "click"
+    },
+    {
+      "state": "password",
+      "control": "Password",
+      "role": "password field",
+      "locator": {
+        "strategy": "css",
+        "value": "input[type=password]"
+      },
+      "action": "fill from local credential"
+    },
+    {
+      "state": "password",
+      "control": "Login",
+      "role": "button",
+      "locator": {
+        "strategy": "role",
+        "role": "button",
+        "name": "Login",
+        "exact": true
+      },
+      "action": "click"
+    },
+    {
+      "state": "organisation",
+      "path": "/auth/select-organisation",
+      "control": "Selected organisation",
+      "locator": {
+        "strategy": "css",
+        "value": ".ant-select-selection-item",
+        "textEqualsIgnoreCase": "Adelaide Mini Garage"
+      },
+      "action": "verify current selection"
+    },
+    {
+      "state": "organisation",
+      "control": "Organisation picker",
+      "role": "combobox",
+      "locator": {
+        "strategy": "role",
+        "role": "combobox"
+      },
+      "action": "only when selection differs, open .ant-select-selector containing the combobox, search and click the visible option matching the full organisation name",
+      "fallbackOption": "[redacted]",
+      "fallbackVerification": "[redacted]"
+    },
+    {
+      "state": "organisation",
+      "control": "Next",
+      "role": "button",
+      "locator": {
+        "strategy": "css",
+        "value": "button",
+        "textEqualsIgnoreCase": "Next"
+      },
+      "action": "dismiss dropdown with Escape, click Next"
+    },
+    {
+      "state": "dashboard",
+      "path": "/dashboard",
+      "action": "confirm authenticated shell and organisation before saving browser state"
+    }
+  ],
+  "verification": {
+    "result": "verified_end_to_end",
+    "evidence": "Fresh dedicated Chrome context, automatic credential entry, organisation confirmation, Next, Dashboard marker, organisation label, saved session reused by a separate browser process.",
+    "sessionPersistence": "[redacted]",
+    "storedSecretsInThisFile": false
+  }
+}
