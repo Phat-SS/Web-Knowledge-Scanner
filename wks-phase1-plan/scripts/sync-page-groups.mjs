@@ -89,7 +89,9 @@ async function syncCatalog() {
     const target = pages.get(route)?.get(query);
     if (target) target.componentScan = {file: 'partial-components.json', stateId: entry.stateId,
       verifiedLocators: entry.verified.length, additionalControls: entry.additionalControls.length,
-      unresolvedLiveNodes: entry.unresolved};
+      unresolvedLiveNodes: entry.unresolved, unresolvedByRole: entry.unresolvedByRole,
+      verifiedCollections: entry.ambiguousGroups?.filter(group => group.collectionCss).length,
+      ...(entry.dashboardOptions?.status === 'expanded' ? {dashboardOptionCount: entry.dashboardOptions.renderedOptions} : {})};
   }
   const records = [...pages.keys()].sort().map(route => ({
     route, variants: [...pages.get(route).keys()].sort().map(query => ({query, ...pages.get(route).get(query)})),

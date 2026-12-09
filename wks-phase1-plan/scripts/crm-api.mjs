@@ -24,6 +24,8 @@ export function allowCrmRead(url, method) {
   if (/^\/identity\/users\/[a-zA-Z0-9-]+\/dealerships-v2$/.test(url.pathname)) {
     return [...url.searchParams].every(([k,v]) => ['page','pageSize'].includes(k) && /^(?:\d{1,6}|1000000000)$/.test(v));
   }
+  if (url.pathname === '/core/common/state' && url.searchParams.size === 1 &&
+      url.searchParams.get('fe') === '((CountryCode Eq `AU`))') return true;
   const filters = {
     '/core/common/state': ['fe'], '/core/common/grouping': ['fe'],
     '/lms/common/score': ['fe'], '/lms/common/type': ['fe'], '/lms/common/products': ['fe'],

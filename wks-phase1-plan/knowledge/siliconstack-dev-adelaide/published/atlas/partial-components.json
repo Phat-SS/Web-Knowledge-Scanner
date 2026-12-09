@@ -4,9 +4,9 @@
     {
       "stateId": "p-615462dc1df6279648b40200.6eb2363dbebcf26e1c8ff5c5",
       "resolved": "/dashboard?view=lms",
-      "observedAt": "2026-12-09T13:41:30.995Z",
+      "observedAt": "2026-12-09T14:02:01.841Z",
       "baselineUnverified": 43,
-      "matchedUnverifiedGroupNodes": 63,
+      "matchedUnverifiedGroupNodes": 56,
       "verified": [
         {
           "baselineGroup": "0613753e4cb69b5216ec5b82",
@@ -19,9 +19,83 @@
         {
           "baselineGroup": "0613753e4cb69b5216ec5b82",
           "css": "header span:has(.anticon-bell) + [role=separator]"
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-tabs-bar + div"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "div:has(> span svg[data-icon=\"close-circle\"]) > span:has(+ span) .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "69330f7dc2be63b7997baf37",
+          "css": "div:has(> span svg[data-icon=\"close-circle\"]) > span:has(+ span) .anticon-calendar"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "span:has(svg[data-icon=\"close-circle\"]) + span .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "69330f7dc2be63b7997baf37",
+          "css": "span:has(svg[data-icon=\"close-circle\"]) + span .anticon-calendar"
+        },
+        {
+          "baselineGroup": "3c1c17e55e4851cb353abe94",
+          "css": "span:text-is(\"Won Conversion Rate\") + div span"
+        },
+        {
+          "baselineGroup": "3c1c17e55e4851cb353abe94",
+          "css": "span:text-is(\"Lost Conversion Rate\") + div span"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": "div:has(svg[data-icon=\"info-circle\"]) + div h5"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": ".lead-source-chart-card h5"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": ".lead-classification-chart-card h5"
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "css": "span:text-is(\"Leads\") + span div"
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "css": "span:text-is(\"Conversion Rate\") + span div"
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-row + div"
+        },
+        {
+          "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+          "css": "div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane"
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-tabs-top-content + div"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "div .ant-notification-notice-icon"
         }
       ],
-      "unresolved": 60,
+      "unresolved": 37,
+      "unresolvedByRole": {
+        "separator": 1,
+        "tabpanel": 2,
+        "presentation": 1,
+        "heading": 6,
+        "canvas": 2,
+        "table": 3,
+        "div": 2,
+        "img": 20
+      },
       "additionalControls": [],
       "dropdowns": [
         {
@@ -51,73 +125,133 @@
       },
       "successfulReads": [
         "/core/common/organization",
+        "/core/common/state",
         "/report/report-list/execution"
       ],
+      "ambiguousGroups": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "role": "separator",
+          "area": "header",
+          "signature": "",
+          "nodes": 1,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+          "role": "tabpanel",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "role": "presentation",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 1,
+          "visible": 0,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "cc1896104b9c7377f8052ca1",
+          "role": "heading",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "7aa48760a7fda699a3a2aea5",
+          "role": "canvas",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": "canvas"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "role": "heading",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "122ca16be3ca70e497a5ffcf",
+          "role": "table",
+          "area": "main",
+          "signature": "ant-table",
+          "nodes": 3,
+          "visible": 3,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "role": "div",
+          "area": "main",
+          "signature": "ant-table",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "7283e8e705a0a894a1239d38",
+          "role": "img",
+          "area": "main",
+          "signature": "anticon-caret-up ant-table",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "d1c2739d7fed813f665d2109",
+          "role": "img",
+          "area": "main",
+          "signature": "anticon-caret-down ant-table",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close-circle",
+          "nodes": 12,
+          "visible": 0,
+          "collectionCss": null
+        }
+      ],
       "dashboardOptions": {
-        "status": "control_changed"
+        "status": "expanded",
+        "verifiedControl": "main .lead-acquisition-by-location-chart-card__province-select input[role=combobox]",
+        "renderedOptions": 8,
+        "options": [
+          "Australian Capital Territory",
+          "New South Wales",
+          "Northern Territory",
+          "Queensland",
+          "South Australia",
+          "Tasmania",
+          "Victoria",
+          "Western Australia"
+        ],
+        "redactedOptions": 0,
+        "scrollable": false
       }
     },
     {
       "stateId": "p-6dc1141bd89839ecd2f94182.6eb2363dbebcf26e1c8ff5c5",
       "resolved": "/dashboard?tab=lead-overall-report&view=lms",
-      "observedAt": "2026-12-09T13:41:41.113Z",
+      "observedAt": "2026-12-09T14:02:17.775Z",
       "baselineUnverified": 43,
-      "matchedUnverifiedGroupNodes": 63,
-      "verified": [
-        {
-          "baselineGroup": "0613753e4cb69b5216ec5b82",
-          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
-        },
-        {
-          "baselineGroup": "0613753e4cb69b5216ec5b82",
-          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
-        },
-        {
-          "baselineGroup": "0613753e4cb69b5216ec5b82",
-          "css": "header span:has(.anticon-bell) + [role=separator]"
-        }
-      ],
-      "unresolved": 60,
-      "additionalControls": [],
-      "dropdowns": [
-        {
-          "native": false,
-          "expanded": false,
-          "renderedOptions": 0
-        }
-      ],
-      "charts": [
-        {
-          "width": 108,
-          "height": 87,
-          "labelled": false,
-          "hasFallback": false
-        },
-        {
-          "width": 108,
-          "height": 87,
-          "labelled": false,
-          "hasFallback": false
-        }
-      ],
-      "customElements": {
-        "total": 1,
-        "openShadow": 0,
-        "lightDomWithControls": 0
-      },
-      "successfulReads": [
-        "/core/common/organization",
-        "/report/report-list/execution"
-      ],
-      "dashboardOptions": {
-        "status": "control_changed"
-      }
-    },
-    {
-      "stateId": "p-eba8345878be1996fa331218.fbf5d10348a1a23ab8e68d39",
-      "resolved": "/lead-management/create-by-vn",
-      "observedAt": "2026-12-09T13:41:55.180Z",
-      "baselineUnverified": 9,
       "matchedUnverifiedGroupNodes": 58,
       "verified": [
         {
@@ -133,51 +267,317 @@
           "css": "header span:has(.anticon-bell) + [role=separator]"
         },
         {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-tabs-bar + div"
+        },
+        {
           "baselineGroup": "c5e8533173d152af3949c8b7",
-          "css": "div.ant-row.ant-row-space-between.ant-row-middle span.anticon-close-circle.ant-input-clear-icon"
+          "css": "div:has(> span svg[data-icon=\"close-circle\"]) > span:has(+ span) .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "69330f7dc2be63b7997baf37",
+          "css": "div:has(> span svg[data-icon=\"close-circle\"]) > span:has(+ span) .anticon-calendar"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "span:has(svg[data-icon=\"close-circle\"]) + span .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "69330f7dc2be63b7997baf37",
+          "css": "span:has(svg[data-icon=\"close-circle\"]) + span .anticon-calendar"
+        },
+        {
+          "baselineGroup": "3c1c17e55e4851cb353abe94",
+          "css": "span:text-is(\"Won Conversion Rate\") + div span"
+        },
+        {
+          "baselineGroup": "3c1c17e55e4851cb353abe94",
+          "css": "span:text-is(\"Lost Conversion Rate\") + div span"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": "div:has(svg[data-icon=\"info-circle\"]) + div h5"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": ".lead-source-chart-card h5"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "css": ".lead-classification-chart-card h5"
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "css": "span:text-is(\"Leads\") + span div"
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "css": "span:text-is(\"Conversion Rate\") + span div"
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-row + div"
+        },
+        {
+          "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+          "css": "div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane"
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "css": ".ant-tabs-top-content + div"
+        }
+      ],
+      "unresolved": 40,
+      "unresolvedByRole": {
+        "separator": 1,
+        "tabpanel": 2,
+        "presentation": 1,
+        "heading": 6,
+        "canvas": 2,
+        "table": 3,
+        "div": 2,
+        "img": 23
+      },
+      "additionalControls": [],
+      "dropdowns": [
+        {
+          "native": false,
+          "expanded": false,
+          "renderedOptions": 0
+        }
+      ],
+      "charts": [
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        },
+        {
+          "width": 108,
+          "height": 87,
+          "labelled": false,
+          "hasFallback": false
+        }
+      ],
+      "customElements": {
+        "total": 1,
+        "openShadow": 0,
+        "lightDomWithControls": 0
+      },
+      "successfulReads": [
+        "/core/common/organization",
+        "/core/common/state",
+        "/report/report-list/execution"
+      ],
+      "ambiguousGroups": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "role": "separator",
+          "area": "header",
+          "signature": "",
+          "nodes": 1,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+          "role": "tabpanel",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "6e6075991c88ac2285f5132f",
+          "role": "presentation",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 1,
+          "visible": 0,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "cc1896104b9c7377f8052ca1",
+          "role": "heading",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "7aa48760a7fda699a3a2aea5",
+          "role": "canvas",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": "canvas"
+        },
+        {
+          "baselineGroup": "a7d1313574ff1f74b899dcb5",
+          "role": "heading",
+          "area": "main",
+          "signature": "ant-tabs",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "122ca16be3ca70e497a5ffcf",
+          "role": "table",
+          "area": "main",
+          "signature": "ant-table",
+          "nodes": 3,
+          "visible": 3,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "27e261241549caa3343171b0",
+          "role": "div",
+          "area": "main",
+          "signature": "ant-table",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "7283e8e705a0a894a1239d38",
+          "role": "img",
+          "area": "main",
+          "signature": "anticon-caret-up ant-table",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "d1c2739d7fed813f665d2109",
+          "role": "img",
+          "area": "main",
+          "signature": "anticon-caret-down ant-table",
+          "nodes": 4,
+          "visible": 4,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close-circle",
+          "nodes": 15,
+          "visible": 0,
+          "collectionCss": null
+        }
+      ],
+      "dashboardOptions": {
+        "status": "expanded",
+        "verifiedControl": "main .lead-acquisition-by-location-chart-card__province-select input[role=combobox]",
+        "renderedOptions": 8,
+        "options": [
+          "Australian Capital Territory",
+          "New South Wales",
+          "Northern Territory",
+          "Queensland",
+          "South Australia",
+          "Tasmania",
+          "Victoria",
+          "Western Australia"
+        ],
+        "redactedOptions": 0,
+        "scrollable": false
+      }
+    },
+    {
+      "stateId": "p-eba8345878be1996fa331218.fbf5d10348a1a23ab8e68d39",
+      "resolved": "/lead-management/create-by-vn",
+      "observedAt": "2026-12-09T14:02:37.657Z",
+      "baselineUnverified": 9,
+      "matchedUnverifiedGroupNodes": 28,
+      "verified": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-message))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header [role=separator]:has(+ span:has(.anticon-bell))"
+        },
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "css": "header span:has(.anticon-bell) + [role=separator]"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": ".ant-row-space-between .anticon-close-circle"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "css": "div .ant-notification-notice-icon"
+        },
+        {
+          "baselineGroup": "34486eef5072ccd14c34738e",
+          "css": "a .anticon-close"
         },
         {
           "baselineGroup": "34486eef5072ccd14c34738e",
           "css": "button .anticon-close"
         }
       ],
-      "unresolved": 53,
+      "unresolved": 21,
+      "unresolvedByRole": {
+        "separator": 1,
+        "img": 20
+      },
       "additionalControls": [
         {
           "tag": "button",
-          "css": "div > div > div > div > div.ant-space.ant-space-horizontal.ant-space-align-center > div.ant-space-item > div.ant-space.ant-space-horizontal.ant-space-align-center > div.ant-space-item > button[type=\"button\"]"
+          "css": ".header-page__extra .ant-btn-default"
         },
         {
           "tag": "button",
-          "css": "button.ant-btn.ant-btn-primary.ant-btn-sm"
+          "css": ".ant-card-body .ant-btn-primary"
+        },
+        {
+          "tag": "button",
+          "css": ".ant-btn-sm + button"
         },
         {
           "tag": "input",
-          "css": "div.ant-col > div > div > div > span.ant-input-affix-wrapper > input[type=\"text\"]"
+          "css": ".ant-row-space-between .ant-input"
         },
         {
           "tag": "button",
-          "css": "div.ant-col > div > div > button[type=\"button\"]"
-        },
-        {
-          "tag": "button",
-          "css": "button:has(svg[data-icon=\"filter\"])"
-        },
-        {
-          "tag": "button",
-          "css": "div.ant-space-item button.ant-btn.ant-btn-text"
+          "css": "div:has(svg[data-icon=\"close-circle\"]) + button"
         },
         {
           "tag": "input",
-          "css": "input[type=\"checkbox\"]"
+          "css": ".ant-radio-button-checked input"
+        },
+        {
+          "tag": "input",
+          "css": ".ant-radio-button-wrapper-checked + label input"
         },
         {
           "tag": "button",
-          "css": "button.ant-btn.ant-btn-default.ant-btn-lg"
+          "css": ".ant-col + div button"
+        },
+        {
+          "tag": "button",
+          "css": "div:has(svg[data-icon=\"down\"]) + div .ant-btn-text"
+        },
+        {
+          "tag": "input",
+          "css": "span .ant-checkbox-input"
+        },
+        {
+          "tag": "button",
+          "css": ".ant-space-horizontal .ant-btn-lg"
         },
         {
           "tag": "textarea",
-          "css": "textarea.ant-input"
+          "css": "span textarea"
         }
       ],
       "dropdowns": [
@@ -270,14 +670,52 @@
         "/lms/common/sales-owner",
         "/lms/common/source",
         "/lms/common/stage"
+      ],
+      "ambiguousGroups": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "role": "separator",
+          "area": "header",
+          "signature": "",
+          "nodes": 1,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "main",
+          "signature": "anticon-close-circle ant-calendar-picker",
+          "nodes": 3,
+          "visible": 0,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close-circle ant-form-item",
+          "nodes": 15,
+          "visible": 0,
+          "collectionCss": ".ant-form-item span.ant-input-clear-icon"
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close-circle ant-calendar-picker",
+          "nodes": 2,
+          "visible": 2,
+          "collectionCss": "span.ant-calendar-picker-clear"
+        }
       ]
     },
     {
       "stateId": "p-2d29f6b2b14225b16b227101.02c4f87eb2ef706797d1e8e2",
       "resolved": "/marketing/templates/add",
-      "observedAt": "2026-12-09T13:42:09.927Z",
+      "observedAt": "2026-12-09T14:02:55.338Z",
       "baselineUnverified": 7,
-      "matchedUnverifiedGroupNodes": 26,
+      "matchedUnverifiedGroupNodes": 14,
       "verified": [
         {
           "baselineGroup": "c5e8533173d152af3949c8b7",
@@ -297,50 +735,58 @@
         },
         {
           "baselineGroup": "c5e8533173d152af3949c8b7",
-          "css": "div.ant-space-item span.anticon-close-circle.ant-input-clear-icon"
+          "css": "div:has(> div svg[data-icon=\"appstore\"]) > span:has(+ div) .anticon-close-circle"
         },
         {
           "baselineGroup": "34486eef5072ccd14c34738e",
-          "css": "span.ant-select-selection-item-remove span[role=\"img\"]"
+          "css": ".ant-select-selection-item-remove span"
         },
         {
           "baselineGroup": "34486eef5072ccd14c34738e",
           "css": "button .anticon-close"
         }
       ],
-      "unresolved": 19,
+      "unresolved": 7,
+      "unresolvedByRole": {
+        "separator": 1,
+        "img": 6
+      },
       "additionalControls": [
         {
           "tag": "button",
-          "css": "div.ant-spin-container button.ant-btn.ant-btn-primary"
+          "css": ".header-page__extra button"
         },
         {
           "tag": "input",
-          "css": "span > div > span.ant-input-affix-wrapper > input[type=\"text\"]"
+          "css": "div:has(> div svg[data-icon=\"appstore\"]) > span:has(+ div) input"
         },
         {
           "tag": "input",
-          "css": "label:has(svg[data-icon=\"appstore\"]) input[type=\"radio\"]"
+          "css": ".ant-radio-button-checked input"
         },
         {
           "tag": "input",
-          "css": "label:has(svg[data-icon=\"menu\"]) input[type=\"radio\"]"
+          "css": "label:has(> span svg[data-icon=\"menu\"]) > span:has(+ span) input"
         },
         {
           "tag": "button",
-          "css": "button.ant-dropdown-trigger.ant-btn"
+          "css": ".ant-radio-group + button"
         },
         {
           "tag": "button",
-          "css": "button:has(svg[data-icon=\"filter\"])"
+          "css": ".ant-space-item + div button"
         },
         {
           "tag": "input",
-          "css": "div.ant-select.ant-select-multiple.ant-select-show-search input[role=\"combobox\"]"
+          "css": ".ant-select-selection-item + span input"
+        },
+        {
+          "tag": "input",
+          "css": "div:has(svg[data-icon=\"close\"]) + div .ant-select-selection-search-input"
         },
         {
           "tag": "button",
-          "css": "div.ant-col button[type=\"button\"]"
+          "css": ".ant-col button"
         }
       ],
       "dropdowns": [
@@ -375,12 +821,41 @@
         "/core/user-preset",
         "/marketing/common/template-types",
         "/marketing/common/trigger-categories"
+      ],
+      "ambiguousGroups": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "role": "separator",
+          "area": "header",
+          "signature": "",
+          "nodes": 1,
+          "visible": 1,
+          "collectionCss": null
+        },
+        {
+          "baselineGroup": "c5e8533173d152af3949c8b7",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close-circle",
+          "nodes": 3,
+          "visible": 3,
+          "collectionCss": "span.ant-notification-notice-icon"
+        },
+        {
+          "baselineGroup": "34486eef5072ccd14c34738e",
+          "role": "img",
+          "area": "page",
+          "signature": "anticon-close",
+          "nodes": 3,
+          "visible": 3,
+          "collectionCss": "span.ant-notification-close-icon"
+        }
       ]
     },
     {
       "stateId": "p-2d3b6138526a7930b22f6d53.ab702258d360ce7a5f00e25d",
       "resolved": "/settings/global-settings/list-builder-components",
-      "observedAt": "2026-12-09T13:42:19.028Z",
+      "observedAt": "2026-12-09T14:03:06.472Z",
       "baselineUnverified": 4,
       "matchedUnverifiedGroupNodes": 4,
       "verified": [
@@ -398,6 +873,9 @@
         }
       ],
       "unresolved": 1,
+      "unresolvedByRole": {
+        "separator": 1
+      },
       "additionalControls": [],
       "dropdowns": [],
       "charts": [],
@@ -408,6 +886,17 @@
       },
       "successfulReads": [
         "/core/query-preset"
+      ],
+      "ambiguousGroups": [
+        {
+          "baselineGroup": "0613753e4cb69b5216ec5b82",
+          "role": "separator",
+          "area": "header",
+          "signature": "",
+          "nodes": 1,
+          "visible": 1,
+          "collectionCss": null
+        }
       ]
     }
   ]
