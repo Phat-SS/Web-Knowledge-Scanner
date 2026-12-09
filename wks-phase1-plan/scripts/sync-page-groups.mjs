@@ -27,7 +27,7 @@ if (config.application.accountAlias !== 'adelaide-mini-garage-pilot' ||
 
 // Only reviewed route names and query values may leave the private snapshot.
 const paths = new Set([
-  '/review-management', '/call-centre/manage-reps', '/settings/organisation-settings/type-of-customer',
+  '/settings/global-settings/survey-questions/{id}', '/review-management', '/call-centre/manage-reps', '/settings/organisation-settings/type-of-customer',
   '/marketing/setup-campaign-quick', '/settings/global-settings/add-remove-user',
   ...['internal','whats-app','sms','call-script','email'].map(kind => '/marketing/templates/' + kind + '/{id}'),
   ...['/automations/touchpoints','/settings/global-settings/coupon','/settings/global-settings/service-plans',
@@ -40,6 +40,23 @@ function parts(input) {
   u.searchParams.sort();
   return [u.pathname.replaceAll('%7Bid%7D','{id}').replaceAll('%7Broute%7D','{route}')
     .replace(/\/:recordId(?=\/|$)/g,'/{id}'), u.searchParams.toString()];
+}
+// Only generic, exact application controls can be exported from the private DOM.
+const publicControlNames = new Set([
+  'Add','Apply','Back','Cancel','Clear','Clear All','Close','Continue','Create','Delete','Done','Edit',
+  'Export','Filter','Filters','Login','Next','Previous','Refresh','Reset','Save','Search','Select All','Settings',
+  'Dashboard','List Builder','Customer Search','Marketing','Templates','Reports','Overview','Details','Vehicles','History',
+]);
+const publicControlRoles = new Set(['button','link','tab','menuitem','textbox','combobox','checkbox','radio','switch','searchbox']);
+function shareableControl(e) {
+  if (!publicControlRoles.has(e.role) || e.scope.frameChain.length || e.scope.containerChain.length) return null;
+  for (const locator of e.locators) {
+    if (locator.count !== 1 || !locator.identityMatch || locator.status !== 'VERIFIED') continue;
+    if (locator.strategy === 'role' && locator.role === e.role && locator.exact && publicControlNames.has(locator.name)) {
+      return {role:e.role,name:locator.name,exact:true};
+    }
+  }
+  return null;
 }
 async function syncCatalog() {
   const pages = new Map();
@@ -66,6 +83,7 @@ async function syncCatalog() {
   if (!snapshot || JSON.stringify(snapshot.index.scope) !== JSON.stringify(scopeOf(config)))
     throw Error('Pilot snapshot missing or wrong scope');
   const states = new Map(snapshot.states.map(state => [state.stateId, state]));
+  const latestStates = new Map();
   let excluded = 0;
   for (const p of snapshot.pages) {
     const key = parts(p.url);
@@ -73,6 +91,10 @@ async function syncCatalog() {
     const v = variant(...key);
     const observed = p.stateIds.map(id => states.get(id)).filter(Boolean);
     v.pilotStates = (v.pilotStates ?? 0) + observed.length;
+    for (const state of observed) {
+      const prior = latestStates.get(v);
+      if (!prior || state.observedAt > prior.observedAt) latestStates.set(v,state);
+    }
   }
   const evidence = await readJson('pilot-gap-scan.json');
   for (const entry of evidence.entries) {
@@ -81,17 +103,39 @@ async function syncCatalog() {
     const source = pages.get(route)?.get(query);
     if (source) source.pilotRedirect = {to: entry.resolved, observedRunId: evidence.runId};
   }
+  const recordVisits = await readJson('record-visits.json');
+  for (const entry of recordVisits.visits) {
+    if (entry.requested === entry.resolved || !states.has(entry.stateId)) continue;
+    const [route,query] = parts(new URL(entry.requested,origin).href);
+    variant(route,query).pilotRedirect = {to:entry.resolved,observedRunId:recordVisits.runId};
+  }
   const supplement = await readJson('partial-components.json');
   if (supplement.baselineRunId !== evidence.runId) throw Error('Wrong component baseline');
   for (const entry of supplement.entries) {
     if (!states.has(entry.stateId)) continue;
     const [route, query] = parts(new URL(entry.resolved, origin).href);
     const target = pages.get(route)?.get(query);
-    if (target) target.componentScan = {file: 'partial-components.json', stateId: entry.stateId,
+    if (!target) continue;
+    target.componentScan = {file: 'partial-components.json', stateId: entry.stateId,
       verifiedLocators: entry.verified.length, additionalControls: entry.additionalControls.length,
       unresolvedLiveNodes: entry.unresolved, unresolvedByRole: entry.unresolvedByRole,
       verifiedCollections: entry.ambiguousGroups?.filter(group => group.collectionCss).length,
       ...(entry.dashboardOptions?.status === 'expanded' ? {dashboardOptionCount: entry.dashboardOptions.renderedOptions} : {})};
+    const review = entry.ambiguityReview;
+    if (!review) continue;
+    const groups = review.groups;
+    const count = items => items.reduce((sum,item)=>sum+item.nodes,0);
+    target.componentScan.ambiguityReview = {
+      observedAt: review.observedAt,
+      previousNodes: review.priorNodes,
+      observedNodes: groups.reduce((sum,g)=>sum+g.liveNodes,0),
+      individual: groups.reduce((sum,g)=>sum+g.individual.length,0),
+      groupOnly: count(groups.flatMap(g=>g.groupOnly)),
+      unresolved: count(groups.flatMap(g=>g.unresolved)),
+      verifiedActionOwners: [...new Set(groups.flatMap(g => [...g.individual,...g.groupOnly,...g.unresolved].map(x=>x.ownerLocator).filter(Boolean)))],
+      unresolvedActionNodes: count(groups.flatMap(g=>g.unresolved.filter(x=>x.action!=='no-action-marker'))),
+      groupOnlyDetails: groups.flatMap(g=>g.groupOnly.map(({action,nodes,css})=>({role:g.role,action,nodes,css}))),
+    };
   }
   const records = [...pages.keys()].sort().map(route => ({
     route, variants: [...pages.get(route).keys()].sort().map(query => ({query, ...pages.get(route).get(query)})),
@@ -99,7 +143,40 @@ async function syncCatalog() {
   const gaps = records.flatMap(({route, variants}) => variants.filter(v =>
     !v.pilotStates && !v.pilotRedirect && !route.includes('{') && route !== '/auth/login'
   ).map(v => origin + route + (v.query ? '?' + v.query : ''))).filter(url => routeUrl(config, url));
-  const catalog = {pilotRunId: snapshot.index.runId, excludedPilotPages: excluded, pages: records,
+  // Audit the configured entry points too, including any absent from the historical atlas.
+  const configuredRoots = [...new Set(config.application.allowedPathPrefixes)].sort();
+  if (configuredRoots.some(route=>!/^\/[a-z/-]+$/.test(route))) throw Error('Unexpected private route in scope');
+  const entryPoints = configuredRoots.map(route=>{
+    const v = pages.get(route)?.get('');
+    return {route, status: v?.pilotStates ? 'observed' : v?.pilotRedirect ? 'observed_redirect' : 'missing'};
+  });
+  for (const {route,status} of entryPoints) {
+    if (status === 'missing' && !gaps.includes(origin+route) && routeUrl(config,origin+route)) gaps.push(origin+route);
+  }
+  const coverage = [];
+  for (const {route,variants} of records) {
+    const template = route.includes('{');
+    const allowed = configuredRoots.some(prefix=>route===prefix || route.startsWith(prefix+'/'));
+    if (!allowed) continue;
+    for (const variant of variants) {
+      const url = route+(variant.query?'?'+variant.query:'');
+      if (!template && !routeUrl(config,origin+url)) continue;
+      const v = pages.get(route).get(variant.query);
+      const latest = latestStates.get(v);
+      const status = v.pilotRedirect ? 'observed_redirect' : latest ? 'pilot_snapshot' :
+        v.qaPages?.length && template ? 'qa_template_only' : 'missing';
+      coverage.push({url,status,
+        ...(v.pilotRedirect && {destination:v.pilotRedirect.to}),
+        ...(v.qaPages?.length && {qaPages:v.qaPages}),
+        ...(latest && {stateCount:v.pilotStates,latestStateId:latest.stateId,observedAt:latest.observedAt,
+          coverage:latest.coverage,elements:latest.elements.length,
+          elementsWithVerifiedLocator:latest.elements.filter(e=>e.locators.some(l=>l.id===e.preferredLocatorId && l.identityMatch && l.count===1)).length,
+          components:latest.components.length,
+          publicControls:latest.elements.map(shareableControl).filter(Boolean)})});
+    }
+  }
+  await atomic(atlas,'adelaide-scope.json',JSON.stringify({pilotRunId:snapshot.index.runId,entryPoints,coverage},null,2)+'\n');
+  const catalog = {scopeCoverageFile:'adelaide-scope.json',pilotRunId: snapshot.index.runId, excludedPilotPages: excluded, pages: records,
     missingPilotRoutesInScope: gaps.map(url => url.slice(origin.length))};
   await atomic(atlas, 'page-groups.json', JSON.stringify(catalog, null, 2) + '\n');
   console.log(JSON.stringify({pages: records.length, variants: records.reduce((n,r)=>n+r.variants.length,0), gaps: gaps.length, excluded}));

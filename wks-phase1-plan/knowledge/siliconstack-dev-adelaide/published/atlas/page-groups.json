@@ -1,5 +1,6 @@
 {
-  "pilotRunId": "c188c588-9db8-435a-b7ad-8bd23f461ea7",
+  "scopeCoverageFile": "adelaide-scope.json",
+  "pilotRunId": "d22af177-2e67-404f-8148-4126cf09456a",
   "excludedPilotPages": 0,
   "pages": [
     {
@@ -32,8 +33,16 @@
       "route": "/automations/touchpoints/{id}",
       "variants": [
         {
+          "query": "",
+          "pilotStates": 1,
+          "pilotRedirect": {
+            "to": "/automations/touchpoints/{id}?tab=Settings",
+            "observedRunId": "d22af177-2e67-404f-8148-4126cf09456a"
+          }
+        },
+        {
           "query": "tab=Settings",
-          "pilotStates": 8
+          "pilotStates": 9
         }
       ]
     },
@@ -236,7 +245,41 @@
               "img": 23
             },
             "verifiedCollections": 1,
-            "dashboardOptionCount": 8
+            "dashboardOptionCount": 8,
+            "ambiguityReview": {
+              "observedAt": "2026-12-09T14:37:07.176Z",
+              "previousNodes": 40,
+              "observedNodes": 44,
+              "individual": 8,
+              "groupOnly": 6,
+              "unresolved": 30,
+              "verifiedActionOwners": [
+                "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              ],
+              "unresolvedActionNodes": 4,
+              "groupOnlyDetails": [
+                {
+                  "role": "tabpanel",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
+                },
+                {
+                  "role": "heading",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": ".conversion-rate-chart h3"
+                },
+                {
+                  "role": "canvas",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": ".conversion-rate-chart canvas"
+                }
+              ]
+            }
           }
         },
         {
@@ -262,7 +305,41 @@
               "img": 20
             },
             "verifiedCollections": 1,
-            "dashboardOptionCount": 8
+            "dashboardOptionCount": 8,
+            "ambiguityReview": {
+              "observedAt": "2026-12-09T14:36:47.903Z",
+              "previousNodes": 37,
+              "observedNodes": 38,
+              "individual": 8,
+              "groupOnly": 6,
+              "unresolved": 24,
+              "verifiedActionOwners": [
+                "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              ],
+              "unresolvedActionNodes": 4,
+              "groupOnlyDetails": [
+                {
+                  "role": "tabpanel",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
+                },
+                {
+                  "role": "heading",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": ".conversion-rate-chart h3"
+                },
+                {
+                  "role": "canvas",
+                  "action": "no-action-marker",
+                  "nodes": 2,
+                  "css": ".conversion-rate-chart canvas"
+                }
+              ]
+            }
           }
         }
       ]
@@ -301,7 +378,31 @@
               "separator": 1,
               "img": 20
             },
-            "verifiedCollections": 2
+            "verifiedCollections": 2,
+            "ambiguityReview": {
+              "observedAt": "2026-12-09T14:37:22.914Z",
+              "previousNodes": 21,
+              "observedNodes": 21,
+              "individual": 6,
+              "groupOnly": 3,
+              "unresolved": 12,
+              "verifiedActionOwners": [
+                ".ant-form-item:has(label:text-is(\"First Name\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Last Name\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Name\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Sales Owner\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .ant-calendar-picker-clear"
+              ],
+              "unresolvedActionNodes": 12,
+              "groupOnlyDetails": [
+                {
+                  "role": "img",
+                  "action": "open-date-menu",
+                  "nodes": 3,
+                  "css": "main .anticon-close-circle:not(.ant-row-space-between .anticon-close-circle)"
+                }
+              ]
+            }
           }
         }
       ]
@@ -400,7 +501,8 @@
           "query": "",
           "qaPages": [
             "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-86a45a2b95c2426898e6c7eb.yaml"
-          ]
+          ],
+          "pilotStates": 1
         }
       ]
     },
@@ -459,7 +561,31 @@
               "separator": 1,
               "img": 6
             },
-            "verifiedCollections": 2
+            "verifiedCollections": 2,
+            "ambiguityReview": {
+              "observedAt": "2026-12-09T14:37:35.081Z",
+              "previousNodes": 7,
+              "observedNodes": 19,
+              "individual": 1,
+              "groupOnly": 18,
+              "unresolved": 0,
+              "verifiedActionOwners": [],
+              "unresolvedActionNodes": 0,
+              "groupOnlyDetails": [
+                {
+                  "role": "img",
+                  "action": "no-action-marker",
+                  "nodes": 9,
+                  "css": ".ant-notification-notice-icon.anticon-close-circle"
+                },
+                {
+                  "role": "img",
+                  "action": "dismiss-notice",
+                  "nodes": 9,
+                  "css": ".ant-notification-notice-close .anticon-close"
+                }
+              ]
+            }
           }
         }
       ]
@@ -1123,7 +1249,18 @@
             "unresolvedByRole": {
               "separator": 1
             },
-            "verifiedCollections": 0
+            "verifiedCollections": 0,
+            "ambiguityReview": {
+              "observedAt": "2026-12-09T14:37:45.549Z",
+              "previousNodes": 1,
+              "observedNodes": 1,
+              "individual": 1,
+              "groupOnly": 0,
+              "unresolved": 0,
+              "verifiedActionOwners": [],
+              "unresolvedActionNodes": 0,
+              "groupOnlyDetails": []
+            }
           }
         },
         {
@@ -1230,6 +1367,15 @@
           "qaPages": [
             "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-869b08ab989345cd97f857aa.yaml"
           ],
+          "pilotStates": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/survey-questions/{id}",
+      "variants": [
+        {
+          "query": "",
           "pilotStates": 2
         }
       ]

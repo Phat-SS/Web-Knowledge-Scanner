@@ -245,6 +245,229 @@
         ],
         "redactedOptions": 0,
         "scrollable": false
+      },
+      "ambiguityReview": {
+        "observedAt": "2026-12-09T14:36:47.903Z",
+        "priorNodes": 37,
+        "groups": [
+          {
+            "baselineGroup": "0613753e4cb69b5216ec5b82",
+            "role": "separator",
+            "area": "header",
+            "signature": "",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "header [role=separator]:has(+ .tenant)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+            "role": "tabpanel",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "6e6075991c88ac2285f5132f",
+            "role": "presentation",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "main [role=\"presentation\"]:not(.ant-tabs-bar + div):not(.ant-row + div):not(.ant-tabs-top-content + div)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "cc1896104b9c7377f8052ca1",
+            "role": "heading",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": ".conversion-rate-chart h3"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "7aa48760a7fda699a3a2aea5",
+            "role": "canvas",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": ".conversion-rate-chart canvas"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "a7d1313574ff1f74b899dcb5",
+            "role": "heading",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 4
+              }
+            ]
+          },
+          {
+            "baselineGroup": "122ca16be3ca70e497a5ffcf",
+            "role": "table",
+            "area": "main",
+            "signature": "ant-table",
+            "priorNodes": 3,
+            "liveNodes": 3,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 3
+              }
+            ]
+          },
+          {
+            "baselineGroup": "27e261241549caa3343171b0",
+            "role": "div",
+            "area": "main",
+            "signature": "ant-table",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1,
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "nodes": 1,
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ]
+          },
+          {
+            "baselineGroup": "7283e8e705a0a894a1239d38",
+            "role": "img",
+            "area": "main",
+            "signature": "anticon-caret-up ant-table",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Leads\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "baselineGroup": "d1c2739d7fed813f665d2109",
+            "role": "img",
+            "area": "main",
+            "signature": "anticon-caret-down ant-table",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Leads\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close-circle",
+            "priorNodes": 12,
+            "liveNodes": 13,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 13
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -487,6 +710,229 @@
         ],
         "redactedOptions": 0,
         "scrollable": false
+      },
+      "ambiguityReview": {
+        "observedAt": "2026-12-09T14:37:07.176Z",
+        "priorNodes": 40,
+        "groups": [
+          {
+            "baselineGroup": "0613753e4cb69b5216ec5b82",
+            "role": "separator",
+            "area": "header",
+            "signature": "",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "header [role=separator]:has(+ .tenant)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "bcc28fdba9a7d2a32caa7c7b",
+            "role": "tabpanel",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "6e6075991c88ac2285f5132f",
+            "role": "presentation",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "main [role=\"presentation\"]:not(.ant-tabs-bar + div):not(.ant-row + div):not(.ant-tabs-top-content + div)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "cc1896104b9c7377f8052ca1",
+            "role": "heading",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": ".conversion-rate-chart h3"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "7aa48760a7fda699a3a2aea5",
+            "role": "canvas",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 2,
+                "css": ".conversion-rate-chart canvas"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "a7d1313574ff1f74b899dcb5",
+            "role": "heading",
+            "area": "main",
+            "signature": "ant-tabs",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 4
+              }
+            ]
+          },
+          {
+            "baselineGroup": "122ca16be3ca70e497a5ffcf",
+            "role": "table",
+            "area": "main",
+            "signature": "ant-table",
+            "priorNodes": 3,
+            "liveNodes": 3,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 3
+              }
+            ]
+          },
+          {
+            "baselineGroup": "27e261241549caa3343171b0",
+            "role": "div",
+            "area": "main",
+            "signature": "ant-table",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1,
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "nodes": 1,
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ]
+          },
+          {
+            "baselineGroup": "7283e8e705a0a894a1239d38",
+            "role": "img",
+            "area": "main",
+            "signature": "anticon-caret-up ant-table",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Leads\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "baselineGroup": "d1c2739d7fed813f665d2109",
+            "role": "img",
+            "area": "main",
+            "signature": "anticon-caret-down ant-table",
+            "priorNodes": 4,
+            "liveNodes": 4,
+            "individual": [
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Leads\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "sort-column",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close-circle",
+            "priorNodes": 15,
+            "liveNodes": 19,
+            "individual": [],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "no-action-marker",
+                "nodes": 19
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -708,7 +1154,105 @@
           "visible": 2,
           "collectionCss": "span.ant-calendar-picker-clear"
         }
-      ]
+      ],
+      "ambiguityReview": {
+        "observedAt": "2026-12-09T14:37:22.914Z",
+        "priorNodes": 21,
+        "groups": [
+          {
+            "baselineGroup": "0613753e4cb69b5216ec5b82",
+            "role": "separator",
+            "area": "header",
+            "signature": "",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "header [role=separator]:has(+ .tenant)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "main",
+            "signature": "anticon-close-circle ant-calendar-picker",
+            "priorNodes": 3,
+            "liveNodes": 3,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "open-date-menu",
+                "nodes": 3,
+                "css": "main .anticon-close-circle:not(.ant-row-space-between .anticon-close-circle)"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close-circle ant-form-item",
+            "priorNodes": 15,
+            "liveNodes": 15,
+            "individual": [
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"First Name\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"First Name\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Last Name\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Last Name\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Name\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Name\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Sales Owner\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Sales Owner\")) .ant-input-clear-icon"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "clear-input",
+                "nodes": 11
+              }
+            ]
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close-circle ant-calendar-picker",
+            "priorNodes": 2,
+            "liveNodes": 2,
+            "individual": [
+              {
+                "action": "clear-date",
+                "css": ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .ant-calendar-picker-clear"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": [
+              {
+                "action": "clear-date",
+                "nodes": 1
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "stateId": "p-2d29f6b2b14225b16b227101.02c4f87eb2ef706797d1e8e2",
@@ -850,7 +1394,65 @@
           "visible": 3,
           "collectionCss": "span.ant-notification-close-icon"
         }
-      ]
+      ],
+      "ambiguityReview": {
+        "observedAt": "2026-12-09T14:37:35.081Z",
+        "priorNodes": 7,
+        "groups": [
+          {
+            "baselineGroup": "0613753e4cb69b5216ec5b82",
+            "role": "separator",
+            "area": "header",
+            "signature": "",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "header [role=separator]:has(+ .tenant)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "c5e8533173d152af3949c8b7",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close-circle",
+            "priorNodes": 3,
+            "liveNodes": 9,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "no-action-marker",
+                "nodes": 9,
+                "css": ".ant-notification-notice-icon.anticon-close-circle",
+                "observation": "refreshed-notice-collection"
+              }
+            ],
+            "unresolved": []
+          },
+          {
+            "baselineGroup": "34486eef5072ccd14c34738e",
+            "role": "img",
+            "area": "page",
+            "signature": "anticon-close",
+            "priorNodes": 3,
+            "liveNodes": 9,
+            "individual": [],
+            "groupOnly": [
+              {
+                "action": "dismiss-notice",
+                "nodes": 9,
+                "css": ".ant-notification-notice-close .anticon-close",
+                "observation": "refreshed-notice-collection"
+              }
+            ],
+            "unresolved": []
+          }
+        ]
+      }
     },
     {
       "stateId": "p-2d3b6138526a7930b22f6d53.ab702258d360ce7a5f00e25d",
@@ -897,7 +1499,29 @@
           "visible": 1,
           "collectionCss": null
         }
-      ]
+      ],
+      "ambiguityReview": {
+        "observedAt": "2026-12-09T14:37:45.549Z",
+        "priorNodes": 1,
+        "groups": [
+          {
+            "baselineGroup": "0613753e4cb69b5216ec5b82",
+            "role": "separator",
+            "area": "header",
+            "signature": "",
+            "priorNodes": 1,
+            "liveNodes": 1,
+            "individual": [
+              {
+                "action": "no-action-marker",
+                "css": "header [role=separator]:has(+ .tenant)"
+              }
+            ],
+            "groupOnly": [],
+            "unresolved": []
+          }
+        ]
+      }
     }
   ]
 }

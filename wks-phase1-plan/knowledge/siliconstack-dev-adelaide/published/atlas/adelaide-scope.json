@@ -1,0 +1,2358 @@
+{
+  "pilotRunId": "d22af177-2e67-404f-8148-4126cf09456a",
+  "entryPoints": [
+    {
+      "route": "/automations/touchpoints",
+      "status": "observed"
+    },
+    {
+      "route": "/call-centre",
+      "status": "observed"
+    },
+    {
+      "route": "/call-centre/manage-reps",
+      "status": "observed"
+    },
+    {
+      "route": "/communication-hub",
+      "status": "observed"
+    },
+    {
+      "route": "/customers/customer-list",
+      "status": "observed"
+    },
+    {
+      "route": "/customers/transient-customer",
+      "status": "observed"
+    },
+    {
+      "route": "/dashboard",
+      "status": "observed_redirect"
+    },
+    {
+      "route": "/lead-management",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/campaign-calendar",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/campaign-gallery",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/campaign-manager",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/campaign-pipeline",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/list-builder",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/setup-campaign",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/setup-campaign-quick",
+      "status": "observed"
+    },
+    {
+      "route": "/marketing/templates",
+      "status": "observed"
+    },
+    {
+      "route": "/review-management",
+      "status": "observed"
+    },
+    {
+      "route": "/review-management/start-connecting",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/accessories",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/automation-list-approval-queue",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/automation-monitoring",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/automations",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/banner-settings",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/campaign-launch-blackouts",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/coupon",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/crc-call-type",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/crc-disposition",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/emergency-plan",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/exclusion-customers",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/global-amenities",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/global-assets",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/global-weblinks",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/lead-appointment-type",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/list-builder-components",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/notification-permissions",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/organisation-groups",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/organisation-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/role-customisation",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/service-plans",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/survey-metric-thresholds",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/survey-questions",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/tag-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/task-permissions",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/teleservice-ticket",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/unsatisfaction-reason",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/variable-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/vehicle-pricing",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/global-settings/vehicles",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/ai-agent-auto-reply",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/appearance-settings",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/cc-alert-email-configuration",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/dealer-unsatisfaction-reason",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-amenities",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-crc-dispositions",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-weblinks",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/kpi-setup",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/kpi-weights",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/loyalty-settings",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/organisation-template-assets",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/reason-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/reviews-configuration",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/reviews-template",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/satisfaction-service-link",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/setup-default-sale-owner",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/setup-wizard/information",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/sss-alert-email-configuration",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/store-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/task-outcome",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/third-party-integrations",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/type-of-customer",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/user-group-management",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/user-management/users",
+      "status": "observed"
+    },
+    {
+      "route": "/settings/organisation-settings/wep-email-configuration",
+      "status": "observed"
+    },
+    {
+      "route": "/task-management",
+      "status": "observed"
+    },
+    {
+      "route": "/teleservice/teleservice-report",
+      "status": "observed"
+    },
+    {
+      "route": "/teleservice/ticket-review",
+      "status": "observed"
+    }
+  ],
+  "coverage": [
+    {
+      "url": "/automations/touchpoints",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c54e3fb1a32940380d35ba1c.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04",
+      "observedAt": "2026-12-09T00:53:26.922Z",
+      "coverage": "partial",
+      "elements": 79,
+      "elementsWithVerifiedLocator": 62,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/automations/touchpoints/{id}",
+      "status": "observed_redirect",
+      "destination": "/automations/touchpoints/{id}?tab=Settings",
+      "stateCount": 1,
+      "latestStateId": "p-e2ae15cb4d6643674a2b66b8.ee5db78b9835e835f69691a7",
+      "observedAt": "2026-12-09T14:26:11.039Z",
+      "coverage": "partial",
+      "elements": 14,
+      "elementsWithVerifiedLocator": 11,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/automations/touchpoints/{id}?tab=Settings",
+      "status": "pilot_snapshot",
+      "stateCount": 9,
+      "latestStateId": "p-812ccb32dc710740c0038a66.6153914acbfbfd3c73fd8df8",
+      "observedAt": "2026-12-09T14:31:44.472Z",
+      "coverage": "partial",
+      "elements": 235,
+      "elementsWithVerifiedLocator": 167,
+      "components": 64,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "tab",
+          "name": "Settings",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/call-centre",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-736f0a0721d38e7084a3b5da.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8290740c0613b1c3481fb8db.yaml"
+      ],
+      "stateCount": 4,
+      "latestStateId": "p-736f0a0721d38e7084a3b5da.249df2e58a7821fd628d7382",
+      "observedAt": "2026-12-09T00:53:38.897Z",
+      "coverage": "partial",
+      "elements": 95,
+      "elementsWithVerifiedLocator": 71,
+      "components": 7,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Close",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/call-centre?tab=completed-call",
+      "status": "pilot_snapshot",
+      "stateCount": 3,
+      "latestStateId": "p-8290740c0613b1c3481fb8db.017defa54bdacbb6c16a0f93",
+      "observedAt": "2026-12-09T00:53:50.437Z",
+      "coverage": "partial",
+      "elements": 142,
+      "elementsWithVerifiedLocator": 75,
+      "components": 10,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Close",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/call-centre/manage-reps",
+      "status": "pilot_snapshot",
+      "stateCount": 3,
+      "latestStateId": "p-8d4d546a7a6f11af3661badb.c4e59e5fa68e6f596052ed7e",
+      "observedAt": "2026-12-09T00:54:08.909Z",
+      "coverage": "partial",
+      "elements": 255,
+      "elementsWithVerifiedLocator": 56,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "tab",
+          "name": "Settings",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/call-centre/manage-reps?tab=settings",
+      "status": "pilot_snapshot",
+      "stateCount": 4,
+      "latestStateId": "p-3014430575dfa0f00b793840.24d8b365fb692738edcfafa3",
+      "observedAt": "2026-12-09T00:54:16.091Z",
+      "coverage": "partial",
+      "elements": 64,
+      "elementsWithVerifiedLocator": 54,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "tab",
+          "name": "Settings",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/communication-hub",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9566ddd6ada1494ea4b3be18.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-9566ddd6ada1494ea4b3be18.8c31615b9f0c0bf405d992f8",
+      "observedAt": "2026-12-09T00:54:25.524Z",
+      "coverage": "partial",
+      "elements": 57,
+      "elementsWithVerifiedLocator": 53,
+      "components": 1,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/customers/customer-list",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-683e00fdbdb492e97b893de8.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-683e00fdbdb492e97b893de8.1f02e4bca670c53db78b39da",
+      "observedAt": "2026-12-09T00:54:32.876Z",
+      "coverage": "partial",
+      "elements": 52,
+      "elementsWithVerifiedLocator": 48,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/customers/customer-list/{id}/change-log",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e07297fa41dee4a383b30cbd.yaml"
+      ]
+    },
+    {
+      "url": "/customers/customer-list/{id}/details",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2980eef01617f01e17a8ffd7.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-98a38641505f31cc1e3c04e4.yaml"
+      ]
+    },
+    {
+      "url": "/customers/customer-list/{id}/history",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-13f734225f394c2cdc3eed63.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4f316648a96de6b87231cd68.yaml"
+      ]
+    },
+    {
+      "url": "/customers/customer-list/{id}/overview",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4e2c1b2835759a4d40ee3309.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9d1cb078a2dee918cec7729b.yaml"
+      ]
+    },
+    {
+      "url": "/customers/customer-list/{id}/vehicles",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1037a7652ae56c32a816c919.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9a4094877be4c3d13bdc10b9.yaml"
+      ]
+    },
+    {
+      "url": "/customers/transient-customer",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-09d859fb07a6ffde1b3d936f.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-09d859fb07a6ffde1b3d936f.64cafd30678c13a2a69c6170",
+      "observedAt": "2026-12-09T00:54:40.343Z",
+      "coverage": "partial",
+      "elements": 56,
+      "elementsWithVerifiedLocator": 52,
+      "components": 6,
+      "publicControls": []
+    },
+    {
+      "url": "/dashboard",
+      "status": "observed_redirect",
+      "destination": "/dashboard?view=lms",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-39f9df5f907ef02f2deadd56.yaml"
+      ]
+    },
+    {
+      "url": "/dashboard?tab=kpi-leaderboard&view=lms",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-f59bb0a2c9c768e87cbc61cb.yaml"
+      ],
+      "stateCount": 4,
+      "latestStateId": "p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea",
+      "observedAt": "2026-12-09T00:54:51.014Z",
+      "coverage": "partial",
+      "elements": 72,
+      "elementsWithVerifiedLocator": 61,
+      "components": 13,
+      "publicControls": []
+    },
+    {
+      "url": "/dashboard?tab=lead-allocation&view=lms",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a766e0d9d595b5b2c7b080a4.yaml"
+      ],
+      "stateCount": 5,
+      "latestStateId": "p-a766e0d9d595b5b2c7b080a4.9199dca9c1d57cb8435a6cd2",
+      "observedAt": "2026-12-09T00:55:07.314Z",
+      "coverage": "partial",
+      "elements": 151,
+      "elementsWithVerifiedLocator": 65,
+      "components": 8,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/dashboard?tab=lead-overall-report&view=lms",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6dc1141bd89839ecd2f94182.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-6dc1141bd89839ecd2f94182.6eb2363dbebcf26e1c8ff5c5",
+      "observedAt": "2026-12-09T13:33:06.963Z",
+      "coverage": "partial",
+      "elements": 105,
+      "elementsWithVerifiedLocator": 62,
+      "components": 11,
+      "publicControls": []
+    },
+    {
+      "url": "/dashboard?view=lms",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-615462dc1df6279648b40200.yaml"
+      ],
+      "stateCount": 6,
+      "latestStateId": "p-615462dc1df6279648b40200.6eb2363dbebcf26e1c8ff5c5",
+      "observedAt": "2026-12-09T13:32:57.765Z",
+      "coverage": "partial",
+      "elements": 105,
+      "elementsWithVerifiedLocator": 62,
+      "components": 11,
+      "publicControls": []
+    },
+    {
+      "url": "/lead-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b212a1046fbb1479356d6803.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-b212a1046fbb1479356d6803.b2f34278b23a2df6d61cee0d",
+      "observedAt": "2026-12-09T00:55:32.967Z",
+      "coverage": "partial",
+      "elements": 135,
+      "elementsWithVerifiedLocator": 75,
+      "components": 9,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/lead-management/create-by-vn",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-eba8345878be1996fa331218.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-eba8345878be1996fa331218.fbf5d10348a1a23ab8e68d39",
+      "observedAt": "2026-12-09T13:33:15.835Z",
+      "coverage": "partial",
+      "elements": 48,
+      "elementsWithVerifiedLocator": 39,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/marketing/campaign-calendar",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c79e0557bf483fe6a6897fd4.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-c79e0557bf483fe6a6897fd4.0f305554dc87a0c8a1f56dcf",
+      "observedAt": "2026-12-09T00:55:42.189Z",
+      "coverage": "partial",
+      "elements": 101,
+      "elementsWithVerifiedLocator": 67,
+      "components": 8,
+      "publicControls": [
+        {
+          "role": "link",
+          "name": "Create",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/campaign-gallery",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-21cf1995cf9e2a788a3bdda7.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-21cf1995cf9e2a788a3bdda7.c6979056c6e7b473e95ac03e",
+      "observedAt": "2026-12-09T00:55:57.090Z",
+      "coverage": "partial",
+      "elements": 107,
+      "elementsWithVerifiedLocator": 56,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/campaign-manager",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b92d45f7393c7bd20e6ead69.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-b92d45f7393c7bd20e6ead69.8f7353572b6bf6f07bf47d2f",
+      "observedAt": "2026-12-09T00:56:07.840Z",
+      "coverage": "partial",
+      "elements": 136,
+      "elementsWithVerifiedLocator": 75,
+      "components": 8,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "link",
+          "name": "Create",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/campaign-manager/campaign-request/{id}",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c7d17b1d3c2a54a4d6eb550.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-167c8d8d267c61ef9bcfa8f6.c963425b08e03ae2001add86",
+      "observedAt": "2026-12-08T13:50:33.002Z",
+      "coverage": "partial",
+      "elements": 93,
+      "elementsWithVerifiedLocator": 8,
+      "components": 17,
+      "publicControls": []
+    },
+    {
+      "url": "/marketing/campaign-pipeline",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9dffe6e5db0f72611b672077.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-9dffe6e5db0f72611b672077.588906f7ad9f71bf6062235c",
+      "observedAt": "2026-12-09T00:56:20.705Z",
+      "coverage": "partial",
+      "elements": 189,
+      "elementsWithVerifiedLocator": 85,
+      "components": 8,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/list-builder",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c3134ea0508ab7e76ae8835c.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-c3134ea0508ab7e76ae8835c.2b106f3418095b6d59a06942",
+      "observedAt": "2026-12-09T00:56:29.719Z",
+      "coverage": "partial",
+      "elements": 136,
+      "elementsWithVerifiedLocator": 75,
+      "components": 9,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/list-builder/{id}",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-86a45a2b95c2426898e6c7eb.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-c6f5ddebeb6f85b965259d06.ecdce13661877999b91b149b",
+      "observedAt": "2026-12-09T14:22:51.771Z",
+      "coverage": "partial",
+      "elements": 74,
+      "elementsWithVerifiedLocator": 60,
+      "components": 9,
+      "publicControls": []
+    },
+    {
+      "url": "/marketing/setup-campaign",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8d3c1e17393db636961032d6.yaml"
+      ],
+      "stateCount": 4,
+      "latestStateId": "p-8d3c1e17393db636961032d6.2e4d2297fcb232087588af72",
+      "observedAt": "2026-12-08T17:28:23.189Z",
+      "coverage": "partial",
+      "elements": 133,
+      "elementsWithVerifiedLocator": 66,
+      "components": 40,
+      "publicControls": []
+    },
+    {
+      "url": "/marketing/setup-campaign-quick",
+      "status": "pilot_snapshot",
+      "stateCount": 11,
+      "latestStateId": "p-72e5f4cefff2cf8ca3ce96d6.9d838a60e7afe52750600748",
+      "observedAt": "2026-12-09T00:56:46.712Z",
+      "coverage": "partial",
+      "elements": 85,
+      "elementsWithVerifiedLocator": 63,
+      "components": 17,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Continue",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-39b426a6196d3469b5c45eb0.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-39b426a6196d3469b5c45eb0.43951b918ecd9bb5c3b29771",
+      "observedAt": "2026-12-09T00:57:01.826Z",
+      "coverage": "partial",
+      "elements": 99,
+      "elementsWithVerifiedLocator": 75,
+      "components": 7,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Create",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates/add",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2d29f6b2b14225b16b227101.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-2d29f6b2b14225b16b227101.02c4f87eb2ef706797d1e8e2",
+      "observedAt": "2026-12-09T13:33:24.014Z",
+      "coverage": "partial",
+      "elements": 46,
+      "elementsWithVerifiedLocator": 39,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/marketing/templates/call-script/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-e0ecb5401a710314a0ff526c.e72a7cb38919623d38a88784",
+      "observedAt": "2026-12-08T13:50:41.975Z",
+      "coverage": "partial",
+      "elements": 93,
+      "elementsWithVerifiedLocator": 20,
+      "components": 18,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates/email/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 4,
+      "latestStateId": "p-f293ecb525cf72a0d9e57c03.413971b5477e760b1e8d7f44",
+      "observedAt": "2026-12-08T13:52:57.234Z",
+      "coverage": "partial",
+      "elements": 81,
+      "elementsWithVerifiedLocator": 16,
+      "components": 13,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates/internal/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-0b7982d2a057b79e179790b0.049eb8ed6a3d177bc6d6f8fb",
+      "observedAt": "2026-12-08T13:51:33.912Z",
+      "coverage": "partial",
+      "elements": 83,
+      "elementsWithVerifiedLocator": 17,
+      "components": 15,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates/sms/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-b27479964eec66bb80c99ca2.d699a1cd3d696a2227aac079",
+      "observedAt": "2026-12-08T13:51:01.346Z",
+      "coverage": "partial",
+      "elements": 75,
+      "elementsWithVerifiedLocator": 19,
+      "components": 12,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/marketing/templates/whats-app/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 3,
+      "latestStateId": "p-6e4edeb43151d09733c8ddb6.f7974c647da2e6b163ba8d23",
+      "observedAt": "2026-12-08T13:52:42.712Z",
+      "coverage": "partial",
+      "elements": 80,
+      "elementsWithVerifiedLocator": 16,
+      "components": 17,
+      "publicControls": []
+    },
+    {
+      "url": "/review-management",
+      "status": "pilot_snapshot",
+      "stateCount": 1,
+      "latestStateId": "p-283a6b34891001f2fa332d60.a3ab09d4fa6db2b8a223b1b2",
+      "observedAt": "2026-12-08T12:56:30.614Z",
+      "coverage": "partial",
+      "elements": 28,
+      "elementsWithVerifiedLocator": 16,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/review-management/start-connecting",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-05d69c188c5b021fd285951b.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-05d69c188c5b021fd285951b.243d75ac6bfc7e703125e9f6",
+      "observedAt": "2026-12-09T00:57:15.754Z",
+      "coverage": "partial",
+      "elements": 45,
+      "elementsWithVerifiedLocator": 41,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-df3766255f24cce7378286c8.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-df3766255f24cce7378286c8.66c101ecbb33894adfb23b6a",
+      "observedAt": "2026-12-09T00:57:28.857Z",
+      "coverage": "partial",
+      "elements": 128,
+      "elementsWithVerifiedLocator": 120,
+      "components": 1,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "link",
+          "name": "Templates",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/accessories",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-658275628ce806926299ad8b.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-658275628ce806926299ad8b.4eccf39377f6168361877ddd",
+      "observedAt": "2026-12-08T17:29:33.552Z",
+      "coverage": "partial",
+      "elements": 49,
+      "elementsWithVerifiedLocator": 42,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/add-remove-user",
+      "status": "pilot_snapshot",
+      "stateCount": 1,
+      "latestStateId": "p-76cc71cbc89864fb6c5ebd71.8616df18d48ee705f5412df2",
+      "observedAt": "2026-12-08T13:42:04.314Z",
+      "coverage": "partial",
+      "elements": 68,
+      "elementsWithVerifiedLocator": 30,
+      "components": 10,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/automation-list-approval-queue",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-298a7ff2d40469d0983ef057.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-298a7ff2d40469d0983ef057.b84dd5ae8c528de0751c3af3",
+      "observedAt": "2026-12-08T17:29:45.423Z",
+      "coverage": "partial",
+      "elements": 121,
+      "elementsWithVerifiedLocator": 62,
+      "components": 14,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/automation-monitoring",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e8629c98b231dba18bff2608.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-e8629c98b231dba18bff2608.60247865da1bd7ef1fb32e8d",
+      "observedAt": "2026-12-08T17:30:30.395Z",
+      "coverage": "partial",
+      "elements": 113,
+      "elementsWithVerifiedLocator": 63,
+      "components": 6,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/automations",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-85a5a0b74a1177a2ff85aaef.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-85a5a0b74a1177a2ff85aaef.b6ccfbb50258f6179cd3fcda",
+      "observedAt": "2026-12-08T17:30:39.347Z",
+      "coverage": "partial",
+      "elements": 99,
+      "elementsWithVerifiedLocator": 56,
+      "components": 14,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/banner-settings",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-56762512d709aa7992975d1c.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-56762512d709aa7992975d1c.478888d483f9da7d41fa0091",
+      "observedAt": "2026-12-08T17:30:56.556Z",
+      "coverage": "partial",
+      "elements": 116,
+      "elementsWithVerifiedLocator": 66,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/campaign-launch-blackouts",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-0cfc0dfbcd24f4fbf07b729d.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-0cfc0dfbcd24f4fbf07b729d.cff451da5419d0d5c8328f1d",
+      "observedAt": "2026-12-08T13:13:34.644Z",
+      "coverage": "partial",
+      "elements": 48,
+      "elementsWithVerifiedLocator": 23,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/coupon",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-3602e91241ca1843616be438.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-3602e91241ca1843616be438.8a4d458a6a38713bbc49fdfb",
+      "observedAt": "2026-12-08T17:31:07.282Z",
+      "coverage": "partial",
+      "elements": 106,
+      "elementsWithVerifiedLocator": 60,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/coupon/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-6952692c7ed93573af1ed0ba.77dfd100b5830020c2d0a4bd",
+      "observedAt": "2026-12-08T13:51:54.601Z",
+      "coverage": "partial",
+      "elements": 104,
+      "elementsWithVerifiedLocator": 20,
+      "components": 20,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/crc-call-type",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-678cdb906e3622e95dcb40fa.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-678cdb906e3622e95dcb40fa.f7213e68b337a6b60f9bb432",
+      "observedAt": "2026-12-08T17:31:16.359Z",
+      "coverage": "partial",
+      "elements": 90,
+      "elementsWithVerifiedLocator": 52,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/crc-disposition",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a9a93eb3bdf8a84bb50d06aa.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-a9a93eb3bdf8a84bb50d06aa.a4b95401cf4486ed31e2c3d9",
+      "observedAt": "2026-12-08T17:31:25.146Z",
+      "coverage": "partial",
+      "elements": 98,
+      "elementsWithVerifiedLocator": 55,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/emergency-plan",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-86c68924f7a628a5fb462488.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-86c68924f7a628a5fb462488.5c6cc4e7434dbd729fc16594",
+      "observedAt": "2026-12-08T17:31:33.812Z",
+      "coverage": "partial",
+      "elements": 105,
+      "elementsWithVerifiedLocator": 63,
+      "components": 14,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/exclusion-customers",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4b337dfb2b56573f147875f7.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-4b337dfb2b56573f147875f7.caaaa5b3855d6363f853f811",
+      "observedAt": "2026-12-08T17:31:44.426Z",
+      "coverage": "partial",
+      "elements": 103,
+      "elementsWithVerifiedLocator": 63,
+      "components": 14,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/global-amenities",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4980be3710f5fdd064b6cd70.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-4980be3710f5fdd064b6cd70.8d831086a3ef4c062470fb30",
+      "observedAt": "2026-12-08T17:31:52.231Z",
+      "coverage": "partial",
+      "elements": 87,
+      "elementsWithVerifiedLocator": 57,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/global-assets",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8f9e3b9b9547d19cefbad7a0.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-8f9e3b9b9547d19cefbad7a0.ee7a24d2aaadcafcbdc5e6d3",
+      "observedAt": "2026-12-08T17:32:03.821Z",
+      "coverage": "partial",
+      "elements": 139,
+      "elementsWithVerifiedLocator": 61,
+      "components": 34,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/global-weblinks",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c4408b2cc7bff1c3b24fc75.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-1c4408b2cc7bff1c3b24fc75.a6da2192297ee8c3e46ae197",
+      "observedAt": "2026-12-08T17:32:11.968Z",
+      "coverage": "partial",
+      "elements": 102,
+      "elementsWithVerifiedLocator": 58,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/lead-appointment-type",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-60de77de74bc3b0409a83fda.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-60de77de74bc3b0409a83fda.99d3e34c0175158668deed65",
+      "observedAt": "2026-12-08T17:32:20.044Z",
+      "coverage": "partial",
+      "elements": 78,
+      "elementsWithVerifiedLocator": 51,
+      "components": 4,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/list-builder-components",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2d3b6138526a7930b22f6d53.yaml"
+      ],
+      "stateCount": 1,
+      "latestStateId": "p-2d3b6138526a7930b22f6d53.ab702258d360ce7a5f00e25d",
+      "observedAt": "2026-12-09T13:33:33.903Z",
+      "coverage": "partial",
+      "elements": 57,
+      "elementsWithVerifiedLocator": 53,
+      "components": 2,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/list-builder-components?preset=0",
+      "status": "pilot_snapshot",
+      "stateCount": 23,
+      "latestStateId": "p-46a2d7f9a516a5dc475e6474.220e08dfb7e2777f14df2a9a",
+      "observedAt": "2026-12-08T17:32:29.811Z",
+      "coverage": "partial",
+      "elements": 132,
+      "elementsWithVerifiedLocator": 53,
+      "components": 2,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/notification-permissions",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7915ac2e731999bf63deaa43.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-7915ac2e731999bf63deaa43.a00f63df1e30d98ce16bab38",
+      "observedAt": "2026-12-08T17:32:39.432Z",
+      "coverage": "partial",
+      "elements": 133,
+      "elementsWithVerifiedLocator": 54,
+      "components": 23,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/organisation-groups",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-35eb93d03fe9a76957249444.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-35eb93d03fe9a76957249444.4aa7d8cba80199dc6f117cda",
+      "observedAt": "2026-12-08T17:32:48.028Z",
+      "coverage": "partial",
+      "elements": 98,
+      "elementsWithVerifiedLocator": 58,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/organisation-groups/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-c39fa5f4f7a6b4e7b88794a4.468a279135e1a304883a4dce",
+      "observedAt": "2026-12-08T13:51:43.084Z",
+      "coverage": "partial",
+      "elements": 66,
+      "elementsWithVerifiedLocator": 10,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/organisation-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-17c7be28ccaa9510b6c6bd62.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-17c7be28ccaa9510b6c6bd62.be7be719e28933698b6a13b9",
+      "observedAt": "2026-12-08T17:33:34.030Z",
+      "coverage": "partial",
+      "elements": 115,
+      "elementsWithVerifiedLocator": 66,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Create",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/role-customisation",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-079263228446fc797e9eec99.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-079263228446fc797e9eec99.f43b34a43f47b8e724993d25",
+      "observedAt": "2026-12-08T17:33:41.840Z",
+      "coverage": "partial",
+      "elements": 56,
+      "elementsWithVerifiedLocator": 46,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/service-plans",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-682e29995474e19f8050ce91.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-682e29995474e19f8050ce91.a8b39230530e381fb67c90df",
+      "observedAt": "2026-12-08T17:33:50.046Z",
+      "coverage": "partial",
+      "elements": 100,
+      "elementsWithVerifiedLocator": 55,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/service-plans/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-94c17407fe0e7c9885b95beb.5dec2a496ed910c9251d88ec",
+      "observedAt": "2026-12-08T13:52:02.913Z",
+      "coverage": "partial",
+      "elements": 63,
+      "elementsWithVerifiedLocator": 15,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/survey-metric-thresholds",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-211a529bc2010ecce0f01476.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-211a529bc2010ecce0f01476.fa768f169a135a5575add5cc",
+      "observedAt": "2026-12-08T17:33:58.716Z",
+      "coverage": "partial",
+      "elements": 111,
+      "elementsWithVerifiedLocator": 44,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/survey-questions",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-869b08ab989345cd97f857aa.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-869b08ab989345cd97f857aa.eba258a663181e40bfabb05d",
+      "observedAt": "2026-12-08T17:34:09.892Z",
+      "coverage": "partial",
+      "elements": 110,
+      "elementsWithVerifiedLocator": 66,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/survey-questions/{id}",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-250608cc70f0c4b83a047ad9.9797472ef73ab75134fa27f8",
+      "observedAt": "2026-12-09T14:31:58.192Z",
+      "coverage": "partial",
+      "elements": 160,
+      "elementsWithVerifiedLocator": 61,
+      "components": 55,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/tag-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2a671bd7bdbd1a75bd2587d0.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-2a671bd7bdbd1a75bd2587d0.d73c803fa64ef1884f809c04",
+      "observedAt": "2026-12-08T17:34:18.797Z",
+      "coverage": "partial",
+      "elements": 76,
+      "elementsWithVerifiedLocator": 53,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/task-permissions",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-fc46299b9a22358a1c10702e.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-fc46299b9a22358a1c10702e.b9b59bb375c22cc67b1bae65",
+      "observedAt": "2026-12-08T17:34:28.341Z",
+      "coverage": "partial",
+      "elements": 137,
+      "elementsWithVerifiedLocator": 58,
+      "components": 14,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/teleservice-ticket",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8bb7acd2ccfa6742291a371a.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-8bb7acd2ccfa6742291a371a.717e9c46b3c0b1701c425e8c",
+      "observedAt": "2026-12-08T17:34:35.730Z",
+      "coverage": "partial",
+      "elements": 62,
+      "elementsWithVerifiedLocator": 44,
+      "components": 2,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/unsatisfaction-reason",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6f47f37a1a27a4c4894f5f2c.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-6f47f37a1a27a4c4894f5f2c.97cff89d8f31e5e5792dcfa0",
+      "observedAt": "2026-12-08T17:34:43.659Z",
+      "coverage": "partial",
+      "elements": 75,
+      "elementsWithVerifiedLocator": 54,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/variable-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-914fe37f99641e2549bb5481.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-914fe37f99641e2549bb5481.ca6002366ae78b8641021b8f",
+      "observedAt": "2026-12-08T17:34:53.527Z",
+      "coverage": "partial",
+      "elements": 102,
+      "elementsWithVerifiedLocator": 59,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Create",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/global-settings/vehicle-pricing",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b258e4e92f101821eb457446.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-b258e4e92f101821eb457446.aa3f1c6be66571fecac6beac",
+      "observedAt": "2026-12-08T17:35:02.544Z",
+      "coverage": "partial",
+      "elements": 64,
+      "elementsWithVerifiedLocator": 52,
+      "components": 3,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/global-settings/vehicles",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-b2b6a255c7cf63d2e1710333.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-b2b6a255c7cf63d2e1710333.cca5b49ad17e8c82a08e42e7",
+      "observedAt": "2026-12-09T00:45:26.057Z",
+      "coverage": "partial",
+      "elements": 81,
+      "elementsWithVerifiedLocator": 63,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-6cfaf6fede0b6ea491c7c3fc.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-6cfaf6fede0b6ea491c7c3fc.6c5e42b9b652117d7f09bd14",
+      "observedAt": "2026-12-08T17:35:44.998Z",
+      "coverage": "partial",
+      "elements": 138,
+      "elementsWithVerifiedLocator": 92,
+      "components": 1,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/ai-agent-auto-reply",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e8f189b7fc72f0e6c3966301.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-e8f189b7fc72f0e6c3966301.6860bceff221d88fcc253df6",
+      "observedAt": "2026-12-08T17:35:54.298Z",
+      "coverage": "partial",
+      "elements": 74,
+      "elementsWithVerifiedLocator": 66,
+      "components": 10,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/appearance-settings",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2be0a7932243bbb5993ac07c.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-2be0a7932243bbb5993ac07c.a9550104158fb9565e843fdc",
+      "observedAt": "2026-12-08T17:36:02.569Z",
+      "coverage": "partial",
+      "elements": 89,
+      "elementsWithVerifiedLocator": 54,
+      "components": 6,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/cc-alert-email-configuration",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5471d0a906dbed83c8be915a.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-5471d0a906dbed83c8be915a.f153f262b7db23e6c39d2bd9",
+      "observedAt": "2026-12-08T17:36:12.852Z",
+      "coverage": "partial",
+      "elements": 85,
+      "elementsWithVerifiedLocator": 52,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/dealer-unsatisfaction-reason",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9c281edf7b4dca295e72aee3.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-9c281edf7b4dca295e72aee3.2794410cc2fe4a80283040ce",
+      "observedAt": "2026-12-08T17:36:58.605Z",
+      "coverage": "partial",
+      "elements": 59,
+      "elementsWithVerifiedLocator": 44,
+      "components": 2,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/dealers-amenities",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7ddbd4c5e246d96c10c477c8.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-7ddbd4c5e246d96c10c477c8.76ca28d0896a20f5406165a6",
+      "observedAt": "2026-12-08T17:37:06.883Z",
+      "coverage": "partial",
+      "elements": 67,
+      "elementsWithVerifiedLocator": 54,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/dealers-crc-dispositions",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-3f9d4142db9124c8420caf5b.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-3f9d4142db9124c8420caf5b.47cc0b3646b438979b569e82",
+      "observedAt": "2026-12-08T17:37:16.175Z",
+      "coverage": "partial",
+      "elements": 86,
+      "elementsWithVerifiedLocator": 59,
+      "components": 8,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/dealers-weblinks",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-81968edb5ef3aa73a891abb2.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-81968edb5ef3aa73a891abb2.c1c07067fe4aad68a6c5c9a8",
+      "observedAt": "2026-12-08T17:37:24.343Z",
+      "coverage": "partial",
+      "elements": 78,
+      "elementsWithVerifiedLocator": 52,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/kpi-setup",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ff80c52bb6c0f5915d0c85d7.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-ff80c52bb6c0f5915d0c85d7.c8a2c5edd7e39729506ef631",
+      "observedAt": "2026-12-08T17:37:31.603Z",
+      "coverage": "partial",
+      "elements": 60,
+      "elementsWithVerifiedLocator": 50,
+      "components": 5,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/kpi-weights",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-0632c70a3787fbf0dd89eb36.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-0632c70a3787fbf0dd89eb36.30857fa0040cadb6ea758c4a",
+      "observedAt": "2026-12-08T17:37:38.420Z",
+      "coverage": "partial",
+      "elements": 51,
+      "elementsWithVerifiedLocator": 44,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/loyalty-settings",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-9a2de7820c1a8949f1048035.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-9a2de7820c1a8949f1048035.7b3d1a3ad27424830e5791a8",
+      "observedAt": "2026-12-08T17:37:46.336Z",
+      "coverage": "partial",
+      "elements": 81,
+      "elementsWithVerifiedLocator": 58,
+      "components": 14,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/organisation-template-assets",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-947b8fe569563d01f14ca67a.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-947b8fe569563d01f14ca67a.be5c4be2975e2da07c4da6ce",
+      "observedAt": "2026-12-08T17:37:56.226Z",
+      "coverage": "partial",
+      "elements": 137,
+      "elementsWithVerifiedLocator": 59,
+      "components": 33,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/reason-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-1c49eedfec3b33cafe9c6e4c.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-1c49eedfec3b33cafe9c6e4c.9df67b616c5ea33c8e088051",
+      "observedAt": "2026-12-08T17:38:04.290Z",
+      "coverage": "partial",
+      "elements": 64,
+      "elementsWithVerifiedLocator": 55,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/reviews-configuration",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-85ac2f50f879d22ffca1336a.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-85ac2f50f879d22ffca1336a.c7e6dd1bb7d269bdf03653b2",
+      "observedAt": "2026-12-08T17:38:13.309Z",
+      "coverage": "partial",
+      "elements": 63,
+      "elementsWithVerifiedLocator": 51,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/reviews-template",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-2ef8882ac9904b3915a9d2ed.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-2ef8882ac9904b3915a9d2ed.13c3f01f2bc7ddab96e25ac8",
+      "observedAt": "2026-12-08T17:38:21.888Z",
+      "coverage": "partial",
+      "elements": 86,
+      "elementsWithVerifiedLocator": 51,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/satisfaction-service-link",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-c79115dfb2df0eca2b1ca606.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-c79115dfb2df0eca2b1ca606.c69db6d803669c18e3581e5e",
+      "observedAt": "2026-12-08T17:38:29.418Z",
+      "coverage": "partial",
+      "elements": 64,
+      "elementsWithVerifiedLocator": 57,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/setup-default-sale-owner",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-ce91543dfd04190333dc8099.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-ce91543dfd04190333dc8099.edb27cde24dfcb66de70250a",
+      "observedAt": "2026-12-08T17:38:41.623Z",
+      "coverage": "partial",
+      "elements": 55,
+      "elementsWithVerifiedLocator": 48,
+      "components": 3,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/setup-wizard/information",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-a1bdb471efbdfc26164178cb.yaml"
+      ],
+      "stateCount": 4,
+      "latestStateId": "p-a1bdb471efbdfc26164178cb.b139ded513bbaafedfad6df1",
+      "observedAt": "2026-12-08T17:38:58.288Z",
+      "coverage": "partial",
+      "elements": 267,
+      "elementsWithVerifiedLocator": 118,
+      "components": 69,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Next",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Back",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/sss-alert-email-configuration",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5547b631a3ea13548819c335.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-5547b631a3ea13548819c335.c67cef2e550bfa2b7693b079",
+      "observedAt": "2026-12-08T17:39:06.348Z",
+      "coverage": "partial",
+      "elements": 57,
+      "elementsWithVerifiedLocator": 47,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/store-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7682f4de8f73ae5ed88e0666.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-7682f4de8f73ae5ed88e0666.dedc7c819e05e92c86be25a1",
+      "observedAt": "2026-12-08T17:40:02.214Z",
+      "coverage": "partial",
+      "elements": 62,
+      "elementsWithVerifiedLocator": 46,
+      "components": 2,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/task-outcome",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-bef53ca521a78b4d3ad96bc8.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-bef53ca521a78b4d3ad96bc8.5d222a150e61edba06eb2db3",
+      "observedAt": "2026-12-08T17:40:10.367Z",
+      "coverage": "partial",
+      "elements": 72,
+      "elementsWithVerifiedLocator": 43,
+      "components": 11,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/third-party-integrations",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-4eba0b2abff88145966535cb.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-4eba0b2abff88145966535cb.6676ec86f29f3ca7201d4896",
+      "observedAt": "2026-12-08T17:40:18.424Z",
+      "coverage": "partial",
+      "elements": 55,
+      "elementsWithVerifiedLocator": 46,
+      "components": 1,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/type-of-customer",
+      "status": "pilot_snapshot",
+      "stateCount": 2,
+      "latestStateId": "p-407e60fd7feb6fdd12923965.8b5245eeb5696a82af8d179d",
+      "observedAt": "2026-12-08T17:40:26.047Z",
+      "coverage": "partial",
+      "elements": 63,
+      "elementsWithVerifiedLocator": 46,
+      "components": 4,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/user-group-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-71251b78f6c2af02fefd3abd.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-71251b78f6c2af02fefd3abd.48796ecac363b480807e840b",
+      "observedAt": "2026-12-08T17:40:33.362Z",
+      "coverage": "partial",
+      "elements": 50,
+      "elementsWithVerifiedLocator": 43,
+      "components": 2,
+      "publicControls": []
+    },
+    {
+      "url": "/settings/organisation-settings/user-management/users",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-debf4659ba75b3805ad2f46e.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-debf4659ba75b3805ad2f46e.6b238dc0b65ee22ef63657d8",
+      "observedAt": "2026-12-08T17:40:43.801Z",
+      "coverage": "partial",
+      "elements": 166,
+      "elementsWithVerifiedLocator": 69,
+      "components": 29,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/wep-email-configuration",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-cb3c1eb29ebe9df22fc85355.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-cb3c1eb29ebe9df22fc85355.0ca4bf9171b35fd1f0be1d96",
+      "observedAt": "2026-12-08T17:40:50.688Z",
+      "coverage": "partial",
+      "elements": 54,
+      "elementsWithVerifiedLocator": 45,
+      "components": 5,
+      "publicControls": [
+        {
+          "role": "button",
+          "name": "Save",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Cancel",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/settings/organisation-settings/{route}",
+      "status": "qa_template_only",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-407e60fd7feb6fdd12923965.yaml"
+      ]
+    },
+    {
+      "url": "/task-management",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-5a725687f03219c9cca8356c.yaml",
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-8df3e1890cb17c8362530098.yaml"
+      ],
+      "stateCount": 3,
+      "latestStateId": "p-8df3e1890cb17c8362530098.c0c805f98c696e400199fddc",
+      "observedAt": "2026-12-08T17:41:02.244Z",
+      "coverage": "partial",
+      "elements": 159,
+      "elementsWithVerifiedLocator": 84,
+      "components": 10,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Clear All",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/task-management?tab=board",
+      "status": "pilot_snapshot",
+      "stateCount": 3,
+      "latestStateId": "p-5a725687f03219c9cca8356c.3b414d4213c58807913e8cc0",
+      "observedAt": "2026-12-09T00:45:38.515Z",
+      "coverage": "partial",
+      "elements": 134,
+      "elementsWithVerifiedLocator": 82,
+      "components": 9,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Clear All",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "url": "/teleservice/teleservice-report",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-7c2674e168c7012587a11a48.yaml"
+      ],
+      "stateCount": 2,
+      "latestStateId": "p-7c2674e168c7012587a11a48.c97d18cb107ee6566bd3b674",
+      "observedAt": "2026-12-08T17:41:17.896Z",
+      "coverage": "partial",
+      "elements": 91,
+      "elementsWithVerifiedLocator": 53,
+      "components": 5,
+      "publicControls": []
+    },
+    {
+      "url": "/teleservice/ticket-review",
+      "status": "pilot_snapshot",
+      "qaPages": [
+        "../runs/741375c3-40db-4a2f-8eb9-035d05303561-6c1dba03-6f97-4754-b597-65d313ab5286/pages/p-e1289c367f55ece631f90190.yaml"
+      ],
+      "stateCount": 8,
+      "latestStateId": "p-e1289c367f55ece631f90190.f4cae95f24e9d4c81357ad96",
+      "observedAt": "2026-12-08T17:41:50.370Z",
+      "coverage": "partial",
+      "elements": 172,
+      "elementsWithVerifiedLocator": 50,
+      "components": 14,
+      "publicControls": [
+        {
+          "role": "textbox",
+          "name": "Search",
+          "exact": true
+        },
+        {
+          "role": "button",
+          "name": "Clear All",
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { reviewAmbiguities } from './review-ambiguous.mjs';
 import fs from 'node:fs/promises';
 import { loadConfig, hash } from '../dist/config.js';
 import { openBrowser } from '../dist/browser.js';
@@ -204,7 +205,8 @@ const routeArg = process.argv.indexOf('--route');
 const selectedRoute = routeArg < 0 ? null : process.argv[routeArg+1];
 if (routeArg >= 0 && !evidence.entries.some(entry=>entry.resolved === selectedRoute)) throw Error('Unknown baseline route');
 const optionsOnly = process.argv.includes('--dashboard-options');
-const prior = optionsOnly || selectedRoute ? JSON.parse(await fs.readFile(atlas+'/partial-components.json','utf8')) : undefined;
+const reviewOnly = process.argv.includes('--review-ambiguous');
+const prior = optionsOnly || reviewOnly || selectedRoute ? JSON.parse(await fs.readFile(atlas+'/partial-components.json','utf8')) : undefined;
 if (prior && prior.baselineRunId !== evidence.runId) throw Error('Wrong component baseline');
 const results = prior?.entries ?? [];
 const run = await openBrowser(s, 'reuse');
@@ -246,6 +248,18 @@ try {
       await page.waitForLoadState('networkidle', {timeout: 8000}).catch(()=>{});
       await ready(page, c);
       if (routeUrl(c, page.url()) !== target) throw Error('View changed');
+      if (reviewOnly) {
+        const previous = results.find(x=>x.stateId===entry.stateId);
+        if (new URL(target).pathname === '/dashboard') {
+          await page.waitForFunction(()=>document.querySelectorAll('main canvas').length>=2 &&
+            document.querySelectorAll('main .ant-table-column-sorters').length>=4, undefined, {timeout:c.browser.timeoutMs});
+        }
+        const review = await reviewAmbiguities(page,previous,old);
+        await checkPage(page,s);
+        if (routeUrl(c,page.url()) !== target) throw Error('View changed');
+        previous.ambiguityReview = review;
+        continue;
+      }
       if (optionsOnly) {
         const previous = results.find(x => x.stateId === entry.stateId);
         previous.dashboardOptions = await inspectDashboardOptions(page,target,old.state);
