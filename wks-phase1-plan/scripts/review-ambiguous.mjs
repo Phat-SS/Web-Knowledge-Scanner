@@ -1,4 +1,5 @@
 import { hash } from "../dist/config.js";
+import { locate } from "../dist/locate.js";
 import { verify } from "../dist/capture.js";
 import { inspectNode } from "../dist/extract.js";
 import { clean } from "../dist/policy.js";
@@ -45,7 +46,7 @@ function describe(el) {
   const candidates = [];
   const sets = [];
   const labelWords =
-    /^(?:acquisition|activity|address|allocation|amount|appointment|appointments|assigned|average|brand|by|campaign|category|city|closed|code|company|contact|conversion|converted|count|country|created|customer|customers|date|dealer|dealership|description|details|district|due|email|end|enquiry|enquiries|first|follow|from|full|gender|group|history|in|interest|last|lead|leads|location|lost|make|management|mobile|model|monthly|name|new|no|number|of|open|organisation|other|outcome|overall|owner|pending|performance|phone|pipeline|postcode|postal|primary|priority|product|province|qualified|rating|received|region|report|sales|score|search|select|service|source|stage|start|state|status|street|suburb|summary|team|template|time|to|total|type|up|updated|vehicle|vin|weekly|won|year)$/i;
+    /^(?:acquisition|activity|address|allocation|amount|appointment|appointments|assigned|average|brand|by|campaign|category|city|closed|code|company|contact|conversion|converted|count|country|created|customer|customers|date|dealer|dealership|description|details|district|due|email|end|enquiry|enquiries|first|follow|from|full|gender|group|history|in|interest|last|lead|leads|location|lost|make|management|mobile|model|monthly|name|new|no|number|of|open|organisation|other|outcome|overall|owner|pending|performance|phone|pipeline|postcode|postal|primary|priority|product|province|qualified|rating|received|region|report|sales|score|search|select|service|source|stage|start|state|status|street|suburb|summary|team|template|time|to|total|type|up|updated|vehicle|vin|weekly|won|year|legal|rate|identification|place|issue|issued|tax|business|registration|middle|preferred|method|birth|test|drive|expected|delivery|purchase|expiry|expiration|company|representative|contact|insurance|policy|plate|chassis|engine|license|licence|trading|trader|trades|dealer|consultant|consultants|consultation|ranking|rank|ratio|percentage|percent|brand|vehicle|models|classification|distribution|quantity|revenue|advisor|adviser)$/i;
   const label = (node) => {
     const t = node?.textContent
       ?.trim()
@@ -60,6 +61,45 @@ function describe(el) {
       ? t
       : null;
   };
+  if (el.matches(".ant-empty-description h5")) {
+    const card = el.closest(".ant-card");
+    if (el.textContent.trim() === "No Data") {
+      const heading = '.ant-empty-description h5:text-is("No Data")';
+      const title =
+        card
+          ?.querySelector(".ant-card-head-title")
+          ?.textContent.toLowerCase() ?? "";
+      for (const term of [
+        "Qualified vs Unqualified",
+        "Payment Method Distribution",
+        "Lead Acquisition by Province/City",
+        "Conversion Rate by Car Model",
+        "Lead Source",
+        "Lead Classification Type",
+        "Lead Acquisition by Ward",
+        "Model",
+      ]) {
+        if (title.includes(term.toLowerCase()))
+          candidates.push(
+            ".ant-card:has(.ant-card-head-title:has-text(" +
+              JSON.stringify(term) +
+              ")) " +
+              heading,
+          );
+      }
+    }
+
+    for (const name of [
+      "lead-acquisition-by-location-chart-card",
+      "lead-source-chart-card",
+      "lead-classification-chart-card",
+      "conversion-rate-chart",
+      "lms-global-report--section",
+    ]) {
+      if (card?.classList.contains(name))
+        sets.push("." + name + " .ant-empty-description h5");
+    }
+  }
   const th = el.closest("th");
   const field = el.closest(".ant-form-item");
   for (const [container, anchor, child] of [
@@ -100,6 +140,125 @@ function describe(el) {
       candidates.push(root + " " + leaf);
       if (owner) ownerCss.push(root + " " + action[1]);
     }
+  }
+  // Anchor decorations to the business control or section that contains them.
+  const sorter = ".ant-table-column-sorter-inner";
+  if (th && owner && action[0] === "sort-column") {
+    const title = label(th.querySelector(".ant-table-column-title"));
+    const column = title
+      ? "th:has(.ant-table-column-title:text-is(" + JSON.stringify(title) + "))"
+      : null;
+    // The final header has an explicit component class in this table.
+    for (const root of [
+      column,
+      th.matches(".ant-table-row-cell-last") &&
+        ".conversion-rate-chart th.ant-table-row-cell-last",
+    ].filter(Boolean)) {
+      candidates.push(root + " " + (el.matches(sorter) ? sorter : leaf));
+      ownerCss.push(root + " .ant-table-column-sorters");
+    }
+  }
+  if (field && owner) {
+    const caption = field.querySelector("label");
+    for (const value of [caption?.getAttribute("title"), label(caption)]) {
+      if (!value || !value.split(/ +/).every((w) => labelWords.test(w)))
+        continue;
+      const literal = JSON.stringify(value);
+      for (const anchor of [
+        "label[title=" + literal + "]",
+        "label:has-text(" + literal + ")",
+      ]) {
+        const query = ".ant-form-item:has(" + anchor + ") " + action[1];
+        candidates.push(query);
+        ownerCss.push(query);
+        sets.push(query);
+      }
+    }
+  }
+  // Repeated field labels occur in distinct sections of the same lead dialog.
+  // Use a neighbouring field's schema label to identify the correct section.
+  if (field && owner && field.closest(".ant-modal")) {
+    const title = field.querySelector("label")?.getAttribute("title");
+    if (["Email", "Address", "Phone Number"].includes(title)) {
+      const target =
+        ".ant-form-item:has(label[title=" +
+        JSON.stringify(title) +
+        "]) " +
+        action[1];
+      let branch = field;
+      while (branch.parentElement && !branch.matches(".ant-modal")) {
+        for (const [sibling, before] of [
+          [branch.previousElementSibling, true],
+          [branch.nextElementSibling, false],
+        ]) {
+          if (!sibling) continue;
+          for (const anchor of [
+            "First Name",
+            "Legal Name",
+            "Tax Number",
+            "Preferred Contact Method",
+            "Phone Number",
+            "Email",
+            "Suburb",
+            "Country",
+            "Identification Number",
+            "Name",
+            "Make",
+            "Sales Owner",
+          ]) {
+            const reference = "label[title=" + JSON.stringify(anchor) + "]";
+            if (!sibling.querySelector(reference)) continue;
+            const root = before
+              ? sibling.localName +
+                ":has(" +
+                reference +
+                ") + " +
+                branch.localName
+              : branch.localName +
+                ":has(+ " +
+                sibling.localName +
+                " " +
+                reference +
+                ")";
+            const css = root + (branch === field ? target : " " + target);
+            const nodes = document.querySelectorAll(css);
+            if (nodes.length === 1 && nodes[0] === owner) {
+              ownerCss.unshift(css);
+              if (el === owner) candidates.unshift(css);
+            }
+          }
+        }
+        branch = branch.parentElement;
+      }
+    }
+  }
+  if (el.matches("table")) {
+    for (const header of el.querySelectorAll("thead th")) {
+      const title = label(
+        header.querySelector(".ant-table-column-title") ?? header,
+      );
+      if (title)
+        candidates.push(
+          "main table:has(th:text-is(" + JSON.stringify(title) + "))",
+          "main table:has(.ant-table-column-title:text-is(" +
+            JSON.stringify(title) +
+            "))",
+        );
+    }
+  }
+  for (const cls of [
+    "ant-empty-description",
+    "report-summary",
+    "ant-notification-notice-icon-error",
+    "ant-message-error",
+    "ant-modal",
+    "ant-input-affix-wrapper-disabled",
+    "ant-table-middle",
+    "ant-table-scroll",
+    "lms-global-report--section",
+  ]) {
+    if (el.classList.contains(cls)) sets.push(leaf + "." + cls);
+    else if (el.closest("." + cls)) sets.push("." + cls + " " + leaf);
   }
   if (th) {
     const header = label(th.querySelector(".ant-table-column-title"));
@@ -235,6 +394,73 @@ async function unique(page, handle, selectors) {
   return null;
 }
 
+function baselineKey(n) {
+  const a = n.attributes;
+  return hash([
+    { frameChain: [], containerChain: [] },
+    clean(n.role),
+    [a.testId, a.id, a.name].find(stable) ?? clean(n.name),
+    a.tag,
+    a.type,
+  ]);
+}
+
+// Notices may expire during the rest of the inventory. Prove their membership
+// while the collection exists, including the exclusions from earlier captures.
+async function sampleNotices(page, group, selectors) {
+  const errorIcon = group.signature === "anticon-close-circle";
+  const css = errorIcon
+    ? ".ant-notification-notice-icon.anticon-close-circle"
+    : ".ant-notification-notice-close .anticon-close";
+  const members = await page.locator(css).elementHandles();
+  try {
+    if (members.length < 2) return null;
+    const keys = await Promise.all(
+      members.map(async (h) => baselineKey(await h.evaluate(inspectNode))),
+    );
+    if (!keys.every((key) => key === group.baselineGroup)) return null;
+    for (const selector of selectors) {
+      const loc = locate(page, selector);
+      if (
+        await loc.evaluateAll(
+          (hits, nodes) => hits.length === 1 && nodes.includes(hits[0]),
+          members,
+        )
+      )
+        return null;
+    }
+    const exact = await page.evaluate(
+      ({ css, nodes, signature }) => {
+        const hits = [...document.querySelectorAll(css)];
+        const eligible = [...document.querySelectorAll("[role=img]")].filter(
+          (el) =>
+            el.classList.contains(signature) &&
+            !el.closest(
+              "header,aside,main,footer,nav,.ant-select-arrow,.ant-select-clear,.ant-select-dropdown,.ant-calendar-picker,.ant-table,.ant-tabs,.ant-pagination,.ant-form-item",
+            ),
+        );
+        return [eligible, hits].every(
+          (list) =>
+            list.length === nodes.length &&
+            list.every((el) => nodes.includes(el)),
+        );
+      },
+      { css, nodes: members, signature: group.signature },
+    );
+    return exact
+      ? {
+          css,
+          nodes: members.length,
+          action: errorIcon ? "no-action-marker" : "dismiss-notice",
+          observation: "live-notice-collection",
+          observedAt: new Date().toISOString(),
+        }
+      : null;
+  } finally {
+    await Promise.all(members.map((h) => h.dispose()));
+  }
+}
+
 export async function reviewAmbiguities(page, previous, capture) {
   const groups = previous.ambiguousGroups.map((g) => ({
     ...g,
@@ -275,17 +501,22 @@ export async function reviewAmbiguities(page, previous, capture) {
     .join(",");
   const handles = await page.locator(query).elementHandles();
   try {
+    for (const group of groups.filter(
+      (g) =>
+        g.area === "page" &&
+        g.role === "img" &&
+        ["anticon-close-circle", "anticon-close"].includes(g.signature),
+    )) {
+      group.noticeProof = await sampleNotices(
+        page,
+        group,
+        selectors.get(group.baselineGroup) ?? [],
+      );
+    }
     for (const h of handles) {
       const n = await h.evaluate(inspectNode);
       if (!roles.includes(n.role)) continue;
-      const a = n.attributes,
-        key = hash([
-          { frameChain: [], containerChain: [] },
-          clean(n.role),
-          [a.testId, a.id, a.name].find(stable) ?? clean(n.name),
-          a.tag,
-          a.type,
-        ]);
+      const key = baselineKey(n);
       if (!groups.some((g) => g.baselineGroup === key)) continue;
       const d = await h.evaluate(describe);
       const group = groups.find(
@@ -315,6 +546,11 @@ export async function reviewAmbiguities(page, previous, capture) {
         "anticon-close": [".ant-notification-notice-close", "dismiss-notice"],
       };
       const notice = noticeRules[g.signature];
+      if (g.noticeProof) {
+        g.groupOnly.push(g.noticeProof);
+        g.verifiedLiveCount = g.noticeProof.nodes;
+        continue;
+      }
       if (notice && g.area === "page" && g.role === "img" && g.live.length) {
         const [ancestor, action] = notice;
         const proof = await page.evaluate(
@@ -471,7 +707,65 @@ export async function reviewAmbiguities(page, previous, capture) {
           });
         } else if (css && members.length > 1)
           g.groupOnly.push({ ...item, css });
-        else g.unresolved.push(item);
+        else {
+          // A mixed collection can contain several independently identifiable subsets.
+          // Compare every selector against the sampled handles; a count alone is insufficient.
+          const subsets = await page.evaluate(
+            ({ rules, nodes }) => {
+              const available = new Map(nodes.map((node, i) => [node, i]));
+              const matches = [];
+              for (const rule of rules) {
+                let hits;
+                try {
+                  hits = [...document.querySelectorAll(rule)];
+                } catch {
+                  continue;
+                }
+                if (hits.length && hits.every((node) => available.has(node)))
+                  matches.push({
+                    css: rule,
+                    indices: hits.map((node) => available.get(node)),
+                  });
+              }
+              return matches.sort(
+                (a, b) => a.indices.length - b.indices.length,
+              );
+            },
+            { rules: [...sets], nodes: members },
+          );
+          const covered = new Set();
+          for (const match of subsets) {
+            if (match.indices.some((i) => covered.has(i))) continue;
+            if (match.indices.length === 1) {
+              if (
+                !(
+                  await verify(
+                    page,
+                    { strategy: "css", value: match.css },
+                    members[match.indices[0]],
+                  )
+                ).identityMatch
+              )
+                continue;
+              g.individual.push({
+                action,
+                css: match.css,
+                ...(ownerLocator && { ownerLocator }),
+              });
+            } else
+              g.groupOnly.push({
+                ...item,
+                css: match.css,
+                nodes: match.indices.length,
+              });
+            match.indices.forEach((i) => covered.add(i));
+          }
+          if (covered.size < members.length)
+            g.unresolved.push({
+              ...item,
+              nodes: members.length - covered.size,
+            });
+        }
       }
     }
     return {

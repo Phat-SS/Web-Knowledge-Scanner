@@ -134,7 +134,9 @@ async function syncCatalog() {
       unresolved: count(groups.flatMap(g=>g.unresolved)),
       verifiedActionOwners: [...new Set(groups.flatMap(g => [...g.individual,...g.groupOnly,...g.unresolved].map(x=>x.ownerLocator).filter(Boolean)))],
       unresolvedActionNodes: count(groups.flatMap(g=>g.unresolved.filter(x=>x.action!=='no-action-marker'))),
-      groupOnlyDetails: groups.flatMap(g=>g.groupOnly.map(({action,nodes,css})=>({role:g.role,action,nodes,css}))),
+      groupOnlyDetails: groups.flatMap(g=>g.groupOnly.map(({action,nodes,css,observation})=>({
+        role:g.role, area:g.area, signature:g.signature, action,nodes,css, ...(observation && {observation}),
+      }))),
     };
   }
   const records = [...pages.keys()].sort().map(route => ({

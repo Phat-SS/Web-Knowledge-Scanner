@@ -247,36 +247,52 @@
             "verifiedCollections": 1,
             "dashboardOptionCount": 8,
             "ambiguityReview": {
-              "observedAt": "2026-12-09T14:37:07.176Z",
+              "observedAt": "2026-12-09T14:49:04.573Z",
               "previousNodes": 40,
               "observedNodes": 44,
-              "individual": 8,
-              "groupOnly": 6,
-              "unresolved": 30,
+              "individual": 19,
+              "groupOnly": 25,
+              "unresolved": 0,
               "verifiedActionOwners": [
                 "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters",
                 "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters",
-                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               ],
-              "unresolvedActionNodes": 4,
+              "unresolvedActionNodes": 0,
               "groupOnlyDetails": [
                 {
                   "role": "tabpanel",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
                   "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
                 },
                 {
                   "role": "heading",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
                   "css": ".conversion-rate-chart h3"
                 },
                 {
                   "role": "canvas",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
-                  "css": ".conversion-rate-chart canvas"
+                  "css": ".lms-global-report--section canvas"
+                },
+                {
+                  "role": "img",
+                  "area": "page",
+                  "signature": "anticon-close-circle",
+                  "action": "no-action-marker",
+                  "nodes": 19,
+                  "css": ".ant-notification-notice-icon.anticon-close-circle",
+                  "observation": "live-notice-collection"
                 }
               ]
             }
@@ -307,36 +323,52 @@
             "verifiedCollections": 1,
             "dashboardOptionCount": 8,
             "ambiguityReview": {
-              "observedAt": "2026-12-09T14:36:47.903Z",
+              "observedAt": "2026-12-09T14:48:47.399Z",
               "previousNodes": 37,
-              "observedNodes": 38,
-              "individual": 8,
-              "groupOnly": 6,
-              "unresolved": 24,
+              "observedNodes": 44,
+              "individual": 19,
+              "groupOnly": 25,
+              "unresolved": 0,
               "verifiedActionOwners": [
                 "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters",
                 "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters",
-                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters"
+                "th:has(.ant-table-column-title:text-is(\"Leads\")) .ant-table-column-sorters",
+                "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               ],
-              "unresolvedActionNodes": 4,
+              "unresolvedActionNodes": 0,
               "groupOnlyDetails": [
                 {
                   "role": "tabpanel",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
                   "css": "main [role=\"tabpanel\"]:not(div:has(svg[data-icon=\"swap-right\"]) + .ant-tabs-tabpane)"
                 },
                 {
                   "role": "heading",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
                   "css": ".conversion-rate-chart h3"
                 },
                 {
                   "role": "canvas",
+                  "area": "main",
+                  "signature": "ant-tabs",
                   "action": "no-action-marker",
                   "nodes": 2,
-                  "css": ".conversion-rate-chart canvas"
+                  "css": ".lms-global-report--section canvas"
+                },
+                {
+                  "role": "img",
+                  "area": "page",
+                  "signature": "anticon-close-circle",
+                  "action": "no-action-marker",
+                  "nodes": 19,
+                  "css": ".ant-notification-notice-icon.anticon-close-circle",
+                  "observation": "live-notice-collection"
                 }
               ]
             }
@@ -380,23 +412,36 @@
             },
             "verifiedCollections": 2,
             "ambiguityReview": {
-              "observedAt": "2026-12-09T14:37:22.914Z",
+              "observedAt": "2026-12-09T14:46:40.535Z",
               "previousNodes": 21,
               "observedNodes": 21,
-              "individual": 6,
+              "individual": 18,
               "groupOnly": 3,
-              "unresolved": 12,
+              "unresolved": 0,
               "verifiedActionOwners": [
+                "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon",
+                "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon",
                 ".ant-form-item:has(label:text-is(\"First Name\")) .ant-input-clear-icon",
                 ".ant-form-item:has(label:text-is(\"Last Name\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Identification Number\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Identification Place of Issue\")) .ant-input-clear-icon",
+                "div:has(+ div label[title=\"Tax Number\"]) .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Legal Name\")) .ant-input-clear-icon",
+                ".ant-form-item:has(label:text-is(\"Tax Number\")) .ant-input-clear-icon",
                 ".ant-form-item:has(label:text-is(\"Name\")) .ant-input-clear-icon",
+                "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon",
+                "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon",
+                "div:has(label[title=\"Legal Name\"]) + div .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon",
                 ".ant-form-item:has(label:text-is(\"Sales Owner\")) .ant-input-clear-icon",
-                ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .ant-calendar-picker-clear"
+                ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .ant-calendar-picker-clear",
+                ".ant-form-item:has(label:text-is(\"Expected Purchase Date\")) .ant-calendar-picker-clear"
               ],
-              "unresolvedActionNodes": 12,
+              "unresolvedActionNodes": 0,
               "groupOnlyDetails": [
                 {
                   "role": "img",
+                  "area": "main",
+                  "signature": "anticon-close-circle ant-calendar-picker",
                   "action": "open-date-menu",
                   "nodes": 3,
                   "css": "main .anticon-close-circle:not(.ant-row-space-between .anticon-close-circle)"
@@ -563,26 +608,32 @@
             },
             "verifiedCollections": 2,
             "ambiguityReview": {
-              "observedAt": "2026-12-09T14:37:35.081Z",
+              "observedAt": "2026-12-09T14:46:50.107Z",
               "previousNodes": 7,
-              "observedNodes": 19,
+              "observedNodes": 13,
               "individual": 1,
-              "groupOnly": 18,
+              "groupOnly": 12,
               "unresolved": 0,
               "verifiedActionOwners": [],
               "unresolvedActionNodes": 0,
               "groupOnlyDetails": [
                 {
                   "role": "img",
+                  "area": "page",
+                  "signature": "anticon-close-circle",
                   "action": "no-action-marker",
                   "nodes": 9,
-                  "css": ".ant-notification-notice-icon.anticon-close-circle"
+                  "css": ".ant-notification-notice-icon.anticon-close-circle",
+                  "observation": "live-notice-collection"
                 },
                 {
                   "role": "img",
+                  "area": "page",
+                  "signature": "anticon-close",
                   "action": "dismiss-notice",
-                  "nodes": 9,
-                  "css": ".ant-notification-notice-close .anticon-close"
+                  "nodes": 3,
+                  "css": ".ant-notification-notice-close .anticon-close",
+                  "observation": "refreshed-notice-collection"
                 }
               ]
             }
@@ -1251,7 +1302,7 @@
             },
             "verifiedCollections": 0,
             "ambiguityReview": {
-              "observedAt": "2026-12-09T14:37:45.549Z",
+              "observedAt": "2026-12-09T14:46:57.052Z",
               "previousNodes": 1,
               "observedNodes": 1,
               "individual": 1,

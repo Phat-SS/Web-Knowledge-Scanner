@@ -247,7 +247,7 @@
         "scrollable": false
       },
       "ambiguityReview": {
-        "observedAt": "2026-12-09T14:36:47.903Z",
+        "observedAt": "2026-12-09T14:48:47.399Z",
         "priorNodes": 37,
         "groups": [
           {
@@ -328,7 +328,7 @@
               {
                 "action": "no-action-marker",
                 "nodes": 2,
-                "css": ".conversion-rate-chart canvas"
+                "css": ".lms-global-report--section canvas"
               }
             ],
             "unresolved": []
@@ -340,14 +340,26 @@
             "signature": "ant-tabs",
             "priorNodes": 4,
             "liveNodes": 4,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "no-action-marker",
-                "nodes": 4
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Qualified vs Unqualified\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Payment Method Distribution\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Lead Acquisition by Province/City\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Model\")) .ant-empty-description h5:text-is(\"No Data\")"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "122ca16be3ca70e497a5ffcf",
@@ -356,14 +368,22 @@
             "signature": "ant-table",
             "priorNodes": 3,
             "liveNodes": 3,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "no-action-marker",
-                "nodes": 3
+                "css": ".ant-card:has(div:text-is(\"Lead Acquisition Performance Ranking\")) table"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(div:text-is(\"Sales Revenue Ranking by Sales Representative\")) table"
+              },
+              {
+                "action": "no-action-marker",
+                "css": "main table:has(.ant-table-column-title:text-is(\"Lead Type / Sales Owner\"))"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "27e261241549caa3343171b0",
@@ -372,20 +392,20 @@
             "signature": "ant-table",
             "priorNodes": 2,
             "liveNodes": 2,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "sort-column",
-                "nodes": 1,
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorter-inner",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
               },
               {
                 "action": "sort-column",
-                "nodes": 1,
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorter-inner",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "7283e8e705a0a894a1239d38",
@@ -409,15 +429,15 @@
                 "action": "sort-column",
                 "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-up",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "sort-column",
-                "nodes": 1
-              }
-            ]
+            "unresolved": []
           },
           {
             "baselineGroup": "d1c2739d7fed813f665d2109",
@@ -441,15 +461,15 @@
                 "action": "sort-column",
                 "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-down",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "sort-column",
-                "nodes": 1
-              }
-            ]
+            "unresolved": []
           },
           {
             "baselineGroup": "c5e8533173d152af3949c8b7",
@@ -457,15 +477,18 @@
             "area": "page",
             "signature": "anticon-close-circle",
             "priorNodes": 12,
-            "liveNodes": 13,
+            "liveNodes": 19,
             "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "groupOnly": [
               {
+                "css": ".ant-notification-notice-icon.anticon-close-circle",
+                "nodes": 19,
                 "action": "no-action-marker",
-                "nodes": 13
+                "observation": "live-notice-collection",
+                "observedAt": "2026-12-09T14:48:44.471Z"
               }
-            ]
+            ],
+            "unresolved": []
           }
         ]
       }
@@ -712,7 +735,7 @@
         "scrollable": false
       },
       "ambiguityReview": {
-        "observedAt": "2026-12-09T14:37:07.176Z",
+        "observedAt": "2026-12-09T14:49:04.573Z",
         "priorNodes": 40,
         "groups": [
           {
@@ -793,7 +816,7 @@
               {
                 "action": "no-action-marker",
                 "nodes": 2,
-                "css": ".conversion-rate-chart canvas"
+                "css": ".lms-global-report--section canvas"
               }
             ],
             "unresolved": []
@@ -805,14 +828,26 @@
             "signature": "ant-tabs",
             "priorNodes": 4,
             "liveNodes": 4,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "no-action-marker",
-                "nodes": 4
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Qualified vs Unqualified\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Payment Method Distribution\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Lead Acquisition by Province/City\")) .ant-empty-description h5:text-is(\"No Data\")"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(.ant-card-head-title:has-text(\"Model\")) .ant-empty-description h5:text-is(\"No Data\")"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "122ca16be3ca70e497a5ffcf",
@@ -821,14 +856,22 @@
             "signature": "ant-table",
             "priorNodes": 3,
             "liveNodes": 3,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "no-action-marker",
-                "nodes": 3
+                "css": ".ant-card:has(div:text-is(\"Lead Acquisition Performance Ranking\")) table"
+              },
+              {
+                "action": "no-action-marker",
+                "css": ".ant-card:has(div:text-is(\"Sales Revenue Ranking by Sales Representative\")) table"
+              },
+              {
+                "action": "no-action-marker",
+                "css": "main table:has(.ant-table-column-title:text-is(\"Lead Type / Sales Owner\"))"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "27e261241549caa3343171b0",
@@ -837,20 +880,20 @@
             "signature": "ant-table",
             "priorNodes": 2,
             "liveNodes": 2,
-            "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "individual": [
               {
                 "action": "sort-column",
-                "nodes": 1,
+                "css": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorter-inner",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Model\")) .ant-table-column-sorters"
               },
               {
                 "action": "sort-column",
-                "nodes": 1,
+                "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorter-inner",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
               }
-            ]
+            ],
+            "groupOnly": [],
+            "unresolved": []
           },
           {
             "baselineGroup": "7283e8e705a0a894a1239d38",
@@ -874,15 +917,15 @@
                 "action": "sort-column",
                 "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-up",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .anticon-caret-up",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "sort-column",
-                "nodes": 1
-              }
-            ]
+            "unresolved": []
           },
           {
             "baselineGroup": "d1c2739d7fed813f665d2109",
@@ -906,15 +949,15 @@
                 "action": "sort-column",
                 "css": "th:has(.ant-table-column-title:text-is(\"Converted\")) .anticon-caret-down",
                 "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Converted\")) .ant-table-column-sorters"
+              },
+              {
+                "action": "sort-column",
+                "css": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .anticon-caret-down",
+                "ownerLocator": "th:has(.ant-table-column-title:text-is(\"Conversion Rate\")) .ant-table-column-sorters"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "sort-column",
-                "nodes": 1
-              }
-            ]
+            "unresolved": []
           },
           {
             "baselineGroup": "c5e8533173d152af3949c8b7",
@@ -924,13 +967,16 @@
             "priorNodes": 15,
             "liveNodes": 19,
             "individual": [],
-            "groupOnly": [],
-            "unresolved": [
+            "groupOnly": [
               {
+                "css": ".ant-notification-notice-icon.anticon-close-circle",
+                "nodes": 19,
                 "action": "no-action-marker",
-                "nodes": 19
+                "observation": "live-notice-collection",
+                "observedAt": "2026-12-09T14:49:01.071Z"
               }
-            ]
+            ],
+            "unresolved": []
           }
         ]
       }
@@ -1156,7 +1202,7 @@
         }
       ],
       "ambiguityReview": {
-        "observedAt": "2026-12-09T14:37:22.914Z",
+        "observedAt": "2026-12-09T14:46:40.535Z",
         "priorNodes": 21,
         "groups": [
           {
@@ -1202,6 +1248,16 @@
             "individual": [
               {
                 "action": "clear-input",
+                "css": "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(+ div label[title=\"Name\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
                 "css": ".ant-form-item:has(label:text-is(\"First Name\")) .anticon-close-circle",
                 "ownerLocator": ".ant-form-item:has(label:text-is(\"First Name\")) .ant-input-clear-icon"
               },
@@ -1212,22 +1268,61 @@
               },
               {
                 "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Identification Number\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Identification Number\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Identification Place of Issue\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Identification Place of Issue\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": "div:has(+ div label[title=\"Tax Number\"]) .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(+ div label[title=\"Tax Number\"]) .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Legal Name\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Legal Name\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label:text-is(\"Tax Number\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Tax Number\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
                 "css": ".ant-form-item:has(label:text-is(\"Name\")) .anticon-close-circle",
                 "ownerLocator": ".ant-form-item:has(label:text-is(\"Name\")) .ant-input-clear-icon"
               },
               {
                 "action": "clear-input",
+                "css": "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Phone Number\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(+ div label[title=\"Sales Owner\"]) .ant-form-item:has(label[title=\"Email\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": "div:has(label[title=\"Legal Name\"]) + div .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon",
+                "ownerLocator": "div:has(label[title=\"Legal Name\"]) + div .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
                 "css": ".ant-form-item:has(label:text-is(\"Sales Owner\")) .anticon-close-circle",
                 "ownerLocator": ".ant-form-item:has(label:text-is(\"Sales Owner\")) .ant-input-clear-icon"
+              },
+              {
+                "action": "clear-input",
+                "css": ".ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon:not(div:has(+ div label[title=\"Tax Number\"]) .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon):not(div:has(label[title=\"Legal Name\"]) + div .ant-form-item:has(label[title=\"Address\"]) .ant-input-clear-icon)"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "clear-input",
-                "nodes": 11
-              }
-            ]
+            "unresolved": []
           },
           {
             "baselineGroup": "c5e8533173d152af3949c8b7",
@@ -1241,15 +1336,15 @@
                 "action": "clear-date",
                 "css": ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .anticon-close-circle",
                 "ownerLocator": ".ant-form-item:has(label:text-is(\"Enquiry Date\")) .ant-calendar-picker-clear"
+              },
+              {
+                "action": "clear-date",
+                "css": ".ant-form-item:has(label:text-is(\"Expected Purchase Date\")) .anticon-close-circle",
+                "ownerLocator": ".ant-form-item:has(label:text-is(\"Expected Purchase Date\")) .ant-calendar-picker-clear"
               }
             ],
             "groupOnly": [],
-            "unresolved": [
-              {
-                "action": "clear-date",
-                "nodes": 1
-              }
-            ]
+            "unresolved": []
           }
         ]
       }
@@ -1396,7 +1491,7 @@
         }
       ],
       "ambiguityReview": {
-        "observedAt": "2026-12-09T14:37:35.081Z",
+        "observedAt": "2026-12-09T14:46:50.107Z",
         "priorNodes": 7,
         "groups": [
           {
@@ -1425,10 +1520,11 @@
             "individual": [],
             "groupOnly": [
               {
-                "action": "no-action-marker",
-                "nodes": 9,
                 "css": ".ant-notification-notice-icon.anticon-close-circle",
-                "observation": "refreshed-notice-collection"
+                "nodes": 9,
+                "action": "no-action-marker",
+                "observation": "live-notice-collection",
+                "observedAt": "2026-12-09T14:46:48.931Z"
               }
             ],
             "unresolved": []
@@ -1439,12 +1535,12 @@
             "area": "page",
             "signature": "anticon-close",
             "priorNodes": 3,
-            "liveNodes": 9,
+            "liveNodes": 3,
             "individual": [],
             "groupOnly": [
               {
                 "action": "dismiss-notice",
-                "nodes": 9,
+                "nodes": 3,
                 "css": ".ant-notification-notice-close .anticon-close",
                 "observation": "refreshed-notice-collection"
               }
@@ -1501,7 +1597,7 @@
         }
       ],
       "ambiguityReview": {
-        "observedAt": "2026-12-09T14:37:45.549Z",
+        "observedAt": "2026-12-09T14:46:57.052Z",
         "priorNodes": 1,
         "groups": [
           {

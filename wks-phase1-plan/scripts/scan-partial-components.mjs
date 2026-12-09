@@ -254,7 +254,13 @@ try {
           await page.waitForFunction(()=>document.querySelectorAll('main canvas').length>=2 &&
             document.querySelectorAll('main .ant-table-column-sorters').length>=4, undefined, {timeout:c.browser.timeoutMs});
         }
-        const review = await reviewAmbiguities(page,previous,old);
+        let review = await reviewAmbiguities(page,previous,old);
+        if (new URL(target).pathname === '/dashboard') {
+          // Report widgets may remount after their first render, detaching the sampled handles.
+          const complete = result => result.groups.every(g => g.area !== 'main' || g.liveNodes >= g.priorNodes);
+          if (!complete(review)) review = await reviewAmbiguities(page,previous,old);
+          if (!complete(review)) throw Error('Dashboard widget sample incomplete: '+entry.resolved);
+        }
         await checkPage(page,s);
         if (routeUrl(c,page.url()) !== target) throw Error('View changed');
         previous.ambiguityReview = review;
