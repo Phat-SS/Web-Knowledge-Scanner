@@ -1,0 +1,62 @@
+runId: 729d06a1-f789-47b4-83f6-7bc53dfa7761
+baseline: cbffef79-6fea-46c0-b366-62bfdec541d4
+actions: 1
+rows:
+  - route: /task-management
+    state: Task List
+    url: https://crm.siliconstack.com.au/task-management
+    stateId: p-8df3e1890cb17c8362530098.903a108450a3470d3addb9e4
+    elements: 159
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /task-management
+  - route: /task-management
+    state: List
+    url: https://crm.siliconstack.com.au/task-management
+    stateId: p-8df3e1890cb17c8362530098.903a108450a3470d3addb9e4
+    elements: 159
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /task-management
+  - route: /task-management
+    state: Board
+    url: https://crm.siliconstack.com.au/task-management?tab=board
+    stateId: p-5a725687f03219c9cca8356c.62962192b087e128463a7d0f
+    elements: 134
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /task-management
+  - route: /marketing/setup-campaign
+    state: Email
+    url: https://crm.siliconstack.com.au/marketing/setup-campaign
+    stateId: p-8d3c1e17393db636961032d6.0e77726857a38b63e7f633f7
+    elements: 133
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /marketing/setup-campaign
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Service
+    url: https://crm.siliconstack.com.au/settings/organisation-settings/setup-wizard/information
+    stateId: p-a1bdb471efbdfc26164178cb.a740e820c8e517e9d0b9b455
+    elements: 267
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /settings/organisation-settings/setup-wizard/information
+issues:
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Sales
+    reason: ambiguous_or_disabled
+    matches: 1
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: After Sales
+    reason: ambiguous_or_disabled
+    matches: 1
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Parts
+    reason: ambiguous_or_disabled
+    matches: 1

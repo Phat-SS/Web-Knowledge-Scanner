@@ -1,0 +1,26 @@
+runId: d6b4c269-b1a0-4fe2-a429-039690365257
+baseline: 4d44f27c-3c7d-4271-92d6-f7a5ed2d0711
+actions: 0
+rows:
+  - route: /marketing/setup-campaign
+    state: Email
+    url: https://crm.siliconstack.com.au/marketing/setup-campaign
+    stateId: p-8d3c1e17393db636961032d6.182a159896539d3eb29223b4
+    elements: 131
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /marketing/setup-campaign
+issues:
+  - route: /task-management
+    state: Task List
+    reason: tab_unavailable
+  - route: /task-management
+    state: List
+    reason: tab_unavailable
+  - route: /task-management
+    state: Board
+    reason: tab_unavailable
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: entry
+    reason: no_tab

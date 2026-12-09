@@ -1,0 +1,46 @@
+runId: 244d1903-fe3f-4b5c-8e2c-2edf7b01190e
+baseline: e1729105-1bee-4643-a497-ec3ece48cd2f
+actions: 3
+rows:
+  - route: /settings/global-settings/list-builder-components?preset=0
+    state: Collapse All
+    url: https://crm.siliconstack.com.au/settings/global-settings/list-builder-components?preset=0
+    stateId: p-46a2d7f9a516a5dc475e6474.230ada0a556593bb2b22b653
+    elements: 132
+    previouslyKnown: false
+    proof:
+      before:
+        visible: 18
+        opened: 0
+        shut: 36
+      expanded:
+        visible: 290
+        opened: 308
+        shut: 0
+      collapsed:
+        visible: 290
+        opened: 272
+        shut: 36
+      restoredInitialCounts: false
+  - route: /call-centre
+    state: Overall
+    url: https://crm.siliconstack.com.au/call-centre
+    stateId: p-736f0a0721d38e7084a3b5da.2dd62c3546a66a9ddd87608f
+    elements: 95
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /call-centre
+  - route: /call-centre
+    state: Completed Calls
+    url: https://crm.siliconstack.com.au/call-centre?tab=completed-call
+    stateId: p-8290740c0613b1c3481fb8db.ab1cf6303eecae6cef386b53
+    elements: 97
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /call-centre
+issues:
+  - route: /dashboard
+    state: entry
+    reason: TimeoutError

@@ -1,0 +1,442 @@
+{
+ "route": "/reports/organisation-reports",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/reports/organisation-reports",
+ "scannedAt": "2026-12-09T17:13:46.003Z",
+ "status": 200,
+ "finalUrl": "/reports/organisation-reports",
+ "redirected": false,
+ "loadMs": 8210,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Organisation Reports",
+   "Campaign Reports",
+   "Data Integration Reports",
+   "Investment Reports",
+   "Marketing Reports",
+   "Operational Reports",
+   "System Reports",
+   "Vehicle Ownership Report",
+   "LMS Report",
+   "Campaign History",
+   "Campaign ROI",
+   "Campaign Count",
+   "Historical Data",
+   "Vehicle Normalisation",
+   "Unassigned Vehicle",
+   "Appointments",
+   "Repair Order Counts",
+   "Deal Counts",
+   "Historical Integration Files",
+   "Full ROI",
+   "Agent Leaderboard Report",
+   "Call Centre Report",
+   "Organisation Usage",
+   "SMS",
+   "Teleservice Report"
+  ],
+  "tabs": [],
+  "buttons": [],
+  "formItems": [],
+  "tables": [],
+  "links": [
+   "/reports/campaign-roi",
+   "/reports/campaign-count",
+   "/reports/historical",
+   "/reports/report-detail?name=VehicleNormalisation",
+   "/reports/report-detail?name=UnassignedVehicle",
+   "/reports/report-detail?name=Appointments",
+   "/reports/report-detail?name=RepairOrderCounts",
+   "/reports/report-detail?name=DealsCount",
+   "/reports/report-detail?name=HistoricalIntegrationFiles",
+   "/reports/full-roi",
+   "/reports/agent-leaderboard-report",
+   "/reports/report-detail?name=OrganisationUsage",
+   "/reports/report-detail?name=SMS",
+   "/reports/teleservice-report",
+   "/reports/click-through-dashboard",
+   "/reports/dials-per-hour",
+   "/reports/survey-report",
+   "/reports/email-collection",
+   "/reports/report-detail?name=NoContact",
+   "/reports/opt-out",
+   "/reports/customer-recovery",
+   "/reports/declined-repair",
+   "/reports/click-through",
+   "/reports/survey-results",
+   "/reports/report-detail?name=AllLoyaltyMember",
+   "/reports/vehicle-ownership-management",
+   "/reports/duplicate-lead-report",
+   "/reports/lms-report",
+   "/reports/kpi-leaderboard"
+  ],
+  "empty": false,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": "Search",
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Search",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Search"
+    }
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee",
+    "_et"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 2
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 3
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/report/report-list",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "reports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 1
+  }
+ ],
+ "tabs": [],
+ "dialogs": []
+}

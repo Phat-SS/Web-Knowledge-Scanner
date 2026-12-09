@@ -43,6 +43,7 @@ interface Session {
 export async function openBrowser(
   settings: Settings,
   mode: "auto" | "manual" | "reuse",
+  runId?: string,
 ) {
   const { config: c, privateRoot } = settings,
     release = await lock(privateRoot);
@@ -103,7 +104,7 @@ export async function openBrowser(
     }
     const issues = new Set<string>(),
       tabs = new Tabs(ctx, c.discovery.maxTabs, issues);
-    if (!nativeNetwork) await guard(ctx, c, mode !== "reuse", issues, settings.allowApiRead);
+    if (!nativeNetwork) await guard(ctx, c, mode !== "reuse", issues, settings.allowApiRead, runId);
     const page =
       ctx.pages().find((existing) => existing.url() === "about:blank") ??
       (await ctx.newPage());

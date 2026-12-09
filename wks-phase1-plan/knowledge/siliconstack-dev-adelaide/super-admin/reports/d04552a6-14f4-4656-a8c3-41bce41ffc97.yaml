@@ -1,0 +1,44 @@
+runId: d04552a6-14f4-4656-a8c3-41bce41ffc97
+previous: 2e68b46a-a934-49e9-8d5e-0681fa160c81
+rows:
+  - route: /marketing/campaign-manager/campaign-request/:recordId
+    captured: true
+    elements: 2
+  - route: /marketing/templates/call-script/:recordId
+    captured: true
+    elements: 2
+  - route: /marketing/templates/whats-app/:recordId
+    captured: true
+    elements: 2
+  - route: /marketing/templates/sms/:recordId
+    captured: true
+    elements: 2
+  - route: /marketing/templates/email/:recordId
+    captured: true
+    elements: 2
+  - route: /automations/touchpoints/:recordId
+    captured: false
+    reason: AUTH_REQUIRED
+  - route: /settings/organisation-settings/setup-wizard
+    captured: false
+    reason: redirect
+  - route: /settings/organisation-settings/user-management
+    captured: false
+    reason: redirect
+  - route: /settings/global-settings/add-remove-user
+    captured: true
+    elements: 68
+  - route: /marketing/templates/internal/:recordId
+    captured: true
+    elements: 2
+  - route: /settings/global-settings/organisation-groups/:recordId
+    captured: true
+    elements: 2
+  - route: /settings/global-settings/coupon/:recordId
+    captured: true
+    elements: 2
+  - route: /settings/global-settings/service-plans/:recordId
+    captured: true
+    elements: 2
+remaining: 0
+scope: Observed permitted links. Numeric record URLs sampled once per route template.

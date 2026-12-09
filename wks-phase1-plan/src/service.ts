@@ -13,7 +13,9 @@ function summary(r: RecordData) {
     code: r.code,
     message: r.code ?? r.status,
     details: {
-      visited: r.progress.done.length,
+      visited: r.progress.done.length - (r.progress.skipped ?? 0),
+      skipped: r.progress.skipped ?? 0,
+      activePage: r.progress.activePage,
       pending: r.progress.queue.length,
       actions: r.graph.actions,
       limitations: [...new Set(r.progress.issues)],
@@ -27,7 +29,7 @@ export class ScannerService {
     string,
     { abort: AbortController; promise: Promise<Summary> }
   >();
-  private constructor(private readonly settings: Settings) {}
+  constructor(private readonly settings: Settings) {}
   static async fromFile(file: string, root?: string) {
     return new ScannerService(await loadConfig(file, root));
   }
@@ -112,6 +114,8 @@ export class ScannerService {
   }
   async report(id: string) {
     const r = await this.record(id);
-    return r.directory ? (await openKnowledge(r.directory)).report : summary(r);
+    return r.directory && ["complete", "partial"].includes(r.status)
+      ? (await openKnowledge(r.directory)).report
+      : summary(r);
   }
 }

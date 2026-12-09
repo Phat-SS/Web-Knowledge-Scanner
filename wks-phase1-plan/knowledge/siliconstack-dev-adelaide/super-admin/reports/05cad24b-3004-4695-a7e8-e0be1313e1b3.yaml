@@ -1,0 +1,51 @@
+runId: 05cad24b-3004-4695-a7e8-e0be1313e1b3
+baseline: 1d30711d-8329-4993-9cef-f11a1c0c1aef
+actions: 0
+rows:
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Observed tab availability
+    stateId: p-a1bdb471efbdfc26164178cb.350ecf0b04af2e4201212964
+    elements: 3
+issues:
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Sales
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:has-text("Sales"):not(:has-text("After Sales"))'
+      id: 50cf80680f39dd118a07e3b1
+      count: 1
+      identityMatch: true
+      status: VERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: After Sales
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:has-text("After Sales")'
+      id: ac8c7348e3ba25c85f3ab656
+      count: 1
+      identityMatch: true
+      status: VERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Parts
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:has-text("Parts")'
+      id: 563fcd34f03f2bcfc4bfd947
+      count: 1
+      identityMatch: true
+      status: VERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null

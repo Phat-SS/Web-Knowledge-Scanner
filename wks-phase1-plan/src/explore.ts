@@ -15,6 +15,7 @@ type Rule = Config["discovery"]["actionRules"][number];
 export interface Exploration {
   edges: Edge[];
   attempts: string[];
+  discoveredRoutes?: Record<string, string>;
   pending: string | null;
   actions: number;
   scrolls: number;
@@ -35,6 +36,15 @@ export function elementRoot(page: Page, e: ElementInfo): Root {
   for (const selector of e.scope.containerChain) root = locate(root, selector);
   return root;
 }
+function matchesRule(candidate: ElementInfo["locators"][number], rule: Rule) {
+  return (
+    candidate.status === "VERIFIED" &&
+    candidate.strategy === rule.strategy &&
+    (candidate.strategy === "role"
+      ? candidate.exact === true && candidate.name === rule.value
+      : candidate.value === rule.value)
+  );
+}
 function allowed(s: Settings, page: Page, x: Capture, e: ElementInfo) {
   const c = s.config,
     u = routeUrl(c, page.url());
@@ -47,15 +57,17 @@ function allowed(s: Settings, page: Page, x: Capture, e: ElementInfo) {
   )
     return;
   return c.discovery.actionRules.find((rule) => {
+    if (
+      rule.intent === "discover_route" &&
+      (!c.discovery.followDiscoveredRoutes ||
+        rule.action !== "click" ||
+        !["menuitem", "link"].includes(e.role))
+    )
+      return false;
     if (rule.route !== new URL(u).pathname || rule.stateId !== x.state.stateId)
       return false;
     const matches = x.state.elements.filter((element) =>
-      element.locators.some(
-        (candidate) =>
-          candidate.strategy === rule.strategy &&
-          candidate.value === rule.value &&
-          candidate.status === "VERIFIED",
-      ),
+      element.locators.some((candidate) => matchesRule(candidate, rule)),
     );
     return (
       matches.length === 1 &&
@@ -73,12 +85,7 @@ async function perform(
 ) {
   await checkPage(page, s);
   if (allowed(s, page, x, e) !== r) fail("POLICY_DENIED");
-  const candidate = e.locators.find(
-    (l) =>
-      l.strategy === r.strategy &&
-      l.value === r.value &&
-      l.status === "VERIFIED",
-  );
+  const candidate = e.locators.find((l) => matchesRule(l, r));
   if (!candidate) fail("POLICY_DENIED");
   const loc = locate(elementRoot(page, e), candidate);
   if ((await loc.count()) !== 1) fail("POLICY_DENIED");
@@ -132,6 +139,7 @@ export function explorer(
     await checkPage(page, s);
     return x;
   };
+  let rememberLink: ((url: string, depth: number) => void) | undefined;
   const add = (x: Capture, depth: number) => {
     if (!p.captures.some((a) => a.state.stateId === x.state.stateId)) {
       const states = p.captures.filter(
@@ -146,18 +154,7 @@ export function explorer(
       p.captures.push(x);
       p.issues.push(...x.issues);
       if (d.followDiscoveredRoutes)
-        for (const link of x.links) {
-          if (p.queue.some((i) => i.url === link) || p.done.includes(link))
-            continue;
-          if (p.queue.length >= d.maxPages) {
-            p.issues.push("frontier_cap");
-            break;
-          }
-          // Dynamic-state links are discovered at the depth of their source transition.
-          if (depth + 1 <= d.maxDepth)
-            p.queue.push({ url: link, depth: depth + 1 });
-          else p.issues.push("frontier_cap");
-        }
+        for (const link of x.links) rememberLink?.(link, depth + 1);
     }
   };
   type Step = { stateId: string; elementId: string; rule: Rule };
@@ -171,8 +168,25 @@ export function explorer(
     check();
     if (visited.has(parent.state.stateId)) return;
     visited.add(parent.state.stateId);
-    for (const e of parent.state.elements) {
-      const r = allowed(s, page, parent, e);
+    let restoreSource = false;
+    const entries = parent.state.elements.map((e) => ({
+      e,
+      r: allowed(s, page, parent, e),
+    }));
+    if (
+      page === run.page &&
+      d.exploreActions &&
+      d.followDiscoveredRoutes &&
+      !entries.some(({ r }) => r?.intent === "discover_route") &&
+      d.actionRules.some(
+        (rule) =>
+          rule.intent === "discover_route" &&
+          rule.route === new URL(url).pathname,
+      )
+    ) {
+      p.issues.push("menu_rules_unmatched");
+    }
+    for (const { e, r } of entries) {
       if (
         !r &&
         ![
@@ -202,11 +216,17 @@ export function explorer(
         pagination = parent.state.components.some(
           (a) => a.type === "pagination" && a.elementId === e.elementId,
         );
-      if (g.attempts.includes(key)) continue;
+      if (g.attempts.includes(key)) {
+        const destination = g.discoveredRoutes?.[key];
+        if (destination) rememberLink?.(destination, depth + 1);
+        continue;
+      }
+      const useSource =
+        r.intent === "discover_route" && page === run.page && !replay.length;
       if (
         depth >= d.maxDepth ||
         g.actions >= d.maxActions ||
-        run.ctx.pages().length >= d.maxTabs ||
+        (!useSource && run.ctx.pages().length >= d.maxTabs) ||
         (r.action === "scroll" && g.scrolls >= d.maxScrolls) ||
         (pagination && g.pagination >= d.maxPaginationSteps)
       ) {
@@ -215,14 +235,21 @@ export function explorer(
         continue;
       }
       check();
-      // Isolate siblings. Reconstruct this branch on a fresh owned tab and verify
-      // every replay state. Late popups from another opener cannot match this tab.
-      const branch = await run.ctx.newPage();
+      // Navigation rules restore the source tab between siblings. Other actions
+      // replay their verified state on an isolated tab.
+      const branch = useSource ? page : await run.ctx.newPage();
       const children = new Set<Page>();
-      branch.on("popup", (child) => children.add(child));
+      const trackPopup = (child: Page) => {
+        children.add(child);
+      };
+      branch.on("popup", trackPopup);
       try {
-        await visitProtected(branch, s, url);
-        let x = await observe(branch);
+        let x = parent;
+        if (!useSource || restoreSource) {
+          await visitProtected(branch, s, url);
+          x = await observe(branch);
+          if (useSource) restoreSource = false;
+        }
         for (const step of replay) {
           const source = x.state.elements.find(
             (el) => el.elementId === step.elementId,
@@ -250,11 +277,42 @@ export function explorer(
           await perform(branch, x, source, step.rule, s);
           x = await observe(branch);
         }
-        if (x.state.fingerprint !== parent.state.fingerprint)
+        // A restored dashboard may settle into a different approved state.
+        // Match the original control against a live, state-specific rule.
+        const bindMenu = (snapshot: Capture) => {
+          if (routeUrl(c, branch.url()) !== routeUrl(c, url)) return;
+          const candidates = snapshot.state.elements.filter(
+            (el) =>
+              el.role === e.role &&
+              el.semanticName === e.semanticName &&
+              el.attributes.tag === e.attributes.tag &&
+              el.locators.some((l) => matchesRule(l, r)),
+          );
+          if (candidates.length !== 1) return;
+          const element = candidates[0];
+          const rule = allowed(s, branch, snapshot, element);
+          if (
+            rule?.intent === r.intent &&
+            rule.action === r.action &&
+            rule.strategy === r.strategy &&
+            rule.value === r.value
+          )
+            return { element, rule };
+        };
+        let live = x.state.elements.find((el) => el.elementId === e.elementId);
+        let liveRule = r;
+        if (useSource) {
+          let match = bindMenu(x);
+          if (!match) {
+            x = await observe(branch);
+            match = bindMenu(x);
+          }
+          if (!match) fail("POLICY_DENIED");
+          live = match.element;
+          liveRule = match.rule;
+        } else if (x.state.fingerprint !== parent.state.fingerprint) {
           fail("POLICY_DENIED");
-        const live = x.state.elements.find(
-          (el) => el.elementId === e.elementId,
-        );
+        }
         if (!live) fail("POLICY_DENIED");
         g.attempts.push(key);
         g.pending = key;
@@ -278,7 +336,39 @@ export function explorer(
           actionId: key,
           result: "approved",
         });
-        await perform(branch, x, live, r, s);
+        const sourceUrl = branch.url();
+        if (useSource) restoreSource = true;
+        await perform(branch, x, live, liveRule, s);
+        if (r.intent === "discover_route") {
+          await branch.waitForURL((u) => u.href !== sourceUrl, {
+            timeout: c.browser.timeoutMs,
+          });
+          const destination = routeUrl(c, branch.url());
+          if (!destination) {
+            const target = new URL(branch.url());
+            const login = new URL(c.auth.loginUrl);
+            if (
+              target.origin === login.origin &&
+              target.pathname === login.pathname
+            )
+              fail("AUTH_REQUIRED");
+            await visitProtected(branch, s, url);
+            g.edges.push({ ...edge, reason: "menu_destination_out_of_scope" });
+            p.issues.push("menu_destination_out_of_scope");
+            g.pending = null;
+            checkpoint();
+            continue;
+          }
+          await checkPage(branch, s);
+          if (destination === routeUrl(c, sourceUrl) || children.size)
+            fail("POLICY_DENIED");
+          (g.discoveredRoutes ??= {})[key] = destination;
+          rememberLink?.(destination, depth + 1);
+          // The queue owns the destination capture and its page budget.
+          g.pending = null;
+          checkpoint();
+          continue;
+        }
         if (popup && !(await popup)) fail("LIMIT");
         const target = await observe(branch);
         if (children.size) {
@@ -358,13 +448,24 @@ export function explorer(
         checkpoint();
         if (codeOf(err) === "AUTH_REQUIRED" || codeOf(err) === "CANCELLED")
           throw err;
+        if (useSource) {
+          restoreSource = true;
+          continue;
+        }
         return;
       } finally {
         for (const child of children) await child.close().catch(() => {});
-        await branch.close().catch(() => {});
+        branch.off("popup", trackPopup);
+        if (!useSource) await branch.close().catch(() => {});
       }
     }
   }
-  return async (x: Capture, item: Item) =>
-    walk(run.page, x, item.url, [], item.depth);
+  return async (
+    x: Capture,
+    item: Item,
+    remember?: (url: string, depth: number) => void,
+  ) => {
+    rememberLink = remember;
+    await walk(run.page, x, item.url, [], item.depth);
+  };
 }

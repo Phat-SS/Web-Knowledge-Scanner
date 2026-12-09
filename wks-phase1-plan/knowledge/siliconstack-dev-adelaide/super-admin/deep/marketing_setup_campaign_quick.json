@@ -1,0 +1,899 @@
+{
+ "route": "/marketing/setup-campaign-quick",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/marketing/setup-campaign-quick",
+ "scannedAt": "2026-12-09T17:07:49.340Z",
+ "status": 200,
+ "finalUrl": "/marketing/setup-campaign-quick",
+ "redirected": false,
+ "loadMs": 7489,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Quick Campaign Setup",
+   "Campaign Details",
+   "Content",
+   "Tell us about your campaign before adding content.",
+   "Summary"
+  ],
+  "tabs": [],
+  "buttons": [
+   {
+    "text": "Continue",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Continue",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Continue",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Continue"
+    }
+   }
+  ],
+  "formItems": [
+   {
+    "label": "Campaign Name",
+    "forId": null,
+    "required": true,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Campaign Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Template ID",
+    "forId": null,
+    "required": true,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Template ID",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Campaign Type",
+    "forId": null,
+    "required": true,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_0",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_0",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Campaign Type",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_0"
+    }
+   },
+   {
+    "label": "Campaign Categories",
+    "forId": null,
+    "required": true,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_1",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_1",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Campaign Categories",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_1"
+    }
+   },
+   {
+    "label": "Grouping",
+    "forId": null,
+    "required": false,
+    "kind": "multiselect",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_2",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_2",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Grouping",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_2"
+    }
+   },
+   {
+    "label": "Tags",
+    "forId": null,
+    "required": false,
+    "kind": "multiselect",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_3",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_3",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Tags",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_3"
+    }
+   },
+   {
+    "label": "Description",
+    "forId": null,
+    "required": false,
+    "kind": "textarea",
+    "placeholder": null,
+    "maxLength": "1000",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Description",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   }
+  ],
+  "tables": [],
+  "links": [],
+  "empty": false,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Campaign Name",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Campaign Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Template ID",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Template ID",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Campaign Type",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_0",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_0",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Campaign Type",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_0"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Campaign Categories",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_1",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_1",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Campaign Categories",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_1"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Grouping",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_2",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_2",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Grouping",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_2"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Tags",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_3",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_3",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Tags",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_3"
+    }
+   },
+   {
+    "tag": "textarea",
+    "type": null,
+    "role": null,
+    "label": "Description",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "1000",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Description",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee",
+    "_et"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 3
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/tags",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/common/cg-types",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/common/cg-categories",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/grouping",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "type",
+    "index",
+    "active"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 1
+  }
+ ],
+ "tabs": [],
+ "dialogs": []
+}

@@ -25,7 +25,7 @@ export function newRun(
   };
 }
 export async function execute(s: Settings, runId: string, signal: AbortSignal) {
-  const run = await openBrowser(s, "reuse");
+  const run = await openBrowser(s, "reuse", runId);
   try {
     const j = await journal(s.privateRoot);
     try {
@@ -57,6 +57,9 @@ export async function execute(s: Settings, runId: string, signal: AbortSignal) {
         if (stop.aborted) fail("CANCELLED");
         await visitProtected(run.page, s, s.config.auth.checkUrl);
         const previous = await current(s);
+        const published = previous && j.find(previous.index.runId);
+        const samePolicy = published?.policy === r.policy;
+        if (samePolicy) r.progress.completed ??= published.progress.completed;
         // Revalidate previously observed transition neighbours only when route
         // discovery is enabled and the concrete route is still approved.
         if (
@@ -106,21 +109,34 @@ export async function execute(s: Settings, runId: string, signal: AbortSignal) {
           checkpoint,
           runId,
         );
-        await crawl(run, s, r.progress, stop, checkpoint, explore, runId);
+        await crawl(
+          run,
+          s,
+          r.progress,
+          stop,
+          checkpoint,
+          explore,
+          runId,
+          r.incremental,
+        );
         if (stop.aborted) fail("CANCELLED");
-        if (!r.progress.captures.length) fail("RUNTIME_ERROR");
+        if (!r.progress.captures.length && !(previous && r.progress.skipped))
+          fail("RUNTIME_ERROR");
         const b = buildBundle(
           s,
           runId,
           r.progress,
           r.graph,
-          r.incremental || r.progress.issues.length ? previous : undefined,
+          samePolicy || r.incremental || r.progress.issues.length
+            ? previous
+            : undefined,
         );
         b.report.counts.scanDurationMs = Date.now() - started;
         r.directory = await publish(s, b);
         r.status = b.report.status;
         checkpoint();
       } catch (e) {
+        delete r.progress.activePage;
         r.code = signal.aborted
           ? "CANCELLED"
           : timer.aborted

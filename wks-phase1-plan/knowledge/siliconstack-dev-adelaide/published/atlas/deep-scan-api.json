@@ -1,0 +1,5788 @@
+{
+ "generatedAt": "2026-12-09T17:30:02.891Z",
+ "endpoints": [
+  {
+   "method": "GET",
+   "path": "/_packages/importmap.json",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/app_config/json/{n}/",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "fedcm"
+   ],
+   "pages": [
+    "/settings/organisation-settings/third-party-integrations"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/communication-hub/api/v1/email-signatures",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "success",
+    "data",
+    "traceId",
+    "timestamp"
+   ],
+   "pages": [
+    "/communication-hub"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/communication-hub/api/v1/inbox/conversations",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "tab"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "success",
+    "data",
+    "traceId",
+    "timestamp"
+   ],
+   "pages": [
+    "/communication-hub"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/amenities",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/global-amenities"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/countries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "dialCode",
+    "currencyCode"
+   ],
+   "pages": [
+    "/lead-management/create-by-vn",
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/crc-dispositions",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "type"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/task-outcome"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/grouping",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe",
+    "Type"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "type",
+    "index",
+    "active"
+   ],
+   "pages": [
+    "/marketing/campaign-gallery",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/survey-questions",
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/opt-out-categories-by-tenant",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "categoryCode",
+    "categoryName",
+    "country"
+   ],
+   "pages": [
+    "/reports/opt-out"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/opt-out-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "type"
+   ],
+   "pages": [
+    "/reports/opt-out"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/organisation-status",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "name",
+    "value"
+   ],
+   "pages": [
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/organisation-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/organization",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "entityContext",
+    "brand",
+    "companyCode"
+   ],
+   "pages": [
+    "/dashboard",
+    "/reports/click-through-dashboard",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/settings/global-settings/automation-list-approval-queue"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/organization/reply-to-email",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "replyToEmail"
+   ],
+   "pages": [
+    "/communication-hub"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/postcode",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "stateId",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "postcode",
+    "countryCode"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/state",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "pages": [
+    "/dashboard",
+    "/lead-management/create-by-vn",
+    "/reports/global-reports/lms-global-report",
+    "/reports/lms-report",
+    "/settings/global-settings/organisation-management",
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/suburb",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "pageSize",
+    "stateId"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/common/timezones",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/crc-call-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/crc-call-type"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/crc-dispositions",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/crc-disposition"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/dealer-groups",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "count"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/organisation-groups"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/entity-management/dealership",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/marketing/campaign-pipeline",
+    "/reports/opt-out"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/entity-management/site",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/marketing/campaign-pipeline"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/organisations",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/organisation-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/organisations/informations",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "cdsId",
+    "currentStep",
+    "fakeEmail",
+    "replyToEmail",
+    "googleMapUrl",
+    "groups",
+    "id",
+    "licenseNumber",
+    "mainBrands",
+    "name",
+    "xTimeCode",
+    "organizationDepartments",
+    "status",
+    "step",
+    "websiteProvider",
+    "websiteProviderEmail",
+    "websiteProviderPhone",
+    "websiteUrl",
+    "timezone",
+    "country",
+    "stateCode",
+    "emailDomain",
+    "isEmailDomainVerified",
+    "isReadOnly",
+    "osbId"
+   ],
+   "pages": [
+    "/call-centre",
+    "/dashboard",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/declined-repair",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/teleservice-report",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/teleservice/teleservice-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/organisations/steps",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "name",
+    "step",
+    "currentStep"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/core/organisations/steps",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [
+    "name",
+    "step",
+    "currentStep"
+   ],
+   "responseKeys": [
+    "currentStep",
+    "name",
+    "step"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/query-preset",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/settings/global-settings/list-builder-components"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/query-preset/setting-template/{n}",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "name",
+    "label",
+    "count",
+    "key",
+    "subfields"
+   ],
+   "pages": [
+    "/settings/global-settings/list-builder-components"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/task-reasons",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/unsatisfaction-reason"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/tenants/customer",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/exclusion-customers"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/tenants/get-template",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/global-settings/exclusion-customers"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/user-preset",
+   "shell": false,
+   "statuses": [
+    200,
+    204
+   ],
+   "queryKeys": [
+    "type"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "type",
+    "preset",
+    "createdBy",
+    "createdAt",
+    "updatedBy",
+    "updatedAt"
+   ],
+   "pages": [
+    "/call-centre",
+    "/customers/customer-list",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/task-management",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "PUT",
+   "path": "/core/user-preset",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [
+    "type",
+    "preset"
+   ],
+   "responseKeys": [
+    "id",
+    "preset",
+    "createdBy",
+    "createdAt",
+    "updatedBy",
+    "updatedAt"
+   ],
+   "pages": [
+    "/customers/customer-list"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/version/latest",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/core/weblink-categories",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/global-weblinks"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/amenity-settings",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealers-amenities"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/appearance-setting",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/common/contacts",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/common/crc-dispositions",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "rescheduled",
+    "unlimitedReschedules",
+    "badExperience",
+    "bookingInfo",
+    "reason",
+    "privacy"
+   ],
+   "pages": [
+    "/call-centre",
+    "/customers/customer-list"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/common/crc-reasons",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "tenantId"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealers-crc-dispositions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/contacts",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/crc-settings/dispositions",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "selectedId",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealers-crc-dispositions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/crc-settings/reasons",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/reason-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/customer-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "retail",
+    "smallBusiness",
+    "b2B"
+   ],
+   "pages": [
+    "/settings/organisation-settings/type-of-customer"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "programName",
+    "pointConversion",
+    "expiredDuration",
+    "retiredDuration",
+    "autoEnroll",
+    "welcomeEmail",
+    "welcomeEmailTemplateId",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "createdBy",
+    "updatedBy",
+    "pointName"
+   ],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty/awards",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty/benefits",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty/events",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty/redemptions",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/loyalty/tiers",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/loyalty-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/opt-out",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/reports/opt-out"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/sms/unread-count",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/sss-configuration",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/satisfaction-service-link"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/stores",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/store-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/vehicles/tracking-status-vehicle",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/reports/vehicle-ownership-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/dealer/weblinks",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/setup-wizard/information"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/g/collect",
+   "shell": true,
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "_ee",
+    "tfd",
+    "ae",
+    "epn.percent_scrolled",
+    "_et",
+    "dr"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/identity/activity",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/common/roles",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "isOrganizationLevel"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "roleCode",
+    "roleName"
+   ],
+   "pages": [
+    "/settings/global-settings/add-remove-user",
+    "/settings/organisation-settings/user-management/users"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/common/users",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/campaign-pipeline"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/common/users-by-operation-code",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "operationCode"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "email",
+    "userName",
+    "fullName"
+   ],
+   "pages": [
+    "/communication-hub"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/emergency-plan/dealerships",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/emergency-plan"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/groups",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/user-group-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/organization-users",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/user-management/users"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/roles",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/role-customisation"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/self/operations",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/sessions/current",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/user-profile",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/users",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/add-remove-user"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/appointment-type",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/lead-appointment-type"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/default-salesowners",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "firstName",
+    "lastName",
+    "email",
+    "fullName",
+    "userName"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-default-sale-owner"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/general",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe",
+    "Brand"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "status",
+    "stage",
+    "source",
+    "type",
+    "score",
+    "preferredContactMethod",
+    "stageStatus"
+   ],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/products",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "description",
+    "vehicleMakeId",
+    "vehicleMakeCode",
+    "vehicleModelId",
+    "vehicleModelCode",
+    "vehicleVariantId",
+    "vehicleVariantCode",
+    "vehicleYear"
+   ],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/sales-owner",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/score",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/source",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "typeId",
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/stage",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "key",
+    "name"
+   ],
+   "pages": [
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/reports/global-reports/lms-global-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/common/type",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/kpi-leaderboards",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "periodType",
+    "periodYear",
+    "periodNumber",
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "period",
+    "hasPublishedPlan",
+    "weightSet",
+    "weightSetMessage",
+    "metrics",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/dashboard",
+    "/reports/kpi-leaderboard"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/kpi-plans",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "periodType",
+    "page",
+    "pageSize",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/kpi-setup"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/kpi-weight-sets",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/kpi-weights"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/lead-settings",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "data"
+   ],
+   "pages": [
+    "/settings/organisation-settings/setup-default-sale-owner"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/leads/list-view",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "wonLostCount",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/lead-management",
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/lms/leads/report-view",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/dashboard",
+    "/reports/global-reports/lms-global-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/assets",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "count",
+    "page",
+    "pageSize",
+    "sort",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/global-assets",
+    "/settings/organisation-settings/organisation-template-assets"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/assets/types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "noOfAsset",
+    "icon",
+    "orderIndex"
+   ],
+   "pages": [
+    "/settings/global-settings/global-assets",
+    "/settings/organisation-settings/organisation-template-assets"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/automation-setting",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/automations"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/banner-galleries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/banner-settings"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/campaign-blackouts",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/campaign-launch-blackouts"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/campaign-entries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/campaign-manager"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/campaign-entries/calendar",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "Date"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/campaign-calendar"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/campaign-galleries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/campaign-gallery"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/campaign-pipelines",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "customCount",
+    "results"
+   ],
+   "pages": [
+    "/marketing/campaign-pipeline"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/approval-queue/automation-names",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "name",
+    "code"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-list-approval-queue"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/banner-galleries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "description",
+    "position",
+    "imageUrl",
+    "url",
+    "buttonLabel"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/marketing/campaign-gallery"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/batches",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "organisationId",
+    "triggerWorkFlow",
+    "listWorkFlowIds",
+    "isApprovalQueue",
+    "triggerCode",
+    "isApproved",
+    "crcEnable"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-list-approval-queue"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/campaign-blackouts",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "beginDate",
+    "endDate",
+    "isForCampaign",
+    "isForTouchpoint",
+    "isPeriod",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "createdBy",
+    "updatedBy"
+   ],
+   "pages": [
+    "/marketing/campaign-pipeline"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/campaign-entries-status",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-manager"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/cg-categories",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/reports/global-reports/task-management-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/cg-mediums",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/cg-tags",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/campaign-gallery"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/cg-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/click-through-campaigns",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "StartDate",
+    "EndDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "launchDate"
+   ],
+   "pages": [
+    "/reports/click-through"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/click-through-category-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "categoryCode",
+    "categoryName"
+   ],
+   "pages": [
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/full-roi"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/coupon-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "count",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/settings/global-settings/coupon"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/global-campaign-subcategories",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "orderIndex",
+    "isDefault"
+   ],
+   "pages": [
+    "/reports/agent-leaderboard-report",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/outstanding-cases"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/group-variables",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/settings/global-settings/variable-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/lb-creators",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/lb-save-queries",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/lb-status",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/lb-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/lb-updators",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/medium-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/automations/touchpoints"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/organisation-batches",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "organisationId",
+    "triggerWorkFlow",
+    "listWorkFlowIds",
+    "isApprovalQueue",
+    "triggerCode",
+    "isApproved",
+    "crcEnable"
+   ],
+   "pages": [
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/parts-family-codes",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "familyCode",
+    "familyCodeName",
+    "active",
+    "displayName"
+   ],
+   "pages": [
+    "/marketing/setup-campaign"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/recommended-target-customers",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name"
+   ],
+   "pages": [
+    "/marketing/setup-campaign"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/template-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code"
+   ],
+   "pages": [
+    "/marketing/templates",
+    "/marketing/templates/add"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/trigger-categories",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code"
+   ],
+   "pages": [
+    "/marketing/templates",
+    "/marketing/templates/add"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/trigger-categories/surveys",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code"
+   ],
+   "pages": [
+    "/reports/survey-results",
+    "/settings/global-settings/survey-questions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/trigger-departments",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "key",
+    "description",
+    "amenityCategoryId",
+    "amenityCategoryName",
+    "orderIndex"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/reports/global-reports/task-management-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/common/unlayer/merge-tags",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "amenity",
+    "amenityFunction",
+    "other",
+    "vehicle",
+    "bsiPackage",
+    "ccmPackage",
+    "coupon",
+    "customer",
+    "image",
+    "loyalty",
+    "org",
+    "tyreCategory",
+    "weblink",
+    "booking",
+    "getUrl",
+    "lead",
+    "warranty",
+    "dealership",
+    "site",
+    "teleserviceBrakeCampaign",
+    "engineOilOffer"
+   ],
+   "pages": [
+    "/marketing/setup-campaign"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/coupons",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/coupon"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/active-notifications",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "source",
+    "listAssign",
+    "finishCall",
+    "totalCall",
+    "lastUpdatedTime",
+    "batch",
+    "priority"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/common/notification-asignments",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "triggerCategoryId",
+    "triggerCategoryName"
+   ],
+   "pages": [
+    "/call-centre/manage-reps"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/completed-calls",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/completed-calls/assignees",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "fullName",
+    "userName"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/completed-calls/notifications",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/completed-rate",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "todayGeneratedCount",
+    "todayCompletedCount",
+    "thisWeekGeneratedCount",
+    "thisWeekCompletedCount",
+    "thisMonthGeneratedCount",
+    "thisMonthCompletedCount"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/manage-reps",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "assignee",
+    "dateTimes",
+    "fullName"
+   ],
+   "pages": [
+    "/call-centre/manage-reps"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/manage-reps/dealer-agents",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "assignee",
+    "fullName"
+   ],
+   "pages": [
+    "/reports/dials-per-hour",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/manage-reps/settings/assignees",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "userName",
+    "fullName",
+    "isCallCenterReps"
+   ],
+   "pages": [
+    "/call-centre/manage-reps",
+    "/reports/agent-leaderboard-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/overall-call-effiency",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "todayGeneratedCount",
+    "todayCompletedCount",
+    "startDate",
+    "endDate"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/representatives",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "userName",
+    "fullName",
+    "finishCall",
+    "totalCall"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/summary",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "generatedCalls",
+    "completedCalls",
+    "rescheduledCalls",
+    "initiatedCalls",
+    "untouchedCalls",
+    "overdueCalls",
+    "rateOfCompletedCalls",
+    "rateOfOverdueCalls",
+    "startDate",
+    "endDate"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/summary/detail",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate",
+    "types"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "details",
+    "type"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/crc/uncomplete-count",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "total",
+    "yesterday"
+   ],
+   "pages": [
+    "/call-centre"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/list-builders",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/list-builder"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/surveys",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "count"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/survey-questions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/surveys/metric-thresholds",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "metric",
+    "code",
+    "target",
+    "warning",
+    "unit",
+    "active"
+   ],
+   "pages": [
+    "/settings/global-settings/survey-metric-thresholds"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/surveys/result",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/reports/survey-results"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/tags",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/settings/global-settings/tag-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/templates",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/marketing/templates",
+    "/marketing/templates/add"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/templates/internal/email-recipients",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/cc-alert-email-configuration"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/templates/used",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "templateId",
+    "templateName",
+    "isTest",
+    "type"
+   ],
+   "pages": [
+    "/reports/global-reports/email-sms-tracking-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/automations/touchpoints"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers/all-batches",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "fe",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "totalCount",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-list-approval-queue"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers/batches/automation-status-overview",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "FromDate",
+    "ToDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "summary",
+    "mediums"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-monitoring"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers/batches/empty-batch",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "FromDate",
+    "ToDate",
+    "Page",
+    "PageNumber",
+    "PageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "triggerId",
+    "tenantId",
+    "entityId",
+    "batchName",
+    "dealership",
+    "automation",
+    "runtime",
+    "triggerCategory",
+    "reason",
+    "totalRecords"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-monitoring"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers/batches/failed-null-recipients",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "FromDate",
+    "ToDate",
+    "Page",
+    "PageNumber",
+    "PageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "contactId",
+    "vin",
+    "dealership",
+    "automation",
+    "workflow",
+    "email",
+    "phone",
+    "medium",
+    "status",
+    "reason",
+    "batchCreatedAtLocal",
+    "totalRecords"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-monitoring"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/triggers/batches/not-generated",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "FromDate",
+    "ToDate",
+    "Page",
+    "PageNumber",
+    "PageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "triggerId",
+    "tenantId",
+    "entityId",
+    "batchName",
+    "dealership",
+    "automation",
+    "runtime",
+    "triggerCategory",
+    "reason",
+    "totalRecords"
+   ],
+   "pages": [
+    "/settings/global-settings/automation-monitoring"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/marketing/variable-mappings",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/variable-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/notification-hub/notifications/unread-count",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "shell": true,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "pages": [
+    "/automations/touchpoints",
+    "/call-centre",
+    "/call-centre/manage-reps",
+    "/communication-hub",
+    "/customers/customer-list",
+    "/customers/transient-customer",
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/marketing/campaign-calendar",
+    "/marketing/campaign-gallery",
+    "/marketing/campaign-manager",
+    "/marketing/campaign-pipeline",
+    "/marketing/list-builder",
+    "/marketing/setup-campaign",
+    "/marketing/setup-campaign-quick",
+    "/marketing/templates",
+    "/marketing/templates/add",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/review-management",
+    "/review-management/start-connecting",
+    "/settings/global-settings",
+    "/settings/global-settings/accessories",
+    "/settings/global-settings/add-remove-user",
+    "/settings/global-settings/automation-list-approval-queue",
+    "/settings/global-settings/automation-monitoring",
+    "/settings/global-settings/automations",
+    "/settings/global-settings/banner-settings",
+    "/settings/global-settings/campaign-launch-blackouts",
+    "/settings/global-settings/coupon",
+    "/settings/global-settings/crc-call-type",
+    "/settings/global-settings/crc-disposition",
+    "/settings/global-settings/emergency-plan",
+    "/settings/global-settings/exclusion-customers",
+    "/settings/global-settings/global-amenities",
+    "/settings/global-settings/global-assets",
+    "/settings/global-settings/global-weblinks",
+    "/settings/global-settings/lead-appointment-type",
+    "/settings/global-settings/list-builder-components",
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/organisation-groups",
+    "/settings/global-settings/organisation-management",
+    "/settings/global-settings/role-customisation",
+    "/settings/global-settings/service-plans",
+    "/settings/global-settings/survey-metric-thresholds",
+    "/settings/global-settings/survey-questions",
+    "/settings/global-settings/tag-management",
+    "/settings/global-settings/task-permissions",
+    "/settings/global-settings/teleservice-ticket",
+    "/settings/global-settings/unsatisfaction-reason",
+    "/settings/global-settings/variable-management",
+    "/settings/global-settings/vehicle-pricing",
+    "/settings/global-settings/vehicles",
+    "/settings/organisation-settings",
+    "/settings/organisation-settings/ai-agent-auto-reply",
+    "/settings/organisation-settings/appearance-settings",
+    "/settings/organisation-settings/cc-alert-email-configuration",
+    "/settings/organisation-settings/dealer-unsatisfaction-reason",
+    "/settings/organisation-settings/dealers-amenities",
+    "/settings/organisation-settings/dealers-crc-dispositions",
+    "/settings/organisation-settings/dealers-weblinks",
+    "/settings/organisation-settings/kpi-setup",
+    "/settings/organisation-settings/kpi-weights",
+    "/settings/organisation-settings/loyalty-settings",
+    "/settings/organisation-settings/organisation-template-assets",
+    "/settings/organisation-settings/reason-management",
+    "/settings/organisation-settings/reviews-configuration",
+    "/settings/organisation-settings/reviews-template",
+    "/settings/organisation-settings/satisfaction-service-link",
+    "/settings/organisation-settings/setup-default-sale-owner",
+    "/settings/organisation-settings/setup-wizard/information",
+    "/settings/organisation-settings/sss-alert-email-configuration",
+    "/settings/organisation-settings/store-management",
+    "/settings/organisation-settings/task-outcome",
+    "/settings/organisation-settings/third-party-integrations",
+    "/settings/organisation-settings/type-of-customer",
+    "/settings/organisation-settings/user-group-management",
+    "/settings/organisation-settings/user-management/users",
+    "/settings/organisation-settings/wep-email-configuration",
+    "/task-management",
+    "/teleservice/teleservice-report",
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/notification-hub/user-setting-notifications",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results"
+   ],
+   "pages": [
+    "/settings/global-settings/notification-permissions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/report/report-list",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "reports"
+   ],
+   "pages": [
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-count",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/dials-per-hour-report",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/global-campaign-count",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/kpi-leaderboard",
+    "/reports/lms-report",
+    "/reports/opt-out",
+    "/reports/organisation-reports",
+    "/reports/report-detail",
+    "/reports/survey-results",
+    "/reports/teleservice-report",
+    "/reports/vehicle-ownership-management",
+    "/teleservice/teleservice-report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/report/report-list/execution",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "name",
+    "crm_report_requestId"
+   ],
+   "bodyKeys": [
+    "parameters",
+    "reportId"
+   ],
+   "responseKeys": [
+    "parameters",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/dashboard",
+    "/lead-management",
+    "/lead-management/create-by-vn",
+    "/reports/agent-leaderboard-report",
+    "/reports/campaign-roi",
+    "/reports/click-through",
+    "/reports/click-through-dashboard",
+    "/reports/customer-recovery",
+    "/reports/declined-repair",
+    "/reports/dials-per-hour",
+    "/reports/full-roi",
+    "/reports/global-reports/agent-leaderboard-report",
+    "/reports/global-reports/click-through-dashboard",
+    "/reports/global-reports/contact-centre-results",
+    "/reports/global-reports/email-sms-tracking-report",
+    "/reports/global-reports/full-roi",
+    "/reports/global-reports/lms-global-report",
+    "/reports/global-reports/outstanding-cases",
+    "/reports/global-reports/survey-report",
+    "/reports/global-reports/task-management-report",
+    "/reports/global-reports/teleservice-report",
+    "/reports/historical",
+    "/reports/lms-report",
+    "/reports/teleservice-report",
+    "/teleservice/teleservice-report"
+   ]
+  },
+  {
+   "method": "POST",
+   "path": "/report/report-list/execution/multi",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "name",
+    "crm_report_requestId"
+   ],
+   "bodyKeys": [
+    "parameters",
+    "reportId"
+   ],
+   "responseKeys": [
+    "parameters",
+    "results"
+   ],
+   "pages": [
+    "/reports/campaign-count",
+    "/reports/global-reports/global-campaign-count"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/reviews/review-settings",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "pages": [
+    "/settings/organisation-settings/reviews-configuration"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/reviews/review-settings/connection-status",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isConnected",
+    "isPulling"
+   ],
+   "pages": [
+    "/review-management",
+    "/review-management/start-connecting"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/reviews/review-templates",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/reviews-template"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/all-task-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code",
+    "tenantId",
+    "isActive"
+   ],
+   "pages": [
+    "/reports/global-reports/task-management-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/assigned-users",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "email",
+    "fullName"
+   ],
+   "pages": [
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/filter-assigned-users",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "email",
+    "fullName"
+   ],
+   "pages": [
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/filter-assigned-users-global",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "email",
+    "fullName"
+   ],
+   "pages": [
+    "/reports/global-reports/task-management-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/task-priorities",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code",
+    "level"
+   ],
+   "pages": [
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/task-statuses",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/settings/organisation-settings/task-outcome"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/common/task-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "isGlobal",
+    "onlyAccessible"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "code",
+    "tenantId",
+    "isActive"
+   ],
+   "pages": [
+    "/settings/global-settings/notification-permissions",
+    "/settings/global-settings/task-permissions",
+    "/settings/organisation-settings/task-outcome",
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/task-outcome",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "key",
+    "name",
+    "count",
+    "page",
+    "pageSize",
+    "taskOutcomes"
+   ],
+   "pages": [
+    "/settings/organisation-settings/task-outcome"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/task-permissions/task-types/OSB/subscribers",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "sort"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "taskTypeCode",
+    "accessCount",
+    "subscriberCount",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/task-permissions"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/task-reason",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/organisation-settings/dealer-unsatisfaction-reason"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/task-management/task/list-view",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "fe",
+    "group"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "page",
+    "pageSize",
+    "results"
+   ],
+   "pages": [
+    "/task-management"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/filters/notification-report-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "teleserviceType"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name",
+    "medium"
+   ],
+   "pages": [
+    "/reports/global-reports/teleservice-report",
+    "/reports/teleservice-report",
+    "/teleservice/teleservice-report"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/filters/notification-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "teleserviceType"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name",
+    "medium"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/filters/reported-issues",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "teleserviceType"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/filters/suppression-reasons",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/filters/teleservice-types",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "code",
+    "name"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/teleservice-visibility-configs",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "statusCode",
+    "count",
+    "results",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl"
+   ],
+   "pages": [
+    "/settings/global-settings/teleservice-ticket"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/tickets",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize",
+    "teleserviceType",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "statusCode",
+    "count",
+    "results",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/teleservice/tickets/feedbacks",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isChangeAllowed",
+    "isAllowedTarget",
+    "feedbackCode",
+    "feedbackMessage",
+    "feedbackCategory"
+   ],
+   "pages": [
+    "/teleservice/ticket-review"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/common/vehicle-makes",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "alias",
+    "imageUrl"
+   ],
+   "pages": [
+    "/lead-management/create-by-vn"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/service-plans",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/service-plans"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/vehicle-makes",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/vehicles"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/vehicle-models/vehicle-make/{n}",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/vehicles"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/vehicle-parts-accessories-prices",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/accessories"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/vehicle-prices",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/vehicle-pricing"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/vehicle/vehicle-years/vehicle-model/{n}",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "pages": [
+    "/settings/global-settings/vehicles"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/wa/api/v1/business/accounts",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "success",
+    "data"
+   ],
+   "pages": [
+    "/settings/organisation-settings/third-party-integrations"
+   ]
+  },
+  {
+   "method": "GET",
+   "path": "/zalo-auth/provider",
+   "shell": false,
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isConnected",
+    "name",
+    "officalAccountId",
+    "avatar"
+   ],
+   "pages": [
+    "/settings/organisation-settings/third-party-integrations"
+   ]
+  }
+ ]
+}

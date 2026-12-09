@@ -1,0 +1,47 @@
+runId: d11f5c52-3f25-4e9d-a9e4-5aea403f03a9
+baseline: e6da0718-a499-467d-be60-dcbe87674cea
+actions: 0
+rows: []
+issues:
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Sales
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:text-is("Sales")'
+      id: ef399c68c720b4d0f633fa7b
+      count: 0
+      identityMatch: false
+      status: UNVERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: After Sales
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:text-is("After Sales")'
+      id: 6e7df3ab7020b188f06e0e17
+      count: 0
+      identityMatch: false
+      status: UNVERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null
+  - route: /settings/organisation-settings/setup-wizard/information
+    state: Parts
+    reason: disabled
+    locator:
+      strategy: css
+      value: '[role=tab]:visible:text-is("Parts")'
+      id: 0f2438d532398b6adba89eab
+      count: 0
+      identityMatch: false
+      status: UNVERIFIED
+    ariaDisabled: "true"
+    nativeDisabled: false
+    selected: "false"
+    panelVisible: null

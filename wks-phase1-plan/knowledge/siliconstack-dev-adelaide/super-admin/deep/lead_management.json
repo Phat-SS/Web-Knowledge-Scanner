@@ -1,0 +1,823 @@
+{
+ "route": "/lead-management",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/lead-management",
+ "scannedAt": "2026-12-09T17:05:42.379Z",
+ "status": 200,
+ "finalUrl": "/lead-management",
+ "redirected": false,
+ "loadMs": 11167,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Lead Management Export Create New",
+   "Lead Management",
+   "No Data",
+   "Lead",
+   "Vehicle",
+   "Lead Status",
+   "Stage",
+   "Lead Type",
+   "Lead Score",
+   "Sales Owner",
+   "Enquiry Date",
+   "Updated Date",
+   "Action"
+  ],
+  "tabs": [],
+  "buttons": [
+   {
+    "text": "Export",
+    "type": "button",
+    "disabled": true,
+    "primary": false,
+    "danger": false,
+    "icon": "download",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Export",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Export",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name-contains",
+     "value": "Export"
+    }
+   },
+   {
+    "text": "Create New",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Create New",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Create New",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Create New"
+    }
+   },
+   {
+    "text": "",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "caret-down",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "Stage",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Stage",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Stage",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Stage"
+    }
+   },
+   {
+    "text": "Status",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Status",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Status",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Status"
+    }
+   },
+   {
+    "text": "Assign All Leads",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Assign All Leads",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Assign All Leads",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Assign All Leads"
+    }
+   },
+   {
+    "text": "Filters",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "filter",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Filters",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Filters",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name-contains",
+     "value": "Filters"
+    }
+   }
+  ],
+  "formItems": [],
+  "tables": [
+   {
+    "headers": [
+     "",
+     "",
+     "",
+     "Lead",
+     "Vehicle",
+     "Lead Status",
+     "Stage",
+     "Lead Type",
+     "Lead Score",
+     "Sales Owner",
+     "Enquiry Date",
+     "Updated Date",
+     "",
+     "Action"
+    ],
+    "rowCount": 0,
+    "sortable": [
+     "Lead",
+     "Vehicle",
+     "Lead Status",
+     "Lead Type",
+     "Lead Score",
+     "Sales Owner",
+     "Enquiry Date",
+     "Updated Date"
+    ],
+    "rowActions": [],
+    "pagination": false,
+    "filterIcons": 0
+   }
+  ],
+  "links": [],
+  "empty": true,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": "Search",
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Search",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Search"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 2
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee",
+    "_et"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 4
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 4
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 4
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/report/report-list",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "reports"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/general",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe",
+    "Brand"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "status",
+    "stage",
+    "source",
+    "type",
+    "score",
+    "preferredContactMethod",
+    "stageStatus"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/products",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "description",
+    "vehicleMakeId",
+    "vehicleMakeCode",
+    "vehicleModelId",
+    "vehicleModelCode",
+    "vehicleVariantId",
+    "vehicleVariantCode",
+    "vehicleYear"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/stage",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "key",
+    "name"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/sales-owner",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/score",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/source",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "typeId",
+    "code",
+    "name"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/common/type",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/lms/leads/list-view",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "wonLostCount",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 2
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/report/report-list/execution",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "name",
+    "crm_report_requestId"
+   ],
+   "bodyKeys": [
+    "parameters",
+    "reportId"
+   ],
+   "responseKeys": [
+    "parameters",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 4
+  }
+ ],
+ "tabs": [],
+ "dialogs": [
+  {
+   "trigger": "Create New",
+   "type": "error",
+   "error": "locator.click: Timeout 4000ms exceeded."
+  }
+ ]
+}

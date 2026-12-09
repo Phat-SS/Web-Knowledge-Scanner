@@ -23,3 +23,27 @@ node dist/cli/main.js validate --knowledge examples/knowledge => 0
 node dist/cli/main.js validate --knowledge knowledge/fixture/current => 0
 npm.cmd exec --yes --package=@modelcontextprotocol/inspector@0.17.2 -- mcp-inspector --cli --config inspector.json --server wks --method tools/list => 0
 git check-ignore --no-index .wks/private/scope/session.json .wks/private/scope/journal.sqlite playwright/.auth/session.json config/scanner.local.yaml .env knowledge/fixture/current => 0
+
+2026-12-09 persisted scan completion (local fixture)
+typecheck, lint, build => 0
+unit tests => 8 passed
+resume.e2e.test.ts => 2 passed; three scans visited start and end once each
+full e2e => 15 passed, 1 failed (persistent profile authentication)
+isolated retry of persistent profile authentication => passed
+
+Adelaide Mini Garage live menu discovery, 2026-12-09 (isolated output, maxPages=1, dashboard seed only)
+63d575ac-0eb4-4b62-b4d4-4c0aa4a8bba2: captured /dashboard?view=lms, clicked approved Task Management menu, queued /task-management.
+8fa00042-e107-48aa-a1d8-5f7bd53ea916: skipped dashboard, 0 actions, captured /task-management, 0 pending. Both reports partial.
+
+Adelaide Mini Garage live dashboard sibling menus (2026-12-09): maxPages=2, dashboard seed only, isolated published output.
+fed02275-b96a-4ed7-82cc-09af3b173f59 => all 11 configured menu clicks produced distinct approved routes; captured dashboard and Leads, 10 pending.
+d94b6f7f-e81d-452a-a179-b9c14dacc03e => skipped dashboard and Leads, 0 clicks, captured Task Management. Review Management capture returned RUNTIME_ERROR; excluded from completion markers. 8 pending.
+npm run build / typecheck / lint: passed. Unit: 8 passed. Explore + resume E2E: 4 passed. Focused multi-menu regression passed after final queue bound adjustment.
+
+2026-12-09 Adelaide Review Management continuation (same dashboard seed, publication, policy hash and maxPages=2 as d94b6f7f).
+Before fix: GET /reviews/review-settings/connection-status blocked, visible spinner, ready() timed out. After enabling the exact read, observed SPA redirect to /review-management/start-connecting during inventory.
+5bb26807-9eba-4ec2-bec4-37adb404f05b: skipped dashboard, Leads and Task Management; captured Review Management landing (44 elements) and Call Centre (59 elements); original /review-management URL marked completed. 0 actions, 7 pending, report partial; no RUNTIME_ERROR.
+Build, typecheck, lint and 5 CRM read-rule checks passed. Both resume E2E tests passed with vitest.e2e.config.ts.
+
+2026-12-09 redacted request_failed diagnostics: build, typecheck, lint passed; 9 unit tests passed, including simulated ECONNRESET with sensitive URL and exception fields.
+Adelaide targeted refresh 7dbfde64-e966-4fcc-b66a-e91302342bec: captured Data Integration Reports and Investment Reports, 112 elements each, 0 actions, no request_failed event or issue.

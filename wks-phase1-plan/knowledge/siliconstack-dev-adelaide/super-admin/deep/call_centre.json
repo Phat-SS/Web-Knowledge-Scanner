@@ -1,0 +1,2486 @@
+{
+ "route": "/call-centre",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/call-centre",
+ "scannedAt": "2026-12-09T17:02:17.334Z",
+ "status": 200,
+ "finalUrl": "/call-centre",
+ "redirected": false,
+ "loadMs": 9260,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Call Centre Call Dial Close",
+   "Call Centre",
+   "System Generated",
+   "Completed",
+   "Rescheduled",
+   "Initiated",
+   "Untouched",
+   "Overdue",
+   "Source",
+   "Batches",
+   "Assigned Rep",
+   "Progress",
+   "Priority",
+   "Name"
+  ],
+  "tabs": [
+   {
+    "text": "Overall",
+    "selected": true,
+    "disabled": false,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Overall",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Overall",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Overall",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Overall"
+    }
+   },
+   {
+    "text": "Completed Calls",
+    "selected": false,
+    "disabled": false,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Completed Calls",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Completed Calls",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Completed Calls",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Completed Calls"
+    }
+   },
+   {
+    "text": "Pending Calls (26)",
+    "selected": false,
+    "disabled": false,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Pending Calls (26)",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Pending Calls (26)",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Pending Calls (26)",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Pending Calls (26)"
+    }
+   }
+  ],
+  "buttons": [
+   {
+    "text": "Call",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Call",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Call",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Call"
+    }
+   },
+   {
+    "text": "Dial",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Dial",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Dial",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Dial"
+    }
+   },
+   {
+    "text": "Close",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Close",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Close",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Close"
+    }
+   },
+   {
+    "text": "Manage Reps",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Manage Reps",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Manage Reps",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Manage Reps"
+    }
+   }
+  ],
+  "formItems": [],
+  "tables": [
+   {
+    "headers": [
+     "",
+     "",
+     "Source",
+     "Batches",
+     "Assigned Rep",
+     "Progress",
+     "Priority",
+     "Name"
+    ],
+    "rowCount": 4,
+    "sortable": [
+     "",
+     "",
+     "Priority",
+     "Name"
+    ],
+    "rowActions": [
+     {
+      "tag": "a",
+      "text": "",
+      "aria": null,
+      "icon": null,
+      "href": "/call-centre/notifications/batches?sourceId=22442&source=Touchpoint"
+     }
+    ],
+    "pagination": false,
+    "filterIcons": 0
+   }
+  ],
+  "links": [
+   "/call-centre/notifications/batches?sourceId=22442&source=Touchpoint",
+   "/call-centre/notifications/batches?sourceId=22976&source=Touchpoint",
+   "/call-centre/notifications/batches?sourceId=22442&source=Touchpoint",
+   "/call-centre/notifications/batches?sourceId=22976&source=Touchpoint",
+   "/call-centre/manage-reps",
+   "/call-centre/crc-rep/[redacted-email]",
+   "/call-centre/crc-rep/[redacted-email]"
+  ],
+  "empty": false,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": null,
+    "role": null,
+    "label": null,
+    "placeholder": "Start date",
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Start date",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Start date"
+    }
+   },
+   {
+    "tag": "input",
+    "type": null,
+    "role": null,
+    "label": "~",
+    "placeholder": "End date",
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "End date",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "~",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "End date"
+    }
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 2
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/user-preset",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "type",
+    "preset",
+    "createdBy",
+    "createdAt",
+    "updatedBy",
+    "updatedAt"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/organisations/informations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "cdsId",
+    "currentStep",
+    "fakeEmail",
+    "replyToEmail",
+    "googleMapUrl",
+    "groups",
+    "id",
+    "licenseNumber",
+    "mainBrands",
+    "name",
+    "xTimeCode",
+    "organizationDepartments",
+    "status",
+    "step",
+    "websiteProvider",
+    "websiteProviderEmail",
+    "websiteProviderPhone",
+    "websiteUrl",
+    "timezone",
+    "country",
+    "stateCode",
+    "emailDomain",
+    "isEmailDomainVerified",
+    "isReadOnly",
+    "osbId"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 3
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/uncomplete-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "total",
+    "yesterday"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/overall-call-effiency",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "todayGeneratedCount",
+    "todayCompletedCount",
+    "startDate",
+    "endDate"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/summary",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "generatedCalls",
+    "completedCalls",
+    "rescheduledCalls",
+    "initiatedCalls",
+    "untouchedCalls",
+    "overdueCalls",
+    "rateOfCompletedCalls",
+    "rateOfOverdueCalls",
+    "startDate",
+    "endDate"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/representatives",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "type",
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "userName",
+    "fullName",
+    "finishCall",
+    "totalCall"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/summary/detail",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate",
+    "types"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "details",
+    "type"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/completed-rate",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "todayGeneratedCount",
+    "todayCompletedCount",
+    "thisWeekGeneratedCount",
+    "thisWeekCompletedCount",
+    "thisMonthGeneratedCount",
+    "thisMonthCompletedCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/crc/active-notifications",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "startDate",
+    "endDate"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "source",
+    "listAssign",
+    "finishCall",
+    "totalCall",
+    "lastUpdatedTime",
+    "batch",
+    "priority"
+   ],
+   "count": 1
+  }
+ ],
+ "tabs": [
+  {
+   "tab": "Completed Calls",
+   "url": "/call-centre?tab=completed-call",
+   "content": {
+    "headings": [
+     "Call Centre Call Dial Close",
+     "Call Centre",
+     "Customer",
+     "Name",
+     "Completed Date",
+     "Disposition",
+     "Completed By",
+     "Notes",
+     "Action"
+    ],
+    "tabs": [
+     {
+      "text": "Overall",
+      "selected": false,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     },
+     {
+      "text": "Completed Calls",
+      "selected": true,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     },
+     {
+      "text": "Pending Calls (26)",
+      "selected": false,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     }
+    ],
+    "buttons": [
+     {
+      "text": "Call",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Call",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Call",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Call"
+      }
+     },
+     {
+      "text": "Dial",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Dial",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Dial",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Dial"
+      }
+     },
+     {
+      "text": "Close",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Close",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Close",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Close"
+      }
+     },
+     {
+      "text": "Download",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "file-pdf",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Download",
+        "count": 0
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Download",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name-contains",
+       "value": "Download"
+      }
+     },
+     {
+      "text": "Filters",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "filter",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Filters",
+        "count": 0
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Filters",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name-contains",
+       "value": "Filters"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615260",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615260",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615260"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615259",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615259",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615259"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615258",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615258",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615258"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615257",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615257",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615257"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615256",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615256",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615256"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615255",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615255",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615255"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615254",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615254",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615254"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "615253",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "615253",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "615253"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "614896",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "614896",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "614896"
+      }
+     },
+     {
+      "text": "",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "send",
+      "href": null,
+      "id": "614895",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "614895",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "614895"
+      }
+     }
+    ],
+    "formItems": [],
+    "tables": [
+     {
+      "headers": [
+       "Customer",
+       "Name",
+       "Completed Date",
+       "Disposition",
+       "Completed By",
+       "Notes",
+       "Action"
+      ],
+      "rowCount": 10,
+      "sortable": [
+       "Customer",
+       "Name",
+       "Completed Date",
+       "Completed By"
+      ],
+      "rowActions": [
+       {
+        "tag": "a",
+        "text": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941-Notification #1",
+        "aria": null,
+        "icon": null,
+        "href": "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624"
+       },
+       {
+        "tag": "button",
+        "text": "",
+        "aria": null,
+        "icon": "send",
+        "href": null
+       },
+       {
+        "tag": "span",
+        "text": "",
+        "aria": "send",
+        "icon": null,
+        "href": null
+       }
+      ],
+      "pagination": true,
+      "filterIcons": 0
+     }
+    ],
+    "links": [
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78624",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78444",
+     "/call-centre/notifications/call-detail?sourceId=22442&source=Touchpoint&batchId=78444"
+    ],
+    "empty": false,
+    "spinner": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "role": null,
+      "label": null,
+      "placeholder": "Search",
+      "required": false,
+      "disabled": false,
+      "maxLength": "150",
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "placeholder",
+        "value": "Search",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "placeholder",
+       "value": "Search"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "Disposition",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_0",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_0",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "Disposition",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_0"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "Notification Name",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_1",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_1",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "Notification Name",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_1"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "Assigned Rep",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_2",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_2",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "Assigned Rep",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_2"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": null,
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_3",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_3",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_3"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "role": null,
+      "label": "10 / page",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "label",
+        "value": "10 / page",
+        "count": 0
+       }
+      ],
+      "bestLocator": null
+     }
+    ],
+    "pagination": true,
+    "alerts": []
+   },
+   "apiCalls": [
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/dealer/common/crc-dispositions",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [],
+     "bodyKeys": [],
+     "responseKeys": [
+      "id",
+      "name",
+      "rescheduled",
+      "unlimitedReschedules",
+      "badExperience",
+      "bookingInfo",
+      "reason",
+      "privacy"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/uncomplete-count",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "startDate",
+      "endDate"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "total",
+      "yesterday"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/summary/detail",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "startDate",
+      "endDate",
+      "types"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "details",
+      "type"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/completed-calls/assignees",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "startDate",
+      "endDate"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "fullName",
+      "userName"
+     ],
+     "count": 2
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/completed-calls/notifications",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "startDate",
+      "endDate"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "count",
+      "results",
+      "extraInfo"
+     ],
+     "count": 2
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/completed-calls",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "page",
+      "pageSize",
+      "fe"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "page",
+      "pageSize",
+      "nextUrl",
+      "prevUrl",
+      "count",
+      "results",
+      "extraInfo"
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "tab": "Pending Calls (26)",
+   "url": "/call-centre?tab=pending-calls",
+   "content": {
+    "headings": [
+     "Call Centre Call Dial Close",
+     "Call Centre",
+     "Priority",
+     "Customer",
+     "Batch",
+     "Reported Issue",
+     "Due Date",
+     "Expiration Date",
+     "Rescheduled Date",
+     "Disposition",
+     "Campaign Subcategory",
+     "Created By",
+     "Type",
+     "Status",
+     "Action"
+    ],
+    "tabs": [
+     {
+      "text": "Overall",
+      "selected": false,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     },
+     {
+      "text": "Completed Calls",
+      "selected": false,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     },
+     {
+      "text": "Pending Calls (26)",
+      "selected": true,
+      "disabled": false,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null
+     }
+    ],
+    "buttons": [
+     {
+      "text": "Call",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Call",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Call",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Call"
+      }
+     },
+     {
+      "text": "Dial",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Dial",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Dial",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Dial"
+      }
+     },
+     {
+      "text": "Close",
+      "type": "button",
+      "disabled": false,
+      "primary": true,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Close",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Close",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Close"
+      }
+     },
+     {
+      "text": "Filters",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "filter",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Filters",
+        "count": 0
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Filters",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name-contains",
+       "value": "Filters"
+      }
+     },
+     {
+      "text": "Clear Filter",
+      "type": "button",
+      "disabled": false,
+      "primary": false,
+      "danger": false,
+      "icon": "",
+      "href": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "role-button-name",
+        "value": "Clear Filter",
+        "count": 1
+       },
+       {
+        "strategy": "role-button-name-contains",
+        "value": "Clear Filter",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "role-button-name",
+       "value": "Clear Filter"
+      }
+     }
+    ],
+    "formItems": [],
+    "tables": [
+     {
+      "headers": [
+       "Priority",
+       "Customer",
+       "Batch",
+       "Reported Issue",
+       "Due Date",
+       "Expiration Date",
+       "Rescheduled Date",
+       "Disposition",
+       "Campaign Subcategory",
+       "Created By",
+       "Type",
+       "Status",
+       "",
+       "Action"
+      ],
+      "rowCount": 20,
+      "sortable": [
+       "Priority",
+       "Customer",
+       "Due Date",
+       "Expiration Date",
+       "Rescheduled Date"
+      ],
+      "rowActions": [
+       {
+        "tag": "span",
+        "text": "",
+        "aria": "phone",
+        "icon": null,
+        "href": null
+       }
+      ],
+      "pagination": true,
+      "filterIcons": 0
+     }
+    ],
+    "links": [],
+    "empty": false,
+    "spinner": true,
+    "inputs": [
+     {
+      "tag": "input",
+      "type": "text",
+      "role": null,
+      "label": null,
+      "placeholder": "Search by Customer Name, Vin, Batch, Rego and Phone Number",
+      "required": false,
+      "disabled": false,
+      "maxLength": "150",
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "placeholder",
+        "value": "Search by Customer Name, Vin, Batch, Rego and Phone Number",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "placeholder",
+       "value": "Search by Customer Name, Vin, Batch, Rego and Phone Number"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": null,
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": "has-value",
+      "id": "rc_select_4",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_4",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_4"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "All Notifications",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": "has-value",
+      "id": "rc_select_5",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_5",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "All Notifications",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_5"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "All Notification Names",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": "has-value",
+      "id": "rc_select_6",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_6",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "All Notification Names",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_6"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "All Types",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_7",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_7",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "All Types",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_7"
+      }
+     },
+     {
+      "tag": "input",
+      "type": null,
+      "role": null,
+      "label": null,
+      "placeholder": "Start date",
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "placeholder",
+        "value": "Start date",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "placeholder",
+       "value": "Start date"
+      }
+     },
+     {
+      "tag": "input",
+      "type": null,
+      "role": null,
+      "label": "~",
+      "placeholder": "End date",
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "placeholder",
+        "value": "End date",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "~",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "placeholder",
+       "value": "End date"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "~",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": "has-value",
+      "id": "rc_select_8",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_8",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "~",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_8"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "All Disposition",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_9",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_9",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "All Disposition",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_9"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": "All Campaign Subcategories",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_10",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_10",
+        "count": 1
+       },
+       {
+        "strategy": "label",
+        "value": "All Campaign Subcategories",
+        "count": 0
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_10"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "search",
+      "role": "combobox",
+      "label": null,
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": "off",
+      "selected": null,
+      "id": "rc_select_11",
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "id",
+        "value": "rc_select_11",
+        "count": 1
+       }
+      ],
+      "bestLocator": {
+       "strategy": "id",
+       "value": "rc_select_11"
+      }
+     },
+     {
+      "tag": "input",
+      "type": "text",
+      "role": null,
+      "label": "10 / page",
+      "placeholder": null,
+      "required": false,
+      "disabled": false,
+      "maxLength": null,
+      "pattern": null,
+      "min": null,
+      "max": null,
+      "autocomplete": null,
+      "selected": null,
+      "id": null,
+      "testid": null,
+      "name": null,
+      "ariaLabel": null,
+      "locators": [
+       {
+        "strategy": "label",
+        "value": "10 / page",
+        "count": 0
+       }
+      ],
+      "bestLocator": null
+     }
+    ],
+    "pagination": true,
+    "alerts": []
+   },
+   "apiCalls": [
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/dealer/common/crc-dispositions",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [],
+     "bodyKeys": [],
+     "responseKeys": [
+      "id",
+      "name",
+      "rescheduled",
+      "unlimitedReschedules",
+      "badExperience",
+      "bookingInfo",
+      "reason",
+      "privacy"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/common/call-status",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [],
+     "bodyKeys": [],
+     "responseKeys": [
+      "name"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/common/notification-names",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [],
+     "bodyKeys": [],
+     "responseKeys": [
+      "name"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/common/global-campaign-subcategories",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [],
+     "bodyKeys": [],
+     "responseKeys": [
+      "id",
+      "code",
+      "name",
+      "orderIndex",
+      "isDefault"
+     ],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/manage-reps/dealer-agents",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "fe"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "assignee",
+      "fullName"
+     ],
+     "count": 1
+    },
+    {
+     "method": "POST",
+     "host": "www.google-analytics.com",
+     "path": "/g/collect",
+     "statuses": [
+      204
+     ],
+     "queryKeys": [
+      "v",
+      "tid",
+      "gtm",
+      "_p",
+      "gcd",
+      "npa",
+      "dma",
+      "_eu",
+      "ae",
+      "are",
+      "cid",
+      "frm",
+      "ngs",
+      "pscdl",
+      "rcb",
+      "sr",
+      "uaa",
+      "uab",
+      "uafvl",
+      "uam",
+      "uamb",
+      "uap",
+      "uapv",
+      "uaw",
+      "ul",
+      "tag_exp",
+      "dl",
+      "dr",
+      "sid",
+      "sct",
+      "seg",
+      "dt",
+      "_s",
+      "tfd"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [],
+     "count": 1
+    },
+    {
+     "method": "GET",
+     "host": "crm-api.siliconstack.com.au",
+     "path": "/marketing/crc/representatives/active",
+     "statuses": [
+      200
+     ],
+     "queryKeys": [
+      "page",
+      "pageSize",
+      "startDate",
+      "endDate",
+      "fe"
+     ],
+     "bodyKeys": [],
+     "responseKeys": [
+      "page",
+      "pageSize",
+      "nextUrl",
+      "prevUrl",
+      "count",
+      "results",
+      "extraInfo"
+     ],
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "dialogs": []
+}

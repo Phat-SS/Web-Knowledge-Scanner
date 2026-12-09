@@ -1,0 +1,42 @@
+runId: 54ab785d-f4b3-4cc9-ac2f-61c21db09388
+baseline: 134812da-c6b5-4022-9b67-ea73be012e7c
+actions: 9
+rows:
+  - route: /settings/global-settings/list-builder-components
+    state: Expand All
+    stateId: p-46a2d7f9a516a5dc475e6474.1bd1490fb5aa491f1080845f
+    previouslyKnown: false
+    elements: 694
+  - route: /teleservice/ticket-review
+    state: CCM
+    stateId: p-e1289c367f55ece631f90190.56a66c71ce5a00c2402b63f0
+    previouslyKnown: false
+    elements: 138
+  - route: /teleservice/ticket-review
+    state: BAT
+    stateId: p-e1289c367f55ece631f90190.ed10821c0de8679f797d0fa7
+    previouslyKnown: false
+    elements: 155
+  - route: /teleservice/ticket-review
+    state: TYRE
+    stateId: p-e1289c367f55ece631f90190.5a38a4890bd7ac325c9e8b53
+    previouslyKnown: false
+    elements: 172
+  - route: /call-centre/manage-reps
+    state: Settings
+    stateId: p-3014430575dfa0f00b793840.94664facf30e252d6395519f
+    previouslyKnown: false
+    elements: 64
+  - route: /dashboard
+    state: Lead Allocation
+    stateId: p-a766e0d9d595b5b2c7b080a4.2b362cf076619b3378f81a25
+    previouslyKnown: false
+    elements: 129
+issues:
+  - route: /settings/global-settings/list-builder-components
+    state: Collapse All
+    reason: no_observed_tree_change
+  - route: /call-centre
+    reason: Error
+  - route: /dashboard
+    reason: Error

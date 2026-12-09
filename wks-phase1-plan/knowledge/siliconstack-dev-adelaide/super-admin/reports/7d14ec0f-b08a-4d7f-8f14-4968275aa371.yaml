@@ -1,0 +1,133 @@
+runId: 7d14ec0f-b08a-4d7f-8f14-4968275aa371
+baseline: fde7878c-29ca-485b-81d1-29c3d848cf94
+pages:
+  - page: /marketing/setup-campaign-quick
+    newVerified: 0
+    added: []
+  - page: /settings/global-settings/list-builder-components?preset=0
+    newVerified: 4
+    added:
+      - - frameChain: []
+          containerChain: []
+        - css
+        - iframe[title="reCAPTCHA"]
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - iframe:not([src]):not([title])
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .list-builder-preset .preset-item
+          button.ant-dropdown-trigger.ant-dropdown-open
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-dropdown:visible
+        - null
+        - null
+        - null
+opened:
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 1
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 2
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 3
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 4
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 5
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 6
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 7
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 8
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 9
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+unresolved:
+  - page: /marketing/setup-campaign-quick
+    control: Campaign Type
+    reason: NON_UNIQUE
+  - page: /marketing/setup-campaign-quick
+    control: Campaign Categories
+    reason: NON_UNIQUE
+  - page: /marketing/setup-campaign-quick
+    control: Grouping
+    reason: NON_UNIQUE
+  - page: /marketing/setup-campaign-quick
+    control: Tags
+    reason: NON_UNIQUE
+frames:
+  - name: reCAPTCHA
+    captcha: true
+    blank: false
+    external: true
+    hasSrc: true
+    hasTitle: true
+    visible: true
+    controls: null
+    verifiedHost: 1
+  - name: Blank iframe
+    captcha: false
+    blank: true
+    external: false
+    hasSrc: false
+    hasTitle: false
+    visible: false
+    controls: 0
+    verifiedHost: 1
+states:
+  - p-46a2d7f9a516a5dc475e6474.beccf39cc7dfcf9eedfcec3a
+  - p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c
+aggregate:
+  pages: 78
+  states: 81
+  elements: 3654
+  verifiedOccurrences: 2339

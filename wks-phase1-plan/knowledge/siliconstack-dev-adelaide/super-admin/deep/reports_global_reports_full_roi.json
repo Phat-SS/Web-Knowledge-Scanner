@@ -1,0 +1,745 @@
+{
+ "route": "/reports/global-reports/full-roi",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/reports/global-reports/full-roi",
+ "scannedAt": "2026-12-09T17:11:06.422Z",
+ "status": 200,
+ "finalUrl": "/reports/global-reports/full-roi",
+ "redirected": false,
+ "loadMs": 9217,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Full ROI Report Download",
+   "Full ROI Report",
+   "Notifications",
+   "Return On Investment",
+   "Call Centre",
+   "Emails",
+   "SMS",
+   "Mail",
+   "ROs",
+   "Service Revenue",
+   "Sales",
+   "Sales Revenue"
+  ],
+  "tabs": [],
+  "buttons": [
+   {
+    "text": "Download",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "file-pdf",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Download",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Download",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name-contains",
+     "value": "Download"
+    }
+   },
+   {
+    "text": "Clear Filter",
+    "type": "button",
+    "disabled": true,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Clear Filter",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Clear Filter",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Clear Filter"
+    }
+   }
+  ],
+  "formItems": [],
+  "tables": [
+   {
+    "headers": [
+     "",
+     "Notifications",
+     "Return On Investment",
+     "Call Centre",
+     "Emails",
+     "SMS",
+     "Mail",
+     "ROs",
+     "Service Revenue",
+     "Sales",
+     "Sales Revenue"
+    ],
+    "rowCount": 57,
+    "sortable": [],
+    "rowActions": [
+     {
+      "tag": "a",
+      "text": "SERVICES",
+      "aria": null,
+      "icon": null,
+      "href": "/reports/drill-down-detail?@IntervalName=none&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7"
+     }
+    ],
+    "pagination": false,
+    "filterIcons": 0
+   }
+  ],
+  "links": [
+   "/reports/drill-down-detail?@IntervalName=none&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[AC]+TEST+SDR-Notification+%232&@CategoryName=[AC]+TEST+SDR&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[AC]+TEST+SOR-Notification+%232&@CategoryName=[AC]+TEST+SOR&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[WES-1799]+Test+SMS+reply-Notification+%231&@CategoryName=[WES-1799]+Test+SMS+reply&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[WES-1799]+Test+SMS+reply-Notification+%232&@CategoryName=[WES-1799]+Test+SMS+reply&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[WES-1799]+Test+SMS+reply-Notification+%233&@CategoryName=[WES-1799]+Test+SMS+reply&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[WES-1799]+Test+SMS+reply-Notification+%234&@CategoryName=[WES-1799]+Test+SMS+reply&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[WES-2192]+Stop+retroactive+counting+of+calls-Notification+%231&@CategoryName=[WES-2192]+Stop+retroactive+counting+of+calls&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=ryder+test+2-Notification+%231&@CategoryName=Duplicate+-+ryder+test+2&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Duplicate+-+Sophie+test+SSS-Notification+%231&@CategoryName=Duplicate+-+Sophie+test+SSS&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=No+Audience+Test-Notification+%231&@CategoryName=No+Audience+Test&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Test+Click+Through+Reports-Notification+%231&@CategoryName=Test+Click+Through+Reports&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=TT+SOR+Calls-Notification+%2311&@CategoryName=TT+SOR+Calls&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=TT+SOR+Calls-Notification+%2312&@CategoryName=TT+SOR+Calls&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=TT+SOR+Calls-Notification+%2313&@CategoryName=TT+SOR+Calls&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=TT+SOR+Calls-Notification+%239&@CategoryName=TT+SOR+Calls&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Whatsapp+automation+Reminder-Notification+%2316&@CategoryName=Whatsapp+automation+Reminder&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=none&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2316&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2317&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2318&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2319&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2320&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eager]+Thai+test++Click+Through+Report-Notification+%2321&@CategoryName=[Eager]+Thai+test++Click+Through+Report&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'-Notification+%231&@CategoryName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'-Notification+%232&@CategoryName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'-Notification+%233&@CategoryName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'-Notification+%234&@CategoryName=[Eagers]+thai+test+Auto-update+vehicle+status+to+'Disposed'+on+customer+SMS+reply+containing+'SOLD'&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[Eagers]+Thai+test+Email/SMS+Tracking+Report+Enhancements:+Adding+a+new+'CRC'+tab+for+CRC+Tracking-Notification+%231&@CategoryName=[Eagers]+Thai+test+Email/SMS+Tracking+Report+Enhancements:+Adding+a+new+'CRC'+tab+for+CRC+Tracking&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[ses]+test+ses-Notification+%231&@CategoryName=[ses]+test+ses&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=[survey]+create+shorten+link-Notification+%231&@CategoryName=[survey]+create+shorten+link&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=05/05/2026+-+Alex+test+%22Communication+Hub%22-Notification+%231&@CategoryName=05/05/2026+-+Alex+test+%22Communication+Hub%22&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=05/05/2026+-+Alex+test+%22Communication+Hub%22-Notification+%232&@CategoryName=05/05/2026+-+Alex+test+%22Communication+Hub%22&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=05/05/2026+-+Alex+test+%22Communication+Hub%22-Notification+%233&@CategoryName=05/05/2026+-+Alex+test+%22Communication+Hub%22&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=05/05/2026+-+Alex+test+%22Communication+Hub%22-Notification+%234&@CategoryName=05/05/2026+-+Alex+test+%22Communication+Hub%22&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=25-06-2026:+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1941-Notification+%231&@CategoryName=25-06-2026:+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1941&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=28/06/2026+-+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1908-Notification+%231&@CategoryName=28/06/2026+-+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1908&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=28/06/2026+-+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1908-Notification+%232&@CategoryName=28/06/2026+-+Alex+tests:+https://siliconstack.atlassian.net/browse/WES-1908&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+-+Alex+tests+massive+records-Notification+%231&@CategoryName=30/07/2026+-+Alex+tests+massive+records&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+-+Alex+tests+massive+records-Notification+%232&@CategoryName=30/07/2026+-+Alex+tests+massive+records&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+-+Alex+tests+massive+records-Notification+%233&@CategoryName=30/07/2026+-+Alex+tests+massive+records&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers-Notification+%231&@CategoryName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers-Notification+%232&@CategoryName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers-Notification+%233&@CategoryName=30/07/2026+11:24+AM+VNT+-+Alex+tests:+massive+customers&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Alex+tests:+https://siliconstack.atlassian.net/browse/WES-2250-Notification+%231&@CategoryName=Alex+tests:+https://siliconstack.atlassian.net/browse/WES-2250&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Alex+tests:+WES-2239-Notification+%231&@CategoryName=Alex+tests:+WES-2239&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Notification+Due&@CategoryName=BMW+Teleservice&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Second+Reminder&@CategoryName=BMW+Teleservice&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Happy+day+on+Adeleide-Notification+%2310&@CategoryName=Happy+day+on+Adeleide&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Happy+day+on+Adeleide-Notification+%2311&@CategoryName=Happy+day+on+Adeleide&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Happy+day+on+Adeleide-Notification+%2312&@CategoryName=Happy+day+on+Adeleide&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Happy+day+on+Adeleide-Notification+%2313&@CategoryName=Happy+day+on+Adeleide&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Happy+day+on+Adeleide-Notification+%239&@CategoryName=Happy+day+on+Adeleide&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=lead-Notification+%231&@CategoryName=lead&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=ryder+test-Notification+%231&@CategoryName=ryder+test&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=none&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7",
+   "/reports/drill-down-detail?@IntervalName=Campaign+Manager&@CategoryName=Campaign+Manager&report=IECS&reportName=FullROI&@Type=none&@StartDate=2026-11-30T13:00:00.000Z&@EndDate=2026-12-10T12:59:59.000Z&@ResultWindow=7"
+  ],
+  "empty": false,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": null,
+    "role": null,
+    "label": null,
+    "placeholder": "Start date",
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Start date",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Start date"
+    }
+   },
+   {
+    "tag": "input",
+    "type": null,
+    "role": null,
+    "label": "~",
+    "placeholder": "End date",
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "End date",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "~",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "End date"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Result Window",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_0",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_0",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Result Window",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_0"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Organisation",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_1",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_1",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Organisation",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_1"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Category Type",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_2",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_2",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Category Type",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_2"
+    }
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee",
+    "_et"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 3
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/marketing/common/click-through-category-types",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "categoryCode",
+    "categoryName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/report/report-list",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "reports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/organization",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "entityContext",
+    "brand",
+    "companyCode"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/report/report-list/execution",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "name",
+    "crm_report_requestId"
+   ],
+   "bodyKeys": [
+    "parameters",
+    "reportId"
+   ],
+   "responseKeys": [
+    "parameters",
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 1
+  }
+ ],
+ "tabs": [],
+ "dialogs": []
+}

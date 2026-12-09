@@ -1,0 +1,431 @@
+runId: 885dd07e-a681-440b-887c-d1591864f8f3
+baseline: fde7878c-29ca-485b-81d1-29c3d848cf94
+pages:
+  - page: /marketing/setup-campaign-quick
+    newVerified: 7
+    added:
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-form-item:has(label :text-is("Campaign Type")) [role=combobox]
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-select-dropdown:visible
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-select-dropdown:visible
+          .ant-select-item-option:visible:has-text("Sales")
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-select-dropdown:visible
+          .ant-select-item-option:visible:has-text("Service")
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-form-item:has(label :text-is("Campaign Categories"))
+          [role=combobox]
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-form-item:has(label :text-is("Grouping")) [role=combobox]
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-form-item:has(label :text-is("Tags")) [role=combobox]
+        - null
+        - null
+        - null
+    closedBaselineWithoutLocator:
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.05a63a9cc19fb3536460cbbc
+        role: menuitem
+        visible: true
+        mergedNodes: 12
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.0613753e4cb69b5216ec5b82
+        role: separator
+        visible: true
+        mergedNodes: 4
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.1cc31a70ca622c95d5bdf2dc
+        role: textbox
+        visible: true
+        mergedNodes: 2
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.1f152691225c4845d8be2eeb
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: ambiguous
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.2d16e6c6b328f571d7483151
+        role: button
+        visible: true
+        mergedNodes: 3
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.34486eef5072ccd14c34738e
+        role: img
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.53448f42856dff7438578aa8
+        role: main
+        visible: false
+        mergedNodes: 2
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.5807262c5da2b80bae99f0ed
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.6223bd616d2a504de3bd5160
+        role: img
+        visible: true
+        mergedNodes: 4
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.65e9a406a86e2538281f9038
+        role: header
+        visible: true
+        mergedNodes: 2
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.7791fd61c317286fd88cbba7
+        role: sup
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.7c0b7c747bc7ff45bd16aacb
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.a4c5b9ed6e45ef562ac0b833
+        role: menu
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.baa1b102ee12d83e83d3cf03
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.c5e8533173d152af3949c8b7
+        role: img
+        visible: false
+        mergedNodes: 4
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.c6dee9243cdf8055164358a7
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: ambiguous
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.cd80c164a001166ded50e2ce
+        role: complementary
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.d1c2739d7fed813f665d2109
+        role: img
+        visible: true
+        mergedNodes: 2
+        reason: ambiguous
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.dcdd7ae490fd0dc351d2cbcc
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: ambiguous
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.e1c8da1d18038911c261158e
+        role: form
+        visible: true
+        mergedNodes: 11
+        reason: no_candidate
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.e3bc961152c1b05330f589d5
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61.ee2d25b619a820132d9a47d3
+        role: textbox
+        visible: true
+        mergedNodes: 2
+        reason: no_candidate
+    focusedStatesWithoutLocator: []
+  - page: /settings/global-settings/list-builder-components?preset=0
+    newVerified: 6
+    added:
+      - - frameChain: []
+          containerChain: []
+        - css
+        - iframe[title="reCAPTCHA"]
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - iframe:not([src]):not([title])
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .list-builder-preset .preset-item
+          button.ant-dropdown-trigger.ant-dropdown-open
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-dropdown:visible
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-dropdown:visible
+          .ant-dropdown-menu-item:visible:has-text("Rename")
+        - null
+        - null
+        - null
+      - - frameChain: []
+          containerChain: []
+        - css
+        - .ant-dropdown:visible
+          .ant-dropdown-menu-item:visible:has-text("Delete")
+        - null
+        - null
+        - null
+    closedBaselineWithoutLocator:
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.05a63a9cc19fb3536460cbbc
+        role: menuitem
+        visible: true
+        mergedNodes: 12
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.0613753e4cb69b5216ec5b82
+        role: separator
+        visible: true
+        mergedNodes: 4
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.1cc7fa646fb22b513386ac4a
+        role: button
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.2d16e6c6b328f571d7483151
+        role: button
+        visible: true
+        mergedNodes: 12
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.32a885b351e7dc322652077b
+        role: button
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.4f1b6666fc436a00daebfb84
+        role: iframe
+        visible: false
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.508e4ea9628314dd431ba6e8
+        role: treeitem
+        visible: true
+        mergedNodes: 18
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.53448f42856dff7438578aa8
+        role: main
+        visible: false
+        mergedNodes: 2
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.5473d309b39db0fb03d3a204
+        role: img
+        visible: true
+        mergedNodes: 9
+        reason: ambiguous
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.5e0e3751e7ddd07b7ae54f4a
+        role: button
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.6223bd616d2a504de3bd5160
+        role: img
+        visible: true
+        mergedNodes: 18
+        reason: ambiguous
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.65e9a406a86e2538281f9038
+        role: header
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.7791fd61c317286fd88cbba7
+        role: sup
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.8f978e3185d028535b1d946f
+        role: tree
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.9957dd88785e8058706b5d09
+        role: label
+        visible: true
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.a4c5b9ed6e45ef562ac0b833
+        role: menu
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.c5e8533173d152af3949c8b7
+        role: img
+        visible: false
+        mergedNodes: 1
+        reason: unverified
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.cd80c164a001166ded50e2ce
+        role: complementary
+        visible: true
+        mergedNodes: 1
+        reason: no_candidate
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.d1c2739d7fed813f665d2109
+        role: img
+        visible: true
+        mergedNodes: 2
+        reason: ambiguous
+      - elementId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf.dac4493206bb6d10a388e32c
+        role: span
+        visible: true
+        mergedNodes: 18
+        reason: no_candidate
+    focusedStatesWithoutLocator: []
+opened:
+  - page: /marketing/setup-campaign-quick
+    control: Campaign Type
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /marketing/setup-campaign-quick
+    control: Campaign Categories
+    opened: true
+    renderedOptions: 7
+    redacted: 7
+  - page: /marketing/setup-campaign-quick
+    control: Grouping
+    opened: true
+    renderedOptions: 10
+    redacted: 10
+  - page: /marketing/setup-campaign-quick
+    control: Tags
+    opened: true
+    renderedOptions: 10
+    redacted: 10
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 1
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 2
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 3
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 4
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 5
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 6
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 7
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 8
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+  - page: /settings/global-settings/list-builder-components?preset=0
+    control: Preset menu
+    observation: 9
+    opened: true
+    renderedOptions: 2
+    redacted: 0
+unresolved: []
+frames:
+  - name: reCAPTCHA
+    captcha: true
+    blank: false
+    external: true
+    hasSrc: true
+    hasTitle: true
+    visible: true
+    controls: null
+    verifiedHost: 1
+  - name: Blank iframe
+    captcha: false
+    blank: true
+    external: false
+    hasSrc: false
+    hasTitle: false
+    visible: false
+    controls: 0
+    verifiedHost: 1
+states:
+  - p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd
+  - p-72e5f4cefff2cf8ca3ce96d6.f4c55be1481b92639929ae8c
+  - p-72e5f4cefff2cf8ca3ce96d6.5043e6f3aa73ed5636d39fa4
+  - p-72e5f4cefff2cf8ca3ce96d6.921d6575dac0ef0c10795228
+  - p-46a2d7f9a516a5dc475e6474.beccf39cc7dfcf9eedfcec3a
+  - p-46a2d7f9a516a5dc475e6474.f3ddcc4fa4d4787020680424
+aggregate:
+  pages: 78
+  states: 86
+  elements: 3668
+  verifiedOccurrences: 2353
+countingRule: Distinct verified selector and frame/container scope per page
+  compared with the passive baseline. Repeated observations of the same scoped
+  selector count once. Closed baseline and focused state gaps are listed
+  separately.

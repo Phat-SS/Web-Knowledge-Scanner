@@ -1,0 +1,63 @@
+runId: 8c903a35-4197-4f14-9879-02a9614f65da
+status: partial
+revision: 8c903a35-4197-4f14-9879-02a9614f65da-4a71de54-7f2d-4191-9f2d-92dd4e111ad1
+requested:
+  - /marketing/setup-campaign-quick
+  - /settings/global-settings/list-builder-components
+observedPages: 1
+observed:
+  elements: 50
+  withPreferred: 28
+  verifiedLocators: 35
+pages:
+  - route: /marketing/setup-campaign-quick
+    stateId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61
+    elements: 50
+    withPreferred: 28
+    verifiedLocators: 35
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+unverified:
+  - route: /settings/global-settings/list-builder-components
+    code: AUTH_REQUIRED
+diagnostics:
+  - route: /settings/global-settings/list-builder-components
+    method: direct
+    where: /settings/global-settings/list-builder-components
+    code: AUTH_REQUIRED
+    matchesPath: true
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: true
+    controls: 16
+    main: true
+    bodyHasOrg: true
+  - route: /settings/global-settings/list-builder-components
+    method: parent-link
+    where: /settings/global-settings/list-builder-components
+    code: AUTH_REQUIRED
+    matchesPath: true
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: true
+    controls: 16
+    main: true
+    bodyHasOrg: true
+before:
+  pages: 76
+  states: 77
+  elements: 3552
+  withPreferred: 1848
+  verifiedLocators: 2270
+knowledgeBase:
+  pages: 77
+  states: 78
+  elements: 3602
+  withPreferred: 1876
+  verifiedLocators: 2305
+navigationClicks: 1
+businessActions: 0

@@ -1,0 +1,62 @@
+environment: CRM-Dev
+baseline: 26b32063-2333-450f-bc6d-40c0285a90d7
+runId: 56dfde71-dda4-4280-ab88-05da2ad291be
+groups: []
+rows:
+  - route: /marketing/templates/whats-app/:recordId
+    elements: 80
+    newLocators: 0
+    newKeys: []
+    withLocator: 16
+  - route: /marketing/templates/email/:recordId
+    elements: 74
+    newLocators: 0
+    newKeys: []
+    withLocator: 15
+  - route: /marketing/templates/email/:recordId
+    elements: 81
+    newLocators: 1
+    newKeys:
+      - '[{"frameChain":[],"containerChain":[]},"role","img","edit",""]'
+    withLocator: 16
+  - route: /automations/touchpoints/:recordId
+    elements: 237
+    newLocators: 0
+    newKeys: []
+    withLocator: 25
+  - route: /automations/touchpoints/:recordId
+    elements: 226
+    newLocators: 0
+    newKeys: []
+    withLocator: 25
+  - route: /automations/touchpoints/:recordId
+    elements: 213
+    newLocators: 2
+    newKeys:
+      - '[{"frameChain":[],"containerChain":[]},"css","","","button.ant-switch-small"]'
+      - '[{"frameChain":[],"containerChain":[]},"css","","",".ant-select-clear >
+        span"]'
+    withLocator: 27
+  - route: /automations/touchpoints/:recordId
+    elements: 226
+    newLocators: 1
+    newKeys:
+      - '[{"frameChain":[],"containerChain":[]},"css","","",".ant-select-clear >
+        span"]'
+    withLocator: 27
+  - route: /automations/touchpoints/:recordId
+    elements: 215
+    newLocators: 1
+    newKeys:
+      - '[{"frameChain":[],"containerChain":[]},"css","","","button.ant-switch-small"]'
+    withLocator: 26
+  - route: /automations/touchpoints/:recordId
+    elements: 213
+    newLocators: 2
+    newKeys:
+      - '[{"frameChain":[],"containerChain":[]},"css","","",".ant-select-selection-item-remove
+        > span"]'
+      - '[{"frameChain":[],"containerChain":[]},"css","","","button.ant-switch-small"]'
+    withLocator: 27
+failures: []
+recordTemplates: 10

@@ -1,7 +1,39 @@
 import type { Request, Route, BrowserContext } from "playwright";
 import type { Config } from "./contracts.js";
-import { routeUrl, under } from "./policy.js";
+import { publicRoute, routeUrl, under } from "./policy.js";
+import { hash } from "./config.js";
+import { pino } from "pino";
 type ApiRead = (url: URL, method: string) => boolean;
+// Emit only configured origins and paths. Dynamic suffixes, query strings
+// and fragments can contain customer data even on approved requests.
+function logUrl(c: Config, raw: string) {
+  const u = URL.parse(raw);
+  if (!u || u.username || u.password) return "[redacted]";
+  if (c.security.allowedReadRequests.some(rule =>
+    rule.origin === u.origin && rule.path === u.pathname))
+    return u.origin + u.pathname;
+  if (c.application.allowedOrigins.includes(u.origin)) {
+    const prefix = c.application.allowedPathPrefixes
+      .filter(p => under(u.pathname, p)).sort((a, b) => b.length - a.length)[0];
+    if (prefix) return u.origin + prefix + (prefix === u.pathname ? "" : "/[redacted]");
+  }
+  if (c.security.allowedAssetOrigins.includes(u.origin) ||
+      c.security.allowedReadRequests.some(rule => rule.origin === u.origin) ||
+      c.application.allowedOrigins.includes(u.origin)) return u.origin + "/[redacted]";
+  return "[redacted]";
+}
+
+function failureReason(error: unknown) {
+  if (!(error instanceof Error)) return "unknown_error";
+  const line = error.message.split("\n", 1)[0];
+  const code = line.match(/\b(ECONNRESET|ECONNREFUSED|ENOTFOUND|EAI_AGAIN|ETIMEDOUT|EPIPE|ERR_CERT_AUTHORITY_INVALID|ERR_CERT_DATE_INVALID)\b/);
+  if (code) return code[1];
+  if (error.name === "TimeoutError" || /timed?\s*out|timeout/i.test(line)) return "timeout";
+  if (/closed|disposed/i.test(line)) return "target_closed";
+  if (/abort|cancel/i.test(line)) return "cancelled";
+  if (/socket hang up/i.test(line)) return "connection_reset";
+  return "unknown_error";
+}
 function approved(c: Config, r: Request, login: boolean, allowApiRead?: ApiRead) {
   const u = new URL(r.url());
   if (
@@ -52,7 +84,9 @@ export async function guard(
   login: boolean,
   issues: Set<string>,
   allowApiRead?: ApiRead,
+  runId?: string,
 ) {
+  const log = pino({ level: c.output.logLevel, base: undefined }, process.stderr);
   await ctx.routeWebSocket("**/*", (ws) => {
     issues.add("websocket_blocked");
     ws.close();
@@ -62,17 +96,31 @@ export async function guard(
     await route.abort("blockedbyclient").catch(() => {});
   };
   await ctx.route("**/*", async (route) => {
+    const r = route.request();
+    let pageUrl = "";
+    // Snapshot attribution before the first await. Some navigation requests
+    // arrive before Playwright has attached the destination frame.
     try {
-      const r = route.request();
+      const frame = r.frame();
+      pageUrl = r.isNavigationRequest() && !frame.parentFrame() ? r.url() : frame.page().url();
+    } catch {
+      if (r.isNavigationRequest()) pageUrl = r.url();
+    }
+    let stage = "policy";
+    let status: number | undefined;
+    try {
       if (!approved(c, r, login, allowApiRead)) return await deny(route, "request_blocked");
       // Chromium can follow redirects outside a Playwright route handler. Stop at
       // the first response before returning any redirect to the browser.
+      stage = "fetch";
       const res = await route.fetch({
         maxRedirects: 0,
         maxRetries: 0,
         timeout: c.browser.timeoutMs,
       });
       try {
+        status = res.status();
+        stage = "response";
         if (
           res.status() >= 300 &&
           res.status() < 400 &&
@@ -97,6 +145,7 @@ export async function guard(
             .replaceAll("&", "&amp;")
             .replaceAll('"', "&quot;")
             .replaceAll("<", "&lt;");
+          stage = "fulfill";
           await route.fulfill({
             status: 200,
             headers: {
@@ -115,11 +164,21 @@ export async function guard(
             .includes("attachment")
         )
           return await deny(route, "download_blocked");
+        stage = "fulfill";
         await route.fulfill({ response: res });
+        stage = "dispose";
       } finally {
         await res.dispose();
       }
-    } catch {
+    } catch (error) {
+      const page = routeUrl(c, pageUrl);
+      log.error({
+        event: "request_failed", runId, page: logUrl(c, pageUrl),
+        pageId: page ? "p-" + hash(publicRoute(c, page)) : undefined,
+        request: logUrl(c, r.url()),
+        method: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"].includes(r.method()) ? r.method() : "other",
+        resourceType: r.resourceType(), stage, status, reason: failureReason(error),
+      });
       await deny(route, "request_failed");
     }
   });
