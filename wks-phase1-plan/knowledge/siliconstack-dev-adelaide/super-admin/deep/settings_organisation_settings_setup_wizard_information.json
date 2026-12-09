@@ -1,0 +1,3165 @@
+{
+ "route": "/settings/organisation-settings/setup-wizard/information",
+ "query": "",
+ "requested": "https://crm.siliconstack.com.au/settings/organisation-settings/setup-wizard/information",
+ "scannedAt": "2026-12-09T17:23:55.993Z",
+ "status": 200,
+ "finalUrl": "/settings/organisation-settings/setup-wizard/information",
+ "redirected": false,
+ "loadMs": 7940,
+ "title": "WeCRM",
+ "main": {
+  "headings": [
+   "Organisation Setup Wizard",
+   "INFORMATION",
+   "AMENITIES",
+   "CALL CENTRE SETUP",
+   "MESSAGING SETUP",
+   "TOUCHPOINT",
+   "QA CHECKLIST",
+   "Information",
+   "Organisation Contacts",
+   "Weblinks"
+  ],
+  "tabs": [
+   {
+    "text": "Sales",
+    "selected": false,
+    "disabled": true,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Sales",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Sales",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Sales",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Sales"
+    }
+   },
+   {
+    "text": "After Sales",
+    "selected": false,
+    "disabled": true,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "After Sales",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "After Sales",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "After Sales",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "After Sales"
+    }
+   },
+   {
+    "text": "Service",
+    "selected": true,
+    "disabled": false,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Service",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Service",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Service",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Service"
+    }
+   },
+   {
+    "text": "Parts",
+    "selected": false,
+    "disabled": true,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Parts",
+      "count": 0
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Parts",
+      "count": 0
+     },
+     {
+      "strategy": "role-tab-name",
+      "value": "Parts",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-tab-name",
+     "value": "Parts"
+    }
+   }
+  ],
+  "buttons": [
+   {
+    "text": "",
+    "type": "button",
+    "disabled": true,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "plus",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "plus",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "text": "Save",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Save",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Save",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Save"
+    }
+   },
+   {
+    "text": "Back",
+    "type": "button",
+    "disabled": false,
+    "primary": false,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Back",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Back",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Back"
+    }
+   },
+   {
+    "text": "Next",
+    "type": "button",
+    "disabled": false,
+    "primary": true,
+    "danger": false,
+    "icon": "",
+    "href": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "role-button-name",
+      "value": "Next",
+      "count": 1
+     },
+     {
+      "strategy": "role-button-name-contains",
+      "value": "Next",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "role-button-name",
+     "value": "Next"
+    }
+   }
+  ],
+  "formItems": [
+   {
+    "label": "Organisation Name",
+    "forId": null,
+    "required": true,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Organisation License Number",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation License Number",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Grouping",
+    "forId": null,
+    "required": false,
+    "kind": "multiselect",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_0",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_0",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Grouping",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_0"
+    }
+   },
+   {
+    "label": "Fake Email",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": "Fake Email",
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Fake Email",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Fake Email",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Fake Email"
+    }
+   },
+   {
+    "label": "Organisation Code",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "10",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation Code",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Xtime Code",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "20",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Xtime Code",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Reply to Email",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Reply to Email",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Country",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_1",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_1",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Country",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_1"
+    }
+   },
+   {
+    "label": "Timezone",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_2",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_2",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Timezone",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_2"
+    }
+   },
+   {
+    "label": "Email Domain",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Email Domain",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "switch",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": null,
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "switch",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": null,
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "switch",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": false,
+    "help": null,
+    "inputAttrs": null,
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "Mailbox",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Mailbox",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "URL",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "URL",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Google Map URL",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Google Map URL",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "zzzzzz",
+    "forId": null,
+    "required": true,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "500",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "zzzzzz",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "DUYQ",
+    "forId": null,
+    "required": true,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "500",
+    "disabled": false,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "DUYQ",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Name",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_3",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_3",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_3"
+    }
+   },
+   {
+    "label": "Department Phone Number",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "20",
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Department Phone Number",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Department Email Address",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Department Email Address",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Address",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": "150",
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Address",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "label": "Country",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_4",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_4",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Country",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_4"
+    }
+   },
+   {
+    "label": "State/ Territory",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_5",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_5",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "State/ Territory",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_5"
+    }
+   },
+   {
+    "label": "Suburb",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_6",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_6",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Suburb",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_6"
+    }
+   },
+   {
+    "label": "Postcode",
+    "forId": null,
+    "required": false,
+    "kind": "select",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": "rc_select_7",
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_7",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Postcode",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_7"
+    }
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "checkbox",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "label": "",
+    "forId": null,
+    "required": false,
+    "kind": "text",
+    "placeholder": null,
+    "maxLength": null,
+    "disabled": true,
+    "help": null,
+    "inputAttrs": {
+     "id": null,
+     "testid": null,
+     "name": null,
+     "ariaLabel": null
+    },
+    "error": null,
+    "locators": [],
+    "bestLocator": null
+   }
+  ],
+  "tables": [],
+  "links": [],
+  "empty": false,
+  "spinner": true,
+  "inputs": [
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Organisation Name",
+    "placeholder": null,
+    "required": true,
+    "disabled": true,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Organisation License Number",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation License Number",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Grouping",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": null,
+    "id": "rc_select_0",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_0",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Grouping",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_0"
+    }
+   },
+   {
+    "tag": "input",
+    "type": null,
+    "role": null,
+    "label": "Fake Email",
+    "placeholder": "Fake Email",
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "placeholder",
+      "value": "Fake Email",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Fake Email",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "placeholder",
+     "value": "Fake Email"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Organisation Code",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "10",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Organisation Code",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Xtime Code",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "20",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Xtime Code",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Reply to Email",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Reply to Email",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Country",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_1",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_1",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Country",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_1"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Timezone",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_2",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_2",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Timezone",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_2"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Email Domain",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Email Domain",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Mailbox",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Mailbox",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "URL",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "URL",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Google Map URL",
+    "placeholder": null,
+    "required": false,
+    "disabled": false,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Google Map URL",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "zzzzzz",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": "500",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "zzzzzz",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "DUYQ",
+    "placeholder": null,
+    "required": true,
+    "disabled": false,
+    "maxLength": "500",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "DUYQ",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Name",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_3",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_3",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Name",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_3"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Department Phone Number",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": "20",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Department Phone Number",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Department Email Address",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Department Email Address",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": "Address",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": "150",
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Address",
+      "count": 0
+     }
+    ],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Country",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_4",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_4",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Country",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_4"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "State/ Territory",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_5",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_5",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "State/ Territory",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_5"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Suburb",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_6",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_6",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Suburb",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_6"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "search",
+    "role": "combobox",
+    "label": "Postcode",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": "off",
+    "selected": "has-value",
+    "id": "rc_select_7",
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "id",
+      "value": "rc_select_7",
+      "count": 1
+     },
+     {
+      "strategy": "label",
+      "value": "Postcode",
+      "count": 0
+     }
+    ],
+    "bestLocator": {
+     "strategy": "id",
+     "value": "rc_select_7"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Monday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Monday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Monday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Tuesday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Tuesday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Tuesday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Wednesday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Wednesday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Wednesday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Thursday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Thursday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Thursday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Friday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Friday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Friday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Saturday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Saturday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Saturday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "role": null,
+    "label": "Sunday",
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [
+     {
+      "strategy": "label",
+      "value": "Sunday",
+      "count": 1
+     }
+    ],
+    "bestLocator": {
+     "strategy": "label",
+     "value": "Sunday"
+    }
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "role": null,
+    "label": null,
+    "placeholder": null,
+    "required": false,
+    "disabled": true,
+    "maxLength": null,
+    "pattern": null,
+    "min": null,
+    "max": null,
+    "autocomplete": null,
+    "selected": null,
+    "id": null,
+    "testid": null,
+    "name": null,
+    "ariaLabel": null,
+    "locators": [],
+    "bestLocator": null
+   }
+  ],
+  "pagination": false,
+  "alerts": []
+ },
+ "apiCalls": [
+  {
+   "method": "GET",
+   "host": "crm.siliconstack.com.au",
+   "path": "/_packages/importmap.json",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "imports"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/sessions/current",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "accessToken",
+    "isFirstLogin",
+    "authenticatorUri",
+    "refreshToken",
+    "sharedTokenId",
+    "csrfToken",
+    "userDomainName",
+    "userId",
+    "userName",
+    "email",
+    "ordinaryEntityId",
+    "isAuthenticated",
+    "isLocked",
+    "lastLocked",
+    "lockedEnd",
+    "twoFactorEnabled",
+    "entityContext",
+    "timeZone",
+    "company",
+    "region",
+    "facility",
+    "app",
+    "dealership",
+    "serverName",
+    "databaseName"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "www.google-analytics.com",
+   "path": "/g/collect",
+   "statuses": [
+    204
+   ],
+   "queryKeys": [
+    "v",
+    "tid",
+    "gtm",
+    "_p",
+    "gcd",
+    "npa",
+    "dma",
+    "_eu",
+    "ae",
+    "are",
+    "cid",
+    "frm",
+    "ngs",
+    "pscdl",
+    "rcb",
+    "sr",
+    "uaa",
+    "uab",
+    "uafvl",
+    "uam",
+    "uamb",
+    "uap",
+    "uapv",
+    "uaw",
+    "ul",
+    "_s",
+    "tag_exp",
+    "sid",
+    "sct",
+    "seg",
+    "dl",
+    "dt",
+    "en",
+    "epn.percent_scrolled",
+    "tfd",
+    "_ee",
+    "_et"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/version/latest",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "versionNo",
+    "releasedAt",
+    "releaseNote"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/commons/user-notifi-center",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "isNotificationCenter"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/user-profile",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "fullName",
+    "email",
+    "firstName",
+    "lastName",
+    "jobTitle",
+    "accessLevel",
+    "smsAway",
+    "roles",
+    "roleId",
+    "roleCode",
+    "imageUrl",
+    "isSSO",
+    "isInactive",
+    "userName",
+    "sessionDurationType",
+    "employeeCode",
+    "isCallCenter",
+    "isNotificationEnabled",
+    "isDisabled"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/appearance-setting",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "textFont",
+    "primaryColor",
+    "secondaryColor",
+    "primaryLogoUrl",
+    "secondaryLogoUrl",
+    "optoutBanner",
+    "optoutLogo",
+    "optOutDescription",
+    "vehicleOwnershipBanner",
+    "vehicleOwnershipLogo",
+    "vehicleOwnershipDescription",
+    "createdBy",
+    "updatedBy",
+    "createdAt",
+    "updatedAt",
+    "serviceSatisfactionScoreBanner",
+    "serviceSatisfactionScoreLogo",
+    "serviceSatisfactionScoreDescription"
+   ],
+   "count": 1
+  },
+  {
+   "method": "POST",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/activity",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/self/operations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "crm.campaign.gallery",
+    "crm.campaign.list-builder",
+    "crm.campaign.manager",
+    "crm.campaign.pipeline",
+    "crm.communication-hub",
+    "crm.configuration.organisation",
+    "crm.configuration.organisation.entity-management",
+    "crm.configuration.organisation.kpi-plan",
+    "crm.configuration.organisation.kpi-weight",
+    "crm.crc.admindashboard",
+    "crm.crc.repsdashboard",
+    "crm.customers",
+    "crm.customers.changelog",
+    "crm.customers.history",
+    "crm.customers.loyalty",
+    "crm.customers.survey-feedback",
+    "crm.customers.vehicle",
+    "crm.dashboard",
+    "crm.dashboard.reports",
+    "crm.utils.campaign",
+    "crm.utils.trigger",
+    "crm.document",
+    "crm.configuration.global",
+    "crm.reports.global",
+    "crm.global-search"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/sms/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/identity/users/{uuid}/dealerships-v2",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "page",
+    "pageSize"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 3
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/unread-count",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "unreadCount"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/organisations/steps",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "name",
+    "step",
+    "currentStep"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/state",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "count": 2
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/countries",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "dialCode",
+    "currencyCode"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/weblinks",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "page",
+    "pageSize",
+    "nextUrl",
+    "prevUrl",
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/contacts",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/dealer/common/contacts",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "count",
+    "results",
+    "extraInfo"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/organisations/informations",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "cdsId",
+    "currentStep",
+    "fakeEmail",
+    "replyToEmail",
+    "googleMapUrl",
+    "groups",
+    "id",
+    "licenseNumber",
+    "mainBrands",
+    "name",
+    "xTimeCode",
+    "organizationDepartments",
+    "status",
+    "step",
+    "websiteProvider",
+    "websiteProviderEmail",
+    "websiteProviderPhone",
+    "websiteUrl",
+    "timezone",
+    "country",
+    "stateCode",
+    "emailDomain",
+    "isEmailDomainVerified",
+    "isReadOnly",
+    "osbId"
+   ],
+   "count": 1
+  },
+  {
+   "method": "PUT",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/organisations/steps",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [
+    "name",
+    "step",
+    "currentStep"
+   ],
+   "responseKeys": [
+    "currentStep",
+    "name",
+    "step"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/grouping",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "Type"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "type",
+    "index",
+    "active"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/notification-hub/notifications/ws-ticket",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [],
+   "bodyKeys": [],
+   "responseKeys": [
+    "ticket"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/timezones",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/postcode",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "stateId",
+    "fe"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "name",
+    "postcode",
+    "countryCode"
+   ],
+   "count": 1
+  },
+  {
+   "method": "GET",
+   "host": "crm-api.siliconstack.com.au",
+   "path": "/core/common/suburb",
+   "statuses": [
+    200
+   ],
+   "queryKeys": [
+    "pageSize",
+    "stateId"
+   ],
+   "bodyKeys": [],
+   "responseKeys": [
+    "id",
+    "code",
+    "name",
+    "countryCode"
+   ],
+   "count": 1
+  }
+ ],
+ "tabs": [],
+ "dialogs": []
+}

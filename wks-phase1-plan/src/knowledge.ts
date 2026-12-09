@@ -310,7 +310,8 @@ export function buildBundle(
       blockedActions: [...edges.values()].filter((e) => e.status === "blocked")
         .length,
       actions: g.actions,
-      visited: p.done.length,
+      visited: p.done.length - (p.skipped ?? 0),
+      skipped: p.skipped ?? 0,
     },
     limitations,
     errors: limitations.filter((reason) =>

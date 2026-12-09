@@ -1,0 +1,80 @@
+runId: 0db5305f-90ce-476d-a882-659af42c55c0
+status: failed
+revision: null
+requested:
+  - /marketing/setup-campaign-quick
+  - /settings/global-settings/list-builder-components
+observedPages: 0
+observed:
+  elements: 0
+  withPreferred: 0
+  verifiedLocators: 0
+pages: []
+unverified:
+  - route: /marketing/setup-campaign-quick
+    code: PARENT_LINK_MISSING_OR_AMBIGUOUS
+  - route: /settings/global-settings/list-builder-components
+    code: UNVERIFIED_CONTENT
+diagnostics:
+  - route: /marketing/setup-campaign-quick
+    method: direct
+    where: /marketing/setup-campaign-quick
+    code: UNVERIFIED_CONTENT
+    matchesPath: true
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: false
+    controls: 0
+    main: true
+    bodyHasOrg: true
+  - route: /marketing/setup-campaign-quick
+    method: parent-link
+    where: /marketing/setup-campaign
+    code: PARENT_LINK_MISSING_OR_AMBIGUOUS
+    matchesPath: false
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: false
+    controls: 0
+    main: true
+    bodyHasOrg: true
+  - route: /settings/global-settings/list-builder-components
+    method: direct
+    where: /settings/global-settings/list-builder-components
+    code: AUTH_REQUIRED
+    matchesPath: true
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: false
+    controls: 0
+    main: true
+    bodyHasOrg: true
+  - route: /settings/global-settings/list-builder-components
+    method: parent-link
+    where: /settings/global-settings/list-builder-components
+    code: UNVERIFIED_CONTENT
+    matchesPath: true
+    loginRoute: false
+    validOrg: true
+    errorHeading: false
+    theme: false
+    controls: 0
+    main: true
+    bodyHasOrg: true
+before:
+  pages: 76
+  states: 77
+  elements: 3552
+  withPreferred: 1848
+  verifiedLocators: 2270
+knowledgeBase:
+  pages: 76
+  states: 77
+  elements: 3552
+  withPreferred: 1848
+  verifiedLocators: 2270
+navigationClicks: 1
+businessActions: 0

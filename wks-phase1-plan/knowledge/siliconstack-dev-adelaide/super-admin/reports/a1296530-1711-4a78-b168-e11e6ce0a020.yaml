@@ -1,0 +1,837 @@
+runId: a1296530-1711-4a78-b168-e11e6ce0a020
+scope:
+  appId: siliconstack-crm
+  environment: STG
+  role: super-admin
+  locale: en-AU
+  accountAlias: adelaide-mini-garage-pilot
+sourceRevision: a1296530-1711-4a78-b168-e11e6ce0a020-9e9990ac-1d1a-4204-b0d9-4181ec54b02a
+status: partial
+observed:
+  pages: 76
+  states: 76
+  elements: 3495
+  elementsWithPreferred: 1826
+  verifiedLocators: 2244
+knowledgeBase:
+  pages: 76
+  states: 77
+  elements: 3552
+  elementsWithPreferred: 1848
+  verifiedLocators: 2270
+navigation:
+  menuClicks: 29
+  businessActions: 0
+  pending: 0
+  deferredObservations:
+    link_outside_navigation_scope: 19
+    menu_without_new_url: 4
+notCaptured:
+  - target: /marketing/setup-campaign-quick
+    reason: auth_required
+  - target: /settings/global-settings/list-builder-components
+    reason: navigation_unresolved
+rechecks:
+  - path: /task-management
+    result: not_verified_on_retry
+  - path: /settings/organisation-settings/dealers-crc-dispositions
+    result: not_verified_on_retry
+  - path: /settings/organisation-settings/task-outcome
+    result: not_verified_on_retry
+  - path: /marketing/setup-campaign-quick
+    result: not_verified_on_retry
+  - path: /settings/global-settings/list-builder-components
+    result: not_verified_on_retry
+sessionCheckAfterRun: fresh context redirected to /auth/login; existing published captures preserved
+pages:
+  - route: /automations/touchpoints
+    stateId: p-c54e3fb1a32940380d35ba1c.89e1c4449decd90765cc52c0
+    elements: 53
+    elementsWithPreferred: 27
+    verifiedLocators: 34
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /call-centre
+    stateId: p-736f0a0721d38e7084a3b5da.3656df5588ce39481ae6eefe
+    elements: 57
+    elementsWithPreferred: 35
+    verifiedLocators: 40
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - canvas_unsupported
+      - route_blocked
+  - route: /call-centre/manage-reps
+    stateId: p-8d4d546a7a6f11af3661badb.6a2f2c5fd9654939e8d368cb
+    elements: 41
+    elementsWithPreferred: 22
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /communication-hub
+    stateId: p-9566ddd6ada1494ea4b3be18.9c87fa982b0adce96d77c072
+    elements: 34
+    elementsWithPreferred: 20
+    verifiedLocators: 23
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /customers/customer-list
+    stateId: p-683e00fdbdb492e97b893de8.1a3ed0fa4da322ad9d57c7e4
+    elements: 33
+    elementsWithPreferred: 18
+    verifiedLocators: 22
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /customers/transient-customer
+    stateId: p-09d859fb07a6ffde1b3d936f.cba5cb323906de3d26504c39
+    elements: 34
+    elementsWithPreferred: 18
+    verifiedLocators: 22
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /dashboard?view=lms
+    stateId: p-615462dc1df6279648b40200.32707583f0f095108d3de563
+    elements: 42
+    elementsWithPreferred: 23
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /lead-management
+    stateId: p-b212a1046fbb1479356d6803.b986e181eb9b7cfd709c5d3b
+    elements: 54
+    elementsWithPreferred: 22
+    verifiedLocators: 31
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /marketing/campaign-calendar
+    stateId: p-c79e0557bf483fe6a6897fd4.656a20772c6ea76a9f5d5bda
+    elements: 52
+    elementsWithPreferred: 32
+    verifiedLocators: 38
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - route_blocked
+      - remote_options_not_exhaustive
+  - route: /marketing/campaign-gallery
+    stateId: p-21cf1995cf9e2a788a3bdda7.f2df358e2fb9527127e62793
+    elements: 46
+    elementsWithPreferred: 22
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /marketing/campaign-manager
+    stateId: p-b92d45f7393c7bd20e6ead69.7a68f0ad3dfc147e151230ea
+    elements: 65
+    elementsWithPreferred: 28
+    verifiedLocators: 36
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - route_blocked
+      - remote_options_not_exhaustive
+  - route: /marketing/campaign-pipeline
+    stateId: p-9dffe6e5db0f72611b672077.c6a9f3a02433b34f15d94ba4
+    elements: 46
+    elementsWithPreferred: 21
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /marketing/list-builder
+    stateId: p-c3134ea0508ab7e76ae8835c.687b807c62b52b8a6a3aa363
+    elements: 49
+    elementsWithPreferred: 22
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /marketing/setup-campaign
+    stateId: p-8d3c1e17393db636961032d6.ae67fbcc0778f3fe5d87a06a
+    elements: 62
+    elementsWithPreferred: 31
+    verifiedLocators: 40
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /marketing/templates
+    stateId: p-39b426a6196d3469b5c45eb0.04c8ea3e4edfd280be842c2a
+    elements: 63
+    elementsWithPreferred: 29
+    verifiedLocators: 43
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /review-management
+    stateId: p-283a6b34891001f2fa332d60.a3ab09d4fa6db2b8a223b1b2
+    elements: 28
+    elementsWithPreferred: 16
+    verifiedLocators: 17
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /review-management/start-connecting
+    stateId: p-05d69c188c5b021fd285951b.bf54c4c7a56aea8b8bc864c2
+    elements: 29
+    elementsWithPreferred: 17
+    verifiedLocators: 18
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /settings/global-settings
+    stateId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6
+    elements: 87
+    elementsWithPreferred: 36
+    verifiedLocators: 40
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/accessories
+    stateId: p-658275628ce806926299ad8b.bbc2b8abaca6e5f6dfded8ac
+    elements: 31
+    elementsWithPreferred: 19
+    verifiedLocators: 22
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/automation-list-approval-queue
+    stateId: p-298a7ff2d40469d0983ef057.5e7b86a06092e008bda3c127
+    elements: 42
+    elementsWithPreferred: 22
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/automation-monitoring
+    stateId: p-e8629c98b231dba18bff2608.272bf1cf4823808698c4cdd3
+    elements: 42
+    elementsWithPreferred: 22
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/automations
+    stateId: p-85a5a0b74a1177a2ff85aaef.7a87f664334ab3003ea2904b
+    elements: 55
+    elementsWithPreferred: 23
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/banner-settings
+    stateId: p-56762512d709aa7992975d1c.0838a45dd3085a20b6ab9145
+    elements: 42
+    elementsWithPreferred: 22
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/campaign-launch-blackouts
+    stateId: p-0cfc0dfbcd24f4fbf07b729d.cff451da5419d0d5c8328f1d
+    elements: 48
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/coupon
+    stateId: p-3602e91241ca1843616be438.30c46d030bc8279cfe84f5cd
+    elements: 58
+    elementsWithPreferred: 26
+    verifiedLocators: 34
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/crc-call-type
+    stateId: p-678cdb906e3622e95dcb40fa.80f1bfdd6eef2af0fb496c4e
+    elements: 46
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/crc-disposition
+    stateId: p-a9a93eb3bdf8a84bb50d06aa.ac54832420168edff37472e4
+    elements: 51
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/emergency-plan
+    stateId: p-86c68924f7a628a5fb462488.85dee6d2783baed7100c3c06
+    elements: 55
+    elementsWithPreferred: 25
+    verifiedLocators: 31
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/exclusion-customers
+    stateId: p-4b337dfb2b56573f147875f7.2b994d83a0ca318c02f368bf
+    elements: 42
+    elementsWithPreferred: 22
+    verifiedLocators: 26
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/global-amenities
+    stateId: p-4980be3710f5fdd064b6cd70.2db68edcdaa62961fd5f3570
+    elements: 46
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/global-assets
+    stateId: p-8f9e3b9b9547d19cefbad7a0.a77c3e5df3106ab30841cf07
+    elements: 57
+    elementsWithPreferred: 30
+    verifiedLocators: 39
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/global-weblinks
+    stateId: p-1c4408b2cc7bff1c3b24fc75.886340d901a98b00ed37f9a4
+    elements: 52
+    elementsWithPreferred: 25
+    verifiedLocators: 30
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/lead-appointment-type
+    stateId: p-60de77de74bc3b0409a83fda.930d0a9548c78f81493cc014
+    elements: 46
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/notification-permissions
+    stateId: p-7915ac2e731999bf63deaa43.8d03a3d61edc50ee5a90b365
+    elements: 47
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/organisation-groups
+    stateId: p-35eb93d03fe9a76957249444.90de63af70fe31f1cf48cffc
+    elements: 55
+    elementsWithPreferred: 24
+    verifiedLocators: 30
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/organisation-management
+    stateId: p-17c7be28ccaa9510b6c6bd62.9db500709af2220d39c8454f
+    elements: 46
+    elementsWithPreferred: 23
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/role-customisation
+    stateId: p-079263228446fc797e9eec99.13a2b2fb28ca32f98feef705
+    elements: 34
+    elementsWithPreferred: 20
+    verifiedLocators: 23
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/service-plans
+    stateId: p-682e29995474e19f8050ce91.abab8c587513e36a05d38abe
+    elements: 47
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/survey-metric-thresholds
+    stateId: p-211a529bc2010ecce0f01476.efdc3e196b2d73f0d9ce1527
+    elements: 36
+    elementsWithPreferred: 21
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/survey-questions
+    stateId: p-869b08ab989345cd97f857aa.b13afdbe2cc29ec7020cc06e
+    elements: 42
+    elementsWithPreferred: 23
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/tag-management
+    stateId: p-2a671bd7bdbd1a75bd2587d0.6033183e7aeac835b0b20351
+    elements: 47
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/task-permissions
+    stateId: p-fc46299b9a22358a1c10702e.7013bf19d1683aa5ae8c739d
+    elements: 50
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/teleservice-ticket
+    stateId: p-8bb7acd2ccfa6742291a371a.78b7b3cc56df04ca3e609ba9
+    elements: 35
+    elementsWithPreferred: 20
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/unsatisfaction-reason
+    stateId: p-6f47f37a1a27a4c4894f5f2c.0167ea77018924a910524f38
+    elements: 45
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/variable-management
+    stateId: p-914fe37f99641e2549bb5481.548d534c86b43211738be267
+    elements: 50
+    elementsWithPreferred: 25
+    verifiedLocators: 32
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/vehicle-pricing
+    stateId: p-b258e4e92f101821eb457446.b509a957b09c3724ba89d59f
+    elements: 46
+    elementsWithPreferred: 23
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/global-settings/vehicles
+    stateId: p-b2b6a255c7cf63d2e1710333.31ffda91cc3c28a5f57cb5fb
+    elements: 32
+    elementsWithPreferred: 20
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings
+    stateId: p-6cfaf6fede0b6ea491c7c3fc.3a50299ca55fe9d97a478a2c
+    elements: 94
+    elementsWithPreferred: 45
+    verifiedLocators: 49
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - route_blocked
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/ai-agent-auto-reply
+    stateId: p-e8f189b7fc72f0e6c3966301.79dd2256042156a301911ca5
+    elements: 56
+    elementsWithPreferred: 43
+    verifiedLocators: 57
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/appearance-settings
+    stateId: p-2be0a7932243bbb5993ac07c.03f9763123a0fabbd14c8328
+    elements: 45
+    elementsWithPreferred: 23
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/cc-alert-email-configuration
+    stateId: p-5471d0a906dbed83c8be915a.aefa275542aeac7f94c13f33
+    elements: 43
+    elementsWithPreferred: 22
+    verifiedLocators: 27
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/dealer-unsatisfaction-reason
+    stateId: p-9c281edf7b4dca295e72aee3.1de0ae5d6268670174c9e951
+    elements: 35
+    elementsWithPreferred: 20
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/dealers-amenities
+    stateId: p-7ddbd4c5e246d96c10c477c8.fe264edaaf1e04075cc89a07
+    elements: 42
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/dealers-crc-dispositions
+    stateId: p-3f9d4142db9124c8420caf5b.bbed1549d58b342a8aa0e5d2
+    elements: 8
+    elementsWithPreferred: 1
+    verifiedLocators: 1
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /settings/organisation-settings/dealers-weblinks
+    stateId: p-81968edb5ef3aa73a891abb2.fe146af45306e7e59a350fb0
+    elements: 44
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/kpi-setup
+    stateId: p-ff80c52bb6c0f5915d0c85d7.6aa23be9fc24fd2fa8b8f968
+    elements: 40
+    elementsWithPreferred: 23
+    verifiedLocators: 30
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/kpi-weights
+    stateId: p-0632c70a3787fbf0dd89eb36.57f4d54b1ffc8cb264220793
+    elements: 33
+    elementsWithPreferred: 20
+    verifiedLocators: 23
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/loyalty-settings
+    stateId: p-9a2de7820c1a8949f1048035.000e151c3fc39a3efd532a64
+    elements: 47
+    elementsWithPreferred: 30
+    verifiedLocators: 35
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/organisation-template-assets
+    stateId: p-947b8fe569563d01f14ca67a.d5c98e1b05e4aa11d6a14ce7
+    elements: 55
+    elementsWithPreferred: 29
+    verifiedLocators: 37
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/reason-management
+    stateId: p-1c49eedfec3b33cafe9c6e4c.a4cb34317dc0c11acf9f7713
+    elements: 43
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/reviews-configuration
+    stateId: p-85ac2f50f879d22ffca1336a.4145cc46871690cdbb8f04fa
+    elements: 41
+    elementsWithPreferred: 29
+    verifiedLocators: 41
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/reviews-template
+    stateId: p-2ef8882ac9904b3915a9d2ed.cab4eb4036d2bbfe98451a3b
+    elements: 50
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/satisfaction-service-link
+    stateId: p-c79115dfb2df0eca2b1ca606.6ba58398f7e4cff134eb1edf
+    elements: 43
+    elementsWithPreferred: 24
+    verifiedLocators: 29
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/setup-default-sale-owner
+    stateId: p-ce91543dfd04190333dc8099.df9eee2b756e65a6f5916df5
+    elements: 36
+    elementsWithPreferred: 22
+    verifiedLocators: 26
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/setup-wizard/information
+    stateId: p-a1bdb471efbdfc26164178cb.cd8c6a15be21a18b9065604e
+    elements: 118
+    elementsWithPreferred: 67
+    verifiedLocators: 90
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/sss-alert-email-configuration
+    stateId: p-5547b631a3ea13548819c335.b29c9e55093babfb266d3ef8
+    elements: 36
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/store-management
+    stateId: p-7682f4de8f73ae5ed88e0666.e046585b9f676a9e115d9973
+    elements: 35
+    elementsWithPreferred: 20
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/task-outcome
+    stateId: p-bef53ca521a78b4d3ad96bc8.bbed1549d58b342a8aa0e5d2
+    elements: 8
+    elementsWithPreferred: 1
+    verifiedLocators: 1
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /settings/organisation-settings/third-party-integrations
+    stateId: p-4eba0b2abff88145966535cb.d1287b7a50526d8932259389
+    elements: 36
+    elementsWithPreferred: 24
+    verifiedLocators: 32
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/type-of-customer
+    stateId: p-407e60fd7feb6fdd12923965.118761297f3a956a50f03b56
+    elements: 37
+    elementsWithPreferred: 23
+    verifiedLocators: 26
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/user-group-management
+    stateId: p-71251b78f6c2af02fefd3abd.d58829b3f83f9d7a55957e1c
+    elements: 32
+    elementsWithPreferred: 20
+    verifiedLocators: 23
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/user-management/users
+    stateId: p-debf4659ba75b3805ad2f46e.7945b5605506d55fa269d090
+    elements: 59
+    elementsWithPreferred: 27
+    verifiedLocators: 35
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - route_blocked
+      - frame_blocked_or_unresolved
+  - route: /settings/organisation-settings/wep-email-configuration
+    stateId: p-cb3c1eb29ebe9df22fc85355.70e6f46c318e57cfbf58404a
+    elements: 35
+    elementsWithPreferred: 23
+    verifiedLocators: 28
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - frame_blocked_or_unresolved
+  - route: /task-management
+    stateId: p-8df3e1890cb17c8362530098.56135ec5bbfce21dddc06772
+    elements: 52
+    elementsWithPreferred: 20
+    verifiedLocators: 24
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+      - detached_or_changed
+  - route: /teleservice/teleservice-report
+    stateId: p-7c2674e168c7012587a11a48.8f10e270c3b510103e944863
+    elements: 45
+    elementsWithPreferred: 25
+    verifiedLocators: 32
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+  - route: /teleservice/ticket-review
+    stateId: p-e1289c367f55ece631f90190.ce77da655bc199cb8bac4487
+    elements: 47
+    elementsWithPreferred: 20
+    verifiedLocators: 22
+    coverage: partial
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements

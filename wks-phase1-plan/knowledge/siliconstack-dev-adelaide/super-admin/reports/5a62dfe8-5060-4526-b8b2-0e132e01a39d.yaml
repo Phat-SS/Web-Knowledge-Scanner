@@ -1,0 +1,52 @@
+runId: 5a62dfe8-5060-4526-b8b2-0e132e01a39d
+baseline: ffcca2dd-1c24-46c5-adae-6fa686a20698
+actions: 4
+rows:
+  - route: /settings/global-settings/list-builder-components?preset=0
+    state: Collapse All
+    url: https://crm.siliconstack.com.au/settings/global-settings/list-builder-components?preset=0
+    stateId: p-46a2d7f9a516a5dc475e6474.14df52ebbc20b9a1f473e0e9
+    elements: 132
+    previouslyKnown: false
+    proof:
+      before:
+        visible: 18
+        opened: 0
+        shut: 36
+      expanded:
+        visible: 290
+        opened: 308
+        shut: 0
+      collapsed:
+        visible: 18
+        opened: 0
+        shut: 36
+      restoredInitialCounts: true
+  - route: /dashboard
+    state: Lead Overall Report
+    url: https://crm.siliconstack.com.au/dashboard?view=lms
+    stateId: p-615462dc1df6279648b40200.0b4dcd58cea24fb80e3bc086
+    elements: 75
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /dashboard
+  - route: /dashboard
+    state: Lead Allocation
+    url: https://crm.siliconstack.com.au/dashboard?tab=lead-allocation&view=lms
+    stateId: p-a766e0d9d595b5b2c7b080a4.ae6f51a77e01594839fb2736
+    elements: 129
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /dashboard
+  - route: /dashboard
+    state: KPI leaderboard
+    url: https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms
+    stateId: p-f59bb0a2c9c768e87cbc61cb.6df79b29133d42aea9ee0b2f
+    elements: 244
+    previouslyKnown: false
+    proof:
+      selected: true
+      path: /dashboard
+issues: []

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge Base · Adelaide Mini Garage</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#172d2b;font:15px/1.55 "Segoe UI",sans-serif}header{padding:20px 4vw;background:#123736;color:white;display:flex;align-items:center;gap:24px;flex-wrap:wrap}h1{font-size:23px;margin:0 auto 0 0}header label{font-size:13px}select,input,button{font:inherit;border:1px solid #bacac4;border-radius:5px;background:white;color:#173b35;padding:7px 10px;max-width:100%}header select{max-width:255px}main{display:grid;grid-template-columns:minmax(250px,30%) minmax(0,1fr);max-width:1650px;margin:auto}aside,article{padding:20px;min-width:0}aside{background:#eaf0ec;height:calc(100vh - 85px);overflow:auto;position:sticky;top:0}aside input,#filter{width:100%}nav{display:grid;gap:3px}nav button{text-align:left;border:0;background:transparent;overflow-wrap:anywhere}nav button[aria-current=true]{background:white;color:#075b50;font-weight:650;box-shadow:inset 3px 0 #087b6e}h2{font-size:23px;margin:0;overflow-wrap:anywhere}h3{font-size:17px;margin:20px 0 8px}p{margin:6px 0 12px;overflow-wrap:anywhere}.muted,small{color:#526962}.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}details{background:#fff;border:1px solid #d3ded7;border-radius:6px;margin:6px 0;padding:8px 12px}summary{cursor:pointer;overflow-wrap:anywhere}pre{background:#eff4f1;padding:10px;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 Consolas,monospace}a{color:#096557}button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #4e978c}#notice{padding:0 20px;color:#923b21}@media(max-width:760px){main{display:block}aside{position:static;height:auto;max-height:40vh}header{gap:8px}article{padding:14px}}
+</style>
+<header><h1>Adelaide Mini Garage</h1><label>Nguồn <select id="role"><option>QA</option><option>super-admin</option><option>Atlas chức năng</option></select></label><label id="revLabel">Revision <select id="revision"></select></label></header>
+<p id="notice" role="alert"></p><main><aside><input id="search" type="search" aria-label="Tìm URL hoặc chức năng" placeholder="Tìm URL hoặc chức năng"><p id="count" class="muted"></p><nav id="list" aria-label="Danh sách trang"></nav></aside>
+<article><h2 id="title"></h2><p id="subtitle"></p><section id="detail"></section></article></main>
+<script>
+const db=/*__KNOWLEDGE__*/null;
+const $=id=>document.getElementById(id);
+function el(tag,text){const node=document.createElement(tag);if(text!=null)node.textContent=text;return node}
+function jsonBlock(v){return el('pre',JSON.stringify(v,null,2))}
+function section(title,build){const d=el('details');d.append(el('summary',title));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)d.append(build())});return d}
+async function unpack(encoded){const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()}
+function fail(e){$('notice').textContent='Không thể đọc dữ liệu. '+e.message}
+let rev,pages=[],edges=[],active,mode,version=0,view=0,atlasIndex;
+function pathOf(url){try{const u=new URL(url);return u.pathname+u.search+u.hash}catch{return url}}
+function list(){
+ const q=$('search').value.toLowerCase();const match=pages.filter(p=>(p.label+' '+p.url+' '+(p.feature||'')+' '+p.key).toLowerCase().includes(q));
+ $('count').textContent=match.length+' / '+pages.length+(mode==='Atlas chức năng'?' tệp atlas':' bản ghi trang');
+ const nodes=match.map(p=>{const b=el('button',p.label);b.title=p.url||p.key;b.setAttribute('aria-current',String(active===p));b.onclick=()=>openPage(p).catch(fail);return b});$('list').replaceChildren(...nodes)
+}
+async function source(){
+ const ticket=++version;++view;mode=$('role').value;active=null;pages=[];edges=[];$('detail').replaceChildren();$('title').textContent='Đang tải…';$('subtitle').textContent='';$('search').value='';list();
+ $('revLabel').hidden=mode==='Atlas chức năng';
+ if(mode==='Atlas chức năng'){
+  const labels=new Map(atlasIndex.pages.map(p=>[p.file,p.label]));
+  pages=Object.keys(db.atlas).sort().map(key=>({key,url:key,label:(labels.get(key)?labels.get(key)+' · ':'')+key}));
+ }else{
+  rev=db.revisions.find(r=>r.revision===$('revision').value&&r.role===mode);
+  const [docs,graph]=await Promise.all([Promise.all(rev.pages.map(k=>unpack(db.blobs[k]))),unpack(db.blobs[rev.edges])]);if(ticket!==version)return;
+  edges=graph.edges;pages=docs.map(p=>({...p,key:p.pageId,label:pathOf(p.url),feature:atlasIndex.sections.find(g=>g.urls.includes(p.url))?.name||''})).sort((a,b)=>a.label.localeCompare(b.label));
+ }
+ if(pages.length)await openPage(pages[0]);else list()
+}
+function selectRole(){
+ const options=db.revisions.filter(r=>r.role===$('role').value).sort((a,b)=>Number(b.current)-Number(a.current)||String(b.date).localeCompare(String(a.date))).map(r=>{
+  const o=el('option',(r.current?'Hiện tại · ':'')+String(r.date).slice(0,19).replace('T',' ')+' UTC · '+r.revision.slice(0,8));o.value=r.revision;return o});
+ $('revision').replaceChildren(...options);return source()
+}
+async function openPage(p){
+ const ticket=++view;active=p;list();$('title').textContent=p.feature||p.label;$('subtitle').textContent=p.url;$('detail').replaceChildren();
+ if(mode==='Atlas chức năng'){
+  const data=await unpack(db.atlas[p.key]);if(ticket!==view)return;
+  $('title').textContent=data.label||p.label;$('subtitle').textContent=data.url||p.key;
+  if(Array.isArray(data.workflow)){const steps=el('ol');for(const step of data.workflow){const li=el('li');li.append(section([step.control,step.action].filter(Boolean).join(' · ')||step.state,()=>jsonBlock(step)));steps.append(li)}$('detail').append(el('h3','Luồng thao tác'),steps)}
+  for(const state of Array.isArray(data.states)?data.states:[]){
+   if(!Array.isArray(state.controls))continue;
+   $('detail').append(section((state.url||state.id)+' · '+state.controls.length+' điều khiển',()=>{
+    const box=el('div');for(const c of state.controls)box.append(section(c.name||c.role||c.tag||'Điều khiển',()=>jsonBlock(c)));return box
+   }))
+  }
+  const raw=section('Dữ liệu atlas đầy đủ',()=>jsonBlock(data));if(!$('detail').childElementCount)raw.open=true;$('detail').append(raw);return
+ }
+ const picker=el('select');picker.setAttribute('aria-label','Trạng thái');for(const id of p.stateIds){const option=el('option',id);option.value=id;picker.append(option)}
+ const bar=el('label','Trạng thái ');bar.className='bar';bar.append(picker);
+ const panel=el('div');$('detail').append(bar,panel);
+ let seq=0;async function render(){
+  const n=++seq;const s=await unpack(db.blobs[rev.states[picker.value]]);if(ticket!==view||n!==seq)return;
+  const relations=edges.filter(e=>e.fromStateId===s.stateId);
+  const names=new Map(s.elements.map(e=>[e.elementId,e.accessibleName||e.semanticName||e.role]));
+  const enriched=items=>items.map(e=>({...e,elementName:names.get(e.elementId)}));
+  const total=s.elements.reduce((n,e)=>n+e.locators.length,0);
+  panel.replaceChildren(el('p',s.elements.length+' element · '+total+' locator · '+s.coverage),
+   section('Chức năng và thành phần ('+s.components.length+')',()=>jsonBlock(enriched(s.components))),
+   section('Thao tác và chuyển trạng thái ('+relations.length+')',()=>jsonBlock(enriched(relations))),el('h3','Element và locator'));
+  const filter=el('input');filter.type='search';filter.id='filter';filter.placeholder='Tìm tên element, role, locator hoặc trạng thái xác minh';filter.setAttribute('aria-label',filter.placeholder);const rows=el('div');
+  const items=s.elements.map(e=>({e,search:JSON.stringify(e).toLowerCase()}));
+  function paint(){const q=filter.value.toLowerCase();const matches=items.filter(x=>x.search.includes(q));rows.replaceChildren(el('small',matches.length+' element'),...matches.map(({e})=>{
+   const name=e.accessibleName||e.semanticName||e.role;
+   return section(name+' · '+e.role+' · '+e.locators.length+' locator',()=>{
+    const content=el('div');for(const l of e.locators){const preferred=l.id===e.preferredLocatorId?' · ưu tiên':'';content.append(el('strong',l.strategy+' · '+l.status+preferred),jsonBlock(l))}
+    const {locators,...metadata}=e;content.append(section('Thuộc tính và phạm vi',()=>jsonBlock(metadata)));return content})
+  }))}filter.oninput=paint;panel.append(filter,rows);paint()
+ }
+ picker.onchange=()=>render().catch(fail);if(p.stateIds.length)await render()
+}
+$('role').onchange=()=>selectRole().catch(fail);$('revision').onchange=()=>source().catch(fail);$('search').oninput=list;
+(async()=>{atlasIndex=await unpack(db.atlas['index.json']);await selectRole()})().catch(fail);
+</script></html>

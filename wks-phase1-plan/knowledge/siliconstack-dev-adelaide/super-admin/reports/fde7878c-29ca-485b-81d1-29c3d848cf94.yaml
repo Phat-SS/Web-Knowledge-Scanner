@@ -1,0 +1,48 @@
+runId: fde7878c-29ca-485b-81d1-29c3d848cf94
+status: partial
+revision: fde7878c-29ca-485b-81d1-29c3d848cf94-0e120e07-aeae-492a-a70c-063d373fcb80
+requested:
+  - /marketing/setup-campaign-quick
+  - /settings/global-settings/list-builder-components
+observedPages: 2
+observed:
+  elements: 96
+  withPreferred: 54
+  verifiedLocators: 65
+pages:
+  - route: /marketing/setup-campaign-quick
+    url: https://crm.siliconstack.com.au/marketing/setup-campaign-quick
+    stateId: p-72e5f4cefff2cf8ca3ce96d6.6d1c0ecfb2aa7070bf573c61
+    elements: 50
+    withPreferred: 28
+    verifiedLocators: 35
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - remote_options_not_exhaustive
+  - route: /settings/global-settings/list-builder-components
+    url: https://crm.siliconstack.com.au/settings/global-settings/list-builder-components?preset=0
+    stateId: p-46a2d7f9a516a5dc475e6474.220f84d46873ceb1f27abccf
+    elements: 46
+    withPreferred: 26
+    verifiedLocators: 30
+    limitations:
+      - opaque_custom_element
+      - indistinguishable_elements
+      - frame_blocked_or_unresolved
+unverified: []
+diagnostics: []
+before:
+  pages: 77
+  states: 78
+  elements: 3602
+  withPreferred: 1876
+  verifiedLocators: 2305
+knowledgeBase:
+  pages: 78
+  states: 79
+  elements: 3648
+  withPreferred: 1902
+  verifiedLocators: 2335
+navigationClicks: 0
+businessActions: 0

@@ -1,0 +1,58 @@
+kind: transitions
+schemaVersion: 1.0.0
+edges:
+  - fromStateId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6
+    elementId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6.229676490cb9b49800040aa9
+    action: click
+    type: state_change
+    toStateId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0
+    status: observed
+  - fromStateId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0
+    elementId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0.229676490cb9b49800040aa9
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0
+    elementId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0.6dca413b3370944a1e9c9db0
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0
+    elementId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0.ad5a0d9ee2747b51459d14a9
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0
+    elementId: p-add8e719cd15b1a658a127c1.b4fe0d72457eab3c3952efe0.e62499f07938285f67d9b188
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6
+    elementId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6.6dca413b3370944a1e9c9db0
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6
+    elementId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6.ad5a0d9ee2747b51459d14a9
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved
+  - fromStateId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6
+    elementId: p-add8e719cd15b1a658a127c1.a073dcaeeb2210ee45a277d6.e62499f07938285f67d9b188
+    action: click
+    type: unknown
+    toStateId: null
+    status: blocked
+    reason: action_not_approved

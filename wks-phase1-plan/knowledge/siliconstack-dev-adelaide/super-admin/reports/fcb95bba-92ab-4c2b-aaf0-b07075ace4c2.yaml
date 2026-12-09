@@ -1,0 +1,17 @@
+runId: fcb95bba-92ab-4c2b-aaf0-b07075ace4c2
+previous: 702a0582-c117-42c1-ba83-4550b4665cfe
+rows:
+  - route: /automations/touchpoints/:recordId
+    destination: /automations/touchpoints/:recordId?tab=Settings
+    captured: true
+    elements: 3
+  - route: /settings/organisation-settings/setup-wizard
+    destination: /settings/organisation-settings/setup-wizard/information
+    captured: false
+    reason: known_destination
+  - route: /settings/organisation-settings/user-management
+    destination: /settings/organisation-settings/user-management/users
+    captured: false
+    reason: known_destination
+remaining: 0
+scope: Observed permitted links. Numeric record URLs sampled once per route template.

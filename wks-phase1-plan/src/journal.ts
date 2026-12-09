@@ -25,14 +25,18 @@ export async function journal(root: string) {
   const save = db.prepare(
     "INSERT INTO runs VALUES (?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data",
   );
+  const select = db.prepare("SELECT data FROM runs WHERE id=?");
+  const find = (id: string): RecordData | undefined => {
+    const row = select.get(id);
+    return row && JSON.parse(String(row.data));
+  };
   return {
     save(r: RecordData) {
       save.run(r.runId, JSON.stringify(r));
     },
+    find,
     get(id: string): RecordData {
-      const row = db.prepare("SELECT data FROM runs WHERE id=?").get(id);
-      if (!row) fail("INVALID_CONFIG");
-      return JSON.parse(String(row.data));
+      return find(id) ?? fail("INVALID_CONFIG");
     },
     close: () => db.close(),
   };

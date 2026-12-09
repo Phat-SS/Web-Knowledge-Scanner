@@ -42,3 +42,40 @@ test("T12/T16 reopen journal, interrupted intent, resume, stable incremental and
     await f.close();
   }
 });
+
+test("a new scan skips the completed seed and visits its pending neighbour", async () => {
+  const visits: string[] = [];
+  const f = await fixture((pathname) => {
+    if (pathname === "/app/start" || pathname === "/app/end") {
+      visits.push(pathname);
+      return pathname === "/app/start"
+        ? '<canvas></canvas><a href="/app/end">End</a>'
+        : "<p>End</p>";
+    }
+  });
+  credentials();
+  const s = f.settings;
+  s.config.discovery.maxPages = 1;
+  s.config.discovery.followDiscoveredRoutes = true;
+  const scan = async () => {
+    const r = newRun(s, [f.origin + "/app/start"]);
+    const j = await journal(s.privateRoot);
+    j.save(r);
+    j.close();
+    return execute(s, r.runId, new AbortController().signal);
+  };
+  try {
+    await authenticate(s, "auto");
+    expect((await scan()).progress.queue.map((i) => i.url)).toEqual([
+      f.origin + "/app/end",
+    ]);
+    expect((await scan()).progress.skipped).toBe(1);
+    const cached = await scan();
+    expect(cached.progress.skipped).toBe(2);
+    expect(cached.progress.issues).toContain("canvas_unsupported");
+    expect(visits).toEqual(["/app/start", "/app/end"]);
+    expect((await current(s))?.pages).toHaveLength(2);
+  } finally {
+    await f.close();
+  }
+});
