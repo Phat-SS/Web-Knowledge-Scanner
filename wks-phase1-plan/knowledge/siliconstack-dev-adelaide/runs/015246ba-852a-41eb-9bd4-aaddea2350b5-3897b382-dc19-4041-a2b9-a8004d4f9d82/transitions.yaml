@@ -1,0 +1,400 @@
+kind: transitions
+schemaVersion: 1.0.0
+edges:
+  - fromStateId: p-615462dc1df6279648b40200.f2f17ba7393301837b1bd656
+    elementId: p-615462dc1df6279648b40200.f2f17ba7393301837b1bd656.6f7055c69643c992d807f4e1
+    action: click
+    type: navigation
+    toStateId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5
+    status: observed
+  - fromStateId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5
+    elementId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5.8ac29c5f08fceec19c25a889
+    action: click
+    type: navigation
+    toStateId: p-f59bb0a2c9c768e87cbc61cb.7122e962ccce99e533335e7a
+    status: observed
+  - fromStateId: p-615462dc1df6279648b40200.f2f17ba7393301837b1bd656
+    elementId: p-615462dc1df6279648b40200.f2f17ba7393301837b1bd656.207e8b0778fc2037f7425c3a
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
+  - fromStateId: p-6dc1141bd89839ecd2f94182.ededff6dc4fe5f20eea6a07c
+    elementId: p-6dc1141bd89839ecd2f94182.ededff6dc4fe5f20eea6a07c.6f7055c69643c992d807f4e1
+    action: click
+    type: navigation
+    toStateId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5
+    status: observed
+  - fromStateId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5
+    elementId: p-a766e0d9d595b5b2c7b080a4.8629a8d25f8508f404d408c5.8ac29c5f08fceec19c25a889
+    action: click
+    type: navigation
+    toStateId: p-f59bb0a2c9c768e87cbc61cb.ebd3adc6c69743af2159bcd8
+    status: observed
+  - fromStateId: p-6dc1141bd89839ecd2f94182.ededff6dc4fe5f20eea6a07c
+    elementId: p-6dc1141bd89839ecd2f94182.ededff6dc4fe5f20eea6a07c.207e8b0778fc2037f7425c3a
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
+  - fromStateId: p-a766e0d9d595b5b2c7b080a4.681d268ddd06469cef26654c
+    elementId: p-a766e0d9d595b5b2c7b080a4.681d268ddd06469cef26654c.2cd3cc642cc631c5c85206d5
+    action: click
+    type: navigation
+    toStateId: p-6dc1141bd89839ecd2f94182.3035472f053bc3e492b1fbf9
+    status: observed
+  - fromStateId: p-6dc1141bd89839ecd2f94182.3035472f053bc3e492b1fbf9
+    elementId: p-6dc1141bd89839ecd2f94182.3035472f053bc3e492b1fbf9.8ac29c5f08fceec19c25a889
+    action: click
+    type: navigation
+    toStateId: p-f59bb0a2c9c768e87cbc61cb.d8bdb99ca95e89eb13196bc1
+    status: observed
+  - fromStateId: p-a766e0d9d595b5b2c7b080a4.681d268ddd06469cef26654c
+    elementId: p-a766e0d9d595b5b2c7b080a4.681d268ddd06469cef26654c.78a544620515d0d645b05ee0
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
+  - fromStateId: p-f59bb0a2c9c768e87cbc61cb.ec123e3b56274586edba82c0
+    elementId: p-f59bb0a2c9c768e87cbc61cb.ec123e3b56274586edba82c0.9d758f472f27ef0dedeca53d
+    action: click
+    type: navigation
+    toStateId: p-6dc1141bd89839ecd2f94182.88de06236d9c65e5e1e1897e
+    status: observed
+  - fromStateId: p-f59bb0a2c9c768e87cbc61cb.ec123e3b56274586edba82c0
+    elementId: p-f59bb0a2c9c768e87cbc61cb.ec123e3b56274586edba82c0.75157cb5370e320c9f8c3eaf
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
+  - fromStateId: p-6dc1141bd89839ecd2f94182.88de06236d9c65e5e1e1897e
+    elementId: p-6dc1141bd89839ecd2f94182.88de06236d9c65e5e1e1897e.d8dab2401c2598274e1774a1
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-6dc1141bd89839ecd2f94182.66988e4e6e0c10f27d853595
+    elementId: p-6dc1141bd89839ecd2f94182.66988e4e6e0c10f27d853595.991431d5b3dd8bb9226eb583
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-683e00fdbdb492e97b893de8.fda0d71e6a3db91acbddc3c8
+    elementId: p-683e00fdbdb492e97b893de8.fda0d71e6a3db91acbddc3c8.f5d27ad2856efc23e6364251
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-09d859fb07a6ffde1b3d936f.aec4e170ffb2f53812a11271
+    elementId: p-09d859fb07a6ffde1b3d936f.aec4e170ffb2f53812a11271.32ede82ab5fc03667e84857e
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-09d859fb07a6ffde1b3d936f.5a5f707492bd666b463fe203
+    elementId: p-09d859fb07a6ffde1b3d936f.5a5f707492bd666b463fe203.32ede82ab5fc03667e84857e
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-21cf1995cf9e2a788a3bdda7.0d765f0820ca64caa2ad28de
+    elementId: p-21cf1995cf9e2a788a3bdda7.0d765f0820ca64caa2ad28de.050906c458af1d61df828c85
+    action: click
+    type: unknown
+    toStateId: p-21cf1995cf9e2a788a3bdda7.0d765f0820ca64caa2ad28de
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-21cf1995cf9e2a788a3bdda7.0d765f0820ca64caa2ad28de
+    elementId: p-21cf1995cf9e2a788a3bdda7.0d765f0820ca64caa2ad28de.877afc02142377f1fd67456e
+    action: click
+    type: opens_dropdown
+    toStateId: p-21cf1995cf9e2a788a3bdda7.3cc10405b9912cf9d8fefd3b
+    status: observed
+  - fromStateId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d
+    elementId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d.e402d288655752512a6b4e55
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d
+    elementId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d.4fb82e964900cc15bb4b211e
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d
+    elementId: p-21cf1995cf9e2a788a3bdda7.2baa76f3d5ca486b955dad6d.ad26f0779fc6747a8d97dbbe
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    elementId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5.c7c9b3649ad54b31a3049246
+    action: click
+    type: unknown
+    toStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    elementId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5.ecf99d67dd166263a1fb6527
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    elementId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5.7cd6f162599de5937603ad18
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    elementId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5.c2a924851a2b39ac95349a13
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5
+    elementId: p-b92d45f7393c7bd20e6ead69.78b8e42bc480f030565362f5.a59bee24ce041d1ea5de49a8
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a
+    elementId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a.bbfe4b6f24ae80b46440f07e
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a
+    elementId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a.b1668d9de1a3968714318f18
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a
+    elementId: p-c79e0557bf483fe6a6897fd4.5e8f9aa34d59a8dc98183f0a.aa046b47474ae69e5337dad2
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.5f193e844f8626a2eb1ac6f9
+    action: click
+    type: unknown
+    toStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.09f971ab289c7b536ab356f0
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.dda99d87a3dc3880240a4be6
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.bb6f1bdd25f26f20c213d36a
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.c17b59ef247279913461f83d
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4
+    elementId: p-9dffe6e5db0f72611b672077.ed5f17bfaeca160e01e335c4.a8bfbc04ca100166c5180cbe
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.5f193e844f8626a2eb1ac6f9
+    action: click
+    type: unknown
+    toStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.b4dc7bbb6734c81e5db5a455
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.e6a876a0b2d57eef8e6dfac5
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.bb6f1bdd25f26f20c213d36a
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.c17b59ef247279913461f83d
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.78ccc7d9c4ca046d2c645add
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d
+    elementId: p-c3134ea0508ab7e76ae8835c.4bf18ae7b102446bf787fc7d.4ca3855796a0d1072964d8e6
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c
+    elementId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c.b1d7315e9c2057d184292cfb
+    action: click
+    type: unknown
+    toStateId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c
+    elementId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c.484790faaec8228df7ab4535
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c
+    elementId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c.050e42e5f42b6c862a117bbf
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c
+    elementId: p-39b426a6196d3469b5c45eb0.2bc52f05a71a2dfaba3db90c.42933465c810412351aa6821
+    action: click
+    type: opens_dropdown
+    toStateId: p-39b426a6196d3469b5c45eb0.c6e9929f8315db527528ddae
+    status: observed
+  - fromStateId: p-39b426a6196d3469b5c45eb0.ca4031d545d85bdbe1728c44
+    elementId: p-39b426a6196d3469b5c45eb0.ca4031d545d85bdbe1728c44.ce67562bedb7d4e19d6eb3d0
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c54e3fb1a32940380d35ba1c.484dbc1e4cdf4de221619725
+    elementId: p-c54e3fb1a32940380d35ba1c.484dbc1e4cdf4de221619725.e6b069c64505fc7758aba176
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-c54e3fb1a32940380d35ba1c.484dbc1e4cdf4de221619725
+    elementId: p-c54e3fb1a32940380d35ba1c.484dbc1e4cdf4de221619725.5b42fb176fdb387864b95de3
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: TimeoutError
+  - fromStateId: p-b212a1046fbb1479356d6803.9d029340665597e0aa8412f9
+    elementId: p-b212a1046fbb1479356d6803.9d029340665597e0aa8412f9.c54bd18ac1e9dd9627bcfb5c
+    action: click
+    type: unknown
+    toStateId: p-b212a1046fbb1479356d6803.9d029340665597e0aa8412f9
+    status: observed
+    reason: no_change_observed
+  - fromStateId: p-e1289c367f55ece631f90190.ee975876281db2ce2de602c2
+    elementId: p-e1289c367f55ece631f90190.ee975876281db2ce2de602c2.5f193e844f8626a2eb1ac6f9
+    action: click
+    type: state_change
+    toStateId: p-e1289c367f55ece631f90190.60bab2159d6deca4825c8d0b
+    status: observed
+  - fromStateId: p-e1289c367f55ece631f90190.60bab2159d6deca4825c8d0b
+    elementId: p-e1289c367f55ece631f90190.60bab2159d6deca4825c8d0b.ec16883ba33f4ee6b9b41be5
+    action: click
+    type: state_change
+    toStateId: p-e1289c367f55ece631f90190.05a4aad5ad96ce1f09dd85cb
+    status: observed
+  - fromStateId: p-e1289c367f55ece631f90190.05a4aad5ad96ce1f09dd85cb
+    elementId: p-e1289c367f55ece631f90190.05a4aad5ad96ce1f09dd85cb.0e2e67a24eb7609aa047666a
+    action: click
+    type: state_change
+    toStateId: p-e1289c367f55ece631f90190.c5c5fb76a2710c2d018d0fd1
+    status: observed
+  - fromStateId: p-e1289c367f55ece631f90190.c5c5fb76a2710c2d018d0fd1
+    elementId: p-e1289c367f55ece631f90190.c5c5fb76a2710c2d018d0fd1.d088a659037d3a7f3a791f23
+    action: click
+    type: state_change
+    toStateId: p-e1289c367f55ece631f90190.211313249c90450dd06121c6
+    status: observed
+  - fromStateId: p-8df3e1890cb17c8362530098.cd4ea74d7866abf1d7a79052
+    elementId: p-8df3e1890cb17c8362530098.cd4ea74d7866abf1d7a79052.7bf447535b157de62b47ff95
+    action: click
+    type: navigation
+    toStateId: p-5a725687f03219c9cca8356c.4def4005e6f477abf8ca5d9d
+    status: observed
+  - fromStateId: p-8df3e1890cb17c8362530098.cd4ea74d7866abf1d7a79052
+    elementId: p-8df3e1890cb17c8362530098.cd4ea74d7866abf1d7a79052.9c2627e47b33c2e29eca674d
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
+  - fromStateId: p-5a725687f03219c9cca8356c.4def4005e6f477abf8ca5d9d
+    elementId: p-5a725687f03219c9cca8356c.4def4005e6f477abf8ca5d9d.b1d7315e9c2057d184292cfb
+    action: click
+    type: state_change
+    toStateId: p-5a725687f03219c9cca8356c.d036ee83228bceb85cb591e4
+    status: observed
+  - fromStateId: p-736f0a0721d38e7084a3b5da.f660995f393395661dcf076b
+    elementId: p-736f0a0721d38e7084a3b5da.f660995f393395661dcf076b.03950714c437d443f0b96490
+    action: click
+    type: navigation
+    toStateId: p-8290740c0613b1c3481fb8db.d2d0206bf590c7eab54ae5d1
+    status: observed
+  - fromStateId: p-736f0a0721d38e7084a3b5da.f660995f393395661dcf076b
+    elementId: p-736f0a0721d38e7084a3b5da.f660995f393395661dcf076b.95f6e5043078479de79e66c7
+    action: click
+    type: unknown
+    toStateId: null
+    status: failed
+    reason: unavailable
