@@ -1,0 +1,5315 @@
+{
+  "url": "https://crm.siliconstack.com.au/settings/global-settings",
+  "state": {
+    "kind": "state",
+    "schemaVersion": "1.0.0",
+    "pageId": "p-df3766255f24cce7378286c8",
+    "stateId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3",
+    "fingerprint": "1634e14338ec28aa3ddd05d3",
+    "observedAt": "2026-12-09T04:12:14.862Z",
+    "revision": 1,
+    "coverage": "partial",
+    "headings": [
+      "Installations",
+      "Vehicle Settings",
+      "System Configuration",
+      "Templates",
+      "Automation"
+    ],
+    "elements": [
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.001025462bb9f66fb8ca2eb2",
+        "role": "img",
+        "semanticName": "message",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "message",
+          "legacyElementKey": "7039cb2ebcd2dbe208733d7a"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "39fe57fec10c12aa307e11d2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "message",
+            "exact": true,
+            "id": "429532dbbb0e5b39dd3d92f5",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-card-meta-avatar span[aria-label=\"message\"]",
+            "id": "39fe57fec10c12aa307e11d2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.01a85847841ef7a2b766c0eb",
+        "role": "img",
+        "semanticName": "bell",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "bell",
+          "legacyElementKey": "be7373f1bf7b2b11239a681b"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9579245e22b0b824a21a5b7e",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "bell",
+            "exact": true,
+            "id": "40128d8ea1e870e5ac696831",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-btn span[aria-label=\"bell\"]",
+            "id": "9579245e22b0b824a21a5b7e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.02e2190c7c1613250c1d9b48",
+        "role": "textbox",
+        "semanticName": "textbox",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "textarea",
+          "id": "g-recaptcha-response",
+          "name": "g-recaptcha-response",
+          "required": false,
+          "readOnly": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": ".//textarea[@id=\"g-recaptcha-response\"]",
+        "preferredLocatorId": "8dfe43b6f37e21ff57607259",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "textarea[id=\"g-recaptcha-response\"]",
+            "id": "8dfe43b6f37e21ff57607259",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "textarea[name=\"g-recaptcha-response\"]",
+            "id": "359568cae7f0b7062c6ad963",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "xpath",
+            "value": ".//textarea[@id=\"g-recaptcha-response\"]",
+            "id": "5c7fe54a6a3e813f27df587f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.02f002ed34d825539443d096",
+        "role": "link",
+        "semanticName": "Automation ConfigurationManage and configure the touchpoints",
+        "accessibleName": "Automation ConfigurationManage and configure the touchpoints",
+        "text": "Automation ConfigurationManage and configure the touchpoints",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/automations"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Automation ConfigurationManage and configure the touchpoints",
+            "exact": true,
+            "id": "a0a86e9c3f2b695e58044ebc",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "clusterAutomation ConfigurationManage and configure the touchpoints",
+            "exact": true,
+            "id": "c262f0218fb5c828a05a5604",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation ConfigurationManage and configure the touchpoints",
+            "id": "74414cf0e3f2ee47b742eac7",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.048bec32b6f9ff6ebfd3bc81",
+        "role": "img",
+        "semanticName": "usergroup-add",
+        "accessibleName": "usergroup-add",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "usergroup-add"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "043d88824d68f532c845c74d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "usergroup-add",
+            "exact": true,
+            "id": "043d88824d68f532c845c74d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.04a96305cee15ab26d0939a0",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.06ddc2563f867903ec7137bb",
+        "role": "menuitem",
+        "semanticName": "Dashboard",
+        "accessibleName": "appstore Dashboard",
+        "text": "Dashboard",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9558dfe71740bfd9910363d9",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Dashboard",
+            "exact": true,
+            "id": "97b9e7dd4fc4353ebe143024",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "appstoreDashboard",
+            "exact": true,
+            "id": "e1203e6766138d3d1f6a64a0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Dashboard",
+            "id": "edbe1a73751c23625f3dab6d",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Dashboard\"))",
+            "id": "9558dfe71740bfd9910363d9",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.072f81de1a2e2575ec6d4bbb",
+        "role": "textbox",
+        "semanticName": "Search",
+        "accessibleName": "Search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Search",
+          "type": "text",
+          "maxlength": "150",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c1a7fb92cc4a6c310367ed38",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Search",
+            "exact": true,
+            "id": "c1a7fb92cc4a6c310367ed38",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Search",
+            "id": "36c0ddce262f5c06c9c5ebe6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.0826a075b828e01f12e507d5",
+        "role": "link",
+        "semanticName": "AccessoriesConfigure the Accessories",
+        "accessibleName": "AccessoriesConfigure the Accessories",
+        "text": "AccessoriesConfigure the Accessories",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/accessories"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "AccessoriesConfigure the Accessories",
+            "exact": true,
+            "id": "64d2b72375f777754efaad1a",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "carAccessoriesConfigure the Accessories",
+            "exact": true,
+            "id": "07ceced6e096abca095f0b68",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "AccessoriesConfigure the Accessories",
+            "id": "e532a4612f7a6dc8e84a93ba",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.1139280281cd27c233e57268",
+        "role": "img",
+        "semanticName": "tag",
+        "accessibleName": "tag",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "tag"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "5b6ed1efde584068197e2430",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "tag",
+            "exact": true,
+            "id": "5b6ed1efde584068197e2430",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.17debe76759c6c11704ba450",
+        "role": "img",
+        "semanticName": "api",
+        "accessibleName": "api",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "api",
+          "legacyElementKey": "12ebeeb33567ed7fbc7d8c51"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": [
+            {
+              "strategy": "css",
+              "value": "a:has(:text-is(\"Master Call Centre Disposition\"))"
+            }
+          ]
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3120999a97aa47ef5ca00f4c",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[role=\"img\"]",
+            "id": "3120999a97aa47ef5ca00f4c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.1980a1d30282581990ef9992",
+        "role": "link",
+        "semanticName": "Global Template Assets (Images)Manage Global Template Assets",
+        "accessibleName": "Global Template Assets (Images)Manage Global Template Assets",
+        "text": "Global Template Assets (Images)Manage Global Template Assets",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/global-assets"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Global Template Assets (Images)Manage Global Template Assets",
+            "exact": true,
+            "id": "95ca421116ef379bea3b4248",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "pictureGlobal Template Assets (Images)Manage Global Template Assets",
+            "exact": true,
+            "id": "743e3f0505939064db06c83f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Global Template Assets (Images)Manage Global Template Assets",
+            "id": "b08b665d5fa927f48ef3a08b",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.1ad46a819936bb73351857d2",
+        "role": "link",
+        "semanticName": "Automation MonitoringMonitoring daily automation batch generation and delivery failures",
+        "accessibleName": "Automation MonitoringMonitoring daily automation batch generation and delivery failures",
+        "text": "Automation MonitoringMonitoring daily automation batch generation and delivery failures",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/automation-monitoring"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Automation MonitoringMonitoring daily automation batch generation and delivery failures",
+            "exact": true,
+            "id": "103b50fa959fb20a08456af0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "clusterAutomation MonitoringMonitoring daily automation batch generation and delivery failures",
+            "exact": true,
+            "id": "59ab08ad2c59e42fe1610ffe",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation MonitoringMonitoring daily automation batch generation and delivery failures",
+            "id": "9d6deca52d95cfe3f98e2c5e",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.1f40bd36628230941c7036eb",
+        "role": "link",
+        "semanticName": "Task PermissionsManage who can access each task type.",
+        "accessibleName": "Task PermissionsManage who can access each task type.",
+        "text": "Task PermissionsManage who can access each task type.",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/task-permissions"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Task PermissionsManage who can access each task type.",
+            "exact": true,
+            "id": "609e4594121c250f78395549",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "safetyTask PermissionsManage who can access each task type.",
+            "exact": true,
+            "id": "a7e87cf88e42af6fb2b156d8",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Task PermissionsManage who can access each task type.",
+            "id": "6166aa36e1fe8da40f840bf6",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.1f61e707e282721a86844549",
+        "role": "link",
+        "semanticName": "Organisation Group SettingsConfigure Organisation Group Settings",
+        "accessibleName": "Organisation Group SettingsConfigure Organisation Group Settings",
+        "text": "Organisation Group SettingsConfigure Organisation Group Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/organisation-groups"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Organisation Group SettingsConfigure Organisation Group Settings",
+            "exact": true,
+            "id": "0254105dee740c9e4a152f9a",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "settingOrganisation Group SettingsConfigure Organisation Group Settings",
+            "exact": true,
+            "id": "4726732f79b0b7567ee7a5b6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Organisation Group SettingsConfigure Organisation Group Settings",
+            "id": "5cf29c55f9a48b8a9278d19a",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.21046e0830ab29316f30be5f",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "61d4461be9769cc7811bf5e6",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "div.ant-dropdown-trigger span[role=\"img\"]",
+            "id": "61d4461be9769cc7811bf5e6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.246619e8a974a538d5f69cdb",
+        "role": "link",
+        "semanticName": "Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+        "accessibleName": "Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+        "text": "Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/banner-settings"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+            "exact": true,
+            "id": "baf00cfc92c85cae074c6461",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "settingBanner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+            "exact": true,
+            "id": "d8d1054e024d31d6ebda7375",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List",
+            "id": "c858c5339c118f9631553e4d",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.27505effb3c47c6b37664bd9",
+        "role": "link",
+        "semanticName": "Master Call Centre Disposition",
+        "accessibleName": "api Master Call Centre Disposition",
+        "text": "Master Call Centre Disposition",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/crc-disposition"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "beb06d2c3ef7d703587dd678",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Master Call Centre Disposition",
+            "exact": true,
+            "id": "fbea747a84ffb345975aa979",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "apiMaster Call Centre Disposition",
+            "exact": true,
+            "id": "29d24b85ac0a80805d3c830d",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Master Call Centre Disposition",
+            "id": "3586462d1eb6e7161e3ff6d8",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Master Call Centre Disposition\"))",
+            "id": "beb06d2c3ef7d703587dd678",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.29db005ec93e25561a2f102d",
+        "role": "img",
+        "semanticName": "picture",
+        "accessibleName": "picture",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "picture",
+          "legacyElementKey": "0e1ef6559c9afff3f0f6c5f9",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "picture",
+            "exact": true,
+            "id": "ea5ae2bdd34cb19dafe3de5a",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.2c21e4e406f6fb1800307b1a",
+        "role": "img",
+        "semanticName": "star",
+        "accessibleName": "star",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "star"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "77e6dd1fa75a2acc94a9d844",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "star",
+            "exact": true,
+            "id": "77e6dd1fa75a2acc94a9d844",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.2d8b9043e867a76331e2feaf",
+        "role": "img",
+        "semanticName": "apartment",
+        "accessibleName": "apartment",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "apartment"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "339a5e143ab2877d3891dacb",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "apartment",
+            "exact": true,
+            "id": "339a5e143ab2877d3891dacb",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.32f4364014201d30cdb03d47",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.33634bedf1ab5ae9138b4678",
+        "role": "link",
+        "semanticName": "Automation",
+        "accessibleName": "Automation",
+        "text": "Automation",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "title": "Automation",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings#anchor-automation"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "ea94a9b995e52b1a668e7935",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Automation",
+            "exact": true,
+            "id": "ea94a9b995e52b1a668e7935",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation",
+            "id": "de85e3f56e1e5cc6a999319a",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.3c5556ae863e1335a3537645",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "687028e913ae987e078ae47c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "message",
+            "exact": true,
+            "id": "687028e913ae987e078ae47c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.3e9199650b898d0406c92823",
+        "role": "img",
+        "semanticName": "cluster",
+        "accessibleName": "cluster",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "cluster",
+          "legacyElementKey": "94d01a99d4546537147a668e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "cluster",
+            "exact": true,
+            "id": "5fe4f0fc641e4011fec673fd",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.3f1247b3560d6acb453ab197",
+        "role": "img",
+        "semanticName": "export",
+        "accessibleName": "export",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "export"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "27d72d7a6b3668340f345121",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "export",
+            "exact": true,
+            "id": "27d72d7a6b3668340f345121",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.401f8ff8f9490bb61b6c4332",
+        "role": "heading",
+        "semanticName": "Automation",
+        "accessibleName": "Automation",
+        "text": "Automation",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "69b9e7fc36f78ecc954fe262",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Automation",
+            "exact": true,
+            "id": "69b9e7fc36f78ecc954fe262",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation",
+            "id": "de85e3f56e1e5cc6a999319a",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.43841328b7a53e3a1435c536",
+        "role": "img",
+        "semanticName": "smile",
+        "accessibleName": "smile",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "smile"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "32ba2be56132760f12775870",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "smile",
+            "exact": true,
+            "id": "32ba2be56132760f12775870",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.4a138704849af8014dc49c1a",
+        "role": "link",
+        "semanticName": "Global User Management",
+        "accessibleName": "usergroup-add Global User Management",
+        "text": "Global User Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/add-remove-user"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "f72f52c99b48af28450faae2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Global User Management",
+            "exact": true,
+            "id": "82818208e542a9eb86a965b2",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "usergroup-addGlobal User Management",
+            "exact": true,
+            "id": "e9466f1ec6be18f1bd052f88",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Global User Management",
+            "id": "4a5472840547a52ffa40e3d5",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Global User Management\"))",
+            "id": "f72f52c99b48af28450faae2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.4e94b8144ee8f35838e53552",
+        "role": "menuitem",
+        "semanticName": "Leads",
+        "accessibleName": "filter Leads",
+        "text": "Leads",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "245233b6f9cf46492b932968",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Leads",
+            "exact": true,
+            "id": "8a00b80872e1a99e115014d3",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "filterLeads",
+            "exact": true,
+            "id": "0bc597aee45720218f3fcab2",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Leads",
+            "id": "a9366795c025e594d765cb56",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Leads\"))",
+            "id": "245233b6f9cf46492b932968",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.4f1b6666fc436a00daebfb84",
+        "role": "iframe",
+        "semanticName": "iframe",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "iframe"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "f7c66c53d3012552717574a2",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "body > div > iframe",
+            "id": "f7c66c53d3012552717574a2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.4fbdfdf172769c4b1e74910e",
+        "role": "heading",
+        "semanticName": "System Configuration",
+        "accessibleName": "System Configuration",
+        "text": "System Configuration",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8e3c5248cffc264540df056d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "System Configuration",
+            "exact": true,
+            "id": "8e3c5248cffc264540df056d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "System Configuration",
+            "id": "435bd9c86f4b627b30fcaa2d",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.509af3e3a9434695a3527c08",
+        "role": "link",
+        "semanticName": "Tag ManagementManage all Campaign tags",
+        "accessibleName": "tag Tag Management Manage all Campaign tags",
+        "text": "Tag ManagementManage all Campaign tags",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/tag-management"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a530706f3e0f1bbd8209d0b3",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Tag ManagementManage all Campaign tags",
+            "exact": true,
+            "id": "9e97ac6583f34bedde0a696b",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "tagTag ManagementManage all Campaign tags",
+            "exact": true,
+            "id": "f62b297b9a118ad474443a1f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Tag ManagementManage all Campaign tags",
+            "id": "86ddd09ceacf407d826ae5d8",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"tag\"])",
+            "id": "a530706f3e0f1bbd8209d0b3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.51af6f9315347290dc05fe24",
+        "role": "img",
+        "semanticName": "customer-service",
+        "accessibleName": "customer-service",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "customer-service"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "93b528d669dc043072c8f796",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "customer-service",
+            "exact": true,
+            "id": "93b528d669dc043072c8f796",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.52e376118c9679e9917fbc90",
+        "role": "link",
+        "semanticName": "Service PlansConfigure the MSPs for scheduled maintenance recommendations",
+        "accessibleName": "Service PlansConfigure the MSPs for scheduled maintenance recommendations",
+        "text": "Service PlansConfigure the MSPs for scheduled maintenance recommendations",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/service-plans"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Service PlansConfigure the MSPs for scheduled maintenance recommendations",
+            "exact": true,
+            "id": "bac11e4714d5289be23d97b2",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "carService PlansConfigure the MSPs for scheduled maintenance recommendations",
+            "exact": true,
+            "id": "337839a8426881a2fd652bcf",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Service PlansConfigure the MSPs for scheduled maintenance recommendations",
+            "id": "7f0ec874292f36cfc2bd64a0",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.5566c8b99f778ae5da7ab893",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.56f97fb4f4efd4c5af8f0586",
+        "role": "img",
+        "semanticName": "gift",
+        "accessibleName": "gift",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "gift"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c3129be84890a023c26af7de",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "gift",
+            "exact": true,
+            "id": "c3129be84890a023c26af7de",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.59f784f8df9d3adeb0030006",
+        "role": "img",
+        "semanticName": "user",
+        "accessibleName": "user",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "user",
+          "legacyElementKey": "05aac37f5988eb04773dad21"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": [
+            {
+              "strategy": "css",
+              "value": "a:has(:text-is(\"Exclusion Customers\"))"
+            }
+          ]
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3120999a97aa47ef5ca00f4c",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[role=\"img\"]",
+            "id": "3120999a97aa47ef5ca00f4c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.5cf4f94cd5ca923a98a7009f",
+        "role": "img",
+        "semanticName": "user",
+        "accessibleName": "user",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "user",
+          "legacyElementKey": "05aac37f5988eb04773dad21"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": [
+            {
+              "strategy": "css",
+              "value": "a:has(:text-is(\"Emergency Plan\"))"
+            }
+          ]
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3120999a97aa47ef5ca00f4c",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[role=\"img\"]",
+            "id": "3120999a97aa47ef5ca00f4c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.5d4114c136f842750fffabbc",
+        "role": "link",
+        "semanticName": "Automation List Approval QueueManage the batches that are generated and require Approval queue",
+        "accessibleName": "Automation List Approval QueueManage the batches that are generated and require Approval queue",
+        "text": "Automation List Approval QueueManage the batches that are generated and require Approval queue",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/automation-list-approval-queue"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Automation List Approval QueueManage the batches that are generated and require Approval queue",
+            "exact": true,
+            "id": "fb13c97df3c077c9d2cfd8a7",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "clusterAutomation List Approval QueueManage the batches that are generated and require Approval queue",
+            "exact": true,
+            "id": "ada2b5eb75a0645fb7e90e49",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation List Approval QueueManage the batches that are generated and require Approval queue",
+            "id": "90bae158b060931ed2306fea",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.5f167085c2767d6617a3e31e",
+        "role": "link",
+        "semanticName": "Global WeblinksManage and create new weblinks",
+        "accessibleName": "link Global Weblinks Manage and create new weblinks",
+        "text": "Global WeblinksManage and create new weblinks",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/global-weblinks"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "725340cc2dca34a85250e470",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Global WeblinksManage and create new weblinks",
+            "exact": true,
+            "id": "62416f627ef3cad3cf1e3974",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "linkGlobal WeblinksManage and create new weblinks",
+            "exact": true,
+            "id": "bcd0c181185c8a23173b93d5",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Global WeblinksManage and create new weblinks",
+            "id": "b3de76255f4f459048bda7bc",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"link\"])",
+            "id": "725340cc2dca34a85250e470",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.6284e069d1aa6c40917fd7f6",
+        "role": "menuitem",
+        "semanticName": "Task Management",
+        "accessibleName": "snippets Task Management",
+        "text": "Task Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0ae011241f86768179a51012",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Task Management",
+            "exact": true,
+            "id": "25c08e15f27cd855d21fabfd",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "snippetsTask Management",
+            "exact": true,
+            "id": "331f4faab68459ba01119a20",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Task Management",
+            "id": "8449d7a4cfc9bdb648acfaf5",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Task Management\"))",
+            "id": "0ae011241f86768179a51012",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.652230a72f8e87de422be00c",
+        "role": "link",
+        "semanticName": "Organisation ManagementManage and create new organisation via Setup Wizard",
+        "accessibleName": "laptop Organisation Management Manage and create new organisation via Setup Wizard",
+        "text": "Organisation ManagementManage and create new organisation via Setup Wizard",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/organisation-management"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "5f9666fca960ec35e28fc6b0",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Organisation ManagementManage and create new organisation via Setup Wizard",
+            "exact": true,
+            "id": "91f10a7fc2d6b36ee2bfd3b7",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "laptopOrganisation ManagementManage and create new organisation via Setup Wizard",
+            "exact": true,
+            "id": "0eb0c5cc78c53c03bfc89e75",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Organisation ManagementManage and create new organisation via Setup Wizard",
+            "id": "2a5e640d9bd09038d1a33749",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"laptop\"])",
+            "id": "5f9666fca960ec35e28fc6b0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.65e9a406a86e2538281f9038",
+        "role": "header",
+        "semanticName": "header",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "header"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "80eca8b649e36bbf0e86a430",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout header",
+            "id": "80eca8b649e36bbf0e86a430",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.65fd62e24d3e755bded063e1",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "fd453d884dda4384856bdce0",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "main:has(svg[data-icon=\"close-circle\"])",
+            "id": "fd453d884dda4384856bdce0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.67f70641427018628a2b5faa",
+        "role": "link",
+        "semanticName": "Role Customisation",
+        "accessibleName": "safety Role Customisation",
+        "text": "Role Customisation",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/role-customisation"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "05d76c63946dfadf43a7a5d1",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Role Customisation",
+            "exact": true,
+            "id": "82db9a31eef879678d452c2b",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "safetyRole Customisation",
+            "exact": true,
+            "id": "6ff7952ff722de3bb90e8d16",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Role Customisation",
+            "id": "28c38433287078d6ed69ca01",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Role Customisation\"))",
+            "id": "05d76c63946dfadf43a7a5d1",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.69b3ae3423f7b2470282060e",
+        "role": "img",
+        "semanticName": "search",
+        "accessibleName": "search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "search",
+          "legacyElementKey": "1ba5c85597e92491a0664bbf"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "222028c43ba096909d693492",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "search",
+            "exact": true,
+            "id": "eab15c9f729a38d5c5070375",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-layout-sider-children span[aria-label=\"search\"]",
+            "id": "222028c43ba096909d693492",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.6a1c45291b2c1e379f7c51fa",
+        "role": "heading",
+        "semanticName": "Installations",
+        "accessibleName": "Installations",
+        "text": "Installations",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "416c30f2e2caa4be3d55f3b2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Installations",
+            "exact": true,
+            "id": "416c30f2e2caa4be3d55f3b2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Installations",
+            "id": "b6cb7b80170b26d09ddc0cc4",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.6a480e81e736458d5091e3d8",
+        "role": "menuitem",
+        "semanticName": "Review Management",
+        "accessibleName": "star Review Management",
+        "text": "Review Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "afaa6e131df1332fadab973f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Review Management",
+            "exact": true,
+            "id": "19acfb64aab3c48dc2e8f047",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "starReview Management",
+            "exact": true,
+            "id": "ee6961e62793dfa002dd22d0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Review Management",
+            "id": "0f2b355ea09e9c7ec9354127",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Review Management\"))",
+            "id": "afaa6e131df1332fadab973f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.6c166809bada81fdab33745a",
+        "role": "menuitem",
+        "semanticName": "Call Centre",
+        "accessibleName": "customer-service Call Centre",
+        "text": "Call Centre",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b1fbf9a50a066877d651e7d5",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Call Centre",
+            "exact": true,
+            "id": "b9010fabb9f68d1a0b0004ba",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "customer-serviceCall Centre",
+            "exact": true,
+            "id": "138b17f288a40d70cb37bc31",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Call Centre",
+            "id": "f8792fe3e9d6e214e0809316",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Call Centre\"))",
+            "id": "b1fbf9a50a066877d651e7d5",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.6c32af24bfe9a2f7df10908b",
+        "role": "img",
+        "semanticName": "file-text",
+        "accessibleName": "file-text",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "file-text"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8b5182b4b441842dbfc71a9c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "file-text",
+            "exact": true,
+            "id": "8b5182b4b441842dbfc71a9c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.70118c79c531bb73c597c754",
+        "role": "img",
+        "semanticName": "bell",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "bell",
+          "legacyElementKey": "be7373f1bf7b2b11239a681b"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "6f88461f568d766f237d2f97",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "bell",
+            "exact": true,
+            "id": "40128d8ea1e870e5ac696831",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-card-meta-avatar span[aria-label=\"bell\"]",
+            "id": "6f88461f568d766f237d2f97",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.70899b3f4db021626f9a1aea",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a35e54407f7140872e5588d3",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-layout-sider-children span[aria-label=\"close-circle\"]",
+            "id": "a35e54407f7140872e5588d3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.721a766c003e76354d2aba66",
+        "role": "img",
+        "semanticName": "car",
+        "accessibleName": "car",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "car",
+          "legacyElementKey": "105e512d0ac7f433410bbc15",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "car",
+            "exact": true,
+            "id": "be97d709ba167e733d258d5d",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.744dddaf657d7b63592da364",
+        "role": "img",
+        "semanticName": "filter",
+        "accessibleName": "filter",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "filter"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "703a826eac4f25fb7c88dd9d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "filter",
+            "exact": true,
+            "id": "703a826eac4f25fb7c88dd9d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.747de8472f2051f6bff6b6a0",
+        "role": "menuitem",
+        "semanticName": "Customers",
+        "accessibleName": "team Customers",
+        "text": "Customers",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "791facfc5a7cf96fa56301cc",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Customers",
+            "exact": true,
+            "id": "960050e7b2a8638916ad8fe6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "teamCustomers",
+            "exact": true,
+            "id": "e4c40f23cb58f365e9bba37f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Customers",
+            "id": "09d3741b333938de3350b9a2",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Customers\"))",
+            "id": "791facfc5a7cf96fa56301cc",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7551abb2174348f6a26e5804",
+        "role": "link",
+        "semanticName": "Survey QuestionsManage Survey Questions",
+        "accessibleName": "smile Survey Questions Manage Survey Questions",
+        "text": "Survey QuestionsManage Survey Questions",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/survey-questions"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d1e5ea625ac210c6852b9f96",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Survey QuestionsManage Survey Questions",
+            "exact": true,
+            "id": "e37efba340352928ac72c480",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "smileSurvey QuestionsManage Survey Questions",
+            "exact": true,
+            "id": "ad3ee7ca9bf8540087d8a508",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Survey QuestionsManage Survey Questions",
+            "id": "3adf494e234ffee85af8a101",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"smile\"])",
+            "id": "d1e5ea625ac210c6852b9f96",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.775aede68809dfb2309a9512",
+        "role": "img",
+        "semanticName": "safety",
+        "accessibleName": "safety",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "safety",
+          "legacyElementKey": "07eb226e730afedef46a472c"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": [
+            {
+              "strategy": "css",
+              "value": "a:has(:text-is(\"Role Customisation\"))"
+            }
+          ]
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3120999a97aa47ef5ca00f4c",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[role=\"img\"]",
+            "id": "3120999a97aa47ef5ca00f4c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.78ee997fc8ea8ad64383f0c2",
+        "role": "img",
+        "semanticName": "picture",
+        "accessibleName": "picture",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "picture",
+          "legacyElementKey": "0e1ef6559c9afff3f0f6c5f9",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "picture",
+            "exact": true,
+            "id": "ea5ae2bdd34cb19dafe3de5a",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.79152bacba4dc483b368a2c4",
+        "role": "presentation",
+        "semanticName": "reCAPTCHA",
+        "accessibleName": "reCAPTCHA",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "iframe",
+          "name": "a-sua2u4k3dd1k",
+          "title": "reCAPTCHA"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "708e179816c4f9d445fb468e",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "presentation",
+            "name": "reCAPTCHA",
+            "exact": true,
+            "id": "9d0c133f9299f2378722508f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "iframe[name=\"a-sua2u4k3dd1k\"]",
+            "id": "708e179816c4f9d445fb468e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7a0630b2f6c9a76687d10fd4",
+        "role": "link",
+        "semanticName": "Notification PermissionsManage notification subscribers and delivery.",
+        "accessibleName": "bell Notification Permissions Manage notification subscribers and delivery.",
+        "text": "Notification PermissionsManage notification subscribers and delivery.",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/notification-permissions"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0e1f7a489cee46e36b898aef",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Notification PermissionsManage notification subscribers and delivery.",
+            "exact": true,
+            "id": "83c29a524d8a75bcb0e6b2b6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "bellNotification PermissionsManage notification subscribers and delivery.",
+            "exact": true,
+            "id": "4b1a27e76d24ebfd2b7dcf4a",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Notification PermissionsManage notification subscribers and delivery.",
+            "id": "a03587c941b02a5f4a86ba7a",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"bell\"])",
+            "id": "0e1f7a489cee46e36b898aef",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7aa547ac589b79f9afd1599a",
+        "role": "menuitem",
+        "semanticName": "Settings",
+        "accessibleName": "setting Settings",
+        "text": "Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "89c721b5901280b4892f9af3",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Settings",
+            "exact": true,
+            "id": "f13362705bf70534e42351c0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "settingSettings",
+            "exact": true,
+            "id": "4d923ef1df994f532b984da9",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Settings",
+            "id": "e4c7b2b7f48af72af51619ac",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Settings\"))",
+            "id": "89c721b5901280b4892f9af3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7afff211505b6bd410cc9b25",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "60b9822fc2fe183b2b6f375c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-menu-item span[aria-label=\"setting\"]",
+            "id": "60b9822fc2fe183b2b6f375c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7cbdc44b904804d0b3c33983",
+        "role": "img",
+        "semanticName": "safety",
+        "accessibleName": "safety",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "safety",
+          "legacyElementKey": "07eb226e730afedef46a472c",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "safety",
+            "exact": true,
+            "id": "906973a9c2fe2e1a26abe530",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7e0cab87ddb8d7efc1653027",
+        "role": "img",
+        "semanticName": "api",
+        "accessibleName": "api",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "api",
+          "legacyElementKey": "12ebeeb33567ed7fbc7d8c51",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "api",
+            "exact": true,
+            "id": "5df206727cef9abfa5bdd9e5",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.7f2d25e4ba17d4a81e47ce11",
+        "role": "link",
+        "semanticName": "Templates",
+        "accessibleName": "Templates",
+        "text": "Templates",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "title": "Templates",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings#anchor-templates"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "4a7d4ee8623e7fec894b0a9a",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Templates",
+            "exact": true,
+            "id": "4a7d4ee8623e7fec894b0a9a",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Templates",
+            "id": "1bb336d53ce758a1660097a4",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.80d539588aa3b290ab14ba36",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0938480289e25740fd657641",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "right-circle",
+            "exact": true,
+            "id": "0938480289e25740fd657641",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.894633a52b74440ec67d93c9",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8474aa9d06ab4cda0b8f27b7",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "body > main",
+            "id": "8474aa9d06ab4cda0b8f27b7",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.8b4649c9fe19a95d8c243733",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.8da992484a878874030065d6",
+        "role": "img",
+        "semanticName": "line-chart",
+        "accessibleName": "line-chart",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "line-chart"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "eceaddd07a5ebf6e6967e3df",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "line-chart",
+            "exact": true,
+            "id": "eceaddd07a5ebf6e6967e3df",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.8f543375f3563ee5c304225f",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.921e0cb41dfc8540a2087d86",
+        "role": "img",
+        "semanticName": "link",
+        "accessibleName": "link",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "link"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "271d8a61f5662f55467f704c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "link",
+            "exact": true,
+            "id": "271d8a61f5662f55467f704c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.9343fc4265ec66fc23e5e7a4",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.94126fa8979272bd46a5cba1",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.9ac9c9dcf7e74a961b9547f4",
+        "role": "img",
+        "semanticName": "database",
+        "accessibleName": "database",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "database"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "2bba81f1b5038e74a6810a08",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "database",
+            "exact": true,
+            "id": "2bba81f1b5038e74a6810a08",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.9b11b94678babebbc1028551",
+        "role": "img",
+        "semanticName": "car",
+        "accessibleName": "car",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "car",
+          "legacyElementKey": "105e512d0ac7f433410bbc15",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "car",
+            "exact": true,
+            "id": "be97d709ba167e733d258d5d",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.9ed7b14d1183c2e552f7bf17",
+        "role": "img",
+        "semanticName": "team",
+        "accessibleName": "team",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "team"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "1e422caa8c253f8818e055a2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "team",
+            "exact": true,
+            "id": "1e422caa8c253f8818e055a2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a1105371697a7bbb9f169cee",
+        "role": "link",
+        "semanticName": "Service Unsatisfaction Reason",
+        "accessibleName": "Service Unsatisfaction Reason",
+        "text": "Service Unsatisfaction Reason",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/unsatisfaction-reason"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b1df916ba292253ffb268164",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Service Unsatisfaction Reason",
+            "exact": true,
+            "id": "b1df916ba292253ffb268164",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Service Unsatisfaction Reason",
+            "id": "1be2281f1d868232df386495",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a25430dd3783b10e35fb69d3",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9b79a67c7b85752dc79e2a17",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-spin-container main",
+            "id": "9b79a67c7b85752dc79e2a17",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a46a7f13efa1068d6281b4e2",
+        "role": "link",
+        "semanticName": "VehiclesConfigure the MSPs for scheduled maintenance recommendations",
+        "accessibleName": "VehiclesConfigure the MSPs for scheduled maintenance recommendations",
+        "text": "VehiclesConfigure the MSPs for scheduled maintenance recommendations",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/vehicles"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "VehiclesConfigure the MSPs for scheduled maintenance recommendations",
+            "exact": true,
+            "id": "3fede3c720d444a06bf1575f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "carVehiclesConfigure the MSPs for scheduled maintenance recommendations",
+            "exact": true,
+            "id": "16042f7d4708b879b4d981c6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "VehiclesConfigure the MSPs for scheduled maintenance recommendations",
+            "id": "81bad2cd4e0877096b40710a",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a4c5b9ed6e45ef562ac0b833",
+        "role": "menu",
+        "semanticName": "menu",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "ul"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a247def88e0b4509d4859e8b",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout-sider-children ul.ant-menu-dark",
+            "id": "a247def88e0b4509d4859e8b",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a71b8d201a9fbdff276cc95f",
+        "role": "img",
+        "semanticName": "api",
+        "accessibleName": "api",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "api",
+          "legacyElementKey": "12ebeeb33567ed7fbc7d8c51",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "api",
+            "exact": true,
+            "id": "5df206727cef9abfa5bdd9e5",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a751b2cce90c31ed41747612",
+        "role": "img",
+        "semanticName": "laptop",
+        "accessibleName": "laptop",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "laptop"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "69769924ee1a196dc8490d86",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "laptop",
+            "exact": true,
+            "id": "69769924ee1a196dc8490d86",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a86ef42f718a10506d3f43db",
+        "role": "img",
+        "semanticName": "api",
+        "accessibleName": "api",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "api",
+          "legacyElementKey": "12ebeeb33567ed7fbc7d8c51"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": [
+            {
+              "strategy": "css",
+              "value": "a:has(:text-is(\"Master Call Centre Call Types\"))"
+            }
+          ]
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3120999a97aa47ef5ca00f4c",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[role=\"img\"]",
+            "id": "3120999a97aa47ef5ca00f4c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a956725375ba460e974e841d",
+        "role": "sup",
+        "semanticName": "1676",
+        "accessibleName": "1676",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "sup",
+          "title": "1676"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "078abc3ac73df96ffd181378",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-badge sup",
+            "id": "078abc3ac73df96ffd181378",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a98263ed8271b02a6656f7f5",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9b56977d70ef1f4386191642",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "bell",
+            "exact": true,
+            "id": "9b56977d70ef1f4386191642",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.ae104c8f67fb1bdeb828d7b0",
+        "role": "link",
+        "semanticName": "Campaign Launch BlackoutsBlackout Period Management",
+        "accessibleName": "Campaign Launch BlackoutsBlackout Period Management",
+        "text": "Campaign Launch BlackoutsBlackout Period Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/campaign-launch-blackouts"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Campaign Launch BlackoutsBlackout Period Management",
+            "exact": true,
+            "id": "28470ace32eb91ea032a688d",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "apiCampaign Launch BlackoutsBlackout Period Management",
+            "exact": true,
+            "id": "3e4ba2053f07c6ef7bb3f050",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Campaign Launch BlackoutsBlackout Period Management",
+            "id": "40599c9112d5a34db1b92432",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.afd1285b7541386808ed6fa5",
+        "role": "complementary",
+        "semanticName": "complementary",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "aside",
+          "legacyElementKey": "cd80c164a001166ded50e2ce"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "01f940578db6b9dee9107779",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-spin-container aside",
+            "id": "01f940578db6b9dee9107779",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.b23d69efbf76f62021976503",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.b2b733bff7eb5509cbbd85cd",
+        "role": "img",
+        "semanticName": "car",
+        "accessibleName": "car",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "car",
+          "legacyElementKey": "105e512d0ac7f433410bbc15",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "car",
+            "exact": true,
+            "id": "be97d709ba167e733d258d5d",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.b481037dbf06ef07cfffe7da",
+        "role": "link",
+        "semanticName": "Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface",
+        "accessibleName": "Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface",
+        "text": "Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/teleservice-ticket"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface",
+            "exact": true,
+            "id": "cf4f6cc7c851145fc8ad6cd7",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface",
+            "id": "d62e95e5afe7ad329a692e62",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.b9ff20d037f4ca0d442ba460",
+        "role": "img",
+        "semanticName": "cluster",
+        "accessibleName": "cluster",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "cluster",
+          "legacyElementKey": "94d01a99d4546537147a668e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "cluster",
+            "exact": true,
+            "id": "5fe4f0fc641e4011fec673fd",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.bbcae148340aa11b3d5878b8",
+        "role": "complementary",
+        "semanticName": "complementary",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "aside",
+          "legacyElementKey": "cd80c164a001166ded50e2ce"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "e522701457019c7757f1e6c7",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout aside.sidebar-container",
+            "id": "e522701457019c7757f1e6c7",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.bdb93e8c15d726f522488633",
+        "role": "heading",
+        "semanticName": "Vehicle Settings",
+        "accessibleName": "Vehicle Settings",
+        "text": "Vehicle Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0ca9e554bb1733f573fef4b9",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Vehicle Settings",
+            "exact": true,
+            "id": "0ca9e554bb1733f573fef4b9",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Vehicle Settings",
+            "id": "027d77bf4facc2904dc65e6d",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.bdbab22a2e680f4a2993216e",
+        "role": "link",
+        "semanticName": "Emergency Plan",
+        "accessibleName": "user Emergency Plan",
+        "text": "Emergency Plan",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/emergency-plan"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "f221be78760f7f6eadb51386",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Emergency Plan",
+            "exact": true,
+            "id": "7ae9f31402208878e2a26b57",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "userEmergency Plan",
+            "exact": true,
+            "id": "110c9c20b28a0a37f8872819",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Emergency Plan",
+            "id": "40e82f2a466cedd2568ed6e7",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Emergency Plan\"))",
+            "id": "f221be78760f7f6eadb51386",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.be912b7546ca6a51d0f3f774",
+        "role": "img",
+        "semanticName": "inbox",
+        "accessibleName": "inbox",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "inbox"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "e6327ea19e8966b34f34e7d0",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "inbox",
+            "exact": true,
+            "id": "e6327ea19e8966b34f34e7d0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c0f8cc45e3166ccf461fb6ab",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "72c99ccf9f02270967e3fd70",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "header span[aria-label=\"close-circle\"]",
+            "id": "72c99ccf9f02270967e3fd70",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c1e7e0af52a6932cd568133f",
+        "role": "menuitem",
+        "semanticName": "Automations",
+        "accessibleName": "apartment Automations",
+        "text": "Automations",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8c5d9069c7da9dc012c91246",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Automations",
+            "exact": true,
+            "id": "7f1090ef89ef1f7a71f87f48",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "apartmentAutomations",
+            "exact": true,
+            "id": "c18fa40abef41718a99a64a4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automations",
+            "id": "6f81b300bf9089df8867ce1a",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Automations\"))",
+            "id": "8c5d9069c7da9dc012c91246",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c2d521fc278c74a1bc435ad8",
+        "role": "link",
+        "semanticName": "Global Coupon ManagementGlobal Coupon Management",
+        "accessibleName": "gift Global Coupon Management Global Coupon Management",
+        "text": "Global Coupon ManagementGlobal Coupon Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/coupon"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "e66e8bbb895bb5d89ba8d777",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Global Coupon ManagementGlobal Coupon Management",
+            "exact": true,
+            "id": "cf608e22f09e905c74666887",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "giftGlobal Coupon ManagementGlobal Coupon Management",
+            "exact": true,
+            "id": "77a4b784a95620d3877c7f5f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Global Coupon ManagementGlobal Coupon Management",
+            "id": "aea1d9f7ba18468394d51057",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"gift\"])",
+            "id": "e66e8bbb895bb5d89ba8d777",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c4c0baf0b1d3ec833a1ff6cd",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting",
+          "legacyElementKey": "c1dcf90868fea0b495de5ad7",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 8,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c56958baec1ba453084bb003",
+        "role": "menuitem",
+        "semanticName": "Communication Hub",
+        "accessibleName": "inbox Communication Hub",
+        "text": "Communication Hub",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "dbe9c916a882a761699f7301",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Communication Hub",
+            "exact": true,
+            "id": "264af7bcdfc9b2c8b12d78d4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "inboxCommunication Hub",
+            "exact": true,
+            "id": "9b123f02b2f9c8afc42689e4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Communication Hub",
+            "id": "29ebc47cdf98fd168f0ec4ef",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Communication Hub\"))",
+            "id": "dbe9c916a882a761699f7301",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c6a5a97d73ee512baa648d56",
+        "role": "menuitem",
+        "semanticName": "Teleservice",
+        "accessibleName": "Teleservice",
+        "text": "Teleservice",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "2a0a505d445d87b820b37581",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Teleservice",
+            "exact": true,
+            "id": "2a0a505d445d87b820b37581",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Teleservice",
+            "id": "e30967e29c1e6fcfe3973ef6",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c7470d251088cdf7c3af6f4e",
+        "role": "heading",
+        "semanticName": "Templates",
+        "accessibleName": "Templates",
+        "text": "Templates",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "72714b825463116c8619eb67",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Templates",
+            "exact": true,
+            "id": "72714b825463116c8619eb67",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Templates",
+            "id": "1bb336d53ce758a1660097a4",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.c797cc73ed87b9c3327407d4",
+        "role": "link",
+        "semanticName": "Installations",
+        "accessibleName": "Installations",
+        "text": "Installations",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "title": "Installations",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings#anchor-installations"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "781f0efa9da64a691f122c41",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Installations",
+            "exact": true,
+            "id": "781f0efa9da64a691f122c41",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Installations",
+            "id": "b6cb7b80170b26d09ddc0cc4",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.cbb2e201e74f96bbb01a66c9",
+        "role": "link",
+        "semanticName": "Variable ManagementConfigure Variable Management",
+        "accessibleName": "Variable ManagementConfigure Variable Management",
+        "text": "Variable ManagementConfigure Variable Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/variable-management"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Variable ManagementConfigure Variable Management",
+            "exact": true,
+            "id": "cfcfccde7a65083ed70d1b9f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "settingVariable ManagementConfigure Variable Management",
+            "exact": true,
+            "id": "ad868c8a4a478c8275ade951",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Variable ManagementConfigure Variable Management",
+            "id": "48864320805476fb60166530",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.cbdd55d2aae7ff94481a7b93",
+        "role": "link",
+        "semanticName": "List Builder Component ControlModify and manage presets from List Builder Component for dealer list",
+        "accessibleName": "database List Builder Component Control Modify and manage presets from List Builder Component for dealer list",
+        "text": "List Builder Component ControlModify and manage presets from List Builder Component for dealer list",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/list-builder-components"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "4364a64aac8979f1967b3728",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "List Builder Component ControlModify and manage presets from List Builder Component for dealer list",
+            "exact": true,
+            "id": "54509e96138d46be6a396014",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "databaseList Builder Component ControlModify and manage presets from List Builder Component for dealer list",
+            "exact": true,
+            "id": "7f46640cc67bf957ca3ea245",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "List Builder Component ControlModify and manage presets from List Builder Component for dealer list",
+            "id": "970dda015532463bde36e79f",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(svg[data-icon=\"database\"])",
+            "id": "4364a64aac8979f1967b3728",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.cc70effbdf9129611e35cc22",
+        "role": "img",
+        "semanticName": "appstore",
+        "accessibleName": "appstore",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "appstore"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8c46ff739352d758e52e9f9f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "appstore",
+            "exact": true,
+            "id": "8c46ff739352d758e52e9f9f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.cf66efab56cabe062deec26d",
+        "role": "link",
+        "semanticName": "Survey Metric ThresholdsConfigure survey metric thresholds",
+        "accessibleName": "Survey Metric ThresholdsConfigure survey metric thresholds",
+        "text": "Survey Metric ThresholdsConfigure survey metric thresholds",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/survey-metric-thresholds"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Survey Metric ThresholdsConfigure survey metric thresholds",
+            "exact": true,
+            "id": "8761bfd61447518bc3ae11aa",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "settingSurvey Metric ThresholdsConfigure survey metric thresholds",
+            "exact": true,
+            "id": "cb69da822086104bdbf1cd04",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Survey Metric ThresholdsConfigure survey metric thresholds",
+            "id": "1e9a1e184f09496fd6ba3ce6",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.cf7952d28d71c1ba9e315e11",
+        "role": "link",
+        "semanticName": "Master Call Centre Call Types",
+        "accessibleName": "api Master Call Centre Call Types",
+        "text": "Master Call Centre Call Types",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/crc-call-type"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "ad7434537250e89c18a71e1e",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Master Call Centre Call Types",
+            "exact": true,
+            "id": "3263acfc0d33e601fc025603",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "apiMaster Call Centre Call Types",
+            "exact": true,
+            "id": "36b1bf2066c3820a99653fae",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Master Call Centre Call Types",
+            "id": "eb324c7db7eea8f5e90817c3",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Master Call Centre Call Types\"))",
+            "id": "ad7434537250e89c18a71e1e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.d22109681f632ce8d83da9e0",
+        "role": "link",
+        "semanticName": "Exclusion Customers",
+        "accessibleName": "user Exclusion Customers",
+        "text": "Exclusion Customers",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/exclusion-customers"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8ac26eeb13a5f220021977db",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Exclusion Customers",
+            "exact": true,
+            "id": "e46a51aece148f8f489a4d92",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "userExclusion Customers",
+            "exact": true,
+            "id": "c52cbccd5e592f9c1a617cdc",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Exclusion Customers",
+            "id": "927dcba6f4d9b39f66368e60",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "a:has(:text-is(\"Exclusion Customers\"))",
+            "id": "8ac26eeb13a5f220021977db",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.d28e6c0bcd4832df7a10d5c1",
+        "role": "menuitem",
+        "semanticName": "Marketing",
+        "accessibleName": "notification Marketing",
+        "text": "Marketing",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b285c010b508c3ba1c2aa4d1",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Marketing",
+            "exact": true,
+            "id": "0d181a65696f67e5cb1f9a2f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "notificationMarketing",
+            "exact": true,
+            "id": "224862651cd9d241623460ba",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Marketing",
+            "id": "2bcd88737b469ea5a4d9f00e",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Marketing\"))",
+            "id": "b285c010b508c3ba1c2aa4d1",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.d81925dbd65070db34c20ec7",
+        "role": "link",
+        "semanticName": "Global AmenitiesManage Global Ammenities",
+        "accessibleName": "Global AmenitiesManage Global Ammenities",
+        "text": "Global AmenitiesManage Global Ammenities",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/global-amenities"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Global AmenitiesManage Global Ammenities",
+            "exact": true,
+            "id": "2735b4aefc88d25fc4be6152",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "pictureGlobal AmenitiesManage Global Ammenities",
+            "exact": true,
+            "id": "4a1b0d5d2250e50649ff7d89",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Global AmenitiesManage Global Ammenities",
+            "id": "ed24976a33833081aa25913c",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.d931db9bc0df43afbbf70e00",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.dd018769b236ee8516fe1ada",
+        "role": "textbox",
+        "semanticName": "Search Customer",
+        "accessibleName": "Search Customer",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Search Customer",
+          "type": "text",
+          "maxlength": "255",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a9e1385de664af7785342632",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Search Customer",
+            "exact": true,
+            "id": "a9e1385de664af7785342632",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Search Customer",
+            "id": "704e079eeeca9c4e17b42a42",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.ddcfbf7b8b640a651cd4811d",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "750c9e1c025e2f7c8f245ce2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-dropdown-link span[aria-label=\"caret-down\"]",
+            "id": "750c9e1c025e2f7c8f245ce2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.de996e9d917e2cc455328bd1",
+        "role": "img",
+        "semanticName": "search",
+        "accessibleName": "search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "search",
+          "legacyElementKey": "1ba5c85597e92491a0664bbf"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0e5b59f2d76a1336b125e7df",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "search",
+            "exact": true,
+            "id": "eab15c9f729a38d5c5070375",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "header span[aria-label=\"search\"]",
+            "id": "0e5b59f2d76a1336b125e7df",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.deb79adcf538387edcb818e7",
+        "role": "link",
+        "semanticName": "Lead Appointment Event Type",
+        "accessibleName": "Lead Appointment Event Type",
+        "text": "Lead Appointment Event Type",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/lead-appointment-type"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "ece8a489fc958e76f3a3ff6c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Lead Appointment Event Type",
+            "exact": true,
+            "id": "ece8a489fc958e76f3a3ff6c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Lead Appointment Event Type",
+            "id": "7a9d2ce07942afef7d03e71f",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.e36ba7e613bf530144eb8102",
+        "role": "link",
+        "semanticName": "System Configuration",
+        "accessibleName": "System Configuration",
+        "text": "System Configuration",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "title": "System Configuration",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings#anchor-system-configuration"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3eb7cae65c15063bb83b401f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "System Configuration",
+            "exact": true,
+            "id": "3eb7cae65c15063bb83b401f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "System Configuration",
+            "id": "435bd9c86f4b627b30fcaa2d",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.e5a302ae90cd667af46d90ab",
+        "role": "link",
+        "semanticName": "Vehicle Settings",
+        "accessibleName": "Vehicle Settings",
+        "text": "Vehicle Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "title": "Vehicle Settings",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings#anchor-vehicle-settings"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "88c48d48d4ed88baebb180c0",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Vehicle Settings",
+            "exact": true,
+            "id": "88c48d48d4ed88baebb180c0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Vehicle Settings",
+            "id": "027d77bf4facc2904dc65e6d",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.e82ebc963b3982bd4a563c2c",
+        "role": "img",
+        "semanticName": "snippets",
+        "accessibleName": "snippets",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "snippets"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8fbb8d65a0b589879096d4ea",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "snippets",
+            "exact": true,
+            "id": "8fbb8d65a0b589879096d4ea",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.e9fbe69877201bfea3b6cc10",
+        "role": "img",
+        "semanticName": "car",
+        "accessibleName": "car",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "car",
+          "legacyElementKey": "105e512d0ac7f433410bbc15",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "car",
+            "exact": true,
+            "id": "be97d709ba167e733d258d5d",
+            "count": 4,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.ebc1e1c112cae78f57bffa2d",
+        "role": "img",
+        "semanticName": "cluster",
+        "accessibleName": "cluster",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "cluster",
+          "legacyElementKey": "94d01a99d4546537147a668e",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "cluster",
+            "exact": true,
+            "id": "5fe4f0fc641e4011fec673fd",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.ecbed3a9ce19d9ea36488a69",
+        "role": "img",
+        "semanticName": "notification",
+        "accessibleName": "notification",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "notification"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "da5e588208ad6d68af4f0fde",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "notification",
+            "exact": true,
+            "id": "da5e588208ad6d68af4f0fde",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.ee64b73b66fed114835011bd",
+        "role": "link",
+        "semanticName": "Vehicle PricingConfigure the Vehicle Pricing",
+        "accessibleName": "Vehicle PricingConfigure the Vehicle Pricing",
+        "text": "Vehicle PricingConfigure the Vehicle Pricing",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/settings/global-settings/vehicle-pricing"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "Vehicle PricingConfigure the Vehicle Pricing",
+            "exact": true,
+            "id": "57834d40f6af7e1ee7497cec",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "carVehicle PricingConfigure the Vehicle Pricing",
+            "exact": true,
+            "id": "64c1beaad182402646977256",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Vehicle PricingConfigure the Vehicle Pricing",
+            "id": "e1f5e4abbd5dc0956b451f5d",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.f3b6487669669b2204e719cf",
+        "role": "img",
+        "semanticName": "right-circle",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "right-circle"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d5a2df72250e6c133f288f85",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "right-circle",
+            "exact": true,
+            "id": "d5a2df72250e6c133f288f85",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.f5c04f8ee5ab3b2f6ccd14c6",
+        "role": "menuitem",
+        "semanticName": "Reports",
+        "accessibleName": "file-text Reports",
+        "text": "Reports",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d9db2653ac9dd88ef007d85d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Reports",
+            "exact": true,
+            "id": "3ceb39b6677f08477c2589e8",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "file-textReports",
+            "exact": true,
+            "id": "ed580483d96fd31998815091",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Reports",
+            "id": "d3b8aec5aabcb9b28c7e6b13",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Reports\"))",
+            "id": "d9db2653ac9dd88ef007d85d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.fa468ebc3aa708d40cc7b9d9",
+        "role": "img",
+        "semanticName": "message",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "message",
+          "legacyElementKey": "7039cb2ebcd2dbe208733d7a"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "dee66d87446701c670ddb796",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "message",
+            "exact": true,
+            "id": "429532dbbb0e5b39dd3d92f5",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-btn span[aria-label=\"message\"]",
+            "id": "dee66d87446701c670ddb796",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.fd04740d0a18560ebf456ae5",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      }
+    ],
+    "components": [
+      {
+        "type": "menu",
+        "elementId": "p-df3766255f24cce7378286c8.1634e14338ec28aa3ddd05d3.a4c5b9ed6e45ef562ac0b833",
+        "coverage": "unknown"
+      }
+    ]
+  },
+  "limitations": [
+    "opaque_custom_element",
+    "frame_blocked_or_unresolved",
+    "indistinguishable_elements"
+  ],
+  "links": [
+    "https://crm.siliconstack.com.au/settings/global-settings#anchor-installations",
+    "https://crm.siliconstack.com.au/settings/global-settings#anchor-vehicle-settings",
+    "https://crm.siliconstack.com.au/settings/global-settings#anchor-system-configuration",
+    "https://crm.siliconstack.com.au/settings/global-settings#anchor-templates",
+    "https://crm.siliconstack.com.au/settings/global-settings#anchor-automation",
+    "https://crm.siliconstack.com.au/settings/global-settings/organisation-groups",
+    "https://crm.siliconstack.com.au/settings/global-settings/global-assets",
+    "https://crm.siliconstack.com.au/settings/global-settings/global-amenities",
+    "https://crm.siliconstack.com.au/settings/global-settings/coupon",
+    "https://crm.siliconstack.com.au/settings/global-settings/organisation-management",
+    "https://crm.siliconstack.com.au/settings/global-settings/global-weblinks",
+    "https://crm.siliconstack.com.au/settings/global-settings/vehicles",
+    "https://crm.siliconstack.com.au/settings/global-settings/service-plans",
+    "https://crm.siliconstack.com.au/settings/global-settings/vehicle-pricing",
+    "https://crm.siliconstack.com.au/settings/global-settings/accessories",
+    "https://crm.siliconstack.com.au/settings/global-settings/add-remove-user",
+    "https://crm.siliconstack.com.au/settings/global-settings/role-customisation",
+    "https://crm.siliconstack.com.au/settings/global-settings/variable-management",
+    "https://crm.siliconstack.com.au/settings/global-settings/crc-call-type",
+    "https://crm.siliconstack.com.au/settings/global-settings/crc-disposition",
+    "https://crm.siliconstack.com.au/settings/global-settings/tag-management",
+    "https://crm.siliconstack.com.au/settings/global-settings/campaign-launch-blackouts",
+    "https://crm.siliconstack.com.au/settings/global-settings/banner-settings",
+    "https://crm.siliconstack.com.au/settings/global-settings/exclusion-customers",
+    "https://crm.siliconstack.com.au/settings/global-settings/emergency-plan",
+    "https://crm.siliconstack.com.au/settings/global-settings/list-builder-components",
+    "https://crm.siliconstack.com.au/settings/global-settings/teleservice-ticket",
+    "https://crm.siliconstack.com.au/settings/global-settings/unsatisfaction-reason",
+    "https://crm.siliconstack.com.au/settings/global-settings/lead-appointment-type",
+    "https://crm.siliconstack.com.au/settings/global-settings/survey-metric-thresholds",
+    "https://crm.siliconstack.com.au/settings/global-settings/notification-permissions",
+    "https://crm.siliconstack.com.au/settings/global-settings/task-permissions",
+    "https://crm.siliconstack.com.au/settings/global-settings/survey-questions",
+    "https://crm.siliconstack.com.au/settings/global-settings/automations",
+    "https://crm.siliconstack.com.au/settings/global-settings/automation-list-approval-queue",
+    "https://crm.siliconstack.com.au/settings/global-settings/automation-monitoring"
+  ]
+}

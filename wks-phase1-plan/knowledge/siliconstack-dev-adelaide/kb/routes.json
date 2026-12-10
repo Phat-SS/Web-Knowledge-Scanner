@@ -1,0 +1,1015 @@
+{
+ "routes": [
+  {
+   "route": "/auth/login",
+   "query": "",
+   "finalPath": "/auth/login"
+  },
+  {
+   "route": "/auth/select-organisation",
+   "query": "",
+   "finalPath": "/auth/select-organisation"
+  },
+  {
+   "route": "/automations/touchpoints",
+   "query": "",
+   "finalPath": "/automations/touchpoints"
+  },
+  {
+   "route": "/automations/touchpoints/22436",
+   "query": "",
+   "finalPath": "/automations/touchpoints/22436"
+  },
+  {
+   "route": "/call-centre",
+   "query": "",
+   "finalPath": "/call-centre"
+  },
+  {
+   "route": "/call-centre/crc-rep/{rep-email-1}",
+   "query": "",
+   "finalPath": "/call-centre/crc-rep/{rep-email-1}"
+  },
+  {
+   "route": "/call-centre/crc-rep/{rep-email-2}",
+   "query": "",
+   "finalPath": "/call-centre/crc-rep/{rep-email-2}"
+  },
+  {
+   "route": "/call-centre/manage-reps",
+   "query": "",
+   "finalPath": "/call-centre/manage-reps"
+  },
+  {
+   "route": "/call-centre/manage-reps",
+   "query": "tab=settings",
+   "finalPath": "/call-centre/manage-reps"
+  },
+  {
+   "route": "/call-centre/notifications/batches",
+   "query": "",
+   "finalPath": "/call-centre/notifications/batches"
+  },
+  {
+   "route": "/call-centre",
+   "query": "tab=completed-call",
+   "finalPath": "/call-centre"
+  },
+  {
+   "route": "/communication-hub",
+   "query": "",
+   "finalPath": "/communication-hub"
+  },
+  {
+   "route": "/customers/customer-list",
+   "query": "",
+   "finalPath": "/customers/customer-list"
+  },
+  {
+   "route": "/customers/customer-list/2339633/details",
+   "query": "",
+   "finalPath": "/customers/customer-list/2339633/details"
+  },
+  {
+   "route": "/customers/transient-customer",
+   "query": "",
+   "finalPath": "/customers/transient-customer"
+  },
+  {
+   "route": "/dashboard",
+   "query": "",
+   "finalPath": "/dashboard"
+  },
+  {
+   "route": "/dashboard",
+   "query": "tab=kpi-leaderboard&view=lms",
+   "finalPath": "/dashboard"
+  },
+  {
+   "route": "/dashboard",
+   "query": "tab=lead-allocation&view=lms",
+   "finalPath": "/dashboard"
+  },
+  {
+   "route": "/dashboard",
+   "query": "tab=lead-overall-report&view=lms",
+   "finalPath": "/dashboard"
+  },
+  {
+   "route": "/dashboard",
+   "query": "view=lms",
+   "finalPath": "/dashboard"
+  },
+  {
+   "route": "/lead-management",
+   "query": "",
+   "finalPath": "/lead-management"
+  },
+  {
+   "route": "/lead-management/create-by-vn",
+   "query": "",
+   "finalPath": "/lead-management/create-by-vn"
+  },
+  {
+   "route": "/marketing/campaign-calendar",
+   "query": "",
+   "finalPath": "/marketing/campaign-calendar"
+  },
+  {
+   "route": "/marketing/campaign-gallery",
+   "query": "",
+   "finalPath": "/marketing/campaign-gallery"
+  },
+  {
+   "route": "/marketing/campaign-manager",
+   "query": "",
+   "finalPath": "/marketing/campaign-manager"
+  },
+  {
+   "route": "/marketing/campaign-manager/campaign-request/16160",
+   "query": "",
+   "finalPath": "/marketing/campaign-manager/campaign-request/16160"
+  },
+  {
+   "route": "/marketing/campaign-pipeline",
+   "query": "",
+   "finalPath": "/marketing/campaign-pipeline"
+  },
+  {
+   "route": "/marketing/list-builder",
+   "query": "",
+   "finalPath": "/marketing/list-builder"
+  },
+  {
+   "route": "/marketing/list-builder/25417",
+   "query": "",
+   "finalPath": "/marketing/list-builder/25417"
+  },
+  {
+   "route": "/marketing/list-builder/new-list",
+   "query": "",
+   "finalPath": "/marketing/list-builder/new-list"
+  },
+  {
+   "route": "/marketing/setup-campaign",
+   "query": "",
+   "finalPath": "/marketing/setup-campaign"
+  },
+  {
+   "route": "/marketing/setup-campaign-quick",
+   "query": "",
+   "finalPath": "/marketing/setup-campaign-quick"
+  },
+  {
+   "route": "/marketing/templates",
+   "query": "",
+   "finalPath": "/marketing/templates"
+  },
+  {
+   "route": "/marketing/templates/add",
+   "query": "",
+   "finalPath": "/marketing/templates/add"
+  },
+  {
+   "route": "/marketing/templates/call-script/3060",
+   "query": "",
+   "finalPath": "/marketing/templates/call-script/3060"
+  },
+  {
+   "route": "/marketing/templates/email/3051",
+   "query": "",
+   "finalPath": "/marketing/templates/email/3051"
+  },
+  {
+   "route": "/marketing/templates/internal/2019",
+   "query": "",
+   "finalPath": "/marketing/templates/internal/2019"
+  },
+  {
+   "route": "/marketing/templates/sms/3052",
+   "query": "",
+   "finalPath": "/marketing/templates/sms/3052"
+  },
+  {
+   "route": "/marketing/templates/whats-app/3059",
+   "query": "",
+   "finalPath": "/marketing/templates/whats-app/3059"
+  },
+  {
+   "route": "/reports/agent-leaderboard-report",
+   "query": "",
+   "finalPath": "/reports/agent-leaderboard-report"
+  },
+  {
+   "route": "/reports/campaign-count",
+   "query": "",
+   "finalPath": "/reports/campaign-count"
+  },
+  {
+   "route": "/reports/campaign-roi",
+   "query": "",
+   "finalPath": "/reports/campaign-roi"
+  },
+  {
+   "route": "/reports/campaign-roi/16010",
+   "query": "",
+   "finalPath": "/reports/campaign-roi/16010"
+  },
+  {
+   "route": "/reports/click-through",
+   "query": "",
+   "finalPath": "/reports/click-through"
+  },
+  {
+   "route": "/reports/click-through-dashboard",
+   "query": "",
+   "finalPath": "/reports/click-through-dashboard"
+  },
+  {
+   "route": "/reports/click-through/drilldown",
+   "query": "",
+   "finalPath": "/reports/click-through/drilldown"
+  },
+  {
+   "route": "/reports/customer-recovery",
+   "query": "",
+   "finalPath": "/reports/customer-recovery"
+  },
+  {
+   "route": "/reports/declined-repair",
+   "query": "",
+   "finalPath": "/reports/declined-repair"
+  },
+  {
+   "route": "/reports/dials-per-hour",
+   "query": "",
+   "finalPath": "/reports/dials-per-hour"
+  },
+  {
+   "route": "/reports/drill-down-detail",
+   "query": "",
+   "finalPath": "/reports/drill-down-detail"
+  },
+  {
+   "route": "/reports/duplicate-lead-report",
+   "query": "",
+   "finalPath": "/reports/duplicate-lead-report"
+  },
+  {
+   "route": "/reports/email-collection",
+   "query": "",
+   "finalPath": "/reports/email-collection"
+  },
+  {
+   "route": "/reports/full-roi",
+   "query": "",
+   "finalPath": "/reports/full-roi"
+  },
+  {
+   "route": "/reports/global-reports",
+   "query": "",
+   "finalPath": "/reports/global-reports"
+  },
+  {
+   "route": "/reports/global-reports/agent-leaderboard-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/agent-leaderboard-report"
+  },
+  {
+   "route": "/reports/global-reports/click-through-dashboard",
+   "query": "",
+   "finalPath": "/reports/global-reports/click-through-dashboard"
+  },
+  {
+   "route": "/reports/global-reports/contact-centre-results",
+   "query": "",
+   "finalPath": "/reports/global-reports/contact-centre-results"
+  },
+  {
+   "route": "/reports/global-reports/dials-per-hour-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/dials-per-hour-report"
+  },
+  {
+   "route": "/reports/global-reports/email-sms-tracking-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/email-sms-tracking-report"
+  },
+  {
+   "route": "/reports/global-reports/full-roi",
+   "query": "",
+   "finalPath": "/reports/global-reports/full-roi"
+  },
+  {
+   "route": "/reports/global-reports/global-campaign-count",
+   "query": "",
+   "finalPath": "/reports/global-reports/global-campaign-count"
+  },
+  {
+   "route": "/reports/global-reports/lms-global-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/lms-global-report"
+  },
+  {
+   "route": "/reports/global-reports/lms-global-report",
+   "query": "tab=lead-allocation",
+   "finalPath": "/reports/global-reports/lms-global-report"
+  },
+  {
+   "route": "/reports/global-reports/lms-global-report",
+   "query": "tab=lead-overall-report",
+   "finalPath": "/reports/global-reports/lms-global-report"
+  },
+  {
+   "route": "/reports/global-reports/outstanding-cases",
+   "query": "",
+   "finalPath": "/reports/global-reports/outstanding-cases"
+  },
+  {
+   "route": "/reports/global-reports/survey-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/survey-report"
+  },
+  {
+   "route": "/reports/global-reports/task-management-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/task-management-report"
+  },
+  {
+   "route": "/reports/global-reports/teleservice-report",
+   "query": "",
+   "finalPath": "/reports/global-reports/teleservice-report"
+  },
+  {
+   "route": "/reports/historical",
+   "query": "",
+   "finalPath": "/reports/historical"
+  },
+  {
+   "route": "/reports/kpi-leaderboard",
+   "query": "",
+   "finalPath": "/reports/kpi-leaderboard"
+  },
+  {
+   "route": "/reports/lms-report",
+   "query": "",
+   "finalPath": "/reports/lms-report"
+  },
+  {
+   "route": "/reports/opt-out",
+   "query": "",
+   "finalPath": "/reports/opt-out"
+  },
+  {
+   "route": "/reports/opt-out/add",
+   "query": "",
+   "finalPath": "/reports/opt-out/add"
+  },
+  {
+   "route": "/reports/opt-out/upload",
+   "query": "",
+   "finalPath": "/reports/opt-out/upload"
+  },
+  {
+   "route": "/reports/organisation-reports",
+   "query": "",
+   "finalPath": "/reports/organisation-reports"
+  },
+  {
+   "route": "/reports/report-detail",
+   "query": "",
+   "finalPath": "/404"
+  },
+  {
+   "route": "/reports/survey-report",
+   "query": "",
+   "finalPath": "/reports/survey-report"
+  },
+  {
+   "route": "/reports/survey-results",
+   "query": "",
+   "finalPath": "/reports/survey-results"
+  },
+  {
+   "route": "/reports/teleservice-report",
+   "query": "",
+   "finalPath": "/reports/teleservice-report"
+  },
+  {
+   "route": "/reports/vehicle-ownership-management",
+   "query": "",
+   "finalPath": "/reports/vehicle-ownership-management"
+  },
+  {
+   "route": "/review-management",
+   "query": "",
+   "finalPath": "/review-management/start-connecting"
+  },
+  {
+   "route": "/settings/global-settings",
+   "query": "",
+   "finalPath": "/settings/global-settings"
+  },
+  {
+   "route": "/settings/global-settings/accessories",
+   "query": "",
+   "finalPath": "/settings/global-settings/accessories"
+  },
+  {
+   "route": "/settings/global-settings/add-remove-user",
+   "query": "",
+   "finalPath": "/settings/global-settings/add-remove-user"
+  },
+  {
+   "route": "/settings/global-settings/add-remove-user/3ae98d61-0155-4b87-ba26-08016bf6daff",
+   "query": "",
+   "finalPath": "/settings/global-settings/add-remove-user/3ae98d61-0155-4b87-ba26-08016bf6daff"
+  },
+  {
+   "route": "/settings/global-settings/add-remove-user/add-user",
+   "query": "",
+   "finalPath": "/settings/global-settings/add-remove-user/add-user"
+  },
+  {
+   "route": "/settings/global-settings/automation-list-approval-queue",
+   "query": "",
+   "finalPath": "/settings/global-settings/automation-list-approval-queue"
+  },
+  {
+   "route": "/settings/global-settings/automation-monitoring",
+   "query": "",
+   "finalPath": "/settings/global-settings/automation-monitoring"
+  },
+  {
+   "route": "/settings/global-settings/automations",
+   "query": "",
+   "finalPath": "/settings/global-settings/automations"
+  },
+  {
+   "route": "/settings/global-settings/banner-settings",
+   "query": "",
+   "finalPath": "/settings/global-settings/banner-settings"
+  },
+  {
+   "route": "/settings/global-settings/banner-settings/add",
+   "query": "",
+   "finalPath": "/settings/global-settings/banner-settings/add"
+  },
+  {
+   "route": "/settings/global-settings/campaign-launch-blackouts",
+   "query": "",
+   "finalPath": "/settings/global-settings/campaign-launch-blackouts"
+  },
+  {
+   "route": "/settings/global-settings/coupon",
+   "query": "",
+   "finalPath": "/settings/global-settings/coupon"
+  },
+  {
+   "route": "/settings/global-settings/coupon/78",
+   "query": "",
+   "finalPath": "/settings/global-settings/coupon/78"
+  },
+  {
+   "route": "/settings/global-settings/coupon/add",
+   "query": "",
+   "finalPath": "/settings/global-settings/coupon/add"
+  },
+  {
+   "route": "/settings/global-settings/crc-call-type",
+   "query": "",
+   "finalPath": "/settings/global-settings/crc-call-type"
+  },
+  {
+   "route": "/settings/global-settings/crc-call-type/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/crc-call-type/create"
+  },
+  {
+   "route": "/settings/global-settings/crc-disposition",
+   "query": "",
+   "finalPath": "/settings/global-settings/crc-disposition"
+  },
+  {
+   "route": "/settings/global-settings/emergency-plan",
+   "query": "",
+   "finalPath": "/settings/global-settings/emergency-plan"
+  },
+  {
+   "route": "/settings/global-settings/exclusion-customers",
+   "query": "",
+   "finalPath": "/settings/global-settings/exclusion-customers"
+  },
+  {
+   "route": "/settings/global-settings/global-amenities",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-amenities"
+  },
+  {
+   "route": "/settings/global-settings/global-amenities/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-amenities/create"
+  },
+  {
+   "route": "/settings/global-settings/global-assets",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-assets"
+  },
+  {
+   "route": "/settings/global-settings/global-assets/upload",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-assets/upload"
+  },
+  {
+   "route": "/settings/global-settings/global-weblinks",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-weblinks"
+  },
+  {
+   "route": "/settings/global-settings/global-weblinks/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/global-weblinks/create"
+  },
+  {
+   "route": "/settings/global-settings/lead-appointment-type",
+   "query": "",
+   "finalPath": "/settings/global-settings/lead-appointment-type"
+  },
+  {
+   "route": "/settings/global-settings/lead-appointment-type/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/lead-appointment-type/create"
+  },
+  {
+   "route": "/settings/global-settings/list-builder-components",
+   "query": "",
+   "finalPath": "/settings/global-settings/list-builder-components"
+  },
+  {
+   "route": "/settings/global-settings/list-builder-components",
+   "query": "preset=0",
+   "finalPath": "/settings/global-settings/list-builder-components"
+  },
+  {
+   "route": "/settings/global-settings/notification-permissions",
+   "query": "",
+   "finalPath": "/settings/global-settings/notification-permissions"
+  },
+  {
+   "route": "/settings/global-settings/organisation-groups",
+   "query": "",
+   "finalPath": "/settings/global-settings/organisation-groups"
+  },
+  {
+   "route": "/settings/global-settings/organisation-groups/90",
+   "query": "",
+   "finalPath": "/settings/global-settings/organisation-groups/90"
+  },
+  {
+   "route": "/settings/global-settings/organisation-groups/add",
+   "query": "",
+   "finalPath": "/settings/global-settings/organisation-groups/add"
+  },
+  {
+   "route": "/settings/global-settings/organisation-management",
+   "query": "",
+   "finalPath": "/settings/global-settings/organisation-management"
+  },
+  {
+   "route": "/settings/global-settings/organisation-management/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/organisation-management/create"
+  },
+  {
+   "route": "/settings/global-settings/role-customisation",
+   "query": "",
+   "finalPath": "/settings/global-settings/role-customisation"
+  },
+  {
+   "route": "/settings/global-settings/service-plans",
+   "query": "",
+   "finalPath": "/settings/global-settings/service-plans"
+  },
+  {
+   "route": "/settings/global-settings/service-plans/43",
+   "query": "",
+   "finalPath": "/settings/global-settings/service-plans/43"
+  },
+  {
+   "route": "/settings/global-settings/service-plans/43/edit",
+   "query": "",
+   "finalPath": "/settings/global-settings/service-plans/43/edit"
+  },
+  {
+   "route": "/settings/global-settings/service-plans/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/service-plans/create"
+  },
+  {
+   "route": "/settings/global-settings/survey-metric-thresholds",
+   "query": "",
+   "finalPath": "/settings/global-settings/survey-metric-thresholds"
+  },
+  {
+   "route": "/settings/global-settings/survey-questions",
+   "query": "",
+   "finalPath": "/settings/global-settings/survey-questions"
+  },
+  {
+   "route": "/settings/global-settings/survey-questions/242",
+   "query": "",
+   "finalPath": "/settings/global-settings/survey-questions/242"
+  },
+  {
+   "route": "/settings/global-settings/survey-questions/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/survey-questions/create"
+  },
+  {
+   "route": "/settings/global-settings/tag-management",
+   "query": "",
+   "finalPath": "/settings/global-settings/tag-management"
+  },
+  {
+   "route": "/settings/global-settings/task-permissions",
+   "query": "",
+   "finalPath": "/settings/global-settings/task-permissions"
+  },
+  {
+   "route": "/settings/global-settings/teleservice-ticket",
+   "query": "",
+   "finalPath": "/settings/global-settings/teleservice-ticket"
+  },
+  {
+   "route": "/settings/global-settings/unsatisfaction-reason",
+   "query": "",
+   "finalPath": "/settings/global-settings/unsatisfaction-reason"
+  },
+  {
+   "route": "/settings/global-settings/unsatisfaction-reason/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/unsatisfaction-reason/create"
+  },
+  {
+   "route": "/settings/global-settings/variable-management",
+   "query": "",
+   "finalPath": "/settings/global-settings/variable-management"
+  },
+  {
+   "route": "/settings/global-settings/variable-management/create",
+   "query": "",
+   "finalPath": "/settings/global-settings/variable-management/create"
+  },
+  {
+   "route": "/settings/global-settings/vehicle-pricing",
+   "query": "",
+   "finalPath": "/settings/global-settings/vehicle-pricing"
+  },
+  {
+   "route": "/settings/global-settings/vehicles",
+   "query": "",
+   "finalPath": "/settings/global-settings/vehicles"
+  },
+  {
+   "route": "/settings/global-settings/vehicles/model",
+   "query": "",
+   "finalPath": "/settings/global-settings/vehicles/model"
+  },
+  {
+   "route": "/settings/global-settings/vehicles/model-year",
+   "query": "",
+   "finalPath": "/settings/global-settings/vehicles"
+  },
+  {
+   "route": "/settings/organisation-settings",
+   "query": "",
+   "finalPath": "/settings/organisation-settings"
+  },
+  {
+   "route": "/settings/organisation-settings/ai-agent-auto-reply",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/ai-agent-auto-reply"
+  },
+  {
+   "route": "/settings/organisation-settings/appearance-settings",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/appearance-settings"
+  },
+  {
+   "route": "/settings/organisation-settings/cc-alert-email-configuration",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/cc-alert-email-configuration"
+  },
+  {
+   "route": "/settings/organisation-settings/dealer-unsatisfaction-reason",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealer-unsatisfaction-reason"
+  },
+  {
+   "route": "/settings/organisation-settings/dealer-unsatisfaction-reason/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealer-unsatisfaction-reason/create"
+  },
+  {
+   "route": "/settings/organisation-settings/dealers-amenities",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealers-amenities"
+  },
+  {
+   "route": "/settings/organisation-settings/dealers-amenities/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealers-amenities/create"
+  },
+  {
+   "route": "/settings/organisation-settings/dealers-crc-dispositions",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealers-crc-dispositions"
+  },
+  {
+   "route": "/settings/organisation-settings/dealers-weblinks",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealers-weblinks"
+  },
+  {
+   "route": "/settings/organisation-settings/dealers-weblinks/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/dealers-weblinks/create"
+  },
+  {
+   "route": "/settings/organisation-settings/kpi-setup",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/kpi-setup"
+  },
+  {
+   "route": "/settings/organisation-settings/kpi-setup/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/kpi-setup/create"
+  },
+  {
+   "route": "/settings/organisation-settings/kpi-weights",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/kpi-weights"
+  },
+  {
+   "route": "/settings/organisation-settings/kpi-weights/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/kpi-weights/create"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings/awards/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings/awards/create"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings/benefits/create"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings/events/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings/events/create"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings/redemptions/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings/redemptions/create"
+  },
+  {
+   "route": "/settings/organisation-settings/loyalty-settings/tiers/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/loyalty-settings/tiers/create"
+  },
+  {
+   "route": "/settings/organisation-settings/organisation-template-assets",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/organisation-template-assets"
+  },
+  {
+   "route": "/settings/organisation-settings/organisation-template-assets/upload",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/organisation-template-assets/upload"
+  },
+  {
+   "route": "/settings/organisation-settings/reason-management",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/reason-management"
+  },
+  {
+   "route": "/settings/organisation-settings/reason-management/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/reason-management/create"
+  },
+  {
+   "route": "/settings/organisation-settings/reviews-configuration",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/reviews-configuration"
+  },
+  {
+   "route": "/settings/organisation-settings/reviews-template",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/reviews-template"
+  },
+  {
+   "route": "/settings/organisation-settings/reviews-template/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/reviews-template/create"
+  },
+  {
+   "route": "/settings/organisation-settings/satisfaction-service-link",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/satisfaction-service-link"
+  },
+  {
+   "route": "/settings/organisation-settings/satisfaction-service-link/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/satisfaction-service-link/create"
+  },
+  {
+   "route": "/settings/organisation-settings/setup-default-sale-owner",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/setup-default-sale-owner"
+  },
+  {
+   "route": "/settings/organisation-settings/setup-wizard",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/setup-wizard/information"
+  },
+  {
+   "route": "/settings/organisation-settings/setup-wizard/information",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/setup-wizard/information"
+  },
+  {
+   "route": "/settings/organisation-settings/sss-alert-email-configuration",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/sss-alert-email-configuration"
+  },
+  {
+   "route": "/settings/organisation-settings/store-management",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/store-management"
+  },
+  {
+   "route": "/settings/organisation-settings/store-management/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/store-management/create"
+  },
+  {
+   "route": "/settings/organisation-settings/task-outcome",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/task-outcome"
+  },
+  {
+   "route": "/settings/organisation-settings/task-outcome/create",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/task-outcome/create"
+  },
+  {
+   "route": "/settings/organisation-settings/third-party-integrations",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/third-party-integrations"
+  },
+  {
+   "route": "/settings/organisation-settings/type-of-customer",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/type-of-customer"
+  },
+  {
+   "route": "/settings/organisation-settings/user-group-management",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-group-management"
+  },
+  {
+   "route": "/settings/organisation-settings/user-group-management/manage-groups",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-group-management/manage-groups"
+  },
+  {
+   "route": "/settings/organisation-settings/user-management",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-management/users"
+  },
+  {
+   "route": "/settings/organisation-settings/user-management/add-user",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-management/add-user"
+  },
+  {
+   "route": "/settings/organisation-settings/user-management/dce934d4-5688-4de3-8a7b-a35f4fdbc178",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-management/dce934d4-5688-4de3-8a7b-a35f4fdbc178"
+  },
+  {
+   "route": "/settings/organisation-settings/user-management/users",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/user-management/users"
+  },
+  {
+   "route": "/settings/organisation-settings/wep-email-configuration",
+   "query": "",
+   "finalPath": "/settings/organisation-settings/wep-email-configuration"
+  },
+  {
+   "route": "/task-management",
+   "query": "",
+   "finalPath": "/task-management"
+  },
+  {
+   "route": "/task-management",
+   "query": "tab=board",
+   "finalPath": "/task-management"
+  },
+  {
+   "route": "/teleservice/teleservice-report",
+   "query": "",
+   "finalPath": "/teleservice/teleservice-report"
+  },
+  {
+   "route": "/teleservice/ticket-review",
+   "query": "",
+   "finalPath": "/teleservice/ticket-review"
+  }
+ ],
+ "recordTemplates": {
+  "/automations/touchpoints/{n}": [
+   "/automations/touchpoints/22436",
+   "/automations/touchpoints/22442",
+   "/automations/touchpoints/17184",
+   "/automations/touchpoints/21097",
+   "/automations/touchpoints/18808",
+   "/automations/touchpoints/22368",
+   "/automations/touchpoints/21238"
+  ],
+  "/marketing/campaign-manager/campaign-request/{n}": [
+   "/marketing/campaign-manager/campaign-request/16160"
+  ],
+  "/marketing/list-builder/{n}": [
+   "/marketing/list-builder/25417",
+   "/marketing/list-builder/25013"
+  ],
+  "/marketing/templates/call-script/{n}": [
+   "/marketing/templates/call-script/3060"
+  ],
+  "/marketing/templates/whats-app/{n}": [
+   "/marketing/templates/whats-app/3059",
+   "/marketing/templates/whats-app/3057"
+  ],
+  "/marketing/templates/sms/{n}": [
+   "/marketing/templates/sms/3052"
+  ],
+  "/marketing/templates/email/{n}": [
+   "/marketing/templates/email/3051",
+   "/marketing/templates/email/3050",
+   "/marketing/templates/email/3049"
+  ],
+  "/reports/campaign-roi/{n}": [
+   "/reports/campaign-roi/16010"
+  ],
+  "/settings/global-settings/add-remove-user/{id}": [
+   "/settings/global-settings/add-remove-user/3ae98d61-0155-4b87-ba26-08016bf6daff"
+  ],
+  "/settings/global-settings/coupon/{n}": [
+   "/settings/global-settings/coupon/78"
+  ],
+  "/settings/global-settings/organisation-groups/{n}": [
+   "/settings/global-settings/organisation-groups/90"
+  ],
+  "/settings/global-settings/service-plans/{n}": [
+   "/settings/global-settings/service-plans/43"
+  ],
+  "/settings/global-settings/survey-questions/{n}": [
+   "/settings/global-settings/survey-questions/242"
+  ],
+  "/marketing/templates/internal/{n}": [
+   "/marketing/templates/internal/2019"
+  ],
+  "/settings/organisation-settings/user-management/{id}": [
+   "/settings/organisation-settings/user-management/dce934d4-5688-4de3-8a7b-a35f4fdbc178"
+  ],
+  "/customers/customer-list/{n}/details": [
+   "/customers/customer-list/2339633/details"
+  ],
+  "/settings/global-settings/service-plans/{n}/edit": [
+   "/settings/global-settings/service-plans/43/edit"
+  ]
+ },
+ "skipped": {
+  "/automations/touchpoints/22442": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/17184": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/21097": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/18808": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/22368": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/21238": "template:/automations/touchpoints/{n}",
+  "/marketing/templates/whats-app/3057": "template:/marketing/templates/whats-app/{n}",
+  "/marketing/templates/email/3050": "template:/marketing/templates/email/{n}",
+  "/marketing/templates/email/3049": "template:/marketing/templates/email/{n}",
+  "/marketing/list-builder/25013": "template:/marketing/list-builder/{n}",
+  "/404": "redirect-out-of-scope"
+ }
+}

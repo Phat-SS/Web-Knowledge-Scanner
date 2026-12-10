@@ -1,0 +1,223 @@
+{
+ "items": [
+  {
+   "label": "Dashboard",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/dashboard",
+   "allowed": true
+  },
+  {
+   "label": "Communication Hub",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/communication-hub",
+   "allowed": true
+  },
+  {
+   "label": "Customers",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Customer Search",
+   "parents": [
+    "Customers"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/customers/customer-list",
+   "allowed": true
+  },
+  {
+   "label": "Transient Customer",
+   "parents": [
+    "Customers"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/customers/transient-customer",
+   "allowed": true
+  },
+  {
+   "label": "Marketing",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Campaign Gallery",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+   "allowed": true
+  },
+  {
+   "label": "Campaign Manager",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+   "allowed": true
+  },
+  {
+   "label": "Campaign Calendar",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/campaign-calendar",
+   "allowed": true
+  },
+  {
+   "label": "Campaign Pipeline",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+   "allowed": true
+  },
+  {
+   "label": "List Builder",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+   "allowed": true
+  },
+  {
+   "label": "Templates",
+   "parents": [
+    "Marketing"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/marketing/templates",
+   "allowed": true
+  },
+  {
+   "label": "Automations",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Touchpoints",
+   "parents": [
+    "Automations"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+   "allowed": true
+  },
+  {
+   "label": "Leads",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/lead-management",
+   "allowed": true
+  },
+  {
+   "label": "Teleservice",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Ticket Review",
+   "parents": [
+    "Teleservice"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/teleservice/ticket-review",
+   "allowed": true
+  },
+  {
+   "label": "Teleservice Report",
+   "parents": [
+    "Teleservice"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/teleservice/teleservice-report",
+   "allowed": true
+  },
+  {
+   "label": "Task Management",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/task-management",
+   "allowed": true
+  },
+  {
+   "label": "Review Management",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/review-management/start-connecting",
+   "allowed": true
+  },
+  {
+   "label": "Reports",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Organisation Reports",
+   "parents": [
+    "Reports"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/reports/organisation-reports",
+   "allowed": true
+  },
+  {
+   "label": "Global Reports",
+   "parents": [
+    "Reports"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/reports/global-reports",
+   "allowed": true
+  },
+  {
+   "label": "Call Centre",
+   "parents": [],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/call-centre",
+   "allowed": true
+  },
+  {
+   "label": "Settings",
+   "parents": [],
+   "expandable": true,
+   "url": null,
+   "allowed": false
+  },
+  {
+   "label": "Organisation Settings",
+   "parents": [
+    "Settings"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/settings/organisation-settings",
+   "allowed": true
+  },
+  {
+   "label": "Global Settings",
+   "parents": [
+    "Settings"
+   ],
+   "expandable": false,
+   "url": "https://crm.siliconstack.com.au/settings/global-settings",
+   "allowed": true
+  }
+ ]
+}

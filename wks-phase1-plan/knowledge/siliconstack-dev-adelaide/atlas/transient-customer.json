@@ -1,0 +1,715 @@
+{
+  "observedAt": "2026-12-09T04:48:30.048Z",
+  "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+  "criteria": [
+    "By Name, Email or Phone",
+    "By DMS ID",
+    "By VIN",
+    "By Appointment Number",
+    "By Note"
+  ],
+  "searches": [
+    {
+      "criterion": "By Name, Email or Phone",
+      "inputDescription": "empty keyword",
+      "responseStatus": 200,
+      "renderedRows": 10,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By Name, Email or Phone",
+      "inputDescription": "name fragment from a displayed result",
+      "responseStatus": 200,
+      "renderedRows": 1,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By DMS ID",
+      "inputDescription": "one-digit numeric prefix",
+      "responseStatus": 200,
+      "renderedRows": 0,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By VIN",
+      "inputDescription": "complete VIN from a displayed result",
+      "responseStatus": 200,
+      "renderedRows": 1,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By Appointment Number",
+      "inputDescription": "one-digit numeric prefix",
+      "responseStatus": 200,
+      "renderedRows": 0,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By Note",
+      "inputDescription": "service-related term",
+      "responseStatus": 200,
+      "renderedRows": 0,
+      "emptyIndicator": false
+    },
+    {
+      "criterion": "By Name, Email or Phone",
+      "inputDescription": "restore unfiltered results",
+      "responseStatus": 200,
+      "renderedRows": 10,
+      "emptyIndicator": false
+    }
+  ],
+  "elements": [
+    {
+      "name": "Enter a keyword",
+      "role": "textbox",
+      "locator": "input[placeholder=\"Enter a keyword\"]"
+    },
+    {
+      "name": "Search criterion",
+      "role": "combobox trigger",
+      "locator": "div > span > div > div:nth-of-type(1)"
+    },
+    {
+      "name": "Search",
+      "role": "button",
+      "locator": "div > div > span > button"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+      "name": "Customer (record link)",
+      "role": "link",
+      "locator": "tr:nth-of-type(1) > td:nth-of-type(1) > div > div:nth-of-type(1) > span > strong > a",
+      "withinRow": "td:first-child a",
+      "column": "Customer"
+    }
+  ],
+  "actions": [
+    {
+      "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+      "name": "Customer (record link)",
+      "role": "link",
+      "locator": "tr:nth-of-type(1) > td:nth-of-type(1) > div > div:nth-of-type(1) > span > strong > a",
+      "withinRow": "td:first-child a",
+      "column": "Customer",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+      "name": "Details",
+      "role": "tab",
+      "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details",
+      "name": "History",
+      "role": "tab",
+      "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history",
+      "name": "Vehicles",
+      "role": "tab",
+      "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles",
+      "name": "Change Log",
+      "role": "tab",
+      "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log"
+    },
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log",
+      "name": "Overview",
+      "role": "tab",
+      "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+      "type": "navigation",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview"
+    }
+  ],
+  "newTabs": [],
+  "columns": [
+    "Customer",
+    "VIN",
+    "Contact",
+    "Booking Date",
+    "Opt Out",
+    "Note"
+  ],
+  "detailStates": [
+    {
+      "name": "Overview",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+      "controls": [
+        {
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Details",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "History",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Enrol",
+          "role": "button",
+          "locator": "div:nth-of-type(4) > div > div > div > div > div > button",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Details",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details",
+      "controls": [
+        {
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Details",
+          "role": "tab",
+          "locator": "div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "History",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "First Name",
+          "role": "label",
+          "locator": "label[title=\"First Name\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Last Name",
+          "role": "label",
+          "locator": "label[title=\"Last Name\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "DMS ID",
+          "role": "label",
+          "locator": "label[title=\"DMS ID\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Customer Type",
+          "role": "label",
+          "locator": "label[title=\"Customer Type\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Business Name",
+          "role": "label",
+          "locator": "label[title=\"Business Name\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Title",
+          "role": "label",
+          "locator": "div:nth-of-type(6) > form > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Gender",
+          "role": "label",
+          "locator": "div:nth-of-type(8) > form > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Email",
+          "role": "label",
+          "locator": "label[title=\"Email\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Preferred Number",
+          "role": "label",
+          "locator": "div:nth-of-type(11) > form > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Mobile",
+          "role": "label",
+          "locator": "label[title=\"Mobile\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Home",
+          "role": "label",
+          "locator": "label[title=\"Home\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Work",
+          "role": "label",
+          "locator": "label[title=\"Work\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Country",
+          "role": "label",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "State/ Territory",
+          "role": "label",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Suburb",
+          "role": "label",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Postcode",
+          "role": "label",
+          "locator": "div:nth-of-type(2) > div > div:nth-of-type(4) > div > form > div > div:nth-of-type(1) > label",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Notes",
+          "role": "label",
+          "locator": "label[title=\"Notes\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "DMS Notes",
+          "role": "label",
+          "locator": "label[title=\"DMS Notes\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Dms ID",
+          "role": "columnheader",
+          "locator": "th:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Action",
+          "role": "columnheader",
+          "locator": "th:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "DMS Inserted On",
+          "role": "label",
+          "locator": "label[title=\"DMS Inserted On\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "DMS Last Updated On",
+          "role": "label",
+          "locator": "label[title=\"DMS Last Updated On\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Created on",
+          "role": "label",
+          "locator": "label[title=\"Created on\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Created By",
+          "role": "label",
+          "locator": "label[title=\"Created By\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Source",
+          "role": "label",
+          "locator": "label[title=\"Source\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "DMS Entry Date",
+          "role": "label",
+          "locator": "label[title=\"DMS Entry Date\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "DMS Provider",
+          "role": "label",
+          "locator": "label[title=\"DMS Provider\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Cancel",
+          "role": "button",
+          "locator": "div:nth-of-type(7) > button:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Save",
+          "role": "button",
+          "locator": "button:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        }
+      ],
+      "fields": [
+        "First Name",
+        "Last Name",
+        "DMS ID",
+        "Customer Type",
+        "Business Name",
+        "Title",
+        "Gender",
+        "Email",
+        "Preferred Number",
+        "Mobile",
+        "Home",
+        "Work",
+        "Country",
+        "State/ Territory",
+        "Suburb",
+        "Postcode",
+        "Notes",
+        "DMS Notes",
+        "Dms ID",
+        "Action",
+        "DMS Inserted On",
+        "DMS Last Updated On",
+        "Created on",
+        "Created By",
+        "Source",
+        "DMS Entry Date",
+        "DMS Provider"
+      ]
+    },
+    {
+      "name": "History",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history",
+      "controls": [
+        {
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Details",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "History",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Vehicles",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles",
+      "controls": [
+        {
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Details",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "History",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Add Vehicle",
+          "role": "button",
+          "locator": "div:nth-of-type(1) > div:nth-of-type(2) > button",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Search",
+          "role": "textbox",
+          "locator": "input[placeholder=\"Search\"]",
+          "verified": true,
+          "positional": false,
+          "enabled": true
+        },
+        {
+          "name": "Clear Filter",
+          "role": "button",
+          "locator": "div:nth-of-type(4) > div > div > button",
+          "verified": true,
+          "positional": true,
+          "enabled": false
+        }
+      ],
+      "fields": []
+    },
+    {
+      "name": "Change Log",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log",
+      "controls": [
+        {
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Details",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "History",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        },
+        {
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div:nth-of-type(5)",
+          "verified": true,
+          "positional": true,
+          "enabled": true
+        }
+      ],
+      "fields": []
+    }
+  ],
+  "rowMenu": {
+    "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+    "name": "More actions",
+    "role": "button trigger",
+    "icon": "more",
+    "locator": "tr:nth-of-type(1) > td:nth-of-type(7) > span > svg",
+    "features": [
+      {
+        "name": "Add Note",
+        "role": "menuitem",
+        "locator": "td:nth-of-type(7) > div > div > div > ul > li",
+        "observed": "opens_dialog"
+      }
+    ]
+  },
+  "noteDialog": {
+    "name": "Add Note",
+    "submitted": false,
+    "controls": [
+      {
+        "name": "Type your note",
+        "role": "textbox",
+        "locator": "textarea[placeholder=\"Type your note\"]"
+      },
+      {
+        "name": "Cancel",
+        "role": "button",
+        "locator": "div:nth-of-type(2) > button:nth-of-type(1)",
+        "enabled": true
+      },
+      {
+        "name": "Add Note",
+        "role": "button",
+        "locator": "button:nth-of-type(2)",
+        "enabled": false
+      }
+    ]
+  }
+}

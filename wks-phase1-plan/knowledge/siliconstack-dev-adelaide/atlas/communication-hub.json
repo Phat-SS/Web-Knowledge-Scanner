@@ -1,0 +1,1181 @@
+{
+  "source": "https://crm.siliconstack.com.au/communication-hub",
+  "organisation": "Adelaide Mini Garage",
+  "baselineLoaded": 8,
+  "controls": [
+    {
+      "name": "Filters",
+      "feature": "Open conversation filters",
+      "state": "list",
+      "locator": "div[id=\"popup-filters\"]",
+      "locatorEvidence": "unique_same_node",
+      "positional": false
+    },
+    {
+      "name": "Read",
+      "feature": "Read",
+      "state": "filters",
+      "locator": "div > div:nth-of-type(2) > span:nth-of-type(1)",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Unread",
+      "feature": "Unread",
+      "state": "filters",
+      "locator": "div > div:nth-of-type(2) > span:nth-of-type(2)",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Inbound",
+      "feature": "Inbound",
+      "state": "filters",
+      "locator": "div:nth-of-type(2) > span:nth-of-type(3)",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Outbound",
+      "feature": "Outbound",
+      "state": "filters",
+      "locator": "div:nth-of-type(2) > span:nth-of-type(4)",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Clear All",
+      "feature": "Clear All",
+      "state": "filters",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Add Filter",
+      "feature": "Add Filter",
+      "state": "filters",
+      "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(3) > span",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Apply Filter",
+      "feature": "Apply Filter",
+      "state": "filters",
+      "locator": "div:nth-of-type(4) > button > span",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Channel",
+      "feature": "Add criterion",
+      "state": "filter menu",
+      "locator": "div:nth-of-type(4) > div > div > ul > li:nth-of-type(1) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Date Range",
+      "feature": "Add criterion",
+      "state": "filter menu",
+      "locator": "div:nth-of-type(4) > div > div > ul > li:nth-of-type(2) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Assignee",
+      "feature": "Add criterion",
+      "state": "filter menu",
+      "locator": "div > ul > li:nth-of-type(3) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Conversation",
+      "feature": "Select the first displayed conversation",
+      "state": "Unfiltered results",
+      "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "All",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "main > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "SMS",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "main > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Email",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "WhatsApp",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Facebook",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Instagram",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(6)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Twitter",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(7)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Phone",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(8)",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "OSB",
+      "feature": "Filter conversation timeline by channel",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(9)",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Phone",
+      "feature": "Toolbar action",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)",
+      "enabled": true,
+      "tooltip": "Phone",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Search conversation",
+      "feature": "Toolbar action",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > button:nth-of-type(2)",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Templates",
+      "feature": "Toolbar action",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > button",
+      "enabled": true,
+      "tooltip": "Templates",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Payment Request",
+      "feature": "Toolbar action",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > button",
+      "enabled": true,
+      "tooltip": "Payment Request",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Send",
+      "feature": "Send composed message",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(2) > button",
+      "enabled": false,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Rich Text Editor",
+      "feature": "Compose message",
+      "state": "SMS detail",
+      "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Assignee",
+      "feature": "Conversation assignment area",
+      "state": "SMS detail",
+      "locator": "main > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Timeline",
+      "feature": "Message history",
+      "state": "SMS detail",
+      "locator": "main > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Enter a search keyword...",
+      "feature": "Find text in this conversation",
+      "state": "Conversation search",
+      "locator": "div:nth-of-type(2) > div > div > div > span > input",
+      "enabled": true,
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    },
+    {
+      "name": "Search",
+      "feature": "Search conversation list",
+      "state": "list",
+      "locator": "input[placeholder=\"Search\"]",
+      "locatorEvidence": "unique_same_node",
+      "positional": false
+    },
+    {
+      "name": "Conversation",
+      "feature": "Open customer conversation",
+      "state": "Outbound results",
+      "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+      "locatorEvidence": "unique_same_node",
+      "positional": true
+    }
+  ],
+  "trials": [
+    {
+      "filter": "Inbound",
+      "selectedClass": "ant-tag ant-tag-checkable ant-tag-checkable-checked",
+      "loadedRows": 0
+    },
+    {
+      "filter": "Outbound",
+      "selectedClass": "ant-tag ant-tag-checkable ant-tag-checkable-checked",
+      "loadedRows": 8
+    }
+  ],
+  "newTabs": [],
+  "detailRoute": "/communication-hub/inbox/customers/{customerId}?channel=sms",
+  "navigation": {
+    "source": "https://crm.siliconstack.com.au/communication-hub",
+    "element": "Conversation",
+    "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+    "destinationPattern": "/communication-hub/inbox/customers/{customerId}?channel=sms",
+    "mode": "same_tab",
+    "filteredSource": {
+      "filter": "Outbound",
+      "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+      "destinationPattern": "/communication-hub/inbox/customers/{customerId}?channel=sms"
+    }
+  },
+  "observedAt": "2026-12-09T07:40:28.116Z",
+  "countsMeaning": "Conversation rows rendered in the sidebar at observation time.",
+  "verifiedActions": [
+    "Opened Filters and Add Filter menu",
+    "Applied Inbound and Outbound separately",
+    "Opened first displayed conversation after applying Outbound",
+    "Opened conversation search and verified its keyword field"
+  ],
+  "advancedFilterScan": {
+    "observedAt": "2026-12-09T07:45:54.608Z",
+    "organisation": "Adelaide Mini Garage",
+    "method": "Each criterion was tested alone from a fresh visit. Counts are rendered sidebar rows after Apply Filter.",
+    "trials": [
+      {
+        "filter": "Channel",
+        "source": "https://crm.siliconstack.com.au/communication-hub",
+        "elements": [
+          {
+            "name": "Filters",
+            "feature": "Open filters",
+            "locator": "div[id=\"popup-filters\"]",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "Add Filter",
+            "feature": "Open criteria menu",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(3) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Channel",
+            "feature": "Add criterion",
+            "locator": "div:nth-of-type(4) > div > div > ul > li:nth-of-type(1) > div",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Channel selector",
+            "feature": "Change criterion type",
+            "locator": "div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "All",
+            "feature": "Open channel values",
+            "locator": "a > div > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "WhatsApp",
+            "feature": "Channel option",
+            "locator": "label:nth-of-type(1) > span:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "SMS",
+            "feature": "Channel option",
+            "locator": "label:nth-of-type(2) > span:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Email",
+            "feature": "Channel option",
+            "locator": "label:nth-of-type(3) > span:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Phone",
+            "feature": "Channel option",
+            "locator": "label:nth-of-type(4) > span:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "OSB",
+            "feature": "Channel option",
+            "locator": "label:nth-of-type(5) > span:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Apply",
+            "feature": "Confirm channel selection",
+            "locator": "button:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Apply Filter",
+            "feature": "Apply filters to conversation list",
+            "locator": "div:nth-of-type(4) > button > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          }
+        ],
+        "newTabs": [],
+        "baseline": 8,
+        "value": "SMS",
+        "renderedRows": 6,
+        "resultUrl": "https://crm.siliconstack.com.au/communication-hub",
+        "observedResponseStatus": 200
+      },
+      {
+        "filter": "Date Range",
+        "source": "https://crm.siliconstack.com.au/communication-hub",
+        "elements": [
+          {
+            "name": "Filters",
+            "feature": "Open filters",
+            "locator": "div[id=\"popup-filters\"]",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "Add Filter",
+            "feature": "Open criteria menu",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(3) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Date Range",
+            "feature": "Add criterion",
+            "locator": "div:nth-of-type(4) > div > div > ul > li:nth-of-type(2) > div",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Start Date",
+            "feature": "Open start date calendar",
+            "locator": "input[placeholder=\"Start Date\"]",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "From date / to date",
+            "feature": "Open date range menu",
+            "locator": "a",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "This month",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "This week",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Today",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(3)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Yesterday",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(4)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last 7 days",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(5)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last 30 days",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(6)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last 90 days",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(7)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last month",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(8)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last 3 months",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(9)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Last Year",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(10)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Week to date",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(11)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Month to date",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(12)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Quarter to date",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(13)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Year to date",
+            "feature": "Date preset",
+            "locator": "div:nth-of-type(14)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Apply Filter",
+            "feature": "Apply filters to conversation list",
+            "locator": "div:nth-of-type(4) > button > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          }
+        ],
+        "newTabs": [],
+        "baseline": 8,
+        "value": "Last 90 days (2026-09-10 to 2026-12-09)",
+        "renderedRows": 8,
+        "resultUrl": "https://crm.siliconstack.com.au/communication-hub",
+        "observedResponseStatus": 200
+      },
+      {
+        "filter": "Assignee",
+        "source": "https://crm.siliconstack.com.au/communication-hub",
+        "elements": [
+          {
+            "name": "Filters",
+            "feature": "Open filters",
+            "locator": "div[id=\"popup-filters\"]",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "Add Filter",
+            "feature": "Open criteria menu",
+            "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(3) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Assignee",
+            "feature": "Add criterion",
+            "locator": "div > ul > li:nth-of-type(3) > div",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "All",
+            "feature": "Open assignee selector",
+            "locator": "a > div > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "Search",
+            "feature": "Search assignees",
+            "locator": "ul > div > div > div:nth-of-type(1) > span > input",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Cancel",
+            "feature": "Assignee selection control",
+            "locator": "ul > div > div > div:nth-of-type(3) > button:nth-of-type(1) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Clear Filter",
+            "feature": "Assignee selection control",
+            "locator": "div:nth-of-type(4) > a",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Signed-in user",
+            "feature": "Select one assignee",
+            "locator": "label:nth-of-type(60)",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Apply",
+            "feature": "Confirm selected assignee",
+            "locator": "button:nth-of-type(2) > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Apply Filter",
+            "feature": "Apply filters to conversation list",
+            "locator": "div:nth-of-type(4) > button > span",
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          }
+        ],
+        "newTabs": [],
+        "baseline": 8,
+        "optionCount": 151,
+        "value": "Signed-in user",
+        "renderedRows": 0,
+        "resultUrl": "https://crm.siliconstack.com.au/communication-hub",
+        "observedResponseStatus": 200
+      }
+    ]
+  },
+  "smsComposerScan": {
+    "observedAt": "2026-12-09T07:53:51.651Z",
+    "channel": "sms",
+    "actions": [
+      {
+        "name": "Templates",
+        "sourcePattern": "https://crm.siliconstack.com.au/communication-hub/inbox/customers/{customerId}?channel=sms",
+        "elements": [
+          {
+            "name": "Templates",
+            "feature": "Open Templates",
+            "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > button",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Templates",
+            "feature": "Template selector heading",
+            "locator": "div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > p",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Search",
+            "feature": "Filter SMS templates",
+            "locator": "div > div > div:nth-of-type(1) > div > span > input",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "No data found",
+            "feature": "Empty template list",
+            "locator": "div:nth-of-type(4) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          }
+        ],
+        "newTabs": [],
+        "searchTrial": {
+          "term": "service",
+          "empty": true
+        },
+        "surface": "popover",
+        "sameUrl": true
+      },
+      {
+        "name": "Payment Request",
+        "sourcePattern": "https://crm.siliconstack.com.au/communication-hub/inbox/customers/{customerId}?channel=sms",
+        "elements": [
+          {
+            "name": "Payment Request",
+            "feature": "Open Payment Request",
+            "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > button",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Payment Request",
+            "feature": "Dialog header",
+            "locator": "div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1)",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Bill to",
+            "feature": "Billing recipient display",
+            "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Amount",
+            "feature": "Request amount display",
+            "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > p",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Item/Service Description",
+            "feature": "Enter item or service description",
+            "locator": "div:nth-of-type(1) > div:nth-of-type(1) > div > input",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Plus",
+            "feature": "Item/service row action (icon)",
+            "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Due Date",
+            "feature": "Due date control; clicked, no visible calendar observed",
+            "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div > button",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Invoice No.",
+            "feature": "Optional reference number",
+            "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > input",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Repair Order",
+            "feature": "Optional reference number",
+            "locator": "div:nth-of-type(2) > div > input",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Booking No.",
+            "feature": "Optional reference number",
+            "locator": "div:nth-of-type(3) > div > input",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Notes",
+            "feature": "Enter a note",
+            "locator": "textarea[placeholder=\"Type a note\"]",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": false
+          },
+          {
+            "name": "Cancel",
+            "feature": "Dismiss request form",
+            "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > button:nth-of-type(1)",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Attach Request",
+            "feature": "Attach request to conversation draft",
+            "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+            "enabled": false,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          },
+          {
+            "name": "Close",
+            "feature": "Dismiss form",
+            "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > button",
+            "enabled": true,
+            "locatorEvidence": "unique_same_node",
+            "positional": true
+          }
+        ],
+        "newTabs": [],
+        "surface": "modal",
+        "sameUrl": true,
+        "dismissedBy": "Cancel"
+      }
+    ]
+  },
+  "paymentRequestDraftProbe": {
+    "observedAt": "2026-12-09T07:55:29.820Z",
+    "sourcePattern": "/communication-hub/inbox/customers/{customerId}?channel=sms",
+    "elements": [
+      {
+        "name": "Payment Request",
+        "feature": "Open draft",
+        "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Item/Service Description",
+        "feature": "Enter service description",
+        "locator": "div:nth-of-type(1) > div:nth-of-type(1) > div > input",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Plus",
+        "feature": "Action beside description",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Due Date",
+        "feature": "Due date control",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(2) > div > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Amount",
+        "feature": "Displayed draft amount",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > p",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Attach Request",
+        "feature": "Attach draft",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Cancel",
+        "feature": "Dismiss draft",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Description",
+        "feature": "Line item description",
+        "locator": "input[placeholder=\"Description\"]",
+        "locatorEvidence": "unique_same_node",
+        "positional": false
+      },
+      {
+        "name": "Amount",
+        "feature": "Line item price",
+        "locator": "div:nth-of-type(2) > input",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Add More",
+        "feature": "Multiple Items/Services: Add More",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Delete",
+        "feature": "Multiple Items/Services: Delete",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Back",
+        "feature": "Multiple Items/Services: Back",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Continue",
+        "feature": "Multiple Items/Services: Continue",
+        "locator": "div:nth-of-type(3) > div:nth-of-type(2) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "TOTAL",
+        "feature": "Multiple Items/Services: TOTAL",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      },
+      {
+        "name": "Add More Items",
+        "feature": "Reopen item editor",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > button",
+        "locatorEvidence": "unique_same_node",
+        "positional": true
+      }
+    ],
+    "observations": [
+      {
+        "stage": "Initial",
+        "attachEnabled": false,
+        "amount": [
+          "$0.00"
+        ],
+        "descriptionFields": 1,
+        "descriptionValues": [
+          ""
+        ]
+      },
+      {
+        "stage": "Description entered",
+        "attachEnabled": false,
+        "amount": [
+          "$0.00"
+        ],
+        "descriptionFields": 1,
+        "descriptionValues": [
+          "Service inspection (draft test)"
+        ]
+      },
+      {
+        "stage": "Plus opened Multiple Items/Services",
+        "carriedDescription": "Service inspection (draft test)",
+        "price": "0",
+        "attachVisible": false
+      },
+      {
+        "stage": "Continued with zero price",
+        "attachEnabled": true,
+        "amount": [
+          "$0.00"
+        ],
+        "descriptionFields": 0,
+        "descriptionValues": []
+      },
+      {
+        "stage": "Continued with one cent; no due date or references",
+        "attachEnabled": true,
+        "amount": [
+          "$0.01"
+        ],
+        "descriptionFields": 0,
+        "descriptionValues": []
+      },
+      {
+        "stage": "Due Date clicked after saving priced item",
+        "attachEnabled": true,
+        "amount": [
+          "$0.01"
+        ],
+        "descriptionFields": 0,
+        "descriptionValues": []
+      },
+      {
+        "stage": "Fresh draft: Continue with empty description and zero price",
+        "attachEnabled": false,
+        "amount": [
+          "$0.00"
+        ],
+        "descriptionFields": 1,
+        "descriptionValues": [
+          ""
+        ]
+      }
+    ],
+    "dueDate": {
+      "clicked": true,
+      "visibleCalendarCount": 0,
+      "buttonText": "Due Date",
+      "dateSelected": false
+    },
+    "dismissedBy": "Cancel",
+    "attachClicked": false
+  },
+  "paymentRequestMultipleItems": {
+    "observedAt": "2026-12-09T07:58:31.596Z",
+    "sourcePattern": "/communication-hub/inbox/customers/{customerId}?channel=sms",
+    "elements": [
+      {
+        "name": "Payment Request",
+        "state": "SMS composer",
+        "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Attach Request",
+        "state": "request summary",
+        "locator": "div:nth-of-type(3) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Plus",
+        "state": "new request",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "TOTAL",
+        "state": "item editor",
+        "locator": "div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Continue",
+        "state": "item editor",
+        "locator": "div:nth-of-type(3) > div:nth-of-type(2) > button:nth-of-type(2)",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add More",
+        "state": "item editor",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Add More Items",
+        "state": "request summary",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Description",
+        "state": "Two services, row 1",
+        "locator": "div:nth-of-type(1) > div > div:nth-of-type(1) > div > input",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Amount",
+        "state": "Two services, row 1",
+        "locator": "div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > input",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Delete",
+        "state": "Two services, row 1",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Description",
+        "state": "Two services, row 2",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > input",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Amount",
+        "state": "Two services, row 2",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > input",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Delete",
+        "state": "Two services, row 2",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Delete remaining service",
+        "state": "Single remaining service",
+        "locator": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div > button",
+        "locatorEvidence": "unique_same_node"
+      },
+      {
+        "name": "Cancel",
+        "state": "request summary",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > button:nth-of-type(1)",
+        "locatorEvidence": "unique_same_node"
+      }
+    ],
+    "stages": [
+      {
+        "stage": "Single service",
+        "lines": [
+          "Draft service A"
+        ],
+        "amounts": [
+          "12.5"
+        ],
+        "total": "$12.50",
+        "attachEnabled": true,
+        "summaryAmount": "$12.50"
+      },
+      {
+        "stage": "Added second service",
+        "lines": [
+          "Draft service A",
+          "Draft service B"
+        ],
+        "amounts": [
+          "12.5",
+          "7.25"
+        ],
+        "total": "$19.75",
+        "attachEnabled": true,
+        "summaryAmount": "$19.75"
+      },
+      {
+        "stage": "Changed second price",
+        "lines": [
+          "Draft service A",
+          "Draft service B"
+        ],
+        "amounts": [
+          "12.5",
+          "9.75"
+        ],
+        "total": "$22.25",
+        "attachEnabled": true,
+        "summaryAmount": "$22.25"
+      },
+      {
+        "stage": "Deleted first service A",
+        "lines": [
+          "Draft service B"
+        ],
+        "amounts": [
+          "9.75"
+        ],
+        "total": "$9.75",
+        "attachEnabled": true,
+        "summaryAmount": "$9.75"
+      },
+      {
+        "stage": "Clicked Delete on remaining service B",
+        "lines": [],
+        "amounts": [],
+        "total": "$0.00",
+        "attachEnabled": false,
+        "summaryAmount": "$0.00"
+      }
+    ],
+    "attachClicked": false,
+    "dismissedBy": "Cancel",
+    "blankSecondRow": {
+      "lineCount": 2,
+      "total": "$12.50",
+      "stage": "Immediately after Add More, before entering service B"
+    }
+  }
+}

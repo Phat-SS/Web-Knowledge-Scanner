@@ -1,0 +1,25 @@
+kind: report
+schemaVersion: 1.0.0
+runId: 015246ba-852a-41eb-9bd4-aaddea2350b5
+status: partial
+counts:
+  captureP50Ms: 0
+  captureP95Ms: 0
+  processPeakRssKiB: 69860
+  optionalModelCalls: 0
+  pages: 27
+  states: 68
+  elements: 2444
+  blockedActions: 0
+  actions: 59
+  visited: 23
+limitations:
+  - business_changes_not_executed
+  - detached_or_changed
+  - indistinguishable_elements
+  - opaque_custom_element
+  - partial_feature_coverage
+  - positional_locators_require_revalidation
+  - redirect_to_/review-management/start-connecting
+errors:
+  - detached_or_changed
