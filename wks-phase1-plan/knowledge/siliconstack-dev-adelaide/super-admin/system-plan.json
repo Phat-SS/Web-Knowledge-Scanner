@@ -1,0 +1,584 @@
+[
+  {
+    "route": "/automations/touchpoints",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c54e3fb1a32940380d35ba1c.json",
+    "optionsFile": "options/c54e3fb1a32940380d35ba1c.json",
+    "covered": false
+  },
+  {
+    "route": "/automations/touchpoints/{id}",
+    "gaps": [
+      "options_partial",
+      "more_states"
+    ],
+    "file": "read-audit/e2ae15cb4d6643674a2b66b8.json",
+    "optionsFile": "options/e2ae15cb4d6643674a2b66b8.json",
+    "covered": false
+  },
+  {
+    "route": "/automations/touchpoints/{id}?tab=Settings",
+    "gaps": [
+      "options_partial",
+      "more_states"
+    ],
+    "file": "read-audit/812ccb32dc710740c0038a66.json",
+    "optionsFile": "options/812ccb32dc710740c0038a66.json",
+    "covered": false
+  },
+  {
+    "route": "/call-centre/crc-rep/{rep}",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/371238f34665935fe69219da.json"
+  },
+  {
+    "route": "/customers/customer-list/{id}/change-log",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/58562e2743dad4a19b24338b.json"
+  },
+  {
+    "route": "/customers/customer-list/{id}/details",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/9855a26b84fe707bd84c6425.json"
+  },
+  {
+    "route": "/customers/customer-list/{id}/history",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/d7841873d0dc4af7e90eb7c3.json"
+  },
+  {
+    "route": "/customers/customer-list/{id}/overview",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/d24696c04928a662fbb7ea1f.json"
+  },
+  {
+    "route": "/customers/customer-list/{id}/vehicles",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/dfb6ccad4155d11a88abb530.json"
+  },
+  {
+    "route": "/lead-management/create-by-vn",
+    "gaps": [
+      "options_partial",
+      "more_states"
+    ],
+    "file": "read-audit/eba8345878be1996fa331218.json",
+    "optionsFile": "options/eba8345878be1996fa331218.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/campaign-calendar",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c79e0557bf483fe6a6897fd4.json",
+    "optionsFile": "options/c79e0557bf483fe6a6897fd4.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/list-builder/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c6f5ddebeb6f85b965259d06.json",
+    "optionsFile": "options/c6f5ddebeb6f85b965259d06.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/setup-campaign",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/8d3c1e17393db636961032d6.json",
+    "optionsFile": "options/8d3c1e17393db636961032d6.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/setup-campaign-quick",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/72e5f4cefff2cf8ca3ce96d6.json",
+    "optionsFile": "options/72e5f4cefff2cf8ca3ce96d6.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/templates/call-script/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/e0ecb5401a710314a0ff526c.json",
+    "optionsFile": "options/e0ecb5401a710314a0ff526c.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/templates/email/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/f293ecb525cf72a0d9e57c03.json",
+    "optionsFile": "options/f293ecb525cf72a0d9e57c03.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/templates/internal/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/0b7982d2a057b79e179790b0.json",
+    "optionsFile": "options/0b7982d2a057b79e179790b0.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/templates/sms/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/b27479964eec66bb80c99ca2.json",
+    "optionsFile": "options/b27479964eec66bb80c99ca2.json",
+    "covered": false
+  },
+  {
+    "route": "/marketing/templates/whats-app/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/6e4edeb43151d09733c8ddb6.json",
+    "optionsFile": "options/6e4edeb43151d09733c8ddb6.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/agent-leaderboard-report",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/0b443ea867ea541a2ca55658.json",
+    "optionsFile": "options/0b443ea867ea541a2ca55658.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/campaign-roi/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/0c8eb1329df788b9ad9826a8.json",
+    "optionsFile": "options/0c8eb1329df788b9ad9826a8.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/click-through",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/6ec07b2650000a11dff4ffd6.json",
+    "optionsFile": "options/6ec07b2650000a11dff4ffd6.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/click-through-dashboard",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c5a1816547aa8a1505f0e4d5.json",
+    "optionsFile": "options/c5a1816547aa8a1505f0e4d5.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/customer-recovery",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/7add13442e020419b90ce197.json",
+    "optionsFile": "options/7add13442e020419b90ce197.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/declined-repair",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/59c9b1f2835544243f6bc6c7.json",
+    "optionsFile": "options/59c9b1f2835544243f6bc6c7.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/dials-per-hour",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/edb333d5af7dd87b020edb0c.json",
+    "optionsFile": "options/edb333d5af7dd87b020edb0c.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/full-roi",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/1186d42be70a660c237d9dfc.json",
+    "optionsFile": "options/1186d42be70a660c237d9dfc.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/global-reports/agent-leaderboard-report",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/35177fd4640c32b8adac1eef.json",
+    "optionsFile": "options/35177fd4640c32b8adac1eef.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/global-reports/click-through-dashboard",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/2cabfc54ea6cbcbece3147da.json",
+    "optionsFile": "options/2cabfc54ea6cbcbece3147da.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/global-reports/dials-per-hour-report",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/5832e43a169726c309bfbe9e.json",
+    "optionsFile": "options/5832e43a169726c309bfbe9e.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/global-reports/full-roi",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/7bdbfa76bdbed57d872398c8.json",
+    "optionsFile": "options/7bdbfa76bdbed57d872398c8.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/global-reports/outstanding-cases",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/725aad559ebf41c56427a0b0.json",
+    "optionsFile": "options/725aad559ebf41c56427a0b0.json",
+    "covered": false
+  },
+  {
+    "route": "/reports/opt-out/add",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/2e45e2549b93e9835e8cbe3c.json",
+    "optionsFile": "options/2e45e2549b93e9835e8cbe3c.json",
+    "covered": true
+  },
+  {
+    "route": "/reports/survey-results",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/222f85a2c26e8166b3d90ab0.json",
+    "optionsFile": "options/222f85a2c26e8166b3d90ab0.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/add-remove-user/{id}",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/d01f3e7d69f2c8e90566bfbc.json"
+  },
+  {
+    "route": "/settings/global-settings/add-remove-user/add-user",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/d84e416426cb81be2c849144.json",
+    "optionsFile": "options/d84e416426cb81be2c849144.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/banner-settings/add",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/758d39dafdb38f6162dd4034.json",
+    "optionsFile": "options/758d39dafdb38f6162dd4034.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/coupon/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/6952692c7ed93573af1ed0ba.json",
+    "optionsFile": "options/6952692c7ed93573af1ed0ba.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/coupon/add",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/0a53a14baaecc041ab89e6e6.json",
+    "optionsFile": "options/0a53a14baaecc041ab89e6e6.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/global-assets",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/8f9e3b9b9547d19cefbad7a0.json",
+    "optionsFile": "options/8f9e3b9b9547d19cefbad7a0.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/global-assets/upload",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/474f43347fec1b300c588bd8.json",
+    "optionsFile": "options/474f43347fec1b300c588bd8.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/global-settings/organisation-management/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/41292976bd3584e1007d68b4.json",
+    "optionsFile": "options/41292976bd3584e1007d68b4.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/survey-questions/{id}",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/250608cc70f0c4b83a047ad9.json",
+    "optionsFile": "options/250608cc70f0c4b83a047ad9.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/survey-questions/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/46e6ccf31722322275f6dc3c.json",
+    "optionsFile": "options/46e6ccf31722322275f6dc3c.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/variable-management",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/914fe37f99641e2549bb5481.json",
+    "optionsFile": "options/914fe37f99641e2549bb5481.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/global-settings/variable-management/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/2f383f70586b4e4d01c249c1.json",
+    "optionsFile": "options/2f383f70586b4e4d01c249c1.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/organisation-settings/appearance-settings",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/2be0a7932243bbb5993ac07c.json",
+    "optionsFile": "options/2be0a7932243bbb5993ac07c.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-amenities",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/7ddbd4c5e246d96c10c477c8.json",
+    "optionsFile": "options/7ddbd4c5e246d96c10c477c8.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-amenities/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/bdf4e7661866005d0bf6dbda.json",
+    "optionsFile": "options/bdf4e7661866005d0bf6dbda.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-weblinks/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/bc94a776035b14542916ab27.json",
+    "optionsFile": "options/bc94a776035b14542916ab27.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/organisation-settings/kpi-setup/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/34270c0c6f735d6f2031244c.json",
+    "optionsFile": "options/34270c0c6f735d6f2031244c.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/a2eceee7fd125d3a0b21761a.json",
+    "optionsFile": "options/a2eceee7fd125d3a0b21761a.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/organisation-template-assets",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/947b8fe569563d01f14ca67a.json",
+    "optionsFile": "options/947b8fe569563d01f14ca67a.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/organisation-template-assets/upload",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/20d4a1a7ffe67aabf826a116.json",
+    "optionsFile": "options/20d4a1a7ffe67aabf826a116.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/organisation-settings/satisfaction-service-link/create",
+    "gaps": [
+      "options_partial",
+      "more_states"
+    ],
+    "file": "read-audit/46ef8bde4781a47a9cf7d46e.json",
+    "optionsFile": "options/46ef8bde4781a47a9cf7d46e.json",
+    "covered": true
+  },
+  {
+    "route": "/settings/organisation-settings/setup-default-sale-owner",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/ce91543dfd04190333dc8099.json",
+    "optionsFile": "options/ce91543dfd04190333dc8099.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/setup-wizard",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c19899808bc8f95f953af9f6.json",
+    "optionsFile": "options/c19899808bc8f95f953af9f6.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/setup-wizard/information",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/a1bdb471efbdfc26164178cb.json",
+    "optionsFile": "options/a1bdb471efbdfc26164178cb.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/sss-alert-email-configuration",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/5547b631a3ea13548819c335.json",
+    "optionsFile": "options/5547b631a3ea13548819c335.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/store-management/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/2cdf092bed33bc0b939b61a3.json",
+    "optionsFile": "options/2cdf092bed33bc0b939b61a3.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/task-outcome/create",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/f93ba26c74944212095e84be.json",
+    "optionsFile": "options/f93ba26c74944212095e84be.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/user-management/{id}",
+    "gaps": [
+      "more_states"
+    ],
+    "file": "bindings/3baed1790fe4112af5dc48ac.json"
+  },
+  {
+    "route": "/settings/organisation-settings/user-management/add-user",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/c3974837ba062f5c8d59b521.json",
+    "optionsFile": "options/c3974837ba062f5c8d59b521.json",
+    "covered": false
+  },
+  {
+    "route": "/settings/organisation-settings/wep-email-configuration",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/cb3c1eb29ebe9df22fc85355.json",
+    "optionsFile": "options/cb3c1eb29ebe9df22fc85355.json",
+    "covered": false
+  },
+  {
+    "route": "/task-management",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/8df3e1890cb17c8362530098.json",
+    "optionsFile": "options/8df3e1890cb17c8362530098.json",
+    "covered": false
+  },
+  {
+    "route": "/task-management?tab=board",
+    "gaps": [
+      "options_partial"
+    ],
+    "file": "read-audit/5a725687f03219c9cca8356c.json",
+    "optionsFile": "options/5a725687f03219c9cca8356c.json",
+    "covered": false
+  }
+]

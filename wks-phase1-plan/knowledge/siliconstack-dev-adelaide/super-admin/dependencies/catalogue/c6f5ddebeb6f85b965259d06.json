@@ -1,0 +1,85 @@
+{
+  "route": "/marketing/list-builder/{id}",
+  "observedAt": "2026-12-13T23:46:28.356Z",
+  "source": "/marketing/list-builder/:recordId",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-col div.ant-select-selector",
+        "id": "02e3a2a7e3514a5c71b2f087",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [
+        "Percentage"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Unknown"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Unknown"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

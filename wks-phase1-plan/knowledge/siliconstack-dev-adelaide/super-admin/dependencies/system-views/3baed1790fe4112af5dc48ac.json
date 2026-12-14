@@ -1,0 +1,303 @@
+{
+  "route": "/settings/organisation-settings/user-management/{id}",
+  "observedAt": "2026-12-14T00:33:01.330Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select:not(.ant-pagination-options-size-changer) .ant-select-selector:visible",
+        "id": "10fbb20cd20bef147898bee3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 58,
+      "disabled": 0,
+      "labels": [
+        "Administration"
+      ],
+      "redacted": 57,
+      "reachedEnd": true,
+      "steps": 9,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/user-management/{id}",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "b0ffb5079380b311f13fd4fa3ac46319",
+            "enabled": true
+          },
+          {
+            "ref": "0a2d69dcf204ac86825c9d23603e1da1",
+            "enabled": true
+          },
+          {
+            "ref": "c7bed93bfb1acd5b811220019f9e4913",
+            "enabled": true
+          },
+          {
+            "ref": "adccf363149fcd6206a04451bf435163",
+            "enabled": true
+          },
+          {
+            "ref": "c29529d03b6ba5a933c925c761e25a4e",
+            "enabled": true
+          },
+          {
+            "ref": "0107b6f6f4ac2155edb375971c8f711d",
+            "enabled": true
+          },
+          {
+            "ref": "3bab59f6218302537622cb308294b8da",
+            "enabled": true
+          },
+          {
+            "ref": "0ffc2a00224360713424e5ca4622282c",
+            "enabled": true
+          },
+          {
+            "ref": "aab62fc9253f7412564ec799335ab178",
+            "enabled": true
+          },
+          {
+            "ref": "873400e62cd9ed7d7d6a57f08c4b6504",
+            "enabled": true
+          },
+          {
+            "ref": "cf7e2ec0bf9ca47f1f9fcc666cfa905c",
+            "enabled": true
+          },
+          {
+            "ref": "63f763a4427e82bc8c449fdeeb357a05",
+            "enabled": true
+          },
+          {
+            "ref": "7b1b61d2e29bad38e975db16a158c61e",
+            "enabled": true
+          },
+          {
+            "ref": "4d16e819b5d066e7178d86597939c48f",
+            "enabled": true
+          },
+          {
+            "ref": "c8c454f8ffd88b523c1f571acaea7e90",
+            "enabled": true
+          },
+          {
+            "ref": "fecad997e582fc50add217ebdb2d2d5b",
+            "enabled": true
+          },
+          {
+            "ref": "de09536cf18742154be98286669e9cd5",
+            "enabled": true
+          },
+          {
+            "ref": "7b3f828748b27d16b0f232cbaa368461",
+            "enabled": true
+          },
+          {
+            "ref": "9cc17bbc3b53869e0f96980c870ac87d",
+            "enabled": true
+          },
+          {
+            "ref": "0bf39f2987416f0a7c0d5d2de6469675",
+            "enabled": true
+          },
+          {
+            "ref": "1a83649379ed2b0b94308ae6fa0945e5",
+            "enabled": true
+          },
+          {
+            "ref": "2838d2d2980272a73c50840875a269a1",
+            "enabled": true
+          },
+          {
+            "ref": "fdd730a18312bf8cdf20017f4a87a0f2",
+            "enabled": true
+          },
+          {
+            "ref": "54a9c37d98d8c9eeb6adbb4f78714605",
+            "enabled": true
+          },
+          {
+            "ref": "597e1f52f68a4ca071643762c7138cca",
+            "enabled": true
+          },
+          {
+            "ref": "cbe9881488fda0a84292c7d4ef8b7ea9",
+            "enabled": true
+          },
+          {
+            "ref": "126e88204334bf253373e5e4f0fa4b04",
+            "enabled": true
+          },
+          {
+            "ref": "99158e7989ef5a08a650c77726a489c1",
+            "enabled": true
+          },
+          {
+            "ref": "c9bd95baf77c525372d56e0ae80f132f",
+            "enabled": true
+          },
+          {
+            "ref": "e85ef12a51ae0f43b32582a0bf670af1",
+            "enabled": true
+          },
+          {
+            "ref": "e9e5544fca6e2b55a18608c96e184e33",
+            "enabled": true
+          },
+          {
+            "ref": "f580063ef9f57181cb1ae67e8b630953",
+            "enabled": true
+          },
+          {
+            "ref": "5b1884c1d2df53a50ec025dbedca967d",
+            "enabled": true
+          },
+          {
+            "ref": "32c45de72afff8b65cf5ff07dfeaaa93",
+            "enabled": true
+          },
+          {
+            "ref": "1e515b0e6c71e56e21d90f97cc77a101",
+            "enabled": true
+          },
+          {
+            "ref": "f77029f27b55e742a03536fc8c23c2ee",
+            "enabled": true
+          },
+          {
+            "ref": "ee6a4b8cb45398bff3fc0c888fc936e2",
+            "enabled": true
+          },
+          {
+            "ref": "286ee2703156320a18977f601fd4fc37",
+            "enabled": true
+          },
+          {
+            "ref": "648769a8bc325fb2016e08a88b94ddb2",
+            "enabled": true
+          },
+          {
+            "ref": "621394042eae18f357a43d1f8fae82b2",
+            "enabled": true
+          },
+          {
+            "ref": "7c989f63521b54ffee6e7fbe6fdf487a",
+            "enabled": true
+          },
+          {
+            "ref": "7cad054a4b919f891692464987ff409f",
+            "enabled": true
+          },
+          {
+            "ref": "c967ddb9cf46626db4582175af6bb71f",
+            "enabled": true
+          },
+          {
+            "ref": "9c921d30b2aa862e71e799db0572e404",
+            "enabled": true
+          },
+          {
+            "ref": "73dbfcbd67ce85a03ef5fc26517f2666",
+            "enabled": true
+          },
+          {
+            "ref": "de6625b7d6e2fc2ef5d01d9b74d8536b",
+            "enabled": true
+          },
+          {
+            "ref": "5b35aaa4f626ee3c2f93c6e76f118ceb",
+            "enabled": true
+          },
+          {
+            "ref": "faf5979e1c61b01940eceed9d2da657e",
+            "enabled": true
+          },
+          {
+            "ref": "9d52b5a9f12519b6e5370e6e6fd70cdc",
+            "enabled": true
+          },
+          {
+            "ref": "fae60783a3395fc890fe06ec214863b2",
+            "enabled": true
+          },
+          {
+            "ref": "a5fb3c1284389d30caed4368e3d37fb2",
+            "enabled": true
+          },
+          {
+            "ref": "51e59e71b7d7ccccd62d03ff5ac2e25a",
+            "enabled": true
+          },
+          {
+            "ref": "137a4deed825dc24fd757f011193fc64",
+            "enabled": true
+          },
+          {
+            "ref": "4f012a8ab0de81a011ee440b212c311e",
+            "enabled": true
+          },
+          {
+            "ref": "8ca1ac8b0bc9cc4f28858a7bc3eaa099",
+            "enabled": true
+          },
+          {
+            "ref": "658a10058c0b1eeadd9ddabb7b180fb1",
+            "enabled": true
+          },
+          {
+            "ref": "6b0cc39934b489e1e829b282fa4408e9",
+            "enabled": true
+          },
+          {
+            "ref": "07d57a1d2119528270f5b733559b6db5",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "tabs": [
+    {
+      "runtimeOnly": true,
+      "kind": "ant",
+      "disabled": false,
+      "region": false,
+      "interactive": true,
+      "hasLabel": true,
+      "status": "outside_binding",
+      "navigation": {
+        "sameOrigin": true,
+        "exact": true,
+        "sameParent": false,
+        "tabPath": false,
+        "cleanQuery": true,
+        "queryCount": 0,
+        "fragment": true
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "pageSize": false
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "route": "/settings/global-settings/variable-management/create",
+  "observedAt": "2026-12-13T23:50:26.046Z",
+  "source": "/settings/global-settings/variable-management/create",
+  "steps": [
+    {
+      "field": "Group",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Group\")) .ant-select-selector:visible",
+        "id": "9a6dc2ea07ac8d47b3fd364a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "1111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 13,
+      "disabled": 0,
+      "labels": [
+        "Other"
+      ],
+      "redacted": 12,
+      "reachedEnd": true,
+      "steps": 2,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "selection": "clicked",
+      "option": {
+        "policy": "enabled_unique_visible_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Mapping Field",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Mapping Field\")) .ant-select-selector:visible",
+        "id": "619dc6a79c42507a9782abf9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"all\")):visible",
+        "id": "aab732d1deb885041cf36fa0",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".grouping-filter .ant-select-selector:visible",
+        "id": "e968bb2ec3bb03a71d91ff44",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination .ant-select-selector:visible",
+        "id": "4d9ce4335577bad634811b18",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Group\")) .ant-select-selector:visible",
+        "id": "9a6dc2ea07ac8d47b3fd364a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Mapping Field\")) .ant-select-selector:visible",
+        "id": "619dc6a79c42507a9782abf9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

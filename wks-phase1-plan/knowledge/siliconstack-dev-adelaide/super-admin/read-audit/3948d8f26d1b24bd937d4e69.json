@@ -1,0 +1,192 @@
+{
+  "route": "/reports/global-reports/survey-report",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Service Survey",
+        "exact": true,
+        "id": "73211d18d5afd982cf8e5879",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/reports/global-reports/survey-report",
+      "state": {
+        "observedAt": "2026-12-13T17:40:14.680Z",
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Sales Survey",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Sales Survey",
+              "exact": true,
+              "id": "496b2cb307a6aff32ac64a26",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Service Survey",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Service Survey",
+              "exact": true,
+              "id": "73211d18d5afd982cf8e5879",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Show Dealer List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": ""
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Show Dealer List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Show Dealer List",
+              "exact": true,
+              "id": "018f5fe90a5a688f3ab02f96",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ]
+    }
+  ],
+  "resolved": "/reports/global-reports/survey-report",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:40:14.107Z",
+    "elements": [
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Sales Survey",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Sales Survey",
+          "exact": true,
+          "id": "496b2cb307a6aff32ac64a26",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Service Survey",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Service Survey",
+          "exact": true,
+          "id": "73211d18d5afd982cf8e5879",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Show Dealer List",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Show Dealer List",
+          "exact": true,
+          "id": "018f5fe90a5a688f3ab02f96",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

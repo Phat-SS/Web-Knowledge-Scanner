@@ -1,0 +1,781 @@
+{
+  "route": "/task-management",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "dropdown",
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "None"
+      ],
+      "exhaustive": false
+    },
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": "button:has(> .anticon-filter)",
+        "id": "971a64e65ddc2c2ff08bf739",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "open",
+      "resolved": "/task-management",
+      "state": {
+        "observedAt": "2026-12-13T17:37:14.120Z",
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Task List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true"
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true"
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Board",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "css",
+              "value": "div:has(> .anticon-sliders)",
+              "id": "7d339a3fa480acd0905bf7ed",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Search",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": "150",
+            "field": "",
+            "type": "text",
+            "placeholder": "Search",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Search",
+              "exact": true,
+              "id": "c1a7fb92cc4a6c310367ed38",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-select div.ant-select-selector",
+              "id": "129530bb2e8043c3f752aabd",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-select-selection-search input",
+              "id": "58b496a61b5c231b87b657bc",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Assigned to me",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".btn-assigned-to-me button",
+              "id": "d947c91a31d884d55055a4ca",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Response waiting",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".btn-response-waiting button",
+              "id": "11ca4e71f9a0d4cafc34d4e1",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Filters",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-filter)",
+              "id": "971a64e65ddc2c2ff08bf739",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Clear All",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Clear All",
+              "exact": true,
+              "id": "75c7c28f3890071b6aa64979",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Task ID",
+                "sortable": false
+              },
+              {
+                "name": "",
+                "sortable": false
+              },
+              {
+                "name": "Task Name",
+                "sortable": false
+              },
+              {
+                "name": "",
+                "sortable": false
+              },
+              {
+                "name": "Batch Name",
+                "sortable": false
+              },
+              {
+                "name": "Assignee",
+                "sortable": false
+              },
+              {
+                "name": "Customer",
+                "sortable": false
+              },
+              {
+                "name": "Create Date",
+                "sortable": false
+              },
+              {
+                "name": "Due Date",
+                "sortable": false
+              },
+              {
+                "name": "Priority",
+                "sortable": false
+              },
+              {
+                "name": "",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-body table",
+              "id": "0ce56ee8bc228573f78bfd52",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ]
+    },
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": "div:has(> .anticon-sliders)",
+        "id": "7d339a3fa480acd0905bf7ed",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/task-management?tab=board",
+      "state": {
+        "observedAt": "2026-12-13T17:46:57.358Z",
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Task List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true"
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "List",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false"
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Board",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "css",
+              "value": "div:has(> .anticon-sliders)",
+              "id": "7d339a3fa480acd0905bf7ed",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Search",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": "150",
+            "field": "",
+            "type": "text",
+            "placeholder": "Search",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Search",
+              "exact": true,
+              "id": "c1a7fb92cc4a6c310367ed38",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-select div",
+              "id": "e4a049eb8c4dde761283c08e",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-select-selection-search input",
+              "id": "58b496a61b5c231b87b657bc",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Assigned to me",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".btn-assigned-to-me button",
+              "id": "d947c91a31d884d55055a4ca",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Response waiting",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".btn-response-waiting button",
+              "id": "11ca4e71f9a0d4cafc34d4e1",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Filters",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-filter)",
+              "id": "971a64e65ddc2c2ff08bf739",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ],
+      "from": "/task-management"
+    }
+  ],
+  "resolved": "/task-management",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:37:12.966Z",
+    "elements": [
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Task List",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true"
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "List",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true"
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Board",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "css",
+          "value": "div:has(> .anticon-sliders)",
+          "id": "7d339a3fa480acd0905bf7ed",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Assigned to me",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".btn-assigned-to-me button",
+          "id": "d947c91a31d884d55055a4ca",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Response waiting",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".btn-response-waiting button",
+          "id": "11ca4e71f9a0d4cafc34d4e1",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Filters",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-filter)",
+          "id": "971a64e65ddc2c2ff08bf739",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Task ID",
+            "sortable": false
+          },
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Task Name",
+            "sortable": false
+          },
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Batch Name",
+            "sortable": false
+          },
+          {
+            "name": "Assignee",
+            "sortable": false
+          },
+          {
+            "name": "Customer",
+            "sortable": false
+          },
+          {
+            "name": "Create Date",
+            "sortable": false
+          },
+          {
+            "name": "Due Date",
+            "sortable": false
+          },
+          {
+            "name": "Priority",
+            "sortable": false
+          },
+          {
+            "name": "",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

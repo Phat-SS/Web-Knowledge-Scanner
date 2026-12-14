@@ -1,0 +1,51 @@
+{
+  "route": "/customers/customer-list/{id}/change-log",
+  "observedAt": "2026-12-13T23:53:06.666Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [
+        "All Users"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ]
+}

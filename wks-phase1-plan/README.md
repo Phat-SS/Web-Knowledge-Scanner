@@ -18,6 +18,8 @@ node dist/cli/main.js validate --knowledge knowledge/current
 
 ## Knowledge Base Adelaide trên Dev
 
+Tra cứu [locator Playwright cho Super Admin](knowledge/siliconstack-dev-adelaide/super-admin/automation.html) và [hướng dẫn dùng dữ liệu automation](knowledge/siliconstack-dev-adelaide/super-admin/AUTOMATION.md). [Chỉ mục JSON](knowledge/siliconstack-dev-adelaide/super-admin/automation-index.json) ghi rõ URL đã quan sát, chuyển hướng và phần còn thiếu. Các tệp QA liên kết trong chỉ mục là bằng chứng lịch sử.
+
 Mở [trang tra cứu Adelaide](knowledge/siliconstack-dev-adelaide/tra-cuu.html) bằng Chrome hoặc Edge để xem URL, chức năng, element và locator ngoại tuyến. Sau khi cập nhật KB, chạy `node scripts/build-knowledge-view.mjs` từ thư mục chứa `package.json` để tạo lại trang.
 
 Hai quyền dùng chung thư mục `knowledge/siliconstack-dev-adelaide/`. Mỗi quyền có tệp `current` và lịch sử riêng.

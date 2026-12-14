@@ -1,0 +1,266 @@
+{
+  "route": "/call-centre/crc-rep/{rep}",
+  "observedAt": "2026-12-14T00:29:04.348Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [],
+  "tabs": [
+    {
+      "runtimeOnly": true,
+      "kind": "ant",
+      "disabled": false,
+      "region": false,
+      "interactive": true,
+      "hasLabel": true,
+      "status": "selected",
+      "destination": "/call-centre/crc-rep/{rep}",
+      "elements": [
+        {
+          "tag": "a",
+          "role": "link",
+          "rowScoped": true,
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "role": "textbox",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "checked": false,
+          "readOnly": true
+        },
+        {
+          "tag": "input",
+          "role": "textbox",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "checked": false,
+          "readOnly": true
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false"
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "true"
+        },
+        {
+          "tag": "input",
+          "role": "textbox",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": "150",
+          "field": "",
+          "type": "text",
+          "placeholder": "",
+          "checked": false,
+          "readOnly": false
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Filters",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": "",
+          "locator": {
+            "strategy": "css",
+            "value": ".ant-space-item button",
+            "id": "abcf6e0beeb6265f663d5b45",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": true,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": true,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "table",
+          "role": "table",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "columns": [
+            {
+              "name": "",
+              "sortable": false
+            },
+            {
+              "name": "",
+              "sortable": false
+            },
+            {
+              "name": "Name",
+              "sortable": false
+            },
+            {
+              "name": "",
+              "sortable": false
+            },
+            {
+              "name": "",
+              "sortable": false
+            },
+            {
+              "name": "",
+              "sortable": false
+            },
+            {
+              "name": "",
+              "sortable": false
+            }
+          ],
+          "rowCount": 0,
+          "totalRows": null,
+          "locator": {
+            "strategy": "css",
+            "value": ".ant-table-body table",
+            "id": "0ce56ee8bc228573f78bfd52",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "input",
+          "role": "checkbox",
+          "name": "",
+          "required": false,
+          "disabled": true,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "checkbox",
+          "placeholder": "",
+          "checked": false,
+          "readOnly": false,
+          "locator": {
+            "strategy": "css",
+            "value": ".ant-checkbox input",
+            "id": "7a16ec9031235d8a87dd15b3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "table",
+          "role": "table",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "columns": [
+            {
+              "name": "",
+              "sortable": false
+            }
+          ],
+          "rowCount": 0,
+          "totalRows": null,
+          "locator": {
+            "strategy": "css",
+            "value": ".ant-table-body-inner table",
+            "id": "8bfb5557c66817d87f4efe74",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        }
+      ]
+    }
+  ]
+}

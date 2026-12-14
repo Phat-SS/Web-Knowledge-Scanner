@@ -1,0 +1,74 @@
+{
+  "route": "/settings/global-settings/role-customisation",
+  "openings": [],
+  "resolved": "/settings/global-settings/role-customisation",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:41:02.298Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Role",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Role",
+          "exact": true,
+          "id": "f338921c4801f9eaf689c0e9",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Role Name",
+            "sortable": false
+          },
+          {
+            "name": "Access Level",
+            "sortable": false
+          }
+        ],
+        "rowCount": 103,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "route": "/settings/organisation-settings/kpi-weights",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/kpi-weights",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:41:45.152Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "New weight set",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".header-page button",
+          "id": "b537684671ba0800591c1604",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Weight set",
+            "sortable": false
+          },
+          {
+            "name": "Unit",
+            "sortable": false
+          },
+          {
+            "name": "Effective from",
+            "sortable": false
+          },
+          {
+            "name": "Effective to",
+            "sortable": false
+          },
+          {
+            "name": "Usage",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

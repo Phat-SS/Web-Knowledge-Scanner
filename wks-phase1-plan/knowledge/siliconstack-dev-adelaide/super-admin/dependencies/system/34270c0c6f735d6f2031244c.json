@@ -1,0 +1,91 @@
+{
+  "route": "/settings/organisation-settings/kpi-setup/create",
+  "observedAt": "2026-12-14T00:21:40.308Z",
+  "source": "/settings/organisation-settings/kpi-setup/create",
+  "controls": [
+    {
+      "field": "Period",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 12,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 12,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/kpi-setup/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "502d9d29aa8b56a5d36f362bb29690c2",
+            "enabled": true
+          },
+          {
+            "ref": "d9cd71a3a270c6fb7834357b2792af7c",
+            "enabled": true
+          },
+          {
+            "ref": "12971d4132e1cfdff54363d4e1b41268",
+            "enabled": true
+          },
+          {
+            "ref": "cc7d5c0d426ced3bf61dfbe4845c036d",
+            "enabled": true
+          },
+          {
+            "ref": "5b5725801329e91c957deffa05d50f5c",
+            "enabled": true
+          },
+          {
+            "ref": "34c0ee490e1b14ad3d61313ab7e3cc4f",
+            "enabled": true
+          },
+          {
+            "ref": "b38052dedeb9929f6bb10b883d1b2fca",
+            "enabled": true
+          },
+          {
+            "ref": "9ced32672a366d9474eb119f9f820970",
+            "enabled": true
+          },
+          {
+            "ref": "b18f90334c58583ebadd8eb1dbd1a40a",
+            "enabled": true
+          },
+          {
+            "ref": "8094bd89f866a85101e0889e43e1b44b",
+            "enabled": true
+          },
+          {
+            "ref": "eaeaeddd77398adfc461bfb4b0510ac5",
+            "enabled": true
+          },
+          {
+            "ref": "2e313c792f7219cc8c55df7a9c3c5896",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "route": "/marketing/campaign-calendar",
+  "observedAt": "2026-12-14T00:19:31.852Z",
+  "source": "/marketing/campaign-calendar",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"All Statuses\")):visible",
+        "id": "b48674170df1d9e1e486c16b",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [
+        "All Statuses",
+        "Draft",
+        "Cancelled"
+      ],
+      "redacted": 6,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/campaign-calendar",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "f4ffc3f355a823322b759014176a66c5",
+            "enabled": true
+          },
+          {
+            "ref": "769c5c1f245a08ea6e28b1f59887d349",
+            "enabled": true
+          },
+          {
+            "ref": "cdbbb4af5752a96c9e68a5727be5c80a",
+            "enabled": true
+          },
+          {
+            "ref": "f55ffc7cf56349d4be31fdd87516e7ff",
+            "enabled": true
+          },
+          {
+            "ref": "889acd558d5ff2137f0b3210f0fd431a",
+            "enabled": true
+          },
+          {
+            "ref": "7ba40eed1c9a8d1a9610245119879dd4",
+            "enabled": true
+          },
+          {
+            "ref": "0480cc74445038241bb273f3237bdbd4",
+            "enabled": true
+          },
+          {
+            "ref": "760f89d521442e7aa2a44ad98ae04471",
+            "enabled": true
+          },
+          {
+            "ref": "e8c5ec0edddbfd95c506f2a18bbf00ea",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [
+        "Email",
+        "Facebook",
+        "Mail",
+        "SMS",
+        "whatsapp"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/campaign-calendar",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "643c3830924fcc15a4ad59045fba281b",
+            "enabled": true
+          },
+          {
+            "ref": "d6a82235d6367be3a9a46bee3c8bab58",
+            "enabled": true
+          },
+          {
+            "ref": "19491744aadac330aef45a4e0c848acd",
+            "enabled": true
+          },
+          {
+            "ref": "e3d95f1c4c931ce9a60b02f1c5d004d2",
+            "enabled": true
+          },
+          {
+            "ref": "eadb486387f911fd94d2f5d1f2912faa",
+            "enabled": true
+          },
+          {
+            "ref": "395c3771cf9370dd39cf8f4f65fed614",
+            "enabled": true
+          },
+          {
+            "ref": "8e4392a908d3014aef6e5932f6bd0c94",
+            "enabled": true
+          },
+          {
+            "ref": "e2156b069c3d3efda83ebd78cd5acbd1",
+            "enabled": true
+          },
+          {
+            "ref": "debcaf2950dd2fc26368ebaf14a0f570",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "11111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 11,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 11,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/campaign-calendar",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "373c0fb940fc7823206f3a9fa83febd8",
+            "enabled": true
+          },
+          {
+            "ref": "8b86a5cbd9420327b41a727ea3c78f72",
+            "enabled": true
+          },
+          {
+            "ref": "00d57b0fc42fb4e6a4443e69ac36e928",
+            "enabled": true
+          },
+          {
+            "ref": "66b3900fefcb6cd5b4b4cac60805f38e",
+            "enabled": true
+          },
+          {
+            "ref": "6ee76ecde338ff70369c1fcb79d31186",
+            "enabled": true
+          },
+          {
+            "ref": "e89a74385f3b361d33524ad856448339",
+            "enabled": true
+          },
+          {
+            "ref": "96ba1226af7c18f7dee06163ae6e51d8",
+            "enabled": true
+          },
+          {
+            "ref": "742df073ccc7212785ecbc2ea4a8afcc",
+            "enabled": true
+          },
+          {
+            "ref": "a24063441d8c5f57ddafeecc60f5ffb0",
+            "enabled": true
+          },
+          {
+            "ref": "9bd47bbfb12fc105085488013fe58310",
+            "enabled": true
+          },
+          {
+            "ref": "d0b8a8009dd67f46c8b05741bf3c4575",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

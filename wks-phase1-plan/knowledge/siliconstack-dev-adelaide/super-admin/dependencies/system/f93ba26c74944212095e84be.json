@@ -1,0 +1,139 @@
+{
+  "route": "/settings/organisation-settings/task-outcome/create",
+  "observedAt": "2026-12-14T00:22:03.725Z",
+  "source": "/settings/organisation-settings/task-outcome/create",
+  "controls": [
+    {
+      "field": "Task Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Task Type\")) .ant-select-selector:visible",
+        "id": "31d3879ac59efd9d5d0ec141",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "11111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 11,
+      "disabled": 0,
+      "labels": [
+        "SMS",
+        "Email"
+      ],
+      "redacted": 9,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/task-outcome/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "351274ccc6970f955c532a38c68c2074",
+            "enabled": true
+          },
+          {
+            "ref": "03cca1f3f370dde949fe23b87ffdd1bc",
+            "enabled": true
+          },
+          {
+            "ref": "cede6d9b85ba1b647bae9e34c69811d1",
+            "enabled": true
+          },
+          {
+            "ref": "4b0d515086a58cf07024237cd82bfb2b",
+            "enabled": true
+          },
+          {
+            "ref": "301c47c63a54ff8d18535f4c3323ac6e",
+            "enabled": true
+          },
+          {
+            "ref": "9aefdab4f22b1a147aac84befac92d8b",
+            "enabled": true
+          },
+          {
+            "ref": "fe504e6df1c745140cb1d57d4bfbd589",
+            "enabled": true
+          },
+          {
+            "ref": "87149fc5f18549d8161a79772c63409a",
+            "enabled": true
+          },
+          {
+            "ref": "8d6fa0167a2a4a28dbcc33376b197096",
+            "enabled": true
+          },
+          {
+            "ref": "374c3718722d83d615a1371ade0c8bfc",
+            "enabled": true
+          },
+          {
+            "ref": "ebd488bea495f6734154a705411e777d",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Task Status",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Task Status\")) .ant-select-selector:visible",
+        "id": "091db6b6e94906d559ee33ab",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "Open",
+        "In Progress",
+        "Completed"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/task-outcome/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "be855e4ad65ed41e08dd16cc648db3d3",
+            "enabled": true
+          },
+          {
+            "ref": "9fbebfcb76d3d97ffc6a0884f3099890",
+            "enabled": true
+          },
+          {
+            "ref": "5cbde59116a3225cbc16686b57b24a68",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

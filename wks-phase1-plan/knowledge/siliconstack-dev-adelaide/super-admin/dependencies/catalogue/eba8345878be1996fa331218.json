@@ -1,0 +1,193 @@
+{
+  "route": "/lead-management/create-by-vn",
+  "observedAt": "2026-12-13T23:46:28.337Z",
+  "source": "/lead-management/create-by-vn",
+  "controls": [
+    {
+      "field": "Preferred Contact Method",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Preferred Contact Method\")) .ant-select-selector",
+        "id": "98c596d452e25dd5074e5d38",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "Email",
+        "SMS",
+        "Call"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "Gender",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Gender\")) .ant-select-selector",
+        "id": "130240c1d706fac87964a2ec",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [
+        "Male",
+        "Female"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "Classification Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Classification Type\")) .ant-select-selector",
+        "id": "5ad2063ea28632c6a18e3676",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Country",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Country\")) .ant-select-selector",
+        "id": "0cb2613312c8b96d1778fb81",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "Singapore",
+        "New Zealand",
+        "Jordan",
+        "Indonesia",
+        "Australia"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "State/ Territory",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector",
+        "id": "80f5d17e9617314e0ad05a9b",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "1111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 34,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 34,
+      "reachedEnd": true,
+      "steps": 6,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Suburb",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector",
+        "id": "00d468ac21ead02b55533b60",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

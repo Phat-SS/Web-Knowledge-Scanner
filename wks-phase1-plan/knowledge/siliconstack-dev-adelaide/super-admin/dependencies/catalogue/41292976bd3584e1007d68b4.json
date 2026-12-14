@@ -1,0 +1,38 @@
+{
+  "route": "/settings/global-settings/organisation-management/create",
+  "observedAt": "2026-12-13T23:48:32.024Z",
+  "source": "/settings/global-settings/organisation-management/create",
+  "controls": [
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector",
+        "id": "3bb50acfa6c85dd36e32eb53",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 297,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 297,
+      "reachedEnd": true,
+      "steps": 49,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ]
+}

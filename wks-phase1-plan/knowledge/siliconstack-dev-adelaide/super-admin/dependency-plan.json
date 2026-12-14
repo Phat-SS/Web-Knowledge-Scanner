@@ -1,0 +1,658 @@
+[
+  {
+    "route": "/automations/touchpoints/{id}",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/e2ae15cb4d6643674a2b66b8.json",
+    "limitations": [
+      "disabled",
+      "runtime_only",
+      "empty",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/automations/touchpoints/{id}?tab=Settings",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/812ccb32dc710740c0038a66.json",
+    "limitations": [
+      "disabled",
+      "runtime_only",
+      "empty",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/lead-management/create-by-vn",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/eba8345878be1996fa331218.json",
+    "limitations": [
+      "labels_redacted",
+      "empty"
+    ]
+  },
+  {
+    "route": "/marketing/list-builder/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/c6f5ddebeb6f85b965259d06.json",
+    "limitations": [
+      "labels_redacted",
+      "runtime_only"
+    ]
+  },
+  {
+    "route": "/marketing/list-builder/new-list",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/9c90bc6c86a010ad921cc14c.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/marketing/setup-campaign-quick",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/72e5f4cefff2cf8ca3ce96d6.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/marketing/templates/call-script/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/e0ecb5401a710314a0ff526c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/marketing/templates/email/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/f293ecb525cf72a0d9e57c03.json",
+    "limitations": [
+      "labels_redacted",
+      "disabled"
+    ]
+  },
+  {
+    "route": "/marketing/templates/internal/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/0b7982d2a057b79e179790b0.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/marketing/templates/sms/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/b27479964eec66bb80c99ca2.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/marketing/templates/whats-app/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/6e4edeb43151d09733c8ddb6.json",
+    "limitations": [
+      "labels_redacted",
+      "runtime_only",
+      "disabled"
+    ]
+  },
+  {
+    "route": "/reports/agent-leaderboard-report",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/0b443ea867ea541a2ca55658.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/campaign-roi/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/0c8eb1329df788b9ad9826a8.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/click-through",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/6ec07b2650000a11dff4ffd6.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/click-through-dashboard",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/c5a1816547aa8a1505f0e4d5.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/declined-repair",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/59c9b1f2835544243f6bc6c7.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/dials-per-hour",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/edb333d5af7dd87b020edb0c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/full-roi",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/1186d42be70a660c237d9dfc.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/global-reports/click-through-dashboard",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/2cabfc54ea6cbcbece3147da.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/global-reports/full-roi",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/7bdbfa76bdbed57d872398c8.json",
+    "limitations": [
+      "labels_redacted",
+      "runtime_only"
+    ]
+  },
+  {
+    "route": "/reports/opt-out/add",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/2e45e2549b93e9835e8cbe3c.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/reports/opt-out/upload",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/0cfe8cb6228419af6146317b.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/reports/survey-results",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/222f85a2c26e8166b3d90ab0.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/add-remove-user/add-user",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/d84e416426cb81be2c849144.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/automation-monitoring",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/e8629c98b231dba18bff2608.json",
+    "limitations": [
+      "runtime_only"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/banner-settings/add",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/758d39dafdb38f6162dd4034.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/coupon/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/6952692c7ed93573af1ed0ba.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/coupon/add",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/0a53a14baaecc041ab89e6e6.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/crc-call-type/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/9a347a5cee300d8ba6d45030.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/global-amenities/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/ecd9a1367901f039295bbb2d.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/global-assets",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/8f9e3b9b9547d19cefbad7a0.json",
+    "limitations": [
+      "empty",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/global-assets/upload",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/474f43347fec1b300c588bd8.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/global-weblinks/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/b0cf0944a74b98eeb7382b7c.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/lead-appointment-type/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/6f9c26a62a9f3a32b11197a0.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/organisation-management/create",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/41292976bd3584e1007d68b4.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/service-plans/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/e16360784da23da77ef0f8af.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/survey-questions/{id}",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/250608cc70f0c4b83a047ad9.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/survey-questions/create",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/46e6ccf31722322275f6dc3c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/unsatisfaction-reason/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/0c648cd27d9733331473d9f7.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/variable-management",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/914fe37f99641e2549bb5481.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/variable-management/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/2f383f70586b4e4d01c249c1.json",
+    "limitations": [
+      "disabled",
+      "labels_redacted",
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/global-settings/vehicles/model",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/4eca44a8408158995fed26b8.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/appearance-settings",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/2be0a7932243bbb5993ac07c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-amenities",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/7ddbd4c5e246d96c10c477c8.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-amenities/create",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/bdf4e7661866005d0bf6dbda.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/dealers-weblinks/create",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/bc94a776035b14542916ab27.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/kpi-setup/create",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/34270c0c6f735d6f2031244c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/a2eceee7fd125d3a0b21761a.json",
+    "limitations": [
+      "empty"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/organisation-template-assets/upload",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/20d4a1a7ffe67aabf826a116.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/reason-management/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/0eece378a947be11646c9cde.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/reviews-template/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/fd11910c99de56858e8f706d.json",
+    "limitations": [
+      "behind_overlay"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/satisfaction-service-link/create",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/46ef8bde4781a47a9cf7d46e.json",
+    "limitations": [
+      "behind_overlay",
+      "labels_redacted",
+      "empty"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/setup-default-sale-owner",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/ce91543dfd04190333dc8099.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/setup-wizard",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/c19899808bc8f95f953af9f6.json",
+    "limitations": [
+      "disabled",
+      "runtime_only",
+      "empty",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/setup-wizard/information",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/a1bdb471efbdfc26164178cb.json",
+    "limitations": [
+      "disabled",
+      "runtime_only",
+      "empty",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/sss-alert-email-configuration",
+    "remaining": [
+      "options_partial",
+      "more_states"
+    ],
+    "optionsFile": "options/5547b631a3ea13548819c335.json",
+    "limitations": [
+      "empty",
+      "runtime_only",
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/store-management/create",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/2cdf092bed33bc0b939b61a3.json",
+    "limitations": [
+      "disabled",
+      "empty"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/user-management/add-user",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/c3974837ba062f5c8d59b521.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/settings/organisation-settings/wep-email-configuration",
+    "remaining": [
+      "more_states"
+    ],
+    "optionsFile": "options/cb3c1eb29ebe9df22fc85355.json",
+    "limitations": [
+      "empty",
+      "runtime_only"
+    ]
+  },
+  {
+    "route": "/task-management",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/8df3e1890cb17c8362530098.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  },
+  {
+    "route": "/task-management?tab=board",
+    "remaining": [
+      "options_partial"
+    ],
+    "optionsFile": "options/5a725687f03219c9cca8356c.json",
+    "limitations": [
+      "labels_redacted"
+    ]
+  }
+]

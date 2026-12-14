@@ -1,0 +1,41 @@
+{
+  "route": "/reports/click-through-dashboard",
+  "observedAt": "2026-12-13T23:47:29.216Z",
+  "source": "/reports/click-through-dashboard",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 61,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Campaign",
+        "Custom"
+      ],
+      "redacted": 58,
+      "reachedEnd": true,
+      "steps": 11,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

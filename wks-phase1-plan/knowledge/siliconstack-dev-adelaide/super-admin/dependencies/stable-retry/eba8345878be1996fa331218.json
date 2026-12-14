@@ -1,0 +1,279 @@
+{
+  "route": "/lead-management/create-by-vn",
+  "observedAt": "2026-12-14T00:29:58.639Z",
+  "source": "/lead-management/create-by-vn",
+  "controls": [
+    {
+      "field": "Payment Method",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Payment Method\")) .ant-select-selector",
+        "id": "e2af4473cb42c0fa769efa37",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "Credit Card",
+        "Cash"
+      ],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "319a801d5af0f634988b08cf70a59a3e",
+            "enabled": true
+          },
+          {
+            "ref": "1e36bf1d5bf2438074e585ba4852a2c2",
+            "enabled": true
+          },
+          {
+            "ref": "b05f9bfe31a13eae81cb722d1ea6d7c7",
+            "enabled": true
+          },
+          {
+            "ref": "9b235d686c94217bc3011e4c4aefdb5a",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Lead Score",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Score\")) .ant-select-selector",
+        "id": "f01d8c115327fb0b8b248d94",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Lead Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Type\")) .ant-select-selector",
+        "id": "5ef8f1a5d811502bd2e7da22",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Year",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Year\")) .ant-select-selector",
+        "id": "bb5952f48487452ee2e24750",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Vehicle Interior Color",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Interior Color\")) .ant-select-selector",
+        "id": "068e956753028311c7419960",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Vehicle Exterior Color",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Exterior Color\")) .ant-select-selector",
+        "id": "6f77deb4971ab43a9db7b444",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Series / Model",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Series / Model\")) .ant-select-selector",
+        "id": "e4c9708b20bcb140b6a46ac9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

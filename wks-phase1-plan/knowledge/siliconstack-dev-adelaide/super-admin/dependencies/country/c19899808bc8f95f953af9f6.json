@@ -1,0 +1,260 @@
+{
+  "route": "/settings/organisation-settings/setup-wizard",
+  "observedAt": "2026-12-13T23:56:54.641Z",
+  "source": "/settings/organisation-settings/setup-wizard/information",
+  "steps": [
+    {
+      "field": "Country",
+      "status": "end_observed",
+      "runtimeOnly": true,
+      "searchable": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "Singapore",
+        "New Zealand",
+        "Jordan",
+        "Indonesia",
+        "Australia"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 6,
+      "selection": "clicked",
+      "option": {
+        "label": "Singapore",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Timezone",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Timezone\")) .ant-select-selector:visible",
+        "id": "852fd85207a6e36381200af6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Country",
+      "status": "end_observed",
+      "runtimeOnly": true,
+      "searchable": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "Singapore",
+        "New Zealand",
+        "Jordan",
+        "Indonesia",
+        "Australia"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 6,
+      "selection": "clicked",
+      "option": {
+        "label": "Australia",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Timezone",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Timezone\")) .ant-select-selector:visible",
+        "id": "852fd85207a6e36381200af6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 12,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 12,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Name",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) .ant-select-selector:visible",
+        "id": "ee03f9f1132ed50525cf1cdf",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "State/ Territory",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector:visible",
+        "id": "9ee5225fe7400ba7b52bce29",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "Suburb",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-show-search div",
+        "id": "00f130418ec1dd3ed354a11f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "Postcode",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector:visible",
+        "id": "7dbb982dbee1b29ff9f1db93",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "runtimeOnly": true
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Timezone\")) .ant-select-selector:visible",
+        "id": "852fd85207a6e36381200af6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) .ant-select-selector:visible",
+        "id": "ee03f9f1132ed50525cf1cdf",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "runtimeOnly": true
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector:visible",
+        "id": "9ee5225fe7400ba7b52bce29",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

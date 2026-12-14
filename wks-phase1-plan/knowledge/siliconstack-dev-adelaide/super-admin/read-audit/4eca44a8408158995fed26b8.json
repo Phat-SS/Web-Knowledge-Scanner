@@ -1,0 +1,414 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/settings/global-settings/vehicles/model",
+  "openings": [],
+  "resolved": "/settings/global-settings/vehicles/model",
+  "issues": [
+    "request_blocked",
+    "readiness_timeout"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:44:59.424Z",
+    "elements": [
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Make",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Make",
+          "exact": true,
+          "id": "7df3190b8d643bbfe4102601",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Model",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Model",
+          "exact": true,
+          "id": "65fece33dd32ba496e43ed63",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Vehicle Model Year",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Vehicle Model Year",
+          "exact": true,
+          "id": "79f7e45d1b3148566fd44d73",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Car Image",
+            "sortable": false
+          },
+          {
+            "name": "Begin Year",
+            "sortable": false
+          },
+          {
+            "name": "End Year",
+            "sortable": false
+          },
+          {
+            "name": "Warranty Period",
+            "sortable": false
+          },
+          {
+            "name": "Capped Price Service",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 1,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 1,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body-inner table",
+          "id": "8bfb5557c66817d87f4efe74",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-spin-container ul.ant-pagination",
+          "id": "1ee28d5a1ff968b9d839b496",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Close",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Close",
+          "exact": true,
+          "id": "606cc5ff21e025ada32129f5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Model Name",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Model Name\")) .ant-form-item-label",
+          "id": "bd14b83f503d2d3012a4c9d6",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Model Name",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Model Name",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Model Name\")) input",
+          "id": "3da62358515094f1584f206d",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Model Alias",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Model Alias\")) .ant-form-item-label",
+          "id": "f2f804ce89d1961d64f2cacb",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Model Alias",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Model Alias",
+        "type": "",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Model Alias\")) input",
+          "id": "7a4e2fc0c65578761e51329f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Cancel",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Cancel",
+          "exact": true,
+          "id": "54d11111f8722c83f3c28b1f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Save",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Save",
+          "exact": true,
+          "id": "3645036ff75ecf51328c3c15",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

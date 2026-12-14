@@ -1,0 +1,37 @@
+{
+  "route": "/review-management/start-connecting",
+  "openings": [],
+  "resolved": "/review-management/start-connecting",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:40:33.042Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Start Connecting",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Start Connecting",
+          "exact": true,
+          "id": "c9f22200a56cfc9f015b1e1d",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

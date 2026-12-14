@@ -1,0 +1,53 @@
+{
+  "route": "/automations/touchpoints",
+  "resolved": "/automations/touchpoints",
+  "observedAt": "2026-12-13T18:06:57.457Z",
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "All Statuses",
+        "Active",
+        "Inactive"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ]
+}

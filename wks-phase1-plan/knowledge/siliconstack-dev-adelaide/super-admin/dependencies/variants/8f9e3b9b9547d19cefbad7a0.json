@@ -1,0 +1,107 @@
+{
+  "route": "/settings/global-settings/global-assets",
+  "observedAt": "2026-12-13T23:53:41.833Z",
+  "source": "/settings/global-settings/global-assets",
+  "steps": [
+    {
+      "field": "filter",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": "div > div.ant-select.ant-select-single.ant-select-show-arrow > div.ant-select-selector",
+        "id": "34b0dfe723ac965d49f4a365",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 4,
+      "selection": "clicked",
+      "option": {
+        "policy": "enabled_unique_visible_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "dependent",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 397,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 397,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div.ant-select.ant-select-multiple.ant-select-show-search div.ant-select-selector",
+        "id": "a89d3827f976c86ba830ad94",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div > div.ant-select.ant-select-single.ant-select-show-arrow > div.ant-select-selector",
+        "id": "34b0dfe723ac965d49f4a365",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination .ant-select-selector:visible",
+        "id": "4d9ce4335577bad634811b18",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

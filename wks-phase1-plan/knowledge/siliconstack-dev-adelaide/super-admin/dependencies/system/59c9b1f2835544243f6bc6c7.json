@@ -1,0 +1,71 @@
+{
+  "route": "/reports/declined-repair",
+  "observedAt": "2026-12-14T00:20:35.687Z",
+  "source": "/reports/declined-repair",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 7,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 7,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/declined-repair",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "469fbf5aabf2b81fd061b63e329b0f11",
+            "enabled": true
+          },
+          {
+            "ref": "e3176d89dc28894dc81a66c86c20fdf4",
+            "enabled": true
+          },
+          {
+            "ref": "6d62caf745d74b528a0b1506f4c9d492",
+            "enabled": true
+          },
+          {
+            "ref": "27989aa4e5382357babcb210ea4e7732",
+            "enabled": true
+          },
+          {
+            "ref": "7266af0015c2780c2859b228242d57e4",
+            "enabled": true
+          },
+          {
+            "ref": "c94b353e16bf781844155b43f23d47e0",
+            "enabled": true
+          },
+          {
+            "ref": "bc667ddbccb52bc04c7a16cae2e10544",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

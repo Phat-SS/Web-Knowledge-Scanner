@@ -1,0 +1,149 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/settings/global-settings/service-plans/:recordId",
+  "openings": [],
+  "resolved": "/settings/global-settings/service-plans/:recordId",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:44:37.988Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Edit",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-card-body > div > button",
+          "id": "98a8f372d908212505630365",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Assign Vehicle",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Assign Vehicle",
+          "exact": true,
+          "id": "e9141b9c8a1d354acd1da156",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Interval",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Interval",
+          "exact": true,
+          "id": "3c140be3bb9e560b558a3ca7",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Edit",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-row-space-between button",
+          "id": "3895f531cc88e44e68530f9b",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "name": "Carry out 2 months/1,000 KM service as per handbook",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "checkbox",
+        "placeholder": "",
+        "checked": true,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "checkbox",
+          "name": "Carry out 2 months/1,000 KM service as per handbook",
+          "exact": true,
+          "id": "c3c6986cf3fb3dae18ac25fc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add An Item",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-col button.ant-btn-sm",
+          "id": "c5271105fb77834c0ebc272f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

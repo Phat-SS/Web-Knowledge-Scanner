@@ -1,0 +1,513 @@
+{
+  "route": "/customers/customer-list/{id}/history",
+  "observedAt": "2026-12-14T00:24:08.382Z",
+  "issues": [
+    "request_blocked",
+    "timeout",
+    "restore_failed"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".select-input-simple .ant-select-selector:visible",
+        "id": "b64492287c6389927aaeae28",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [
+        "Campaign"
+      ],
+      "redacted": 8,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/customers/customer-list/{id}/history",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "d788cd2c76ddf1d650691dba493eb2a8",
+            "enabled": true
+          },
+          {
+            "ref": "0100d5299d69d489d742b2a6ed64f0a2",
+            "enabled": true
+          },
+          {
+            "ref": "1c6abbec4a5684df40fb71c8784f00ce",
+            "enabled": true
+          },
+          {
+            "ref": "2966c3381e2ca72f005fa8b39881ad76",
+            "enabled": true
+          },
+          {
+            "ref": "6912963e550fa88291cafbe00665bca3",
+            "enabled": true
+          },
+          {
+            "ref": "2d64e1c3e5cc0b947bd4eec03b6ce026",
+            "enabled": true
+          },
+          {
+            "ref": "1dee213208ad9ce4e713ad2ac67177de",
+            "enabled": true
+          },
+          {
+            "ref": "1a79937f517343d569a937b6e9d39831",
+            "enabled": true
+          },
+          {
+            "ref": "823311744b92283ba4210f6934ab8c16",
+            "ambiguous": true,
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-show-search div",
+        "id": "00f130418ec1dd3ed354a11f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/customers/customer-list/{id}/history",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "ca92e060d82d3d7732870481a4bafff4",
+            "enabled": true
+          },
+          {
+            "ref": "f5f6fcecfc003301e3680aad0b71d590",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "tabs": [
+    {
+      "name": "Overview",
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Overview",
+        "exact": true,
+        "id": "90f444c90e54d5e5f5029d32",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "runtimeOnly": false,
+      "region": false,
+      "status": "selected",
+      "destination": "/customers/customer-list/{id}/overview",
+      "elements": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "phone",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": "",
+          "locator": {
+            "strategy": "css",
+            "value": "button:has(> .anticon-phone)",
+            "id": "7de5996ecc05ce60bb927b6f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": "",
+          "locator": {
+            "strategy": "css",
+            "value": "button:has(> .anticon-mail)",
+            "id": "24dcf10709e031ab27f4b434",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": "",
+          "locator": {
+            "strategy": "css",
+            "value": "button:has(> .anticon-clock-circle)",
+            "id": "168c603e737fb028c07b397d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": "",
+          "locator": {
+            "strategy": "css",
+            "value": "button:has(> .anticon-calendar)",
+            "id": "d71b6fe95328a84324674bfe",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "button",
+          "role": "switch",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "switch",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "switch",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "switch",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "button",
+          "role": "switch",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "Overview",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "true",
+          "locator": {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Overview",
+            "exact": true,
+            "id": "90f444c90e54d5e5f5029d32",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "Details",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false",
+          "locator": {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Details",
+            "exact": true,
+            "id": "6f1dab8d9eaa40e8988007da",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "History",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false",
+          "locator": {
+            "strategy": "role",
+            "role": "tab",
+            "name": "History",
+            "exact": true,
+            "id": "6d8aebffa9b7736d76c37e30",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "Vehicles",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false",
+          "locator": {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Vehicles",
+            "exact": true,
+            "id": "4117ff2636fee1ce6ac9ba1e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "Change Log",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false",
+          "locator": {
+            "strategy": "role",
+            "role": "tab",
+            "name": "Change Log",
+            "exact": true,
+            "id": "468277789cbd1ed62eb3ec92",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "tag": "div",
+          "role": "tab",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "",
+          "placeholder": "",
+          "selected": "false"
+        },
+        {
+          "tag": "a",
+          "role": "link",
+          "rowScoped": true,
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "required": false,
+          "disabled": false,
+          "overlay": false,
+          "kind": null,
+          "maxLength": null,
+          "field": "",
+          "type": "button",
+          "placeholder": ""
+        }
+      ]
+    },
+    {
+      "name": "Details",
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Details",
+        "exact": true,
+        "id": "6f1dab8d9eaa40e8988007da",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "runtimeOnly": false,
+      "region": false,
+      "status": "unverified"
+    },
+    {
+      "name": "Vehicles",
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Vehicles",
+        "exact": true,
+        "id": "4117ff2636fee1ce6ac9ba1e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "runtimeOnly": false,
+      "region": false,
+      "status": "unverified"
+    },
+    {
+      "name": "Change Log",
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Change Log",
+        "exact": true,
+        "id": "468277789cbd1ed62eb3ec92",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "runtimeOnly": false,
+      "region": false,
+      "status": "unverified"
+    },
+    {
+      "runtimeOnly": false,
+      "region": false,
+      "status": "unverified"
+    }
+  ]
+}

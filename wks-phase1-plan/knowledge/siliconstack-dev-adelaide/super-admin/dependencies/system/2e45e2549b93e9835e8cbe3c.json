@@ -1,0 +1,142 @@
+{
+  "route": "/reports/opt-out/add",
+  "observedAt": "2026-12-14T00:20:53.835Z",
+  "source": "/reports/opt-out/add",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination-options div.ant-select-selector",
+        "id": "74ce1ffe91b0387df27ef328",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "behind_overlay"
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-input-group div.ant-select-selector",
+        "id": "c9a97f979df18ca2207eb118",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "DMS ID",
+        "VIN",
+        "Customer Name"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/opt-out/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "3eb76591991ec9209ce3d66da4f19a0d",
+            "enabled": true
+          },
+          {
+            "ref": "7b1cc06e5b06ead2cf102ddb6eb9d8ed",
+            "enabled": true
+          },
+          {
+            "ref": "62c637c938ea0721ad82261b6e60aa39",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "Category",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Category\")) .ant-select-selector",
+        "id": "aa66de5e54f0e6df893aecee",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "availability": "111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 9,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/opt-out/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "c805e5e2f5a5931e4958902c27b8e83f",
+            "enabled": true
+          },
+          {
+            "ref": "aef9ed41b7b8c1e248a7f2797f349bd4",
+            "enabled": true
+          },
+          {
+            "ref": "ac8f584f8c4ad0614d53af0091f19744",
+            "enabled": true
+          },
+          {
+            "ref": "d300e620888639e0200fada3592d4944",
+            "enabled": true
+          },
+          {
+            "ref": "c2f73f3dda25c356efa0fa58d3884555",
+            "enabled": true
+          },
+          {
+            "ref": "d7d621b49dd11a2fbfe43c2c5bc25fc7",
+            "enabled": true
+          },
+          {
+            "ref": "cef0ea561c5d565df2e38e25de378be4",
+            "enabled": true
+          },
+          {
+            "ref": "f735a6f6ccbc4c9ef70ec7c9a76ab09e",
+            "enabled": true
+          },
+          {
+            "ref": "75b62f525e523ce2d10945287ae00602",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

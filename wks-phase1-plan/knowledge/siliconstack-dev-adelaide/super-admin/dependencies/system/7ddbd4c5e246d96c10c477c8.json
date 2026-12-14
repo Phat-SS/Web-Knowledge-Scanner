@@ -1,0 +1,116 @@
+{
+  "route": "/settings/organisation-settings/dealers-amenities",
+  "observedAt": "2026-12-14T00:21:36.126Z",
+  "source": "/settings/organisation-settings/dealers-amenities",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-col div.ant-select-selector",
+        "id": "02e3a2a7e3514a5c71b2f087",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "Service",
+        "Both"
+      ],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/dealers-amenities",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "3b6e6cc0112556f143c508b2d27237da",
+            "enabled": true
+          },
+          {
+            "ref": "5d9aa90e1faec9d239e08c681dd3a586",
+            "enabled": true
+          },
+          {
+            "ref": "65d435c8846ccc2515070204bd3a7cfa",
+            "enabled": true
+          },
+          {
+            "ref": "15a14f8e2182f0aeb2a92e4bf30013a0",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination-options div.ant-select-selector",
+        "id": "74ce1ffe91b0387df27ef328",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/dealers-amenities",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "ce30964e0c8266eca78de93aeb4bd854",
+            "enabled": true
+          },
+          {
+            "ref": "7b1b41c86440706e1a2e16bfae1af686",
+            "enabled": true
+          },
+          {
+            "ref": "b7be0fbb0c3a7857fc088b54c97ddbfc",
+            "enabled": true
+          },
+          {
+            "ref": "78a59aaf64a658a4e29d5aee9b81211c",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

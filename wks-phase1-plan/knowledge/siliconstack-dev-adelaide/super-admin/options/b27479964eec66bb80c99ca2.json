@@ -1,0 +1,64 @@
+{
+  "route": "/marketing/templates/sms/:recordId",
+  "resolved": "/marketing/templates/sms/:recordId",
+  "observedAt": "2026-12-13T18:04:36.803Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "Touchpoint",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-single div",
+        "id": "8878f8b7339f342d7c277af0",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 62,
+      "disabled": 0,
+      "labels": [
+        "Custom"
+      ],
+      "redacted": 61,
+      "reachedEnd": true,
+      "steps": 10,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 396,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 396,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

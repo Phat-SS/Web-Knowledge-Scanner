@@ -1,0 +1,50 @@
+{
+  "route": "/settings/organisation-settings/reviews-template/create",
+  "observedAt": "2026-12-13T23:46:05.951Z",
+  "source": "/settings/organisation-settings/reviews-template/create",
+  "close": {
+    "strategy": "css",
+    "value": "button.ant-modal-close:visible,button.ant-drawer-close:visible",
+    "id": "71a5c0d93c3be9f7497e8c0d",
+    "count": 1,
+    "identityMatch": true,
+    "status": "VERIFIED"
+  },
+  "destination": "/settings/organisation-settings/reviews-template",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

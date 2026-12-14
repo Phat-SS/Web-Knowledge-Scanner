@@ -1,0 +1,131 @@
+{
+  "route": "/reports/survey-report",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Service Survey",
+        "exact": true,
+        "id": "73211d18d5afd982cf8e5879",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/reports/survey-report",
+      "state": {
+        "observedAt": "2026-12-13T17:42:43.788Z",
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Sales Survey",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Sales Survey",
+              "exact": true,
+              "id": "496b2cb307a6aff32ac64a26",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Service Survey",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Service Survey",
+              "exact": true,
+              "id": "73211d18d5afd982cf8e5879",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": []
+    }
+  ],
+  "resolved": "/reports/survey-report",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:42:43.336Z",
+    "elements": [
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Sales Survey",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Sales Survey",
+          "exact": true,
+          "id": "496b2cb307a6aff32ac64a26",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Service Survey",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Service Survey",
+          "exact": true,
+          "id": "73211d18d5afd982cf8e5879",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

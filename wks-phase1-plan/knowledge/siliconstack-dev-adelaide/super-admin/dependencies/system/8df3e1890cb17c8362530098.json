@@ -1,0 +1,61 @@
+{
+  "route": "/task-management",
+  "observedAt": "2026-12-14T00:22:12.517Z",
+  "source": "/task-management",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "None"
+      ],
+      "redacted": 3,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/task-management",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "aeb6c8f2e24d58c2311a7893b82e3fec",
+            "enabled": true
+          },
+          {
+            "ref": "aed366aa21649b3ebf012778fec8cb70",
+            "enabled": true
+          },
+          {
+            "ref": "a3e69544f587d7b0ca957ecd945ecbdd",
+            "enabled": true
+          },
+          {
+            "ref": "4dbf688ceeb1445378c98c7c4a69ca84",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

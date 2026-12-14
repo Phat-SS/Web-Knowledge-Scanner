@@ -1,0 +1,527 @@
+{
+  "route": "/settings/organisation-settings/satisfaction-service-link/create",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "dropdown",
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [],
+      "exhaustive": false
+    }
+  ],
+  "resolved": "/settings/organisation-settings/satisfaction-service-link/create",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:38:32.707Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Branding",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Branding",
+          "exact": true,
+          "id": "f047474779206c0a089dfd3c",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Name",
+            "sortable": false
+          },
+          {
+            "name": "Google Review Link",
+            "sortable": false
+          },
+          {
+            "name": "Logo",
+            "sortable": false
+          },
+          {
+            "name": "Banner",
+            "sortable": false
+          },
+          {
+            "name": "Make",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          },
+          {
+            "name": "Description",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 1,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-spin-container ul",
+          "id": "9dcb6ba938aedcd382281077",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-pagination-options div.ant-select-selector",
+          "id": "74ce1ffe91b0387df27ef328",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-pagination-options input",
+          "id": "65dfa96cb440c2c2f20af718",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Close",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Close",
+          "exact": true,
+          "id": "606cc5ff21e025ada32129f5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Name",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Name",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Name",
+        "type": "text",
+        "placeholder": "Name",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": "input[name=\"name\"]",
+          "id": "d6323f58cfd3f03a0c0cbb8d",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Google Review Link",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Google Review Link",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Google Review Link",
+        "type": "text",
+        "placeholder": "Google Review Link",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": "input[name=\"link\"]",
+          "id": "7cdc52e03db034b516e82e4e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Logo",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Logo",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Banner",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Banner",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Make",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "Make",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-multiple div",
+          "id": "d4ab922608c8f6828e92032f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "Make",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Make",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-multiple input",
+          "id": "be570879c5d4e9151be0a323",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Dealership",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "Dealership",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "Dealership",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Dealership",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Description",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "name": "Description",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "1000",
+        "field": "Description",
+        "type": "",
+        "placeholder": "",
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label label:text-is(\"Description\")) textarea",
+          "id": "3005ef28027a52cf2ae3e816",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Cancel",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Cancel",
+          "exact": true,
+          "id": "54d11111f8722c83f3c28b1f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add",
+          "exact": true,
+          "id": "6d158c9323c5e99003a5e2d9",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

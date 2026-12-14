@@ -1,0 +1,36 @@
+{
+  "route": "/reports/global-reports/outstanding-cases",
+  "resolved": "/reports/global-reports/outstanding-cases",
+  "observedAt": "2026-12-13T18:07:18.628Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 296,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 296,
+      "reachedEnd": true,
+      "steps": 52,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

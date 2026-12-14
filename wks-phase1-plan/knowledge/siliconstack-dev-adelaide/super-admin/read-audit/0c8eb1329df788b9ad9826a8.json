@@ -1,0 +1,469 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/reports/campaign-roi/:recordId",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "dropdown",
+      "rendered": 5,
+      "disabled": 0,
+      "labels": [],
+      "exhaustive": false
+    },
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Recipients",
+        "exact": true,
+        "id": "c43743fa22109297aa01ee4a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/reports/campaign-roi/:recordId?tab=recipients",
+      "state": {
+        "observedAt": "2026-12-13T17:49:27.389Z",
+        "elements": [
+          {
+            "tag": "a",
+            "role": "link",
+            "rowScoped": true,
+            "disabled": false
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "eye",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-col button.ant-btn-icon-only",
+              "id": "d400204518c6f128aa4ef1e4",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Performance",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Performance",
+              "exact": true,
+              "id": "2f2732d937663191b16a5183",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Recipients",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Recipients",
+              "exact": true,
+              "id": "c43743fa22109297aa01ee4a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Download",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-space-item button.ant-btn-primary",
+              "id": "08cd6f85f0047c31de70e981",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Search",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": "150",
+            "field": "",
+            "type": "text",
+            "placeholder": "Search",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Search",
+              "exact": true,
+              "id": "c1a7fb92cc4a6c310367ed38",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Filters",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-filter)",
+              "id": "971a64e65ddc2c2ff08bf739",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Activity Name",
+                "sortable": false
+              },
+              {
+                "name": "Customer Name",
+                "sortable": false
+              },
+              {
+                "name": "DMS ID",
+                "sortable": false
+              },
+              {
+                "name": "Make",
+                "sortable": false
+              },
+              {
+                "name": "Model",
+                "sortable": false
+              },
+              {
+                "name": "Year",
+                "sortable": false
+              },
+              {
+                "name": "Email",
+                "sortable": false
+              },
+              {
+                "name": "Home Phone",
+                "sortable": false
+              },
+              {
+                "name": "Mobile Phone",
+                "sortable": false
+              },
+              {
+                "name": "Link Type",
+                "sortable": false
+              },
+              {
+                "name": "Open/Click Date Time",
+                "sortable": false
+              },
+              {
+                "name": "Action",
+                "sortable": false
+              }
+            ],
+            "rowCount": 10,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-body table",
+              "id": "0ce56ee8bc228573f78bfd52",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "ul",
+            "role": "ul",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "pagination",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-spin-container ul",
+              "id": "9dcb6ba938aedcd382281077",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-pagination-options div.ant-select-selector",
+              "id": "74ce1ffe91b0387df27ef328",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "text",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-pagination-options > div > input",
+              "id": "003a02f6e379be78445f2538",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ],
+      "from": "/reports/campaign-roi/:recordId"
+    }
+  ],
+  "resolved": "/reports/campaign-roi/:recordId",
+  "issues": [
+    "request_blocked",
+    "transition_unconfirmed"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:45:34.171Z",
+    "elements": [
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "eye",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-col button",
+          "id": "140b23b14558d16eaa893413",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Performance",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Performance",
+          "exact": true,
+          "id": "2f2732d937663191b16a5183",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Recipients",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Recipients",
+          "exact": true,
+          "id": "c43743fa22109297aa01ee4a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

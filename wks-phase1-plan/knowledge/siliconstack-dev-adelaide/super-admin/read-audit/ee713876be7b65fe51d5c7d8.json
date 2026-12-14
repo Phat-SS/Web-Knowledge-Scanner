@@ -1,0 +1,106 @@
+{
+  "route": "/reports/historical",
+  "openings": [],
+  "resolved": "/reports/historical",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:40:23.426Z",
+    "elements": [
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Start date",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "Start date",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Start date",
+          "exact": true,
+          "id": "117a5f449273072f14d55dc5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "End date",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "End date",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "End date",
+          "exact": true,
+          "id": "8db7f08ee572c5412b715156",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Clear Filter",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Clear Filter",
+          "exact": true,
+          "id": "95a627fcb389c4d817bde7e1",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      }
+    ],
+    "coverage": "partial"
+  }
+}

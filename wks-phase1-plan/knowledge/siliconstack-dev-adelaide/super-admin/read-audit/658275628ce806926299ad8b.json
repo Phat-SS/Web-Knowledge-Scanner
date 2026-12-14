@@ -1,0 +1,79 @@
+{
+  "route": "/settings/global-settings/accessories",
+  "openings": [],
+  "resolved": "/settings/global-settings/accessories",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:40:42.113Z",
+    "elements": [
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Part Number",
+            "sortable": false
+          },
+          {
+            "name": "Part Name",
+            "sortable": false
+          },
+          {
+            "name": "Part Description",
+            "sortable": false
+          },
+          {
+            "name": "Unit",
+            "sortable": false
+          },
+          {
+            "name": "Unit Price",
+            "sortable": false
+          },
+          {
+            "name": "Unit Cost PDI",
+            "sortable": false
+          },
+          {
+            "name": "Is Active",
+            "sortable": false
+          },
+          {
+            "name": "Voucher ID",
+            "sortable": false
+          },
+          {
+            "name": "Model code",
+            "sortable": false
+          },
+          {
+            "name": "Model ID",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

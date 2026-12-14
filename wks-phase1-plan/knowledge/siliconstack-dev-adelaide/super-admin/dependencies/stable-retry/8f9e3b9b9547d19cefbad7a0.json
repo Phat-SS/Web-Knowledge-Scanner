@@ -1,0 +1,151 @@
+{
+  "route": "/settings/global-settings/global-assets",
+  "observedAt": "2026-12-14T00:31:21.201Z",
+  "source": "/settings/global-settings/global-assets",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": true,
+      "status": "empty",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div > div.ant-select.ant-select-single.ant-select-show-arrow > div.ant-select-selector",
+        "id": "34b0dfe723ac965d49f4a365",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/global-assets",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "493f51e2ceed103c0537c747d846f7b6",
+            "enabled": true
+          },
+          {
+            "ref": "321765c34019d4a8b9f8fa76ec8f9fc4",
+            "enabled": true
+          },
+          {
+            "ref": "30752912085ba49d42a174138395dcd9",
+            "enabled": true
+          },
+          {
+            "ref": "4c5cbb4f1a711f5e18e0279c6fbf562c",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination-options div.ant-select-selector",
+        "id": "74ce1ffe91b0387df27ef328",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/global-assets",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "a7e275f2f1c6cc85d4ff0198392f6111",
+            "enabled": true
+          },
+          {
+            "ref": "7b864cc62acd09a15828d12b9e1de909",
+            "enabled": true
+          },
+          {
+            "ref": "af25f784f47bf67dad379fe070e3f773",
+            "enabled": true
+          },
+          {
+            "ref": "c8b8855effdf940bb7647cf1a0ce3e15",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

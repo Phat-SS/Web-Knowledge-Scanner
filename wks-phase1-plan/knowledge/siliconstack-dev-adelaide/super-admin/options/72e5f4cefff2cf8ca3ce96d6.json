@@ -1,0 +1,117 @@
+{
+  "route": "/marketing/setup-campaign-quick",
+  "resolved": "/marketing/setup-campaign-quick",
+  "observedAt": "2026-12-13T18:03:27.347Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "Campaign Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Campaign Type\")) .ant-select-selector:visible",
+        "id": "e64e10eedc3a33517127a87c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [
+        "Sales",
+        "Service"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "Campaign Categories",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Campaign Categories\")) .ant-select-selector:visible",
+        "id": "faa5de130e6b4e338c414066",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 10,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 10,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div:has(> .ant-select-selection-item)",
+        "id": "1bafd9ea24f66f1a1c83dfda",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 396,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 396,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Tags",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Tags\")) .ant-select-selector:visible",
+        "id": "7d2fb5d436378b2f2d74e099",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 10,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 10,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

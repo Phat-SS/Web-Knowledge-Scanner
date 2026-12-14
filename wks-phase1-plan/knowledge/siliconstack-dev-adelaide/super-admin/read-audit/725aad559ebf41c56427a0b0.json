@@ -1,0 +1,1247 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/reports/global-reports/outstanding-cases",
+  "resolved": "/reports/global-reports/outstanding-cases",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Inbound Report",
+        "exact": true,
+        "id": "89ff70389cc4e8fdad8987b8",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/reports/global-reports/outstanding-cases?tabKey=inbound",
+      "state": {
+        "observedAt": "2026-12-13T18:11:07.872Z",
+        "elements": [
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Export",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-space-item button",
+              "id": "abcf6e0beeb6265f663d5b45",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Outbound Calls",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Outbound Calls",
+              "exact": true,
+              "id": "9772563717882120ceaeda68",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Inbound Report",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Inbound Report",
+              "exact": true,
+              "id": "89ff70389cc4e8fdad8987b8",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "New Calls",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "New Calls",
+              "exact": true,
+              "id": "965bfd32f2723b5b55b4cf9a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Campaigns",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-col button.ant-dropdown-trigger",
+              "id": "be633ebe6f8c4cebb18955d9",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Service Due Reminder (SDR)",
+                "sortable": false
+              },
+              {
+                "name": "Service Overdue Reminder (SOR)",
+                "sortable": false
+              },
+              {
+                "name": "Lapsed Service Reminder (LSR)",
+                "sortable": false
+              },
+              {
+                "name": "Complimentary Inspection Reminder (CIR)",
+                "sortable": false
+              },
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-body table.ant-table-fixed",
+              "id": "5d9102d71643464c0a1f759b",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-fixed-left table",
+              "id": "e945de87d4bbf4133e45148a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-fixed-right table",
+              "id": "1f8ec8f8cda513c2386f4d86",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-row-center div.ant-select-selector",
+              "id": "f6146d2223efa124ba0d799f",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Start date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "Start date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Start date",
+              "exact": true,
+              "id": "117a5f449273072f14d55dc5",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "End date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "End date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "End date",
+              "exact": true,
+              "id": "8db7f08ee572c5412b715156",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Show Priority",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-row button.ant-btn-button",
+              "id": "ba52278f07651296a51ea13a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Email Replies",
+                "sortable": false
+              },
+              {
+                "name": "Online Service Booking",
+                "sortable": false
+              },
+              {
+                "name": "SMS Replies",
+                "sortable": false
+              },
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-content > div > table",
+              "id": "05f2d07ca4b4fbf2e688e4a3",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ],
+      "from": "/reports/global-reports/outstanding-cases"
+    },
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "New Calls",
+        "exact": true,
+        "id": "965bfd32f2723b5b55b4cf9a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/reports/global-reports/outstanding-cases?tabKey=newCall",
+      "state": {
+        "observedAt": "2026-12-13T18:11:09.305Z",
+        "elements": [
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Export",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-space-item button",
+              "id": "abcf6e0beeb6265f663d5b45",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Outbound Calls",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Outbound Calls",
+              "exact": true,
+              "id": "9772563717882120ceaeda68",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Inbound Report",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Inbound Report",
+              "exact": true,
+              "id": "89ff70389cc4e8fdad8987b8",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "New Calls",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "New Calls",
+              "exact": true,
+              "id": "965bfd32f2723b5b55b4cf9a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Campaigns",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": ""
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Service Due Reminder (SDR)",
+                "sortable": false
+              },
+              {
+                "name": "Service Overdue Reminder (SOR)",
+                "sortable": false
+              },
+              {
+                "name": "Lapsed Service Reminder (LSR)",
+                "sortable": false
+              },
+              {
+                "name": "Complimentary Inspection Reminder (CIR)",
+                "sortable": false
+              },
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-fixed-left table",
+              "id": "e945de87d4bbf4133e45148a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-row-center div.ant-select-selector",
+              "id": "f6146d2223efa124ba0d799f",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Show Priority",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-row button.ant-btn-button",
+              "id": "ba52278f07651296a51ea13a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Email Replies",
+                "sortable": false
+              },
+              {
+                "name": "Online Service Booking",
+                "sortable": false
+              },
+              {
+                "name": "SMS Replies",
+                "sortable": false
+              },
+              {
+                "name": "Total",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-content > div > table",
+              "id": "05f2d07ca4b4fbf2e688e4a3",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-row-middle div.ant-select-selector",
+              "id": "84154e7f5396c3926af64927",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "checkbox",
+            "name": "Initiated",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "checkbox",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "checkbox",
+              "name": "Initiated",
+              "exact": true,
+              "id": "6a4693f86bbab27d278c0d9d",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "checkbox",
+            "name": "Rescheduled",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "checkbox",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "checkbox",
+              "name": "Rescheduled",
+              "exact": true,
+              "id": "caab553fc6997a220bbaaf57",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "checkbox",
+            "name": "All",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "checkbox",
+            "placeholder": "",
+            "checked": true,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "checkbox",
+              "name": "All",
+              "exact": true,
+              "id": "a19a49ab4132c8b253c36049",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Start date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "Start date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Start date",
+              "exact": true,
+              "id": "117a5f449273072f14d55dc5",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "End date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "End date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "End date",
+              "exact": true,
+              "id": "8db7f08ee572c5412b715156",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Campaigns",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Campaigns",
+              "exact": true,
+              "id": "e5797ba34a85d50018dcef0a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ],
+      "from": "/reports/global-reports/outstanding-cases?tabKey=inbound"
+    }
+  ],
+  "issues": [
+    "request_blocked",
+    "diagnostic_only"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:51:35.392Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Export",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-space-item button",
+          "id": "abcf6e0beeb6265f663d5b45",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Outbound Calls",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Outbound Calls",
+          "exact": true,
+          "id": "9772563717882120ceaeda68",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Inbound Report",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Inbound Report",
+          "exact": true,
+          "id": "89ff70389cc4e8fdad8987b8",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "New Calls",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "New Calls",
+          "exact": true,
+          "id": "965bfd32f2723b5b55b4cf9a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Start date",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "Start date",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Start date",
+          "exact": true,
+          "id": "117a5f449273072f14d55dc5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "End date",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "End date",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "End date",
+          "exact": true,
+          "id": "8db7f08ee572c5412b715156",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Campaigns",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Campaigns",
+          "exact": true,
+          "id": "e5797ba34a85d50018dcef0a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Dealership",
+            "sortable": false
+          },
+          {
+            "name": "Service Due Reminder (SDR)",
+            "sortable": false
+          },
+          {
+            "name": "Service Overdue Reminder (SOR)",
+            "sortable": false
+          },
+          {
+            "name": "Lapsed Service Reminder (LSR)",
+            "sortable": false
+          },
+          {
+            "name": "Complimentary Inspection Reminder (CIR)",
+            "sortable": false
+          },
+          {
+            "name": "Total",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Dealership",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-fixed-left table",
+          "id": "e945de87d4bbf4133e45148a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Total",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-fixed-right table",
+          "id": "1f8ec8f8cda513c2386f4d86",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

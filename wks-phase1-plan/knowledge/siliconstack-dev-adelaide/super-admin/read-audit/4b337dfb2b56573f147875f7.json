@@ -1,0 +1,306 @@
+{
+  "route": "/settings/global-settings/exclusion-customers",
+  "openings": [],
+  "resolved": "/settings/global-settings/exclusion-customers",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:37:01.608Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Upload",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-upload)",
+          "id": "54db634fd872c8541dfa1ab7",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Manually",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-plus-circle)",
+          "id": "a045f9b86c2871b5e268f556",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Download",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-space-item button.ant-btn-primary",
+          "id": "08cd6f85f0047c31de70e981",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search by Dealership Name, Customer Name",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search by Dealership Name, Customer Name",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search by Dealership Name, Customer Name",
+          "exact": true,
+          "id": "45df60fe633a6bcf8b25e808",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Dealership Name",
+            "sortable": false
+          },
+          {
+            "name": "Customer Name",
+            "sortable": false
+          },
+          {
+            "name": "DMS ID",
+            "sortable": false
+          },
+          {
+            "name": "Phone",
+            "sortable": false
+          },
+          {
+            "name": "Email",
+            "sortable": false
+          }
+        ],
+        "rowCount": 10,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-spin-container ul",
+          "id": "9dcb6ba938aedcd382281077",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-pagination-options > div > input",
+          "id": "003a02f6e379be78445f2538",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

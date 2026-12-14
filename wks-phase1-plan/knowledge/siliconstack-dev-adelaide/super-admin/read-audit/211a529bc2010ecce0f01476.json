@@ -1,0 +1,295 @@
+{
+  "route": "/settings/global-settings/survey-metric-thresholds",
+  "openings": [],
+  "resolved": "/settings/global-settings/survey-metric-thresholds",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:41:08.484Z",
+    "elements": [
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Metric",
+            "sortable": false
+          },
+          {
+            "name": "Unit",
+            "sortable": false
+          },
+          {
+            "name": "Target",
+            "sortable": false
+          },
+          {
+            "name": "Warning",
+            "sortable": false
+          }
+        ],
+        "rowCount": 6,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Save Changes",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Save Changes",
+          "exact": true,
+          "id": "0acdbcaa786b5fe2416cf684",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

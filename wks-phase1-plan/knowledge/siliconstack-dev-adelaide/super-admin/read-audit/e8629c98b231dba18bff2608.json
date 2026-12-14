@@ -1,0 +1,733 @@
+{
+  "route": "/settings/global-settings/automation-monitoring",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": "button:has(> .anticon-filter)",
+        "id": "971a64e65ddc2c2ff08bf739",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "open",
+      "resolved": "/settings/global-settings/automation-monitoring",
+      "state": {
+        "observedAt": "2026-12-13T17:36:52.536Z",
+        "elements": [
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Refresh",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-reload)",
+              "id": "20ecd2a7a5ed0b5523beacee",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Filters",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-filter)",
+              "id": "971a64e65ddc2c2ff08bf739",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Clear Filter",
+            "required": false,
+            "disabled": true,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Clear Filter",
+              "exact": true,
+              "id": "95a627fcb389c4d817bde7e1",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Batch Name",
+                "sortable": false
+              },
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Automation",
+                "sortable": false
+              },
+              {
+                "name": "Run Time",
+                "sortable": false
+              }
+            ],
+            "rowCount": 10,
+            "totalRows": null
+          },
+          {
+            "tag": "ul",
+            "role": "ul",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "pagination",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "text",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "No",
+                "sortable": false
+              },
+              {
+                "name": "Contact ID",
+                "sortable": false
+              },
+              {
+                "name": "VIN",
+                "sortable": false
+              },
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Automation",
+                "sortable": false
+              },
+              {
+                "name": "Workflow",
+                "sortable": false
+              },
+              {
+                "name": "Email",
+                "sortable": false
+              },
+              {
+                "name": "Phone",
+                "sortable": false
+              },
+              {
+                "name": "Medium",
+                "sortable": false
+              },
+              {
+                "name": "Status",
+                "sortable": false
+              },
+              {
+                "name": "Reason",
+                "sortable": false
+              }
+            ],
+            "rowCount": 10,
+            "totalRows": null
+          },
+          {
+            "tag": "ul",
+            "role": "ul",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "pagination",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "text",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Batch Name",
+                "sortable": false
+              },
+              {
+                "name": "Dealership",
+                "sortable": false
+              },
+              {
+                "name": "Automation",
+                "sortable": false
+              },
+              {
+                "name": "Run Time",
+                "sortable": false
+              }
+            ],
+            "rowCount": 10,
+            "totalRows": null
+          },
+          {
+            "tag": "ul",
+            "role": "ul",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "pagination",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "text",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": false
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ]
+    }
+  ],
+  "resolved": "/settings/global-settings/automation-monitoring",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:36:51.727Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Refresh",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-reload)",
+          "id": "20ecd2a7a5ed0b5523beacee",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Filters",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-filter)",
+          "id": "971a64e65ddc2c2ff08bf739",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Batch Name",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          },
+          {
+            "name": "Automation",
+            "sortable": false
+          },
+          {
+            "name": "Run Time",
+            "sortable": false
+          }
+        ],
+        "rowCount": 10,
+        "totalRows": null
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "No",
+            "sortable": false
+          },
+          {
+            "name": "Contact ID",
+            "sortable": false
+          },
+          {
+            "name": "VIN",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          },
+          {
+            "name": "Automation",
+            "sortable": false
+          },
+          {
+            "name": "Workflow",
+            "sortable": false
+          },
+          {
+            "name": "Email",
+            "sortable": false
+          },
+          {
+            "name": "Phone",
+            "sortable": false
+          },
+          {
+            "name": "Medium",
+            "sortable": false
+          },
+          {
+            "name": "Status",
+            "sortable": false
+          },
+          {
+            "name": "Reason",
+            "sortable": false
+          }
+        ],
+        "rowCount": 10,
+        "totalRows": null
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Batch Name",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          },
+          {
+            "name": "Automation",
+            "sortable": false
+          },
+          {
+            "name": "Run Time",
+            "sortable": false
+          }
+        ],
+        "rowCount": 10,
+        "totalRows": null
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      }
+    ],
+    "coverage": "partial"
+  }
+}

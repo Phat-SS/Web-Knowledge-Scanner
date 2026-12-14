@@ -1,0 +1,109 @@
+{
+  "route": "/settings/organisation-settings/kpi-setup",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/kpi-setup",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:41:42.988Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "New KPI plan",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".header-page button",
+          "id": "b537684671ba0800591c1604",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search plans",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search plans",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search plans",
+          "exact": true,
+          "id": "aec5ce8f03da35c074d29e38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Plan",
+            "sortable": false
+          },
+          {
+            "name": "Period",
+            "sortable": false
+          },
+          {
+            "name": "Sales owners",
+            "sortable": false
+          },
+          {
+            "name": "Last Updated",
+            "sortable": false
+          },
+          {
+            "name": "Status",
+            "sortable": false
+          },
+          {
+            "name": "",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

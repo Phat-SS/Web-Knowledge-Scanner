@@ -1,0 +1,87 @@
+{
+  "route": "/automations/touchpoints",
+  "observedAt": "2026-12-14T00:19:18.624Z",
+  "source": "/automations/touchpoints",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "All Statuses",
+        "Active",
+        "Inactive"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/automations/touchpoints",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "9962a10b5b969710fb254b21fc610393",
+            "enabled": true
+          },
+          {
+            "ref": "cf4edc384b5dff9f6affb458684c4782",
+            "enabled": true
+          },
+          {
+            "ref": "da6178d93ef38cc7482f40207783087e",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/automations/touchpoints",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "b32b90765580b08b5c7abb98bf1fa2e6",
+            "enabled": true
+          },
+          {
+            "ref": "6ffff6394cd4855d8846e16700c8f341",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ]
+}

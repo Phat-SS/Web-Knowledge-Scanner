@@ -1,0 +1,149 @@
+{
+  "route": "/reports/global-reports/agent-leaderboard-report",
+  "observedAt": "2026-12-14T00:27:05.813Z",
+  "source": "/reports/global-reports/agent-leaderboard-report",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "11111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 17,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 16,
+      "reachedEnd": true,
+      "steps": 3,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/global-reports/agent-leaderboard-report",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "1bd057ae38008bb783d99177fc83473f",
+            "enabled": true
+          },
+          {
+            "ref": "54ab14d86fbd4517588cec6e3f0b6a73",
+            "enabled": true
+          },
+          {
+            "ref": "68ae6f836e464342ba554a57b1a7d849",
+            "enabled": true
+          },
+          {
+            "ref": "081bc8da2c159d5691113d444aa61fda",
+            "enabled": true
+          },
+          {
+            "ref": "1ba4fb12617d5474d95cc08ee3417cfa",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "a355e3a9182cd41245f2e6c113b01776",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "742550e5d183dd352afaa1620f34e922",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "57cd559293634df4a288ea867e734467",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "b5d5309eddbd236438e157022904d0ee",
+            "enabled": true
+          },
+          {
+            "ref": "9d9b8114a63b664e784c9019c53462be",
+            "enabled": true
+          },
+          {
+            "ref": "cda202117389a5eb46a187373d7f4152",
+            "enabled": true
+          },
+          {
+            "ref": "0eafd357e51b9f99e7bbee96f1dc5ca0",
+            "enabled": true
+          },
+          {
+            "ref": "27a8f9547f7fa58dce33bb12d827f7e4",
+            "enabled": true
+          },
+          {
+            "ref": "6e6abc5233dee18fe29faeb7173fa035",
+            "enabled": true
+          },
+          {
+            "ref": "89f03c399bf2552bf8bd8bf4ab15d605",
+            "enabled": true
+          },
+          {
+            "ref": "f696c60cef1279a545098ed47dcdce21",
+            "enabled": true
+          },
+          {
+            "ref": "eec66ff3247121c392109148a3d0c09b",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".dealer-select-input .ant-select-selector:visible",
+        "id": "8612cfc83f13b32e3c01f517",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/global-reports/agent-leaderboard-report",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "1bd057ae38008bb783d99177fc83473f",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

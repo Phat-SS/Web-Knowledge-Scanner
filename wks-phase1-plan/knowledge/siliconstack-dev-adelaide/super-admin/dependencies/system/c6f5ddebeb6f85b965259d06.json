@@ -1,0 +1,159 @@
+{
+  "route": "/marketing/list-builder/{id}",
+  "observedAt": "2026-12-14T00:19:38.875Z",
+  "source": "/marketing/list-builder/:recordId",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-col div.ant-select-selector",
+        "id": "02e3a2a7e3514a5c71b2f087",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [
+        "Percentage"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/list-builder/:recordId",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "a17e9fc3986d76d62c1dd9f5ec164260",
+            "enabled": true
+          },
+          {
+            "ref": "3f50ef60286393269ff4af9c8d3d3a4e",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Unknown"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/list-builder/:recordId",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "f18a486c92505bc5960a1d7c94e38437",
+            "enabled": true
+          },
+          {
+            "ref": "86585c35a4cd50af061ccf596451c2ee",
+            "enabled": true
+          },
+          {
+            "ref": "40cf794aa63cf62c71af43c2963f6110",
+            "enabled": true
+          },
+          {
+            "ref": "a937698e7ed56375f3f693e330ba2ac2",
+            "enabled": true
+          },
+          {
+            "ref": "dec61f76a52df37d9481ea808a5a384d",
+            "enabled": true
+          },
+          {
+            "ref": "c944d0029365cc215394817693b953eb",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Unknown"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/marketing/list-builder/:recordId",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "f18a486c92505bc5960a1d7c94e38437",
+            "enabled": true
+          },
+          {
+            "ref": "86585c35a4cd50af061ccf596451c2ee",
+            "enabled": true
+          },
+          {
+            "ref": "40cf794aa63cf62c71af43c2963f6110",
+            "enabled": true
+          },
+          {
+            "ref": "a937698e7ed56375f3f693e330ba2ac2",
+            "enabled": true
+          },
+          {
+            "ref": "dec61f76a52df37d9481ea808a5a384d",
+            "enabled": true
+          },
+          {
+            "ref": "c944d0029365cc215394817693b953eb",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

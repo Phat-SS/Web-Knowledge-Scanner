@@ -1,0 +1,117 @@
+{
+  "route": "/reports/global-reports/global-campaign-count",
+  "openings": [],
+  "resolved": "/reports/global-reports/global-campaign-count",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:40:00.858Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Export CSV",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-col button.ant-btn-primary",
+          "id": "98876f6dbd81e19f84bde5ad",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Campaign Type",
+            "sortable": false
+          },
+          {
+            "name": "Adelaide MINI Garage",
+            "sortable": false
+          },
+          {
+            "name": "AdelaideBMW",
+            "sortable": false
+          },
+          {
+            "name": "Albany World of Cars",
+            "sortable": false
+          },
+          {
+            "name": "Astra Cilandak",
+            "sortable": false
+          },
+          {
+            "name": "Astra Cilandak (MINI )",
+            "sortable": false
+          },
+          {
+            "name": "Total",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Campaign Type",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body-inner table",
+          "id": "8bfb5557c66817d87f4efe74",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "route": "/reports/customer-recovery",
+  "observedAt": "2026-12-14T00:20:31.557Z",
+  "source": "/reports/customer-recovery",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "1111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 7,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 7,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/customer-recovery",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "d3ab114a9f2372093693812089adf221",
+            "enabled": true
+          },
+          {
+            "ref": "59dde083a117597444f11a3dd8dcb809",
+            "enabled": true
+          },
+          {
+            "ref": "7f9c3ee8746639aa07e043772fd6301b",
+            "enabled": true
+          },
+          {
+            "ref": "d73fbff0f2a7a31cdeddbf1d1da60c7c",
+            "enabled": true
+          },
+          {
+            "ref": "718783841af11a9c63ea7bbbb2788121",
+            "enabled": true
+          },
+          {
+            "ref": "cdb9e37e7bdc72a0450b94f3161b60db",
+            "enabled": true
+          },
+          {
+            "ref": "3fe6cd135eb62f4c9da0443faf3df123",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/customer-recovery",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "ef703bc98e984a28edfa4ff102f54305",
+            "enabled": true
+          },
+          {
+            "ref": "cb8ba55fc5b0774d1e79a4810e8f52fe",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

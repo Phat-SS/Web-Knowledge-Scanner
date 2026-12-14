@@ -1,0 +1,59 @@
+{
+  "route": "/reports/global-reports/agent-leaderboard-report",
+  "resolved": "/reports/global-reports/agent-leaderboard-report",
+  "observedAt": "2026-12-13T18:07:06.879Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 17,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 16,
+      "reachedEnd": true,
+      "steps": 3,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".dealer-select-input .ant-select-selector:visible",
+        "id": "8612cfc83f13b32e3c01f517",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "route": "/reports/global-reports/contact-centre-results",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": "button:has(> .anticon-filter)",
+        "id": "971a64e65ddc2c2ff08bf739",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "open",
+      "resolved": "/reports/global-reports/contact-centre-results",
+      "state": {
+        "observedAt": "2026-12-13T17:36:30.010Z",
+        "elements": [
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Export",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-space-item button",
+              "id": "abcf6e0beeb6265f663d5b45",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Filters",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "css",
+              "value": "button:has(> .anticon-filter)",
+              "id": "971a64e65ddc2c2ff08bf739",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Clear All",
+            "required": false,
+            "disabled": true,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Clear All",
+              "exact": true,
+              "id": "75c7c28f3890071b6aa64979",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "div",
+            "role": "div",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": "dropdown",
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": ""
+          },
+          {
+            "tag": "input",
+            "role": "combobox",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "search",
+            "placeholder": "",
+            "checked": false,
+            "readOnly": true
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Start date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "Start date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Start date",
+              "exact": true,
+              "id": "117a5f449273072f14d55dc5",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "End date",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "End date",
+            "checked": false,
+            "readOnly": true,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "End date",
+              "exact": true,
+              "id": "8db7f08ee572c5412b715156",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "button",
+            "role": "button",
+            "name": "Campaigns",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "button",
+            "placeholder": "",
+            "locator": {
+              "strategy": "role",
+              "role": "button",
+              "name": "Campaigns",
+              "exact": true,
+              "id": "e5797ba34a85d50018dcef0a",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Agent",
+                "sortable": false
+              },
+              {
+                "name": "SDR Bookings",
+                "sortable": false
+              },
+              {
+                "name": "SDR Bookings Conversion",
+                "sortable": false
+              },
+              {
+                "name": "SOR Bookings",
+                "sortable": false
+              },
+              {
+                "name": "SOR Bookings Conversion",
+                "sortable": false
+              },
+              {
+                "name": "CIR Bookings",
+                "sortable": false
+              },
+              {
+                "name": "CIR Bookings Conversion",
+                "sortable": false
+              },
+              {
+                "name": "Dials",
+                "sortable": false
+              },
+              {
+                "name": "Contacted",
+                "sortable": false
+              },
+              {
+                "name": "Contacted Conversion",
+                "sortable": false
+              },
+              {
+                "name": "Bookings",
+                "sortable": false
+              },
+              {
+                "name": "Target",
+                "sortable": false
+              },
+              {
+                "name": "Diff",
+                "sortable": false
+              },
+              {
+                "name": "Lost",
+                "sortable": false
+              }
+            ],
+            "rowCount": 0,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-body table",
+              "id": "0ce56ee8bc228573f78bfd52",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": [
+        "unresolved"
+      ]
+    }
+  ],
+  "resolved": "/reports/global-reports/contact-centre-results",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:36:29.759Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Export",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-space-item button",
+          "id": "abcf6e0beeb6265f663d5b45",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Filters",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-filter)",
+          "id": "971a64e65ddc2c2ff08bf739",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Agent",
+            "sortable": false
+          },
+          {
+            "name": "SDR Bookings",
+            "sortable": false
+          },
+          {
+            "name": "SDR Bookings Conversion",
+            "sortable": false
+          },
+          {
+            "name": "SOR Bookings",
+            "sortable": false
+          },
+          {
+            "name": "SOR Bookings Conversion",
+            "sortable": false
+          },
+          {
+            "name": "CIR Bookings",
+            "sortable": false
+          },
+          {
+            "name": "CIR Bookings Conversion",
+            "sortable": false
+          },
+          {
+            "name": "Dials",
+            "sortable": false
+          },
+          {
+            "name": "Contacted",
+            "sortable": false
+          },
+          {
+            "name": "Contacted Conversion",
+            "sortable": false
+          },
+          {
+            "name": "Bookings",
+            "sortable": false
+          },
+          {
+            "name": "Target",
+            "sortable": false
+          },
+          {
+            "name": "Diff",
+            "sortable": false
+          },
+          {
+            "name": "Lost",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

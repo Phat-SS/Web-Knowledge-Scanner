@@ -1,0 +1,35 @@
+{
+  "route": "/settings/organisation-settings/user-group-management/manage-groups",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/user-group-management/manage-groups",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:43:29.037Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add New Group",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-col button",
+          "id": "140b23b14558d16eaa893413",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}
