@@ -1,0 +1,63 @@
+# CRM-Dev (Adelaide Mini Garage) crawler config. No secrets here: credentials come from
+# WKS_EMAIL / WKS_PASSWORD (see crawler/Invoke-Crawl.ps1).
+scope: siliconstack-dev-adelaide
+app:
+  baseUrl: https://crm.siliconstack.com.au
+  startPath: /dashboard?view=lms
+  # Top-level areas observed in the existing atlas. Everything beneath is in scope.
+  allowedPathPrefixes:
+    - /dashboard
+    - /automations
+    - /call-centre
+    - /communication-hub
+    - /customers
+    - /lead-management
+    - /marketing
+    - /reports
+    - /review-management
+    - /settings
+    - /task-management
+    - /teleservice
+    - /setup-wizard
+    - /task-outcome
+    - /dealers-crc-dispositions
+  deniedPathPrefixes: [/logout, /auth/logout]
+  seedsFile: crm-dev.seeds.json
+  semanticQueryKeys: [view, tab, preset]
+  maxPerTemplate: 1
+auth:
+  loginPath: /auth/login
+  loginPathPrefixes: [/auth/]
+  steps:
+    - {action: fill, target: {placeholder: Enter your email}, value: "${env:WKS_EMAIL}"}
+    - {action: click, target: {role: button, name: Continue}}
+    - {action: fill, target: {css: "input[type=password]"}, value: "${env:WKS_PASSWORD}"}
+    - {action: click, target: {role: button, name: Login}}
+    - {action: antdSelect, target: {css: ".ant-select"}, value: Adelaide Mini Garage, onlyOnPath: "^/auth/select-organisation", optional: true}
+    - {action: click, target: {role: button, name: Next}, onlyOnPath: "^/auth/select-organisation", optional: true}
+  successMarker: aside.ant-layout-sider
+  loggedOutMarkers: ["input[type=password]"]
+  unauthorizedApiOrigins: [https://crm-api.siliconstack.com.au]
+  sessionStorageKeys: [crm_selectedOrgCode, crm_selectedOrg, crm_selectedOrgInfo]
+  loginTimeoutMs: 90000
+  maxLoginAttemptsInRow: 3
+  maxReloginsPerRun: 50
+limits:
+  maxPages: 400
+  maxDepth: 3
+  navigationTimeoutMs: 90000
+  pageBudgetMs: 240000
+  maxSelectsPerState: 40
+probe:
+  navigation: true
+  tabs: true
+  selects: true
+  dialogs: true
+  menus: true
+  optionLabels: true
+browser:
+  channel: chrome      # falls back to bundled chromium when Chrome is not installed
+  headless: true
+output:
+  dir: knowledge/siliconstack-dev-adelaide/kb
+  privateDir: .wks/private/crawler

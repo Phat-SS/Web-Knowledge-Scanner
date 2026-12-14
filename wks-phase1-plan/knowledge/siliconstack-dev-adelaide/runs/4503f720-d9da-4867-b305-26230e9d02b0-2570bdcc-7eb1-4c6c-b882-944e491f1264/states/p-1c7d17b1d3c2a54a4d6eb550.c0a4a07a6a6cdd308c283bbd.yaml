@@ -1,0 +1,278 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-1c7d17b1d3c2a54a4d6eb550
+stateId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd
+fingerprint: c0a4a07a6a6cdd308c283bbd
+revision: 1
+observedAt: 2026-12-09T04:23:46.538Z
+coverage: partial
+headings: []
+elements:
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.a8cdf088e8e95fe5e78d6545
+    semanticName: Save
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Save
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 20a295e00170c1ea90905785
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div > div > div:nth-of-type(2) > button
+        id: 20a295e00170c1ea90905785
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.43f2425bdb89211013c5311d
+    semanticName: Edit
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Edit
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: f53ecef5fac5873104f51209
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button
+        id: f53ecef5fac5873104f51209
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.2fab367c274ccdbeddb387d8
+    semanticName: Campaign Name
+    role: label
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Campaign Name
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 2b7a76f0080361a5bc53e8d0
+    locators:
+      - strategy: css
+        value: label[title="Campaign Name"]
+        id: 2b7a76f0080361a5bc53e8d0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.e4449c5eefba5dd773cb5c8d
+    semanticName: Email
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Email
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8e5e7f3fb5fe3a79b3bb3726
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1)
+        id: 8e5e7f3fb5fe3a79b3bb3726
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.f004e7aa9c8c3b157ec41fc5
+    semanticName: save
+    role: label
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: save
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e2b91855d324fbb698c256cd
+    locators:
+      - strategy: css
+        value: div:nth-of-type(133) > label
+        id: e2b91855d324fbb698c256cd
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.e5d258a60a4b011003c57eb8
+    semanticName: save
+    role: checkbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: save
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: false
+    xpath: null
+    preferredLocatorId: 086c8ec58bff2668d90061d7
+    locators:
+      - strategy: css
+        value: div:nth-of-type(133) > label > span:nth-of-type(1) > input
+        id: 086c8ec58bff2668d90061d7
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.f284869760ac3db0a9f801d1
+    semanticName: Close
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Close
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: da22d40fb42fd0190936bdb2
+    locators:
+      - strategy: css
+        value: div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button
+        id: da22d40fb42fd0190936bdb2
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.1eb494c8850e0d99fa48fd95
+    semanticName: Notes (0)
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Notes (0)
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e20b949497739abffb858e0a
+    locators:
+      - strategy: css
+        value: div:nth-of-type(4) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)
+        id: e20b949497739abffb858e0a
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.fcde8e7ed52112af05e0b224
+    semanticName: Email
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Email
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 5c58f8a338583c7e520fa31e
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div
+        id: 5c58f8a338583c7e520fa31e
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+components:
+  - type: tabs
+    elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.1eb494c8850e0d99fa48fd95
+    coverage: partial
+  - type: tabs
+    elementId: p-1c7d17b1d3c2a54a4d6eb550.c0a4a07a6a6cdd308c283bbd.fcde8e7ed52112af05e0b224
+    coverage: partial

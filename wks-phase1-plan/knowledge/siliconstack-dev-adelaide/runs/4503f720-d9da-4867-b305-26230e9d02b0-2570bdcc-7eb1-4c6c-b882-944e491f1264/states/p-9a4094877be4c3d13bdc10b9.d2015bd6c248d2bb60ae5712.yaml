@@ -1,0 +1,226 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-9a4094877be4c3d13bdc10b9
+stateId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712
+fingerprint: d2015bd6c248d2bb60ae5712
+revision: 1
+observedAt: 2026-12-09T04:23:46.538Z
+coverage: partial
+headings: []
+elements:
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.0f75071bbc7a97f515a672b5
+    semanticName: Overview
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Overview
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e1e23aa3e8ec4a1d1bd98251
+    locators:
+      - strategy: css
+        value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)
+        id: e1e23aa3e8ec4a1d1bd98251
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.10b40fc406edf270f1b9348a
+    semanticName: Details
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Details
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: abdb06c6126f14cffbfdf910
+    locators:
+      - strategy: css
+        value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)
+        id: abdb06c6126f14cffbfdf910
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.68ed9a31e35670511e49a54f
+    semanticName: History
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: History
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 4db3462b1c757f649365d572
+    locators:
+      - strategy: css
+        value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)
+        id: 4db3462b1c757f649365d572
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.9b66381feccf774fa9b534e3
+    semanticName: Vehicles
+    role: tab
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Vehicles
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 71a98f95bc11173dac8449e0
+    locators:
+      - strategy: css
+        value: main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)
+        id: 71a98f95bc11173dac8449e0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.81c86b716f678af36fe39504
+    semanticName: Add Vehicle
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Add Vehicle
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 3af6d8958fa31431c3329988
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > button
+        id: 3af6d8958fa31431c3329988
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.0a8c291ddc497b01a2cc4a70
+    semanticName: Search
+    role: textbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Search
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: fcbd6a50f3f46335782cd691
+    locators:
+      - strategy: css
+        value: input[placeholder="Search"]
+        id: fcbd6a50f3f46335782cd691
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.1a3754362796be12171be555
+    semanticName: Clear Filter
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: unknown
+      observedLabel: Clear Filter
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: false
+    xpath: null
+    preferredLocatorId: c41a19a53ce9d8cc6baf0b4f
+    locators:
+      - strategy: css
+        value: div:nth-of-type(4) > div > div > button
+        id: c41a19a53ce9d8cc6baf0b4f
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+components:
+  - type: tabs
+    elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.0f75071bbc7a97f515a672b5
+    coverage: partial
+  - type: tabs
+    elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.10b40fc406edf270f1b9348a
+    coverage: partial
+  - type: tabs
+    elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.68ed9a31e35670511e49a54f
+    coverage: partial
+  - type: tabs
+    elementId: p-9a4094877be4c3d13bdc10b9.d2015bd6c248d2bb60ae5712.9b66381feccf774fa9b534e3
+    coverage: partial

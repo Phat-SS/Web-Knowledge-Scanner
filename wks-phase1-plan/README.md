@@ -2,6 +2,10 @@
 
 **Mục tiêu:** scan ứng dụng web đã login, khám phá URL/state có thể truy cập an toàn, lưu Knowledge Base YAML chuẩn cho bot và code. Package TypeScript nằm ở src/, các gate đã chạy và giới hạn nằm ở progress.md.
 
+## Crawler tự đăng nhập lại và sinh KB cho AI viết test
+
+Xem [crawler/README.md](crawler/README.md) và [đánh giá mức sẵn sàng](docs/07_READINESS_ASSESSMENT.md). Chạy `./crawler/Invoke-Crawl.ps1` từ thư mục này.
+
 ## Chạy scanner
 
 Dùng Node 22.16 trở lên. Tạo config/scanner.local.yaml từ config/scanner.example.yaml. Điền origin, route, seed, scope tài khoản và các marker của ứng dụng. Đặt followDiscoveredRoutes và exploreActions theo phạm vi được duyệt. Thực hiện các lệnh từ thư mục chứa package.json.

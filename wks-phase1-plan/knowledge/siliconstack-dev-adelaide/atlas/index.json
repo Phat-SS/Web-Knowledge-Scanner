@@ -1,0 +1,409 @@
+{
+  "organisation": "Adelaide Mini Garage",
+  "sections": [
+    {
+      "order": 1,
+      "name": "Login",
+      "urls": [
+        "https://crm.siliconstack.com.au/auth/login"
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Dashboard",
+      "urls": [
+        "https://crm.siliconstack.com.au/dashboard",
+        "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-overall-report",
+        "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-allocation",
+        "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard"
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Communication Hub",
+      "urls": [
+        "https://crm.siliconstack.com.au/communication-hub"
+      ]
+    },
+    {
+      "order": 4,
+      "name": "Customer Search",
+      "urls": [
+        "https://crm.siliconstack.com.au/customers/customer-list"
+      ]
+    },
+    {
+      "order": 5,
+      "name": "Transient Customer",
+      "urls": [
+        "https://crm.siliconstack.com.au/customers/transient-customer"
+      ]
+    },
+    {
+      "order": 6,
+      "name": "Campaign Gallery",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/campaign-gallery"
+      ]
+    },
+    {
+      "order": 7,
+      "name": "Campaign Manager",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/campaign-manager"
+      ]
+    },
+    {
+      "order": 8,
+      "name": "Campaign Calendar",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/campaign-calendar"
+      ]
+    },
+    {
+      "order": 9,
+      "name": "Campaign Pipeline",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/campaign-pipeline"
+      ]
+    },
+    {
+      "order": 10,
+      "name": "List Builder",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/list-builder"
+      ]
+    },
+    {
+      "order": 11,
+      "name": "Templates",
+      "urls": [
+        "https://crm.siliconstack.com.au/marketing/templates"
+      ]
+    },
+    {
+      "order": 12,
+      "name": "Automation / Touchpoints",
+      "urls": [
+        "https://crm.siliconstack.com.au/automations/touchpoints"
+      ]
+    },
+    {
+      "order": 13,
+      "name": "Leads",
+      "urls": [
+        "https://crm.siliconstack.com.au/lead-management"
+      ]
+    },
+    {
+      "order": 14,
+      "name": "Teleservice / Ticket Review",
+      "urls": [
+        "https://crm.siliconstack.com.au/teleservice/ticket-review"
+      ]
+    },
+    {
+      "order": 15,
+      "name": "Teleservice Report",
+      "urls": [
+        "https://crm.siliconstack.com.au/teleservice/teleservice-report"
+      ]
+    },
+    {
+      "order": 16,
+      "name": "Task Management",
+      "urls": [
+        "https://crm.siliconstack.com.au/task-management"
+      ]
+    },
+    {
+      "order": 17,
+      "name": "Review Management",
+      "urls": [
+        "https://crm.siliconstack.com.au/review-management"
+      ]
+    },
+    {
+      "order": 18,
+      "name": "Organisation Report",
+      "urls": [
+        "https://crm.siliconstack.com.au/reports/organisation-reports"
+      ]
+    },
+    {
+      "order": 19,
+      "name": "Global Reports",
+      "urls": [
+        "https://crm.siliconstack.com.au/reports/global-reports"
+      ]
+    },
+    {
+      "order": 20,
+      "name": "Call Centre",
+      "urls": [
+        "https://crm.siliconstack.com.au/call-centre"
+      ]
+    },
+    {
+      "order": 21,
+      "name": "Organisation Settings",
+      "urls": [
+        "https://crm.siliconstack.com.au/settings/organisation-settings"
+      ]
+    },
+    {
+      "order": 22,
+      "name": "Global Settings",
+      "urls": [
+        "https://crm.siliconstack.com.au/settings/global-settings"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "section": 2,
+      "label": "Dashboard",
+      "url": "https://crm.siliconstack.com.au/dashboard",
+      "file": "02-0.json",
+      "states": 3,
+      "actions": 3,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 2,
+      "label": "Dashboard",
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-overall-report",
+      "file": "02-1.json",
+      "states": 3,
+      "actions": 3,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 2,
+      "label": "Dashboard",
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-allocation",
+      "file": "02-2.json",
+      "states": 3,
+      "actions": 3,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 2,
+      "label": "Dashboard",
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard",
+      "file": "02-3.json",
+      "states": 3,
+      "actions": 4,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 3,
+      "label": "Communication Hub",
+      "url": "https://crm.siliconstack.com.au/communication-hub",
+      "file": "03-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": [],
+      "conversationDetailFile": "communication-hub.json"
+    },
+    {
+      "section": 4,
+      "label": "Customer Search",
+      "url": "https://crm.siliconstack.com.au/customers/customer-list",
+      "file": "04-0.json",
+      "states": 1,
+      "actions": 1,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 5,
+      "label": "Transient Customer",
+      "url": "https://crm.siliconstack.com.au/customers/transient-customer",
+      "file": "05-0.json",
+      "states": 1,
+      "actions": 1,
+      "popups": 0,
+      "issues": [],
+      "recordEvidence": "transient-customer.json"
+    },
+    {
+      "section": 6,
+      "label": "Campaign Gallery",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "file": "06-0.json",
+      "states": 3,
+      "actions": 5,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 7,
+      "label": "Campaign Manager",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "file": "07-0.json",
+      "states": 1,
+      "actions": 5,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 8,
+      "label": "Campaign Calendar",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-calendar",
+      "file": "08-0.json",
+      "states": 1,
+      "actions": 3,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 9,
+      "label": "Campaign Pipeline",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "file": "09-0.json",
+      "states": 1,
+      "actions": 6,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 10,
+      "label": "List Builder",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "file": "10-0.json",
+      "states": 1,
+      "actions": 7,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 11,
+      "label": "Templates",
+      "url": "https://crm.siliconstack.com.au/marketing/templates",
+      "file": "11-0.json",
+      "states": 3,
+      "actions": 5,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 12,
+      "label": "Automation / Touchpoints",
+      "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "file": "12-0.json",
+      "states": 1,
+      "actions": 2,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 13,
+      "label": "Leads",
+      "url": "https://crm.siliconstack.com.au/lead-management",
+      "file": "13-0.json",
+      "states": 1,
+      "actions": 1,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 14,
+      "label": "Teleservice / Ticket Review",
+      "url": "https://crm.siliconstack.com.au/teleservice/ticket-review",
+      "file": "14-0.json",
+      "states": 5,
+      "actions": 4,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 15,
+      "label": "Teleservice Report",
+      "url": "https://crm.siliconstack.com.au/teleservice/teleservice-report",
+      "file": "15-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 16,
+      "label": "Task Management",
+      "url": "https://crm.siliconstack.com.au/task-management",
+      "file": "16-0.json",
+      "states": 3,
+      "actions": 3,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 17,
+      "label": "Review Management",
+      "url": "https://crm.siliconstack.com.au/review-management",
+      "file": "17-0.json",
+      "states": 0,
+      "actions": 0,
+      "popups": 0,
+      "issues": [
+        "redirect_to_/review-management/start-connecting"
+      ]
+    },
+    {
+      "section": 18,
+      "label": "Organisation Report",
+      "url": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "file": "18-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 19,
+      "label": "Global Reports",
+      "url": "https://crm.siliconstack.com.au/reports/global-reports",
+      "file": "19-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 20,
+      "label": "Call Centre",
+      "url": "https://crm.siliconstack.com.au/call-centre",
+      "file": "20-0.json",
+      "states": 2,
+      "actions": 2,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 21,
+      "label": "Organisation Settings",
+      "url": "https://crm.siliconstack.com.au/settings/organisation-settings",
+      "file": "21-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": []
+    },
+    {
+      "section": 22,
+      "label": "Global Settings",
+      "url": "https://crm.siliconstack.com.au/settings/global-settings",
+      "file": "22-0.json",
+      "states": 1,
+      "actions": 0,
+      "popups": 0,
+      "issues": []
+    }
+  ],
+  "recordFollowup": "record-followup.json"
+}

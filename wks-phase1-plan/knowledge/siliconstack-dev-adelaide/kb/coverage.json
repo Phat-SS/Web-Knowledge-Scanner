@@ -1,0 +1,2365 @@
+{
+ "verdict": "NOT_READY",
+ "blockers": [
+  "only 76.9% of addressable interactive elements (excluding 917 repeated list items) have a stable verified locator (need >= 90%)",
+  "dropdown options captured for 63.7% of selects (need >= 80%)"
+ ],
+ "metrics": {
+  "pagesScanned": 187,
+  "pagesPartial": 62,
+  "pagesFailed": 0,
+  "pagesSkippedTemplates": 11,
+  "queueRemaining": 0,
+  "interactiveElements": 4112,
+  "verifiedElements": 2599,
+  "stableVerifiedElements": 2456,
+  "stableRatePct": 59.7,
+  "repeatedListItems": 917,
+  "addressableElements": 3195,
+  "stableRateAddressablePct": 76.9,
+  "unresolvedInteractive": 1513,
+  "needsTestId": 619,
+  "formFields": 2129,
+  "selects": 270,
+  "selectsWithOptionsPct": 63.7,
+  "dialogsCaptured": 28,
+  "tabStatesCaptured": 49,
+  "tables": 156,
+  "apiEndpoints": 292,
+  "navItems": 27,
+  "navResolvedPct": 100,
+  "relogins": 3
+ },
+ "failed": {},
+ "skipped": {
+  "/automations/touchpoints/22442": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/17184": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/21097": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/18808": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/22368": "template:/automations/touchpoints/{n}",
+  "/automations/touchpoints/21238": "template:/automations/touchpoints/{n}",
+  "/marketing/templates/whats-app/3057": "template:/marketing/templates/whats-app/{n}",
+  "/marketing/templates/email/3050": "template:/marketing/templates/email/{n}",
+  "/marketing/templates/email/3049": "template:/marketing/templates/email/{n}",
+  "/marketing/list-builder/25013": "template:/marketing/list-builder/{n}",
+  "/404": "redirect-out-of-scope"
+ },
+ "unresolvedByPage": [
+  {
+   "id": "settings_global_settings_organisation_groups_90",
+   "route": "/settings/global-settings/organisation-groups/90",
+   "unverified": [
+    "textbox:search_here@card",
+    "checkbox:input@card",
+    "checkbox:input@card#2",
+    "checkbox:input@card#3",
+    "checkbox:input@card#4",
+    "checkbox:input@card#5",
+    "checkbox:input@card#6",
+    "checkbox:input@card#7",
+    "checkbox:input@card#8",
+    "checkbox:input@card#9",
+    "checkbox:input@card#10",
+    "checkbox:input@card#11",
+    "checkbox:input@card#12",
+    "checkbox:input@card#13",
+    "checkbox:input@card#14",
+    "checkbox:input@card#15",
+    "checkbox:input@card#16",
+    "checkbox:input@card#17",
+    "checkbox:input@card#18",
+    "checkbox:input@card#19",
+    "checkbox:input@card#20",
+    "checkbox:input@card#21",
+    "checkbox:input@card#22",
+    "checkbox:input@card#23",
+    "checkbox:input@card#24",
+    "checkbox:input@card#25",
+    "checkbox:input@card#26",
+    "checkbox:input@card#27",
+    "checkbox:input@card#28",
+    "checkbox:input@card#29",
+    "checkbox:input@card#30",
+    "checkbox:input@card#31",
+    "checkbox:input@card#32",
+    "checkbox:input@card#33",
+    "checkbox:input@card#34",
+    "checkbox:input@card#35",
+    "checkbox:input@card#36",
+    "checkbox:input@card#37",
+    "checkbox:input@card#38",
+    "checkbox:input@card#39",
+    "checkbox:input@card#40",
+    "checkbox:input@card#41",
+    "checkbox:input@card#42",
+    "checkbox:input@card#43",
+    "checkbox:input@card#44",
+    "checkbox:input@card#45",
+    "checkbox:input@card#46",
+    "checkbox:input@card#47",
+    "checkbox:input@card#48",
+    "checkbox:input@card#49",
+    "checkbox:input@card#50",
+    "checkbox:input@card#51",
+    "checkbox:input@card#52",
+    "checkbox:input@card#53",
+    "checkbox:input@card#54",
+    "checkbox:input@card#55",
+    "checkbox:input@card#56",
+    "checkbox:input@card#57",
+    "checkbox:input@card#58",
+    "checkbox:input@card#59",
+    "checkbox:input@card#60",
+    "checkbox:input@card#61",
+    "checkbox:input@card#62",
+    "checkbox:input@card#63",
+    "checkbox:input@card#64",
+    "checkbox:input@card#65",
+    "checkbox:input@card#66",
+    "checkbox:input@card#67",
+    "checkbox:input@card#68",
+    "checkbox:input@card#69",
+    "checkbox:input@card#70",
+    "checkbox:input@card#71",
+    "checkbox:input@card#72",
+    "checkbox:input@card#73",
+    "checkbox:input@card#74",
+    "checkbox:input@card#75",
+    "checkbox:input@card#76",
+    "checkbox:input@card#77",
+    "checkbox:input@card#78",
+    "checkbox:input@card#79",
+    "checkbox:input@card#80",
+    "checkbox:input@card#81",
+    "checkbox:input@card#82",
+    "checkbox:input@card#83",
+    "checkbox:input@card#84",
+    "checkbox:input@card#85",
+    "checkbox:input@card#86",
+    "checkbox:input@card#87",
+    "checkbox:input@card#88",
+    "checkbox:input@card#89",
+    "checkbox:input@card#90",
+    "checkbox:input@card#91",
+    "checkbox:input@card#92",
+    "checkbox:input@card#93",
+    "checkbox:input@card#94",
+    "checkbox:input@card#95",
+    "checkbox:input@card#96",
+    "checkbox:input@card#97",
+    "checkbox:input@card#98",
+    "checkbox:input@card#99",
+    "checkbox:input@card#100",
+    "checkbox:input@card#101",
+    "checkbox:input@card#102",
+    "checkbox:input@card#103",
+    "checkbox:input@card#104",
+    "checkbox:input@card#105",
+    "checkbox:input@card#106",
+    "checkbox:input@card#107",
+    "checkbox:input@card#108",
+    "checkbox:input@card#109",
+    "checkbox:input@card#110",
+    "checkbox:input@card#111",
+    "checkbox:input@card#112",
+    "checkbox:input@card#113",
+    "checkbox:input@card#114",
+    "checkbox:input@card#115",
+    "checkbox:input@card#116",
+    "checkbox:input@card#117",
+    "checkbox:input@card#118",
+    "checkbox:input@card#119",
+    "checkbox:input@card#120",
+    "checkbox:input@card#121",
+    "checkbox:input@card#122",
+    "checkbox:input@card#123",
+    "checkbox:input@card#124",
+    "checkbox:input@card#125",
+    "checkbox:input@card#126",
+    "checkbox:input@card#127",
+    "checkbox:input@card#128",
+    "checkbox:input@card#129",
+    "checkbox:input@card#130",
+    "checkbox:input@card#131",
+    "checkbox:input@card#132",
+    "checkbox:input@card#133",
+    "checkbox:input@card#134",
+    "checkbox:input@card#135",
+    "checkbox:input@card#136",
+    "checkbox:input@card#137",
+    "checkbox:input@card#138",
+    "checkbox:input@card#139",
+    "checkbox:input@card#140",
+    "checkbox:input@card#141",
+    "checkbox:input@card#142",
+    "checkbox:input@card#143",
+    "checkbox:input@card#144",
+    "checkbox:input@card#145",
+    "checkbox:input@card#146",
+    "checkbox:input@card#147",
+    "checkbox:input@card#148",
+    "checkbox:input@card#149",
+    "checkbox:input@card#150",
+    "checkbox:input@card#151",
+    "checkbox:input@card#152",
+    "checkbox:input@card#153",
+    "checkbox:input@card#154",
+    "checkbox:input@card#155",
+    "checkbox:input@card#156",
+    "checkbox:input@card#157",
+    "checkbox:input@card#158",
+    "checkbox:input@card#159",
+    "checkbox:input@card#160",
+    "checkbox:input@card#161",
+    "checkbox:input@card#162",
+    "checkbox:input@card#163",
+    "checkbox:input@card#164",
+    "checkbox:input@card#165",
+    "checkbox:input@card#166",
+    "checkbox:input@card#167",
+    "checkbox:input@card#168",
+    "checkbox:input@card#169",
+    "checkbox:input@card#170",
+    "checkbox:input@card#171",
+    "checkbox:input@card#172",
+    "checkbox:input@card#173",
+    "checkbox:input@card#174",
+    "checkbox:input@card#175",
+    "checkbox:input@card#176",
+    "checkbox:input@card#177",
+    "checkbox:input@card#178",
+    "checkbox:input@card#179",
+    "checkbox:input@card#180",
+    "checkbox:input@card#181",
+    "checkbox:input@card#182",
+    "checkbox:input@card#183",
+    "checkbox:input@card#184",
+    "checkbox:input@card#185",
+    "checkbox:input@card#186",
+    "checkbox:input@card#187",
+    "checkbox:input@card#188",
+    "checkbox:input@card#189",
+    "checkbox:input@card#190",
+    "checkbox:input@card#191",
+    "checkbox:input@card#192",
+    "checkbox:input@card#193",
+    "checkbox:input@card#194",
+    "checkbox:input@card#195",
+    "checkbox:input@card#196",
+    "checkbox:input@card#197",
+    "checkbox:input@card#198",
+    "checkbox:input@card#199",
+    "checkbox:input@card#200",
+    "checkbox:input@card#201",
+    "checkbox:input@card#202",
+    "checkbox:input@card#203",
+    "checkbox:input@card#204",
+    "checkbox:input@card#205",
+    "checkbox:input@card#206",
+    "checkbox:input@card#207",
+    "checkbox:input@card#208",
+    "checkbox:input@card#209",
+    "checkbox:input@card#210",
+    "checkbox:input@card#211",
+    "checkbox:input@card#212",
+    "checkbox:input@card#213",
+    "checkbox:input@card#214",
+    "checkbox:input@card#215",
+    "checkbox:input@card#216",
+    "checkbox:input@card#217",
+    "checkbox:input@card#218",
+    "checkbox:input@card#219",
+    "checkbox:input@card#220",
+    "checkbox:input@card#221",
+    "checkbox:input@card#222",
+    "checkbox:input@card#223",
+    "checkbox:input@card#224",
+    "checkbox:input@card#225",
+    "checkbox:input@card#226",
+    "checkbox:input@card#227",
+    "checkbox:input@card#228",
+    "checkbox:input@card#229",
+    "checkbox:input@card#230",
+    "checkbox:input@card#231",
+    "checkbox:input@card#232",
+    "checkbox:input@card#233",
+    "checkbox:input@card#234",
+    "checkbox:input@card#235",
+    "checkbox:input@card#236",
+    "checkbox:input@card#237",
+    "checkbox:input@card#238",
+    "checkbox:input@card#239",
+    "checkbox:input@card#240",
+    "checkbox:input@card#241",
+    "checkbox:input@card#242",
+    "checkbox:input@card#243",
+    "checkbox:input@card#244",
+    "checkbox:input@card#245",
+    "checkbox:input@card#246",
+    "checkbox:input@card#247",
+    "checkbox:input@card#248",
+    "checkbox:input@card#249",
+    "checkbox:input@card#250",
+    "checkbox:input@card#251",
+    "checkbox:input@card#252",
+    "checkbox:input@card#253",
+    "checkbox:input@card#254",
+    "checkbox:input@card#255",
+    "checkbox:input@card#256",
+    "checkbox:input@card#257",
+    "checkbox:input@card#258",
+    "checkbox:input@card#259",
+    "checkbox:input@card#260",
+    "checkbox:input@card#261",
+    "checkbox:input@card#262",
+    "checkbox:input@card#263",
+    "checkbox:input@card#264",
+    "checkbox:input@card#265",
+    "checkbox:input@card#266",
+    "checkbox:input@card#267",
+    "checkbox:input@card#268",
+    "checkbox:input@card#269",
+    "checkbox:input@card#270",
+    "checkbox:input@card#271",
+    "checkbox:input@card#272",
+    "checkbox:input@card#273",
+    "checkbox:input@card#274",
+    "checkbox:input@card#275",
+    "checkbox:input@card#276",
+    "checkbox:input@card#277",
+    "checkbox:input@card#278",
+    "checkbox:input@card#279",
+    "checkbox:input@card#280",
+    "checkbox:input@card#281",
+    "checkbox:input@card#282",
+    "checkbox:input@card#283",
+    "checkbox:input@card#284",
+    "checkbox:input@card#285",
+    "checkbox:input@card#286",
+    "checkbox:input@card#287",
+    "checkbox:input@card#288",
+    "checkbox:input@card#289",
+    "checkbox:input@card#290",
+    "checkbox:input@card#291",
+    "checkbox:input@card#292",
+    "checkbox:input@card#293",
+    "checkbox:input@card#294",
+    "checkbox:input@card#295",
+    "checkbox:input@card#296",
+    "checkbox:input@card#297",
+    "checkbox:input@card#298",
+    "checkbox:input@card#299",
+    "checkbox:input@card#300",
+    "checkbox:input@card#301",
+    "checkbox:input@card#302",
+    "checkbox:input@card#303",
+    "checkbox:input@card#304",
+    "checkbox:input@card#305",
+    "button:right@card",
+    "textbox:search_here@card#2",
+    "checkbox:input@card#306"
+   ]
+  },
+  {
+   "id": "settings_global_settings_organisation_groups_add",
+   "route": "/settings/global-settings/organisation-groups/add",
+   "unverified": [
+    "textbox:search_here@card",
+    "checkbox:input@card",
+    "checkbox:input@card#2",
+    "checkbox:input@card#3",
+    "checkbox:input@card#4",
+    "checkbox:input@card#5",
+    "checkbox:input@card#6",
+    "checkbox:input@card#7",
+    "checkbox:input@card#8",
+    "checkbox:input@card#9",
+    "checkbox:input@card#10",
+    "checkbox:input@card#11",
+    "checkbox:input@card#12",
+    "checkbox:input@card#13",
+    "checkbox:input@card#14",
+    "checkbox:input@card#15",
+    "checkbox:input@card#16",
+    "checkbox:input@card#17",
+    "checkbox:input@card#18",
+    "checkbox:input@card#19",
+    "checkbox:input@card#20",
+    "checkbox:input@card#21",
+    "checkbox:input@card#22",
+    "checkbox:input@card#23",
+    "checkbox:input@card#24",
+    "checkbox:input@card#25",
+    "checkbox:input@card#26",
+    "checkbox:input@card#27",
+    "checkbox:input@card#28",
+    "checkbox:input@card#29",
+    "checkbox:input@card#30",
+    "checkbox:input@card#31",
+    "checkbox:input@card#32",
+    "checkbox:input@card#33",
+    "checkbox:input@card#34",
+    "checkbox:input@card#35",
+    "checkbox:input@card#36",
+    "checkbox:input@card#37",
+    "checkbox:input@card#38",
+    "checkbox:input@card#39",
+    "checkbox:input@card#40",
+    "checkbox:input@card#41",
+    "checkbox:input@card#42",
+    "checkbox:input@card#43",
+    "checkbox:input@card#44",
+    "checkbox:input@card#45",
+    "checkbox:input@card#46",
+    "checkbox:input@card#47",
+    "checkbox:input@card#48",
+    "checkbox:input@card#49",
+    "checkbox:input@card#50",
+    "checkbox:input@card#51",
+    "checkbox:input@card#52",
+    "checkbox:input@card#53",
+    "checkbox:input@card#54",
+    "checkbox:input@card#55",
+    "checkbox:input@card#56",
+    "checkbox:input@card#57",
+    "checkbox:input@card#58",
+    "checkbox:input@card#59",
+    "checkbox:input@card#60",
+    "checkbox:input@card#61",
+    "checkbox:input@card#62",
+    "checkbox:input@card#63",
+    "checkbox:input@card#64",
+    "checkbox:input@card#65",
+    "checkbox:input@card#66",
+    "checkbox:input@card#67",
+    "checkbox:input@card#68",
+    "checkbox:input@card#69",
+    "checkbox:input@card#70",
+    "checkbox:input@card#71",
+    "checkbox:input@card#72",
+    "checkbox:input@card#73",
+    "checkbox:input@card#74",
+    "checkbox:input@card#75",
+    "checkbox:input@card#76",
+    "checkbox:input@card#77",
+    "checkbox:input@card#78",
+    "checkbox:input@card#79",
+    "checkbox:input@card#80",
+    "checkbox:input@card#81",
+    "checkbox:input@card#82",
+    "checkbox:input@card#83",
+    "checkbox:input@card#84",
+    "checkbox:input@card#85",
+    "checkbox:input@card#86",
+    "checkbox:input@card#87",
+    "checkbox:input@card#88",
+    "checkbox:input@card#89",
+    "checkbox:input@card#90",
+    "checkbox:input@card#91",
+    "checkbox:input@card#92",
+    "checkbox:input@card#93",
+    "checkbox:input@card#94",
+    "checkbox:input@card#95",
+    "checkbox:input@card#96",
+    "checkbox:input@card#97",
+    "checkbox:input@card#98",
+    "checkbox:input@card#99",
+    "checkbox:input@card#100",
+    "checkbox:input@card#101",
+    "checkbox:input@card#102",
+    "checkbox:input@card#103",
+    "checkbox:input@card#104",
+    "checkbox:input@card#105",
+    "checkbox:input@card#106",
+    "checkbox:input@card#107",
+    "checkbox:input@card#108",
+    "checkbox:input@card#109",
+    "checkbox:input@card#110",
+    "checkbox:input@card#111",
+    "checkbox:input@card#112",
+    "checkbox:input@card#113",
+    "checkbox:input@card#114",
+    "checkbox:input@card#115",
+    "checkbox:input@card#116",
+    "checkbox:input@card#117",
+    "checkbox:input@card#118",
+    "checkbox:input@card#119",
+    "checkbox:input@card#120",
+    "checkbox:input@card#121",
+    "checkbox:input@card#122",
+    "checkbox:input@card#123",
+    "checkbox:input@card#124",
+    "checkbox:input@card#125",
+    "checkbox:input@card#126",
+    "checkbox:input@card#127",
+    "checkbox:input@card#128",
+    "checkbox:input@card#129",
+    "checkbox:input@card#130",
+    "checkbox:input@card#131",
+    "checkbox:input@card#132",
+    "checkbox:input@card#133",
+    "checkbox:input@card#134",
+    "checkbox:input@card#135",
+    "checkbox:input@card#136",
+    "checkbox:input@card#137",
+    "checkbox:input@card#138",
+    "checkbox:input@card#139",
+    "checkbox:input@card#140",
+    "checkbox:input@card#141",
+    "checkbox:input@card#142",
+    "checkbox:input@card#143",
+    "checkbox:input@card#144",
+    "checkbox:input@card#145",
+    "checkbox:input@card#146",
+    "checkbox:input@card#147",
+    "checkbox:input@card#148",
+    "checkbox:input@card#149",
+    "checkbox:input@card#150",
+    "checkbox:input@card#151",
+    "checkbox:input@card#152",
+    "checkbox:input@card#153",
+    "checkbox:input@card#154",
+    "checkbox:input@card#155",
+    "checkbox:input@card#156",
+    "checkbox:input@card#157",
+    "checkbox:input@card#158",
+    "checkbox:input@card#159",
+    "checkbox:input@card#160",
+    "checkbox:input@card#161",
+    "checkbox:input@card#162",
+    "checkbox:input@card#163",
+    "checkbox:input@card#164",
+    "checkbox:input@card#165",
+    "checkbox:input@card#166",
+    "checkbox:input@card#167",
+    "checkbox:input@card#168",
+    "checkbox:input@card#169",
+    "checkbox:input@card#170",
+    "checkbox:input@card#171",
+    "checkbox:input@card#172",
+    "checkbox:input@card#173",
+    "checkbox:input@card#174",
+    "checkbox:input@card#175",
+    "checkbox:input@card#176",
+    "checkbox:input@card#177",
+    "checkbox:input@card#178",
+    "checkbox:input@card#179",
+    "checkbox:input@card#180",
+    "checkbox:input@card#181",
+    "checkbox:input@card#182",
+    "checkbox:input@card#183",
+    "checkbox:input@card#184",
+    "checkbox:input@card#185",
+    "checkbox:input@card#186",
+    "checkbox:input@card#187",
+    "checkbox:input@card#188",
+    "checkbox:input@card#189",
+    "checkbox:input@card#190",
+    "checkbox:input@card#191",
+    "checkbox:input@card#192",
+    "checkbox:input@card#193",
+    "checkbox:input@card#194",
+    "checkbox:input@card#195",
+    "checkbox:input@card#196",
+    "checkbox:input@card#197",
+    "checkbox:input@card#198",
+    "checkbox:input@card#199",
+    "checkbox:input@card#200",
+    "checkbox:input@card#201",
+    "checkbox:input@card#202",
+    "checkbox:input@card#203",
+    "checkbox:input@card#204",
+    "checkbox:input@card#205",
+    "checkbox:input@card#206",
+    "checkbox:input@card#207",
+    "checkbox:input@card#208",
+    "checkbox:input@card#209",
+    "checkbox:input@card#210",
+    "checkbox:input@card#211",
+    "checkbox:input@card#212",
+    "checkbox:input@card#213",
+    "checkbox:input@card#214",
+    "checkbox:input@card#215",
+    "checkbox:input@card#216",
+    "checkbox:input@card#217",
+    "checkbox:input@card#218",
+    "checkbox:input@card#219",
+    "checkbox:input@card#220",
+    "checkbox:input@card#221",
+    "checkbox:input@card#222",
+    "checkbox:input@card#223",
+    "checkbox:input@card#224",
+    "checkbox:input@card#225",
+    "checkbox:input@card#226",
+    "checkbox:input@card#227",
+    "checkbox:input@card#228",
+    "checkbox:input@card#229",
+    "checkbox:input@card#230",
+    "checkbox:input@card#231",
+    "checkbox:input@card#232",
+    "checkbox:input@card#233",
+    "checkbox:input@card#234",
+    "checkbox:input@card#235",
+    "checkbox:input@card#236",
+    "checkbox:input@card#237",
+    "checkbox:input@card#238",
+    "checkbox:input@card#239",
+    "checkbox:input@card#240",
+    "checkbox:input@card#241",
+    "checkbox:input@card#242",
+    "checkbox:input@card#243",
+    "checkbox:input@card#244",
+    "checkbox:input@card#245",
+    "checkbox:input@card#246",
+    "checkbox:input@card#247",
+    "checkbox:input@card#248",
+    "checkbox:input@card#249",
+    "checkbox:input@card#250",
+    "checkbox:input@card#251",
+    "checkbox:input@card#252",
+    "checkbox:input@card#253",
+    "checkbox:input@card#254",
+    "checkbox:input@card#255",
+    "checkbox:input@card#256",
+    "checkbox:input@card#257",
+    "checkbox:input@card#258",
+    "checkbox:input@card#259",
+    "checkbox:input@card#260",
+    "checkbox:input@card#261",
+    "checkbox:input@card#262",
+    "checkbox:input@card#263",
+    "checkbox:input@card#264",
+    "checkbox:input@card#265",
+    "checkbox:input@card#266",
+    "checkbox:input@card#267",
+    "checkbox:input@card#268",
+    "checkbox:input@card#269",
+    "checkbox:input@card#270",
+    "checkbox:input@card#271",
+    "checkbox:input@card#272",
+    "checkbox:input@card#273",
+    "checkbox:input@card#274",
+    "checkbox:input@card#275",
+    "checkbox:input@card#276",
+    "checkbox:input@card#277",
+    "checkbox:input@card#278",
+    "checkbox:input@card#279",
+    "checkbox:input@card#280",
+    "checkbox:input@card#281",
+    "checkbox:input@card#282",
+    "checkbox:input@card#283",
+    "checkbox:input@card#284",
+    "checkbox:input@card#285",
+    "checkbox:input@card#286",
+    "checkbox:input@card#287",
+    "checkbox:input@card#288",
+    "checkbox:input@card#289",
+    "checkbox:input@card#290",
+    "checkbox:input@card#291",
+    "checkbox:input@card#292",
+    "checkbox:input@card#293",
+    "checkbox:input@card#294",
+    "checkbox:input@card#295",
+    "checkbox:input@card#296",
+    "checkbox:input@card#297",
+    "checkbox:input@card#298",
+    "checkbox:input@card#299",
+    "checkbox:input@card#300",
+    "checkbox:input@card#301",
+    "checkbox:input@card#302",
+    "checkbox:input@card#303",
+    "checkbox:input@card#304",
+    "checkbox:input@card#305",
+    "checkbox:input@card#306",
+    "button:right@card",
+    "textbox:search_here@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_add_remove_user_3ae98d61_0155_4b87_ba26_08016bf6daff",
+   "route": "/settings/global-settings/add-remove-user/3ae98d61-0155-4b87-ba26-08016bf6daff",
+   "unverified": [
+    "switch:button@main",
+    "generic:div@card",
+    "button:span@card",
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "switch:button@card",
+    "button:send_via_email@card",
+    "button:link_with_sso@card",
+    "button:close@card",
+    "button:check@card",
+    "button:close@card#2",
+    "button:check@card#2",
+    "button:close@card#3",
+    "button:check@card#3",
+    "button:close@card#4",
+    "button:check@card#4",
+    "button:close@card#5",
+    "button:check@card#5",
+    "button:close@card#6",
+    "button:check@card#6",
+    "button:close@card#7",
+    "button:check@card#7",
+    "button:close@card#8",
+    "button:check@card#8",
+    "button:close@card#9",
+    "button:check@card#9",
+    "button:close@card#10",
+    "button:check@card#10",
+    "button:close@card#11",
+    "button:check@card#11",
+    "button:close@card#12",
+    "button:check@card#12",
+    "button:close@card#13",
+    "button:check@card#13",
+    "button:close@card#14",
+    "button:check@card#14",
+    "button:close@card#15",
+    "button:check@card#15",
+    "button:close@card#16",
+    "button:check@card#16",
+    "button:close@card#17",
+    "button:check@card#17",
+    "button:close@card#18",
+    "button:check@card#18",
+    "button:close@card#19",
+    "button:check@card#19",
+    "button:close@card#20",
+    "button:check@card#20",
+    "button:close@card#21",
+    "button:check@card#21",
+    "button:close@card#22",
+    "button:check@card#22",
+    "button:close@card#23",
+    "button:check@card#23",
+    "button:close@card#24",
+    "button:check@card#24",
+    "button:close@card#25",
+    "button:check@card#25",
+    "button:close@card#26",
+    "button:check@card#26",
+    "button:close@card#27",
+    "button:check@card#27",
+    "button:close@card#28",
+    "button:check@card#28",
+    "button:close@card#29",
+    "button:check@card#29",
+    "button:close@card#30",
+    "button:check@card#30",
+    "button:close@card#31",
+    "button:check@card#31",
+    "button:close@card#32",
+    "button:check@card#32",
+    "button:close@card#33",
+    "button:check@card#33",
+    "button:close@card#34",
+    "button:check@card#34",
+    "button:close@card#35",
+    "button:check@card#35",
+    "button:close@card#36",
+    "button:check@card#36",
+    "button:close@card#37",
+    "button:check@card#37",
+    "button:close@card#38",
+    "button:check@card#38",
+    "button:close@card#39",
+    "button:check@card#39",
+    "button:close@card#40",
+    "button:check@card#40",
+    "button:close@card#41",
+    "button:check@card#41",
+    "button:close@card#42",
+    "button:check@card#42",
+    "button:close@card#43",
+    "button:check@card#43",
+    "button:close@card#44",
+    "button:check@card#44"
+   ]
+  },
+  {
+   "id": "automations_touchpoints_22436",
+   "route": "/automations/touchpoints/22436",
+   "unverified": [
+    "generic:div@card",
+    "button:span@card",
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "combobox:div@card#4",
+    "combobox:div@card#5",
+    "combobox:div@card#6",
+    "checkbox:input@card",
+    "switch:button@card",
+    "switch:button@card#2",
+    "combobox:div@card#7",
+    "switch:button@card#3",
+    "switch:button@card#4",
+    "combobox:div@card#8",
+    "combobox:div@card#9",
+    "switch:button@card#5",
+    "combobox:div@card#10",
+    "combobox:div@card#11",
+    "switch:button@card#6",
+    "switch:button@card#7",
+    "switch:button@card#8",
+    "switch:button@card#9",
+    "switch:button@card#10",
+    "columnheader:caret_up@table-head",
+    "columnheader:batch@table-head",
+    "columnheader:caret_up@table-head",
+    "columnheader:created_on@table-head",
+    "columnheader:email@table-head",
+    "columnheader:sms@table-head",
+    "columnheader:call@table-head",
+    "columnheader:social@table-head",
+    "columnheader:whatsapp@table-head",
+    "columnheader:total_customers@table-head",
+    "columnheader:batch@table-head",
+    "textbox:start_date@main",
+    "textbox:end_date@main",
+    "columnheader:caret_up@table-head",
+    "columnheader:created_on@table-head",
+    "columnheader:email@table-head",
+    "columnheader:sms@table-head",
+    "columnheader:call@table-head",
+    "columnheader:social@table-head",
+    "columnheader:whatsapp@table-head",
+    "columnheader:total_customers@table-head",
+    "columnheader:batch@table-head",
+    "columnheader:batch@table-head#2",
+    "columnheader:created_on@table-head#2",
+    "columnheader:email@table-head#2",
+    "columnheader:sms@table-head#2",
+    "columnheader:call@table-head#2",
+    "columnheader:social@table-head#2",
+    "columnheader:whatsapp@table-head#2",
+    "columnheader:total_customers@table-head#2",
+    "columnheader:caret_up@table-head",
+    "columnheader:created_on@table-head",
+    "columnheader:email@table-head",
+    "columnheader:sms@table-head",
+    "columnheader:call@table-head",
+    "columnheader:social@table-head",
+    "columnheader:whatsapp@table-head",
+    "columnheader:total_customers@table-head",
+    "columnheader:batch@table-head",
+    "columnheader:batch@table-head#2",
+    "columnheader:created_on@table-head#2",
+    "columnheader:email@table-head#2",
+    "columnheader:sms@table-head#2",
+    "columnheader:call@table-head#2",
+    "columnheader:social@table-head#2",
+    "columnheader:whatsapp@table-head#2",
+    "columnheader:total_customers@table-head#2",
+    "textbox:start_date@card",
+    "textbox:end_date@card",
+    "columnheader:caret_up@table-head",
+    "columnheader:created_on@table-head",
+    "columnheader:run_at@table-head",
+    "columnheader:email@table-head",
+    "columnheader:sms@table-head",
+    "columnheader:call@table-head",
+    "columnheader:social@table-head",
+    "columnheader:whatsapp@table-head",
+    "columnheader:total_customers@table-head",
+    "columnheader:batch@table-head",
+    "columnheader:batch@table-head#2",
+    "columnheader:created_on@table-head#2",
+    "columnheader:email@table-head#2",
+    "columnheader:sms@table-head#2",
+    "columnheader:call@table-head#2",
+    "columnheader:social@table-head#2",
+    "columnheader:whatsapp@table-head#2",
+    "columnheader:total_customers@table-head#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_survey_questions_242",
+   "route": "/settings/global-settings/survey-questions/242",
+   "unverified": [
+    "radio:input@card",
+    "radio:input@card#2",
+    "radio:input@card#3",
+    "radio:input@card#4",
+    "radio:input@card#5",
+    "radio:input@card#6",
+    "radio:input@card#7",
+    "radio:input@card#8",
+    "radio:input@card#9",
+    "radio:input@card#10",
+    "radio:input@card#11",
+    "radio:input@card#12",
+    "radio:input@card#13",
+    "radio:input@card#14",
+    "radio:input@card#15",
+    "radio:input@card#16",
+    "radio:input@card#17",
+    "radio:input@card#18",
+    "radio:input@card#19",
+    "radio:input@card#20",
+    "radio:input@card#21",
+    "radio:input@card#22",
+    "radio:input@card#23",
+    "radio:input@card#24",
+    "radio:input@card#25",
+    "radio:input@card#26",
+    "radio:input@card#27",
+    "radio:input@card#28",
+    "radio:input@card#29",
+    "radio:input@card#30",
+    "radio:input@card#31",
+    "radio:input@card#32",
+    "radio:input@card#33",
+    "radio:input@card#34",
+    "radio:input@card#35",
+    "radio:input@card#36",
+    "radio:input@card#37",
+    "radio:input@card#38",
+    "radio:input@card#39",
+    "radio:input@card#40",
+    "textbox:textarea@card",
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3"
+   ]
+  },
+  {
+   "id": "lead_management_create_by_vn",
+   "route": "/lead-management/create-by-vn",
+   "unverified": [
+    "checkbox:input@table-head",
+    "textbox:email@dialog:Create_New_Lead",
+    "textbox:phone_number@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead#2",
+    "textbox:first_name@dialog:Create_New_Lead",
+    "textbox:last_name@dialog:Create_New_Lead",
+    "textbox:date_of_birth@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead#3",
+    "textbox:identification_number@dialog:Create_New_Lead",
+    "textbox:identification_issue_date@dialog:Create_New_Lead",
+    "textbox:identification_expiry_date@dialog:Create_New_Lead",
+    "textbox:identification_place_of_issue@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead#4",
+    "combobox:div@dialog:Create_New_Lead#5",
+    "combobox:div@dialog:Create_New_Lead#6",
+    "textbox:address@dialog:Create_New_Lead",
+    "textbox:legal_name@dialog:Create_New_Lead",
+    "textbox:tax_number@dialog:Create_New_Lead",
+    "textbox:address@dialog:Create_New_Lead#2",
+    "textbox:name@dialog:Create_New_Lead",
+    "textbox:phone_number@dialog:Create_New_Lead#2",
+    "textbox:email@dialog:Create_New_Lead#2",
+    "textbox:address@dialog:Create_New_Lead#3",
+    "combobox:div@dialog:Create_New_Lead#7",
+    "combobox:div@dialog:Create_New_Lead#8",
+    "combobox:div@dialog:Create_New_Lead#9",
+    "combobox:div@dialog:Create_New_Lead#10",
+    "combobox:div@dialog:Create_New_Lead#11",
+    "textbox:preferences@dialog:Create_New_Lead",
+    "button:increase_value@dialog:Create_New_Lead",
+    "button:decrease_value@dialog:Create_New_Lead",
+    "spinbutton:budget_from@dialog:Create_New_Lead",
+    "button:increase_value@dialog:Create_New_Lead#2",
+    "button:decrease_value@dialog:Create_New_Lead#2",
+    "spinbutton:budget_to@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead#12",
+    "combobox:div@dialog:Create_New_Lead#13",
+    "textbox:enquiry_date@dialog:Create_New_Lead",
+    "textbox:expected_purchase_date@dialog:Create_New_Lead",
+    "textbox:sales_owner@dialog:Create_New_Lead",
+    "combobox:div@dialog:Create_New_Lead#14"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_setup_wizard",
+   "route": "/settings/organisation-settings/setup-wizard",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "switch:button@card",
+    "switch:button@card#2",
+    "switch:button@card#3",
+    "button:plus@card",
+    "button:plus@card#2",
+    "combobox:div@card#4",
+    "combobox:div@card#5",
+    "combobox:div@card#6",
+    "combobox:div@card#7",
+    "combobox:div@card#8",
+    "textbox:input@card",
+    "textbox:input@card#2",
+    "textbox:input@card#3",
+    "textbox:input@card#4",
+    "textbox:input@card#5",
+    "textbox:input@card#6",
+    "textbox:input@card#7",
+    "textbox:input@card#8",
+    "textbox:input@card#9",
+    "textbox:input@card#10",
+    "textbox:input@card#11",
+    "textbox:input@card#12",
+    "textbox:input@card#13",
+    "textbox:input@card#14"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_setup_wizard_information",
+   "route": "/settings/organisation-settings/setup-wizard/information",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "switch:button@card",
+    "switch:button@card#2",
+    "switch:button@card#3",
+    "button:plus@card",
+    "button:plus@card#2",
+    "combobox:div@card#4",
+    "combobox:div@card#5",
+    "combobox:div@card#6",
+    "combobox:div@card#7",
+    "combobox:div@card#8",
+    "textbox:input@card",
+    "textbox:input@card#2",
+    "textbox:input@card#3",
+    "textbox:input@card#4",
+    "textbox:input@card#5",
+    "textbox:input@card#6",
+    "textbox:input@card#7",
+    "textbox:input@card#8",
+    "textbox:input@card#9",
+    "textbox:input@card#10",
+    "textbox:input@card#11",
+    "textbox:input@card#12",
+    "textbox:input@card#13",
+    "textbox:input@card#14"
+   ]
+  },
+  {
+   "id": "marketing_list_builder_25417",
+   "route": "/marketing/list-builder/25417",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "combobox:div@card#4",
+    "menuitem:customer_4_38@main",
+    "menuitem:vehicle_2_74@main",
+    "menuitem:repair_order_0_27@main",
+    "menuitem:deal_0_23@main",
+    "menuitem:appointment_0_19@main",
+    "menuitem:latest_package_0_7@main",
+    "menuitem:notification_0_20@main",
+    "menuitem:activity_0_9@main",
+    "menuitem:activity_count_0_5@main",
+    "menuitem:loyalty_0_8@main",
+    "menuitem:current_date_0_5@main",
+    "menuitem:survey_0_6@main",
+    "menuitem:teleservice_0_11@main",
+    "menuitem:teleservice_bat_0_5@main",
+    "menuitem:call_activity_0_3@main",
+    "menuitem:task_0_1@main",
+    "menuitem:opt_out_0_6@main",
+    "menuitem:packages_0_7@main",
+    "button:menu_fold@main",
+    "button:export@main#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_appearance_settings",
+   "route": "/settings/organisation-settings/appearance-settings",
+   "unverified": [
+    "generic:div@card",
+    "button:span@card",
+    "button:change@card",
+    "generic:div@card#2",
+    "button:span@card#2",
+    "button:change@card#2",
+    "textbox:input@card",
+    "textbox:input@card#2",
+    "generic:div@card#3",
+    "button:span@card#3",
+    "button:change@card#3",
+    "generic:div@card#4",
+    "button:span@card#4",
+    "button:change@card#4",
+    "textbox:textarea@card",
+    "generic:div@card#5",
+    "button:span@card#5",
+    "button:change@card#5",
+    "generic:div@card#6",
+    "button:span@card#6",
+    "button:change@card#6",
+    "textbox:textarea@card#2"
+   ]
+  },
+  {
+   "id": "marketing_campaign_gallery",
+   "route": "/marketing/campaign-gallery",
+   "unverified": [
+    "button:share@card",
+    "button:request@card",
+    "button:multi_request@card",
+    "button:share@card#2",
+    "button:request@card#2",
+    "button:multi_request@card#2",
+    "button:share@card#3",
+    "button:request@card#3",
+    "button:multi_request@card#3",
+    "button:share@card#4",
+    "button:request@card#4",
+    "button:multi_request@card#4",
+    "button:share@card#5",
+    "button:request@card#5",
+    "button:multi_request@card#5",
+    "button:share@card#6",
+    "button:request@card#6",
+    "button:multi_request@card#6",
+    "button:share@card#7",
+    "button:request@card#7",
+    "button:multi_request@card#7"
+   ]
+  },
+  {
+   "id": "teleservice_ticket_review",
+   "route": "/teleservice/ticket-review",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:caret_up@table-head#2",
+    "columnheader:caret_up@table-head#2",
+    "columnheader:notification_type@table-head#2",
+    "columnheader:booking_date@table-head#2",
+    "columnheader:ro_close_date@table-head#2",
+    "columnheader:creation_date@table-head#2",
+    "columnheader:caret_up@table-head#3",
+    "columnheader:caret_up@table-head#2",
+    "columnheader:notification_type@table-head#2",
+    "columnheader:booking_date@table-head#2",
+    "columnheader:ro_close_date@table-head#2",
+    "columnheader:creation_date@table-head#2",
+    "columnheader:caret_up@table-head#3",
+    "columnheader:notification_type@table-head#3",
+    "columnheader:booking_date@table-head#3",
+    "columnheader:ro_close_date@table-head#3",
+    "columnheader:creation_date@table-head#3",
+    "columnheader:caret_up@table-head#4"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_dealers_crc_dispositions",
+   "route": "/settings/organisation-settings/dealers-crc-dispositions",
+   "unverified": [
+    "checkbox:input@table-head",
+    "textbox:search@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_7@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_7@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test_6@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_6@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test_5@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_5@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test_4@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_4@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test_3@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_3@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test_2@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test_2@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:test@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:test@dialog:Add_Call_Centre_Dispositions#2",
+    "checkbox:master_crc_dis@dialog:Add_Call_Centre_Dispositions",
+    "checkbox:master_crc_dis@dialog:Add_Call_Centre_Dispositions#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_task_outcome_create",
+   "route": "/settings/organisation-settings/task-outcome/create",
+   "unverified": [
+    "textbox:search@main",
+    "textbox:search@dialog:Add_Task_Outcome",
+    "checkbox:test_7@dialog:Add_Task_Outcome",
+    "checkbox:test_7@dialog:Add_Task_Outcome#2",
+    "checkbox:test_6@dialog:Add_Task_Outcome",
+    "checkbox:test_6@dialog:Add_Task_Outcome#2",
+    "checkbox:test_5@dialog:Add_Task_Outcome",
+    "checkbox:test_5@dialog:Add_Task_Outcome#2",
+    "checkbox:test_4@dialog:Add_Task_Outcome",
+    "checkbox:test_4@dialog:Add_Task_Outcome#2",
+    "checkbox:test_3@dialog:Add_Task_Outcome",
+    "checkbox:test_3@dialog:Add_Task_Outcome#2",
+    "checkbox:test_2@dialog:Add_Task_Outcome",
+    "checkbox:test_2@dialog:Add_Task_Outcome#2",
+    "checkbox:test@dialog:Add_Task_Outcome",
+    "checkbox:test@dialog:Add_Task_Outcome#2",
+    "checkbox:master_crc_dis@dialog:Add_Task_Outcome",
+    "checkbox:master_crc_dis@dialog:Add_Task_Outcome#2"
+   ]
+  },
+  {
+   "id": "marketing_setup_campaign",
+   "route": "/marketing/setup-campaign",
+   "unverified": [
+    "button:close@card",
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "combobox:div@card#4",
+    "combobox:div@card#5",
+    "checkbox:input@card",
+    "button:close@card#2",
+    "button:email@card",
+    "checkbox:input@card#2",
+    "button:sms@card",
+    "checkbox:input@card#3",
+    "button:call_centre_call@card",
+    "checkbox:input@card#4",
+    "button:whatsapp@card",
+    "checkbox:input@card#5",
+    "checkbox:input@card#6"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_kpi_weights_create",
+   "route": "/settings/organisation-settings/kpi-weights/create",
+   "unverified": [
+    "radio:validity_unit@card:Validity",
+    "radio:validity_unit@card:Validity#2",
+    "radio:validity_unit@card:Validity#3",
+    "textbox:effective_from@card:Validity",
+    "textbox:effective_to@card:Validity",
+    "button:increase_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100",
+    "button:decrease_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100",
+    "spinbutton:0@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100",
+    "button:increase_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#2",
+    "button:decrease_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#2",
+    "spinbutton:0@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#2",
+    "button:increase_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#3",
+    "button:decrease_value@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#3",
+    "spinbutton:0@card:Stage_weightsApplies_to_all_sales_owners_and_to_monthly_quarterly_and_yearly_KPI_Must_add_up_to_100#3"
+   ]
+  },
+  {
+   "id": "call_centre",
+   "route": "/call-centre",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:caret_up@table-head#2",
+    "combobox:div@main",
+    "textbox:input@main",
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "combobox:div@main#3",
+    "combobox:div@main#4",
+    "combobox:div@main#5",
+    "combobox:div@main#6",
+    "combobox:div@main#7",
+    "combobox:div@main#8",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "customers_customer_list_2339633_details",
+   "route": "/customers/customer-list/2339633/details",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "combobox:div@card#4",
+    "combobox:div@card#5",
+    "combobox:div@card#6",
+    "combobox:div@card#7",
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "radio:input@main",
+    "radio:input@main#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_dealer_unsatisfaction_reason_create",
+   "route": "/settings/organisation-settings/dealer-unsatisfaction-reason/create",
+   "unverified": [
+    "textbox:search@main",
+    "radio:priority@dialog:Add_Reason",
+    "radio:priority@dialog:Add_Reason#2",
+    "radio:priority@dialog:Add_Reason#3",
+    "radio:priority@dialog:Add_Reason#4",
+    "textbox:search@dialog:Add_Reason",
+    "radio:priority@dialog:Add_Reason",
+    "radio:priority@dialog:Add_Reason#2",
+    "radio:priority@dialog:Add_Reason#3",
+    "radio:priority@dialog:Add_Reason#4",
+    "textbox:search@dialog:Add_Reason"
+   ]
+  },
+  {
+   "id": "dashboard_tab_lead_allocation_view_lms",
+   "route": "/dashboard",
+   "unverified": [
+    "columnheader:model@table-head",
+    "columnheader:leads@table-head",
+    "columnheader:converted@table-head",
+    "columnheader:conversion_rate@table-head",
+    "columnheader:trend@table-head",
+    "combobox:div@main",
+    "combobox:div@main",
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main"
+   ]
+  },
+  {
+   "id": "marketing_templates_call_script_3060",
+   "route": "/marketing/templates/call-script/3060",
+   "unverified": [
+    "generic:div@main",
+    "button:span@main",
+    "combobox:div@form",
+    "combobox:div@form#2",
+    "radio:priority@main",
+    "radio:priority@main#2",
+    "radio:priority@main#3",
+    "radio:priority@main#4",
+    "radio:priority@main#5",
+    "radio:priority@main#6"
+   ]
+  },
+  {
+   "id": "reports_global_reports_outstanding_cases",
+   "route": "/reports/global-reports/outstanding-cases",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:caret_up@table-head#2",
+    "combobox:div@main",
+    "combobox:dealership_selection@main#2",
+    "combobox:div@main#2",
+    "combobox:dealership_selection@main#2",
+    "columnheader:dealership@table-head#2",
+    "columnheader:total@table-head#2",
+    "combobox:div@main#2",
+    "combobox:dealership_selection@main#3"
+   ]
+  },
+  {
+   "id": "settings_global_settings_list_builder_components",
+   "route": "/settings/global-settings/list-builder-components",
+   "unverified": [
+    "button:ellipsis@main",
+    "button:ellipsis@main#2",
+    "button:ellipsis@main#3",
+    "button:ellipsis@main#4",
+    "button:ellipsis@main#5",
+    "button:ellipsis@main#6",
+    "button:ellipsis@main#7",
+    "button:ellipsis@main#8",
+    "button:ellipsis@main#9",
+    "button:configure@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_list_builder_components_preset_0",
+   "route": "/settings/global-settings/list-builder-components",
+   "unverified": [
+    "button:ellipsis@main",
+    "button:ellipsis@main#2",
+    "button:ellipsis@main#3",
+    "button:ellipsis@main#4",
+    "button:ellipsis@main#5",
+    "button:ellipsis@main#6",
+    "button:ellipsis@main#7",
+    "button:ellipsis@main#8",
+    "button:ellipsis@main#9",
+    "button:configure@main"
+   ]
+  },
+  {
+   "id": "call_centre_tab_completed_call",
+   "route": "/call-centre",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "combobox:div@main#3",
+    "combobox:div@main#4",
+    "combobox:div@main#5",
+    "combobox:div@main#6",
+    "combobox:div@main#7",
+    "combobox:div@main#8",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "marketing_campaign_manager_campaign_request_16160",
+   "route": "/marketing/campaign-manager/campaign-request/16160",
+   "unverified": [
+    "button:cancel@main",
+    "button:save_as_draft@main",
+    "button:edit@card",
+    "button:edit@card#2",
+    "button:edit@card#3",
+    "button:edit@card#4",
+    "button:edit@main",
+    "button:comment@main"
+   ]
+  },
+  {
+   "id": "automations_touchpoints",
+   "route": "/automations/touchpoints",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "radio:input@card",
+    "radio:input@card#2",
+    "link:service_18_06_2026_alex_tests_https_siliconstack_atlassian_net_browse_wes_1891_autoleague_hide_unneeded_org_ac@card",
+    "link:sale_25_06_2026_alex_tests_https_siliconstack_atlassian_net_browse_wes_1941_phone_email@card",
+    "link:custom_automation_to_complete_the_calls@card"
+   ]
+  },
+  {
+   "id": "dashboard",
+   "route": "/dashboard",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "columnheader:sales_owner@table-head",
+    "combobox:div@main",
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_assets_upload",
+   "route": "/settings/global-settings/global-assets/upload",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "button:upload@main",
+    "combobox:div@main#3",
+    "generic:div@dialog:Upload",
+    "button:span@dialog:Upload",
+    "combobox:div@dialog:Upload"
+   ]
+  },
+  {
+   "id": "dashboard_tab_kpi_leaderboard_view_lms",
+   "route": "/dashboard",
+   "unverified": [
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main",
+    "columnheader:conversion_rate@table-head",
+    "columnheader:trend@table-head",
+    "combobox:div@main"
+   ]
+  },
+  {
+   "id": "marketing_list_builder_new_list",
+   "route": "/marketing/list-builder/new-list",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "radio:type@dialog:New_List",
+    "radio:type@dialog:New_List#2",
+    "radio:type@dialog:New_List",
+    "radio:type@dialog:New_List#2"
+   ]
+  },
+  {
+   "id": "marketing_templates_email_3051",
+   "route": "/marketing/templates/email/3051",
+   "unverified": [
+    "combobox:div@card",
+    "button:button@card",
+    "button:button@card#2",
+    "button:button@card#3",
+    "combobox:div@card#2",
+    "combobox:div@card#3"
+   ]
+  },
+  {
+   "id": "marketing_templates_whats_app_3059",
+   "route": "/marketing/templates/whats-app/3059",
+   "unverified": [
+    "combobox:div@form",
+    "combobox:div@form#2",
+    "combobox:div@form#3",
+    "combobox:div@form#4",
+    "combobox:div@form#5",
+    "combobox:div@form#6"
+   ]
+  },
+  {
+   "id": "reports_global_reports_lms_global_report_tab_lead_allocation",
+   "route": "/reports/global-reports/lms-global-report",
+   "unverified": [
+    "textbox:input@main",
+    "columnheader:model@table-head",
+    "columnheader:leads@table-head",
+    "columnheader:converted@table-head",
+    "columnheader:conversion_rate@table-head",
+    "columnheader:trend@table-head"
+   ]
+  },
+  {
+   "id": "reports_opt_out_add",
+   "route": "/reports/opt-out/add",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "combobox:div@dialog:Add_An_Opt_Out",
+    "combobox:div@dialog:Add_An_Opt_Out#2",
+    "combobox:div@dialog:Add_An_Opt_Out",
+    "combobox:div@dialog:Add_An_Opt_Out#2"
+   ]
+  },
+  {
+   "id": "reports_opt_out_upload",
+   "route": "/reports/opt-out/upload",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "generic:div@dialog:Upload",
+    "button:span@dialog:Upload",
+    "generic:div@dialog:Upload",
+    "button:span@dialog:Upload"
+   ]
+  },
+  {
+   "id": "settings_global_settings_automation_monitoring",
+   "route": "/settings/global-settings/automation-monitoring",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "combobox:div@main#2",
+    "textbox:input@main#2",
+    "combobox:div@main#3",
+    "textbox:input@main#3"
+   ]
+  },
+  {
+   "id": "settings_global_settings_banner_settings_add",
+   "route": "/settings/global-settings/banner-settings/add",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "combobox:div@main",
+    "textbox:input@main",
+    "generic:div@dialog:Add_Banner",
+    "button:span@dialog:Add_Banner",
+    "combobox:div@dialog:Add_Banner"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_loyalty_settings_events_create",
+   "route": "/settings/organisation-settings/loyalty-settings/events/create",
+   "unverified": [
+    "textbox:points_multiplier@dialog:Add_Event",
+    "textbox:start_date@dialog:Add_Event",
+    "textbox:end_date@dialog:Add_Event",
+    "textbox:points_multiplier@dialog:Add_Event",
+    "textbox:start_date@dialog:Add_Event",
+    "textbox:end_date@dialog:Add_Event"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_user_management_dce934d4_5688_4de3_8a7b_a35f4fdbc178",
+   "route": "/settings/organisation-settings/user-management/dce934d4-5688-4de3-8a7b-a35f4fdbc178",
+   "unverified": [
+    "switch:button@main",
+    "generic:div@card",
+    "button:span@card",
+    "switch:button@card",
+    "button:send_via_email@card",
+    "button:link_with_sso@card"
+   ]
+  },
+  {
+   "id": "dashboard_tab_lead_overall_report_view_lms",
+   "route": "/dashboard",
+   "unverified": [
+    "columnheader:sales_owner@table-head",
+    "combobox:div@main",
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main"
+   ]
+  },
+  {
+   "id": "dashboard_view_lms",
+   "route": "/dashboard",
+   "unverified": [
+    "columnheader:sales_owner@table-head",
+    "combobox:div@main",
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main"
+   ]
+  },
+  {
+   "id": "marketing_campaign_calendar",
+   "route": "/marketing/campaign-calendar",
+   "unverified": [
+    "radio:input@main",
+    "radio:input@main#2",
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "combobox:div@main#3"
+   ]
+  },
+  {
+   "id": "marketing_templates_internal_2019",
+   "route": "/marketing/templates/internal/2019",
+   "unverified": [
+    "switch:button@main",
+    "combobox:div@form",
+    "combobox:div@form#2",
+    "combobox:div@form#3",
+    "switch:button@main#2"
+   ]
+  },
+  {
+   "id": "marketing_templates_sms_3052",
+   "route": "/marketing/templates/sms/3052",
+   "unverified": [
+    "switch:button@main",
+    "generic:div@main",
+    "button:span@main",
+    "combobox:div@form",
+    "combobox:div@form#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_add_remove_user",
+   "route": "/settings/global-settings/add-remove-user",
+   "unverified": [
+    "button:links_with_sso@main",
+    "columnheader:caret_up@table-head",
+    "checkbox:input@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_notification_permissions",
+   "route": "/settings/global-settings/notification-permissions",
+   "unverified": [
+    "textbox:input@main",
+    "checkbox:input@dialog:Add_subscribers_Online_Service_Booking",
+    "textbox:search_here@dialog:Add_subscribers_Online_Service_Booking",
+    "checkbox:input@dialog:Add_subscribers_Online_Service_Booking#2",
+    "textbox:search_here@dialog:Add_subscribers_Online_Service_Booking#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_service_plans_create",
+   "route": "/settings/global-settings/service-plans/create",
+   "unverified": [
+    "textbox:input@main",
+    "button:increase_value@dialog:Add_Service_Plan",
+    "button:decrease_value@dialog:Add_Service_Plan",
+    "button:increase_value@dialog:Add_Service_Plan#2",
+    "button:decrease_value@dialog:Add_Service_Plan#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_task_permissions",
+   "route": "/settings/global-settings/task-permissions",
+   "unverified": [
+    "textbox:input@main",
+    "checkbox:input@dialog:Add_subscribers_Online_Service_Booking",
+    "textbox:search_here@dialog:Add_subscribers_Online_Service_Booking",
+    "checkbox:input@dialog:Add_subscribers_Online_Service_Booking#2",
+    "textbox:search_here@dialog:Add_subscribers_Online_Service_Booking#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_organisation_template_assets_upload",
+   "route": "/settings/organisation-settings/organisation-template-assets/upload",
+   "unverified": [
+    "combobox:div@main",
+    "button:upload@main",
+    "combobox:div@main#2",
+    "generic:div@dialog:Upload",
+    "button:span@dialog:Upload"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_reviews_configuration",
+   "route": "/settings/organisation-settings/reviews-configuration",
+   "unverified": [
+    "button:connect@card",
+    "button:connect@card#2",
+    "button:connect@card#3",
+    "button:connect@card#4",
+    "button:connect@card#5"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_satisfaction_service_link_create",
+   "route": "/settings/organisation-settings/satisfaction-service-link/create",
+   "unverified": [
+    "combobox:div@main",
+    "generic:logo@dialog:Add_Branding",
+    "button:logo@dialog:Add_Branding",
+    "generic:banner@dialog:Add_Branding",
+    "button:banner@dialog:Add_Branding"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_user_management",
+   "route": "/settings/organisation-settings/user-management",
+   "unverified": [
+    "button:links_with_sso@main",
+    "columnheader:caret_up@table-head",
+    "checkbox:input@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_user_management_users",
+   "route": "/settings/organisation-settings/user-management/users",
+   "unverified": [
+    "button:links_with_sso@main",
+    "columnheader:caret_up@table-head",
+    "checkbox:input@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "marketing_campaign_manager",
+   "route": "/marketing/campaign-manager",
+   "unverified": [
+    "radio:input@main",
+    "radio:input@main#2",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "marketing_campaign_pipeline",
+   "route": "/marketing/campaign-pipeline",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:caret_up@table-head#2",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "marketing_setup_campaign_quick",
+   "route": "/marketing/setup-campaign-quick",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "checkbox:input@card"
+   ]
+  },
+  {
+   "id": "marketing_templates",
+   "route": "/marketing/templates",
+   "unverified": [
+    "radio:input@card",
+    "radio:input@card#2",
+    "link:ch_whatsapp_reply_honda_service_reminder_customer_reply_draft@card",
+    "link:ch_whatsapp_honda_service_reminder_touchpoint_draft@card"
+   ]
+  },
+  {
+   "id": "marketing_templates_add",
+   "route": "/marketing/templates/add",
+   "unverified": [
+    "radio:input@card",
+    "radio:input@card#2",
+    "link:ch_whatsapp_reply_honda_service_reminder_customer_reply_draft@card",
+    "link:ch_whatsapp_honda_service_reminder_touchpoint_draft@card"
+   ]
+  },
+  {
+   "id": "settings_global_settings_add_remove_user_add_user",
+   "route": "/settings/global-settings/add-remove-user/add-user",
+   "unverified": [
+    "generic:div@card",
+    "button:span@card",
+    "combobox:div@card",
+    "combobox:div@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_coupon_78",
+   "route": "/settings/global-settings/coupon/78",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "textbox:input@card",
+    "textbox:input@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_coupon_add",
+   "route": "/settings/global-settings/coupon/add",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "textbox:input@card",
+    "textbox:input@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_exclusion_customers",
+   "route": "/settings/global-settings/exclusion-customers",
+   "unverified": [
+    "checkbox:input@table-head",
+    "generic:div@dialog:Upload_CSV_File",
+    "button:span@dialog:Upload_CSV_File",
+    "combobox:div@dialog:Add_Manually"
+   ]
+  },
+  {
+   "id": "settings_global_settings_organisation_management_create",
+   "route": "/settings/global-settings/organisation-management/create",
+   "unverified": [
+    "button:create@main",
+    "columnheader:caret_up@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_variable_management_create",
+   "route": "/settings/global-settings/variable-management/create",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main",
+    "combobox:div@dialog:Create_Variable_Mapping",
+    "combobox:div@dialog:Create_Variable_Mapping#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_kpi_setup_create",
+   "route": "/settings/organisation-settings/kpi-setup/create",
+   "unverified": [
+    "radio:period_type@card:Plan_details",
+    "radio:period_type@card:Plan_details#2",
+    "radio:period_type@card:Plan_details#3",
+    "combobox:div@card:Plan_details"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_loyalty_settings_awards_create",
+   "route": "/settings/organisation-settings/loyalty-settings/awards/create",
+   "unverified": [
+    "textbox:award_name@dialog:Add_Award",
+    "textbox:description@dialog:Add_Award",
+    "textbox:award_name@dialog:Add_Award",
+    "textbox:description@dialog:Add_Award"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_loyalty_settings_redemptions_create",
+   "route": "/settings/organisation-settings/loyalty-settings/redemptions/create",
+   "unverified": [
+    "textbox:redemption_name@dialog:Add_Redemption",
+    "textbox:description@dialog:Add_Redemption",
+    "textbox:redemption_name@dialog:Add_Redemption",
+    "textbox:description@dialog:Add_Redemption"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_loyalty_settings_tiers_create",
+   "route": "/settings/organisation-settings/loyalty-settings/tiers/create",
+   "unverified": [
+    "generic:div@dialog:Add_Loyalty_Tier",
+    "button:span@dialog:Add_Loyalty_Tier",
+    "generic:div@dialog:Add_Loyalty_Tier",
+    "button:span@dialog:Add_Loyalty_Tier"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_store_management_create",
+   "route": "/settings/organisation-settings/store-management/create",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3",
+    "combobox:div@card#4"
+   ]
+  },
+  {
+   "id": "call_centre_crc_rep_rep_email_1",
+   "route": "/call-centre/crc-rep/{rep-email-1}",
+   "unverified": [
+    "button:re_assign_all@main",
+    "button:re_assign_calls@main",
+    "checkbox:input@table-head"
+   ]
+  },
+  {
+   "id": "call_centre_crc_rep_rep_email_2",
+   "route": "/call-centre/crc-rep/{rep-email-2}",
+   "unverified": [
+    "button:re_assign_all@main",
+    "button:re_assign_calls@main",
+    "checkbox:input@table-head"
+   ]
+  },
+  {
+   "id": "reports_global_reports_full_roi",
+   "route": "/reports/global-reports/full-roi",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "combobox:div@main#3"
+   ]
+  },
+  {
+   "id": "reports_historical",
+   "route": "/reports/historical",
+   "unverified": [
+    "link:view_report@card",
+    "link:view_report@card#2",
+    "link:view_report@card#3"
+   ]
+  },
+  {
+   "id": "reports_kpi_leaderboard",
+   "route": "/reports/kpi-leaderboard",
+   "unverified": [
+    "button:previous_period@main",
+    "textbox:input@main",
+    "button:next_period@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_banner_settings",
+   "route": "/settings/global-settings/banner-settings",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_crc_disposition",
+   "route": "/settings/global-settings/crc-disposition",
+   "unverified": [
+    "textbox:input@main",
+    "combobox:div@dialog:Add_Call_Centre_Disposition",
+    "combobox:div@dialog:Add_Call_Centre_Disposition#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_assets",
+   "route": "/settings/global-settings/global-assets",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "combobox:div@main#3"
+   ]
+  },
+  {
+   "id": "settings_global_settings_lead_appointment_type",
+   "route": "/settings/global-settings/lead-appointment-type",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_lead_appointment_type_create",
+   "route": "/settings/global-settings/lead-appointment-type/create",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_organisation_groups",
+   "route": "/settings/global-settings/organisation-groups",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_organisation_management",
+   "route": "/settings/global-settings/organisation-management",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_survey_questions_create",
+   "route": "/settings/global-settings/survey-questions/create",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2",
+    "combobox:div@card#3"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_dealers_amenities",
+   "route": "/settings/organisation-settings/dealers-amenities",
+   "unverified": [
+    "combobox:div@main",
+    "checkbox:input@table-head",
+    "combobox:div@main#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_dealers_amenities_create",
+   "route": "/settings/organisation-settings/dealers-amenities/create",
+   "unverified": [
+    "combobox:div@main",
+    "checkbox:input@table-head",
+    "combobox:div@main#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_type_of_customer",
+   "route": "/settings/organisation-settings/type-of-customer",
+   "unverified": [
+    "textbox:input@card",
+    "textbox:input@card#2",
+    "textbox:input@card#3"
+   ]
+  },
+  {
+   "id": "marketing_list_builder",
+   "route": "/marketing/list-builder",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "reports_click_through_dashboard",
+   "route": "/reports/click-through-dashboard",
+   "unverified": [
+    "button:export@main",
+    "button:export@card"
+   ]
+  },
+  {
+   "id": "reports_customer_recovery",
+   "route": "/reports/customer-recovery",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2"
+   ]
+  },
+  {
+   "id": "reports_dials_per_hour",
+   "route": "/reports/dials-per-hour",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:agent@table-head"
+   ]
+  },
+  {
+   "id": "reports_global_reports_dials_per_hour_report",
+   "route": "/reports/global-reports/dials-per-hour-report",
+   "unverified": [
+    "columnheader:caret_up@table-head",
+    "columnheader:agent@table-head"
+   ]
+  },
+  {
+   "id": "reports_global_reports_lms_global_report",
+   "route": "/reports/global-reports/lms-global-report",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "reports_opt_out",
+   "route": "/reports/opt-out",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "reports_survey_results",
+   "route": "/reports/survey-results",
+   "unverified": [
+    "radio:input@main",
+    "radio:input@main#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_automation_list_approval_queue",
+   "route": "/settings/global-settings/automation-list-approval-queue",
+   "unverified": [
+    "checkbox:input@table-head",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_automations",
+   "route": "/settings/global-settings/automations",
+   "unverified": [
+    "checkbox:input@table-head",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_coupon",
+   "route": "/settings/global-settings/coupon",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_emergency_plan",
+   "route": "/settings/global-settings/emergency-plan",
+   "unverified": [
+    "checkbox:input@table-head",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_service_plans_43",
+   "route": "/settings/global-settings/service-plans/43",
+   "unverified": [
+    "button:edit@card",
+    "button:edit@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_service_plans_43_edit",
+   "route": "/settings/global-settings/service-plans/43/edit",
+   "unverified": [
+    "button:edit@card",
+    "button:edit@card#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_survey_questions",
+   "route": "/settings/global-settings/survey-questions",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_variable_management",
+   "route": "/settings/global-settings/variable-management",
+   "unverified": [
+    "combobox:div@main",
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_ai_agent_auto_reply",
+   "route": "/settings/organisation-settings/ai-agent-auto-reply",
+   "unverified": [
+    "switch:button@main",
+    "spinbutton:input@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_loyalty_settings_benefits_create",
+   "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+   "unverified": [
+    "combobox:div@dialog:Add_Loyalty_Benefit",
+    "combobox:div@dialog:Add_Loyalty_Benefit"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_organisation_template_assets",
+   "route": "/settings/organisation-settings/organisation-template-assets",
+   "unverified": [
+    "combobox:div@main",
+    "combobox:div@main#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_sss_alert_email_configuration",
+   "route": "/settings/organisation-settings/sss-alert-email-configuration",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_third_party_integrations",
+   "route": "/settings/organisation-settings/third-party-integrations",
+   "unverified": [
+    "button:connect@card",
+    "button:connect@card#2"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_user_management_add_user",
+   "route": "/settings/organisation-settings/user-management/add-user",
+   "unverified": [
+    "generic:div@card",
+    "button:span@card"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_wep_email_configuration",
+   "route": "/settings/organisation-settings/wep-email-configuration",
+   "unverified": [
+    "combobox:div@card",
+    "combobox:div@card#2"
+   ]
+  },
+  {
+   "id": "lead_management",
+   "route": "/lead-management",
+   "unverified": [
+    "checkbox:input@table-head"
+   ]
+  },
+  {
+   "id": "reports_campaign_roi",
+   "route": "/reports/campaign-roi",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "reports_click_through_drilldown",
+   "route": "/reports/click-through/drilldown",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "reports_global_reports_email_sms_tracking_report",
+   "route": "/reports/global-reports/email-sms-tracking-report",
+   "unverified": [
+    "combobox:div@main#2"
+   ]
+  },
+  {
+   "id": "settings_global_settings_campaign_launch_blackouts",
+   "route": "/settings/global-settings/campaign-launch-blackouts",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_crc_call_type",
+   "route": "/settings/global-settings/crc-call-type",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_crc_call_type_create",
+   "route": "/settings/global-settings/crc-call-type/create",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_amenities",
+   "route": "/settings/global-settings/global-amenities",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_amenities_create",
+   "route": "/settings/global-settings/global-amenities/create",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_weblinks",
+   "route": "/settings/global-settings/global-weblinks",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_global_weblinks_create",
+   "route": "/settings/global-settings/global-weblinks/create",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_service_plans",
+   "route": "/settings/global-settings/service-plans",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_tag_management",
+   "route": "/settings/global-settings/tag-management",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_unsatisfaction_reason",
+   "route": "/settings/global-settings/unsatisfaction-reason",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_unsatisfaction_reason_create",
+   "route": "/settings/global-settings/unsatisfaction-reason/create",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_global_settings_vehicle_pricing",
+   "route": "/settings/global-settings/vehicle-pricing",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_dealers_weblinks_create",
+   "route": "/settings/organisation-settings/dealers-weblinks/create",
+   "unverified": [
+    "combobox:div@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_reviews_template",
+   "route": "/settings/organisation-settings/reviews-template",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "settings_organisation_settings_reviews_template_create",
+   "route": "/settings/organisation-settings/reviews-template/create",
+   "unverified": [
+    "textbox:input@main"
+   ]
+  },
+  {
+   "id": "task_management",
+   "route": "/task-management",
+   "unverified": [
+    "columnheader:caret_up@table-head"
+   ]
+  },
+  {
+   "id": "task_management_tab_board",
+   "route": "/task-management",
+   "unverified": [
+    "columnheader:caret_up@table-head"
+   ]
+  }
+ ]
+}

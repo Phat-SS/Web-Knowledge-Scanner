@@ -1,0 +1,1256 @@
+{
+  "observedAt": "2026-12-09T04:23:46.538Z",
+  "controls": [
+    {
+      "section": 2,
+      "seed": "https://crm.siliconstack.com.au/dashboard",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/dashboard?view=lms",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div > div > span:nth-of-type(1) > input",
+        "reason": "unavailable"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "name": "City/Province",
+      "locator": "div:nth-of-type(11) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div",
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms",
+      "tabs": [],
+      "field": "City/Province",
+      "visibleLists": 1
+    },
+    {
+      "section": 2,
+      "seed": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-allocation",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-allocation&view=lms",
+        "name": null,
+        "locator": "li:nth-of-type(7) > div:nth-of-type(1) > div > span:nth-of-type(1) > input",
+        "reason": "unavailable"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/dashboard?tab=lead-allocation&view=lms",
+      "name": "Combobox",
+      "locator": "li:nth-of-type(7) > div:nth-of-type(1) > div",
+      "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-allocation&view=lms",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 2,
+      "seed": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+        "name": "Lead Allocation",
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "unavailable"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+      "name": "Lead Allocation",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+      "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-allocation&view=lms",
+      "tabs": [],
+      "type": "navigation"
+    },
+    {
+      "section": 2,
+      "seed": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-overall-report&view=lms",
+        "name": "Quarterly",
+        "locator": "div:nth-of-type(1) > button:nth-of-type(2)",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+      "name": "Quarterly",
+      "locator": "div:nth-of-type(1) > button:nth-of-type(2)",
+      "url": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+      "tabs": [],
+      "type": "tab_selected"
+    },
+    {
+      "section": 2,
+      "seed": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/dashboard?tab=lead-overall-report&view=lms",
+        "name": "Yearly",
+        "locator": "button:nth-of-type(3)",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+      "name": "Yearly",
+      "locator": "button:nth-of-type(3)",
+      "url": "https://crm.siliconstack.com.au/dashboard?tab=kpi-leaderboard&view=lms",
+      "tabs": [],
+      "type": "tab_selected"
+    },
+    {
+      "section": 6,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div > div > div > span:nth-of-type(2) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "field": "All Categories",
+      "name": "All Categories",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div",
+      "method": "click",
+      "tabs": []
+    },
+    {
+      "section": 6,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+        "name": null,
+        "locator": "div:nth-of-type(3) > div > div > div > span:nth-of-type(2) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "field": "All Medium Types",
+      "name": "All Medium Types",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div > div",
+      "method": "click",
+      "tabs": []
+    },
+    {
+      "section": 6,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+        "name": null,
+        "locator": "div:nth-of-type(4) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "field": "Newest to Oldest",
+      "name": "Newest to Oldest",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(4) > div > div > div",
+      "method": "click",
+      "tabs": []
+    },
+    {
+      "section": 7,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+        "name": null,
+        "locator": "div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "name": "Combobox",
+      "locator": "li:nth-of-type(11) > div:nth-of-type(1) > div > span:nth-of-type(1) > input",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 7,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+        "name": null,
+        "locator": "div:nth-of-type(3) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 7,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+        "name": null,
+        "locator": "div:nth-of-type(4) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 9,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+        "name": null,
+        "locator": "div:nth-of-type(3) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 9,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+        "name": null,
+        "locator": "div:nth-of-type(4) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(4) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 9,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+        "name": null,
+        "locator": "div:nth-of-type(5) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(5) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 9,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+        "name": null,
+        "locator": "div:nth-of-type(6) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(6) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 9,
+      "seed": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+        "name": null,
+        "locator": "li:nth-of-type(11) > div:nth-of-type(1) > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "name": "Combobox",
+      "locator": "li:nth-of-type(11) > div:nth-of-type(1) > div",
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 10,
+      "seed": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": null,
+        "locator": "div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "name": "Combobox",
+      "locator": "li:nth-of-type(11) > div:nth-of-type(1) > div > span:nth-of-type(1) > input",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 10,
+      "seed": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": null,
+        "locator": "div:nth-of-type(3) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(3) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 10,
+      "seed": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": null,
+        "locator": "div:nth-of-type(5) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(5) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 10,
+      "seed": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": null,
+        "locator": "div:nth-of-type(6) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(6) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 10,
+      "seed": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+        "name": null,
+        "locator": "div:nth-of-type(7) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(7) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 11,
+      "seed": "https://crm.siliconstack.com.au/marketing/templates",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/templates",
+        "name": null,
+        "locator": "div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/templates",
+      "url": "https://crm.siliconstack.com.au/marketing/templates",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(2) > div > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 11,
+      "seed": "https://crm.siliconstack.com.au/marketing/templates",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/templates",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/templates",
+      "url": "https://crm.siliconstack.com.au/marketing/templates",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 11,
+      "seed": "https://crm.siliconstack.com.au/marketing/templates",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/marketing/templates",
+        "name": null,
+        "locator": "div:nth-of-type(4) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/marketing/templates",
+      "url": "https://crm.siliconstack.com.au/marketing/templates",
+      "name": "Combobox",
+      "field": "Combobox",
+      "locator": "div:nth-of-type(4) > div > div > div:nth-of-type(1)",
+      "method": "click",
+      "visibleLists": 1,
+      "tabs": []
+    },
+    {
+      "section": 12,
+      "seed": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "name": "Combobox",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div",
+      "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 12,
+      "seed": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "name": "Combobox",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div",
+      "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 16,
+      "seed": "https://crm.siliconstack.com.au/task-management",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/task-management",
+        "name": null,
+        "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+        "reason": "TimeoutError"
+      },
+      "status": "verified",
+      "type": "opens_dropdown",
+      "source": "https://crm.siliconstack.com.au/task-management",
+      "name": "Combobox",
+      "locator": "div:nth-of-type(2) > div:nth-of-type(1) > div > div > div > span:nth-of-type(1) > input",
+      "url": "https://crm.siliconstack.com.au/task-management",
+      "tabs": [],
+      "field": "Combobox",
+      "visibleLists": 1
+    },
+    {
+      "section": 18,
+      "seed": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/reports/historical",
+        "name": "View Report",
+        "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > a",
+        "reason": "not_reproduced"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/reports/historical",
+      "name": "View Report",
+      "locator": "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > a",
+      "url": "https://crm.siliconstack.com.au/reports/report-detail",
+      "tabs": [],
+      "type": "navigation"
+    },
+    {
+      "section": 18,
+      "seed": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/reports/historical",
+        "name": "View Report",
+        "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > a",
+        "reason": "not_reproduced"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/reports/historical",
+      "name": "View Report",
+      "locator": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > a",
+      "url": "https://crm.siliconstack.com.au/reports/report-detail",
+      "tabs": [],
+      "type": "navigation"
+    },
+    {
+      "section": 18,
+      "seed": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/reports/organisation-reports",
+        "name": "Survey Report",
+        "locator": "a[href=\"/reports/survey-report\"]",
+        "reason": "not_reproduced"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "name": "Survey Report",
+      "locator": "section:nth-of-type(4) > div > div:nth-of-type(4) > div > a",
+      "url": "https://crm.siliconstack.com.au/reports/survey-report",
+      "tabs": [],
+      "type": "navigation"
+    },
+    {
+      "section": 18,
+      "seed": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/reports/organisation-reports",
+        "name": "Email Collection",
+        "locator": "a[href=\"/reports/email-collection\"]",
+        "reason": "not_reproduced"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "name": "Email Collection",
+      "locator": "section:nth-of-type(5) > div > div:nth-of-type(1) > div > a",
+      "url": "https://crm.siliconstack.com.au/reports/email-collection",
+      "tabs": [],
+      "type": "navigation"
+    },
+    {
+      "section": 20,
+      "seed": "https://crm.siliconstack.com.au/call-centre",
+      "original": {
+        "url": "https://crm.siliconstack.com.au/call-centre",
+        "name": "Pending Calls (17)",
+        "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+        "reason": "unavailable"
+      },
+      "status": "verified",
+      "source": "https://crm.siliconstack.com.au/call-centre",
+      "name": "Pending Calls (17)",
+      "locator": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+      "url": "https://crm.siliconstack.com.au/call-centre?tab=pending-calls",
+      "tabs": [],
+      "type": "navigation"
+    }
+  ],
+  "recordViews": [
+    {
+      "section": 2,
+      "url": "https://crm.siliconstack.com.au/dashboard",
+      "actions": [],
+      "status": "inspected",
+      "renderedRows": 10,
+      "availableReadActions": []
+    },
+    {
+      "section": 2,
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-overall-report",
+      "actions": [],
+      "status": "inspected",
+      "renderedRows": 18,
+      "availableReadActions": []
+    },
+    {
+      "section": 2,
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=lead-allocation",
+      "actions": [],
+      "status": "inspected",
+      "renderedRows": 10,
+      "availableReadActions": []
+    },
+    {
+      "section": 2,
+      "url": "https://crm.siliconstack.com.au/dashboard?view=lms&tab=kpi-leaderboard",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0,
+      "availableReadActions": []
+    },
+    {
+      "section": 3,
+      "url": "https://crm.siliconstack.com.au/communication-hub",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/communication-hub",
+          "element": "Conversation",
+          "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+          "destinationPattern": "/communication-hub/inbox/customers/{customerId}?channel=sms",
+          "mode": "same_tab",
+          "filteredSource": {
+            "filter": "Outbound",
+            "locator": "aside > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div",
+            "destinationPattern": "/communication-hub/inbox/customers/{customerId}?channel=sms"
+          }
+        }
+      ],
+      "status": "conversation_detail_verified",
+      "renderedRows": 8,
+      "availableReadActions": [
+        "Open conversation",
+        "Search conversation"
+      ],
+      "detailProbe": "opened_filtered_conversation_same_tab",
+      "evidenceFile": "communication-hub.json"
+    },
+    {
+      "section": 4,
+      "url": "https://crm.siliconstack.com.au/customers/customer-list",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list",
+          "name": "Customer record",
+          "locator": "div:nth-of-type(2) > div > div > table > tbody > tr:nth-of-type(1) > td > div > div:nth-of-type(1) > div > div > span > strong > a",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list",
+          "tabs": [
+            {
+              "source": "https://crm.siliconstack.com.au/customers/customer-list",
+              "name": "Customer record",
+              "locator": "div:nth-of-type(2) > div > div > table > tbody > tr:nth-of-type(1) > td > div > div:nth-of-type(1) > div > div > span > strong > a",
+              "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338204/overview",
+              "features": [
+                "Overview",
+                "Details",
+                "History"
+              ]
+            }
+          ],
+          "type": "opens_new_tab"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338204/overview",
+          "name": "Details",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338204/details",
+          "type": "open_record_view",
+          "features": [
+            "First Name",
+            "Last Name",
+            "Email",
+            "Mobile",
+            "Notes",
+            "Email",
+            "Phone",
+            "Cancel",
+            "Save"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338204/overview",
+          "name": "History",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338204/history",
+          "type": "open_record_view",
+          "features": []
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338204/overview",
+          "name": "Vehicles",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338204/vehicles",
+          "type": "open_record_view",
+          "features": [
+            "Add Vehicle",
+            "Search",
+            "Filters"
+          ]
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "customerLookup": {
+        "field": "div:nth-of-type(2) > span > input",
+        "button": "div > div > button",
+        "attempts": [
+          {
+            "inputLength": 3,
+            "rows": 8,
+            "listItems": 0,
+            "headings": [
+              "Customer",
+              "Contact",
+              "Opt Out",
+              "Address",
+              "No. of Vehicles",
+              "Notes",
+              "Last Contacted",
+              "Customer"
+            ]
+          }
+        ],
+        "status": "opens_new_tab",
+        "target": {
+          "tag": "A",
+          "classes": "highlight-text text-capitalize",
+          "role": null,
+          "pointer": "pointer",
+          "anchor": true,
+          "blank": false
+        }
+      }
+    },
+    {
+      "section": 5,
+      "url": "https://crm.siliconstack.com.au/customers/transient-customer",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+          "name": "Customer (record link)",
+          "role": "link",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(1) > div > div:nth-of-type(1) > span > strong > a",
+          "withinRow": "td:first-child a",
+          "column": "Customer",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+          "name": "Details",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(2)",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/details",
+          "name": "History",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3)",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/history",
+          "name": "Vehicles",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/vehicles",
+          "name": "Change Log",
+          "role": "tab",
+          "locator": "div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(5)",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/customer-list/2338294/change-log",
+          "name": "Overview",
+          "role": "tab",
+          "locator": "main > div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "type": "open_record_view",
+          "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+          "url": "https://crm.siliconstack.com.au/customers/customer-list/2338294/overview",
+          "tabs": [],
+          "evidenceFile": "transient-customer.json"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/customers/transient-customer",
+          "name": "More actions",
+          "role": "button trigger",
+          "icon": "more",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(7) > span > svg",
+          "features": [
+            "Add Note"
+          ],
+          "type": "record_menu",
+          "evidenceFile": "transient-customer.json"
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "customerLookup": {
+        "status": "record_found",
+        "criteria": [
+          "By Name, Email or Phone",
+          "By DMS ID",
+          "By VIN",
+          "By Appointment Number",
+          "By Note"
+        ],
+        "attempts": [
+          {
+            "criterion": "By Name, Email or Phone",
+            "inputDescription": "empty keyword",
+            "responseStatus": 200,
+            "renderedRows": 10,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By Name, Email or Phone",
+            "inputDescription": "name fragment from a displayed result",
+            "responseStatus": 200,
+            "renderedRows": 1,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By DMS ID",
+            "inputDescription": "one-digit numeric prefix",
+            "responseStatus": 200,
+            "renderedRows": 0,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By VIN",
+            "inputDescription": "complete VIN from a displayed result",
+            "responseStatus": 200,
+            "renderedRows": 1,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By Appointment Number",
+            "inputDescription": "one-digit numeric prefix",
+            "responseStatus": 200,
+            "renderedRows": 0,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By Note",
+            "inputDescription": "service-related term",
+            "responseStatus": 200,
+            "renderedRows": 0,
+            "emptyIndicator": false
+          },
+          {
+            "criterion": "By Name, Email or Phone",
+            "inputDescription": "restore unfiltered results",
+            "responseStatus": 200,
+            "renderedRows": 10,
+            "emptyIndicator": false
+          }
+        ],
+        "field": "input[placeholder=\"Enter a keyword\"]",
+        "button": "div > div > span > button"
+      },
+      "detailProbe": "verified",
+      "evidenceFile": "transient-customer.json",
+      "searchUsed": true,
+      "rowsAfterSearch": 10
+    },
+    {
+      "section": 6,
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-gallery",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible",
+      "listProbeIssue": "TimeoutError"
+    },
+    {
+      "section": 7,
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "name": "More actions",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(6) > span > svg",
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "tabs": [],
+          "type": "record_menu",
+          "features": [
+            "Duplicate",
+            "Test Launch",
+            "Cancel"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "name": "Record link",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "tabs": [],
+          "type": "open_record_view"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "name": "Campaign Name - record",
+          "method": "click",
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "tabs": [],
+          "type": "open_record_view",
+          "features": [
+            "View",
+            "Campaign ID",
+            "Campaign Gallery Name",
+            "Campaign Name",
+            "Email From Address",
+            "Email From Name",
+            "Edit"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(6) > span",
+          "name": "more",
+          "method": "click",
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager",
+          "tabs": [],
+          "type": "opens_overlay",
+          "features": [],
+          "menuFeatures": [
+            "Duplicate",
+            "Test Launch",
+            "Cancel"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "name": "Edit",
+          "locator": "div:nth-of-type(3) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "type": "state_change",
+          "features": [
+            "Close",
+            "save",
+            "save"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "name": "Edit",
+          "locator": "div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/marketing/campaign-manager/campaign-request/16012",
+          "type": "state_change",
+          "features": [
+            "Save",
+            "Email",
+            "save",
+            "save",
+            "Close",
+            "Notes (0)",
+            "Email"
+          ]
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 10,
+      "availableReadActions": [
+        {
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "name": "Campaign Name � record",
+          "gesture": "click"
+        },
+        {
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(6) > span",
+          "name": "more",
+          "gesture": "click"
+        }
+      ]
+    },
+    {
+      "section": 8,
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-calendar",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 9,
+      "url": "https://crm.siliconstack.com.au/marketing/campaign-pipeline",
+      "actions": [],
+      "status": "inspected",
+      "renderedRows": 20,
+      "availableReadActions": []
+    },
+    {
+      "section": 10,
+      "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "name": "More actions",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(7) > span > svg",
+          "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "tabs": [],
+          "type": "record_menu",
+          "features": [
+            "Edit",
+            "Duplicate",
+            "Delete"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "name": "Record link",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "url": "https://crm.siliconstack.com.au/marketing/list-builder/25417",
+          "tabs": [],
+          "type": "open_record_view"
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "name": "Lists - record",
+          "method": "click",
+          "url": "https://crm.siliconstack.com.au/marketing/list-builder/25417",
+          "tabs": [],
+          "type": "open_record_view",
+          "features": [
+            "Contact List",
+            "Export"
+          ]
+        },
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(7) > span",
+          "name": "more",
+          "method": "click",
+          "url": "https://crm.siliconstack.com.au/marketing/list-builder",
+          "tabs": [],
+          "type": "opens_overlay",
+          "features": [],
+          "menuFeatures": [
+            "Edit",
+            "Duplicate",
+            "Delete"
+          ]
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 10,
+      "availableReadActions": [
+        {
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(2) > a",
+          "name": "Lists � record",
+          "gesture": "click"
+        },
+        {
+          "locator": "tr:nth-of-type(1) > td:nth-of-type(7) > span",
+          "name": "more",
+          "gesture": "click"
+        }
+      ]
+    },
+    {
+      "section": 11,
+      "url": "https://crm.siliconstack.com.au/marketing/templates",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/marketing/templates",
+          "name": "More actions",
+          "locator": "div:nth-of-type(1) > div > a > div > div > div:nth-of-type(3) > div > div > span > svg",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/marketing/templates",
+          "type": "opens_overlay",
+          "menuFeatures": [
+            "Duplicate",
+            "Delete"
+          ]
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 12,
+      "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+      "actions": [
+        {
+          "source": "https://crm.siliconstack.com.au/automations/touchpoints",
+          "name": "More actions",
+          "locator": "div:nth-of-type(2) > div > a > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > span > svg",
+          "tabs": [],
+          "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+          "type": "opens_overlay",
+          "menuFeatures": [
+            "Duplicate"
+          ]
+        }
+      ],
+      "status": "record_interaction_observed",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 13,
+      "url": "https://crm.siliconstack.com.au/lead-management",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 14,
+      "url": "https://crm.siliconstack.com.au/teleservice/ticket-review",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 15,
+      "url": "https://crm.siliconstack.com.au/teleservice/teleservice-report",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0
+    },
+    {
+      "section": 16,
+      "url": "https://crm.siliconstack.com.au/task-management",
+      "status": "Error",
+      "actions": [],
+      "additionalIssue": "Error",
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 17,
+      "url": "https://crm.siliconstack.com.au/review-management",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0
+    },
+    {
+      "section": 18,
+      "url": "https://crm.siliconstack.com.au/reports/organisation-reports",
+      "status": "Error",
+      "actions": []
+    },
+    {
+      "section": 19,
+      "url": "https://crm.siliconstack.com.au/reports/global-reports",
+      "status": "Error",
+      "actions": []
+    },
+    {
+      "section": 20,
+      "url": "https://crm.siliconstack.com.au/call-centre",
+      "actions": [],
+      "status": "inspected",
+      "renderedRows": 4,
+      "availableReadActions": [],
+      "detailProbe": "no_matching_record_visible"
+    },
+    {
+      "section": 21,
+      "url": "https://crm.siliconstack.com.au/settings/organisation-settings",
+      "actions": [],
+      "status": "no_selectable_table_rows",
+      "renderedRows": 0
+    },
+    {
+      "section": 22,
+      "url": "https://crm.siliconstack.com.au/settings/global-settings",
+      "status": "Error",
+      "actions": []
+    }
+  ],
+  "newTabs": [
+    {
+      "source": "https://crm.siliconstack.com.au/customers/customer-list",
+      "name": "Customer record",
+      "locator": "div:nth-of-type(2) > div > div > table > tbody > tr:nth-of-type(1) > td > div > div:nth-of-type(1) > div > div > span > strong > a",
+      "destination": "https://crm.siliconstack.com.au/customers/customer-list/2338204/overview",
+      "features": [
+        "Overview",
+        "Details",
+        "History"
+      ]
+    }
+  ]
+}

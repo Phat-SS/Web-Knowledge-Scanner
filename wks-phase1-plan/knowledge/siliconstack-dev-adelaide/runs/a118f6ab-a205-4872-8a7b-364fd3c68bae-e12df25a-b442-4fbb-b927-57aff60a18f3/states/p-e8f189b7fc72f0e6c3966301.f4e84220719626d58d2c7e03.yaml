@@ -1,0 +1,1154 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-e8f189b7fc72f0e6c3966301
+stateId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03
+fingerprint: f4e84220719626d58d2c7e03
+revision: 1
+observedAt: 2026-12-09T03:45:44.709Z
+coverage: partial
+headings:
+  - Organisation Settings/AI Agent Auto Reply
+  - Dealership AI Agent Setting
+  - AI Agent Auto Reply Set Up
+  - Booking
+  - Privacy & Vehicle Status
+  - Complaints
+  - Appraisal
+  - General
+  - Quotation
+  - Parts
+  - Unknown
+  - Confidence Score Setting
+elements:
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.0db51421c4a7807459b710d6
+    semanticName: button
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: null
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: f350d8ca49537461337e58c0
+    locators:
+      - strategy: css
+        value: section > div > button
+        id: f350d8ca49537461337e58c0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.06dd22f1a687281a526dba31
+    semanticName: Dashboard
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Dashboard
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a43c02f1b36d5dda974276be
+    locators:
+      - strategy: css
+        value: li:nth-of-type(1) > ul > li:nth-of-type(1)
+        id: a43c02f1b36d5dda974276be
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.8ebee6fd8833d63677161e31
+    semanticName: Communication Hub
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Communication Hub
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 078f228e38ac1b7c6daed792
+    locators:
+      - strategy: css
+        value: li:nth-of-type(1) > ul > li:nth-of-type(2)
+        id: 078f228e38ac1b7c6daed792
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.06bb097391a925e5133b6d67
+    semanticName: Customers
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Customers
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 24d48afb689d2535d02e9686
+    locators:
+      - strategy: css
+        value: li:nth-of-type(3)
+        id: 24d48afb689d2535d02e9686
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.b3b76701e37805cb40fad368
+    semanticName: Marketing
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Marketing
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 852b6609e657255e83283e4a
+    locators:
+      - strategy: css
+        value: li:nth-of-type(4)
+        id: 852b6609e657255e83283e4a
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.9586ea1454de43a1e951b9ee
+    semanticName: Automations
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Automations
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: acbed92588cfc3d0b59af37c
+    locators:
+      - strategy: css
+        value: li:nth-of-type(5)
+        id: acbed92588cfc3d0b59af37c
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.f63d6496435fe55fa67cd8b6
+    semanticName: Leads
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Leads
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a5be004b4860a3df0ba9d8de
+    locators:
+      - strategy: css
+        value: li:nth-of-type(6)
+        id: a5be004b4860a3df0ba9d8de
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.b3cb5e13cbbe34ebaed3bcf8
+    semanticName: Teleservice
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Teleservice
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 1a2bf924d685712784608251
+    locators:
+      - strategy: css
+        value: li:nth-of-type(7)
+        id: 1a2bf924d685712784608251
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.2cc500aba31512df386a23ce
+    semanticName: Task Management
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Task Management
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ee0628b26d5ff594b68873f6
+    locators:
+      - strategy: css
+        value: li:nth-of-type(8)
+        id: ee0628b26d5ff594b68873f6
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.34457e60c1932be6b0550ada
+    semanticName: Review Management
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Review Management
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 3138803ae86a72000ce933e8
+    locators:
+      - strategy: css
+        value: li:nth-of-type(9)
+        id: 3138803ae86a72000ce933e8
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.a672816d88a428b8b0fa9ec0
+    semanticName: Reports
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Reports
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 72d17c64e5fc4cd884ea7c3a
+    locators:
+      - strategy: css
+        value: li:nth-of-type(10)
+        id: 72d17c64e5fc4cd884ea7c3a
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.39088f00af99cc267a0b00d4
+    semanticName: Call Centre
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Call Centre
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a36ae7cedfc925c04994fa5b
+    locators:
+      - strategy: css
+        value: li:nth-of-type(11)
+        id: a36ae7cedfc925c04994fa5b
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.cb0d39629c1fade205fc82cc
+    semanticName: Settings
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      observedLabel: Settings
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 29ed2502e9378340532e4b02
+    locators:
+      - strategy: css
+        value: li:nth-of-type(2) > ul > li
+        id: 29ed2502e9378340532e4b02
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.808aa32a5bbbf67462b2f0d0
+    semanticName: Search Customer
+    role: textbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      observedLabel: Search Customer
+      positional: false
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: de045794bb36f37a22ec5647
+    locators:
+      - strategy: css
+        value: input[placeholder="Search Customer"]
+        id: de045794bb36f37a22ec5647
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.da7e32a0c4592fee98bb1d35
+    semanticName: button
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: null
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 24cc1332c474c8f07c933cc0
+    locators:
+      - strategy: css
+        value: span:nth-of-type(1) > button
+        id: 24cc1332c474c8f07c933cc0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.5bdb6a862714695d106dffba
+    semanticName: button
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: null
+      positional: true
+      sidebar: true
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 4491febcdf6e62903dbdcdeb
+    locators:
+      - strategy: css
+        value: span:nth-of-type(2) > button
+        id: 4491febcdf6e62903dbdcdeb
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.b3885eafc6371be5db71fe73
+    semanticName: Dealership AI Agent Setting
+    role: h3
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h3
+      observedLabel: Dealership AI Agent Setting
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: cdbc00575b85413da25298ec
+    locators:
+      - strategy: css
+        value: div:nth-of-type(1) > div:nth-of-type(1) > h3
+        id: cdbc00575b85413da25298ec
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.b8574fa964408ecaccb3c7d7
+    semanticName: switch
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: null
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 473837c1df0b896e401c1dc9
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button
+        id: 473837c1df0b896e401c1dc9
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.ebf92508b6d0304159d36b08
+    semanticName: AI Agent Auto Reply Set Up
+    role: h3
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h3
+      observedLabel: AI Agent Auto Reply Set Up
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: be39122e5e680c858fe3dddb
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div:nth-of-type(1) > h3
+        id: be39122e5e680c858fe3dddb
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.933f65b738a4a0a87aa1d8e4
+    semanticName: Booking
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Booking
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: dfc4350f0462397ef5ceab0b
+    locators:
+      - strategy: css
+        value: div:nth-of-type(1) > div:nth-of-type(1) > h4
+        id: dfc4350f0462397ef5ceab0b
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.133f7601a8fc03f3333ee3d8
+    semanticName: Toggle auto reply for Booking
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Booking
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: fd8e8aa0ae333a1d090812a0
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Booking"]
+        id: fd8e8aa0ae333a1d090812a0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.d601b2e7cef1c9cffa121163
+    semanticName: Privacy & Vehicle Status
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Privacy & Vehicle Status
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 2550a277d39a98ca2f587598
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > div:nth-of-type(1) > h4
+        id: 2550a277d39a98ca2f587598
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.09183978a858b89b6ad822a5
+    semanticName: Toggle auto reply for Privacy & Vehicle Status
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Privacy & Vehicle Status
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ced232dec29bc39f0bd54d34
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Privacy & Vehicle Status"]
+        id: ced232dec29bc39f0bd54d34
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.e3cc2f1a31eb2a76f6d0516a
+    semanticName: Complaints
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Complaints
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e9ce6b48ec270ffaeb6f0f48
+    locators:
+      - strategy: css
+        value: div:nth-of-type(3) > div:nth-of-type(1) > h4
+        id: e9ce6b48ec270ffaeb6f0f48
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.b3f7120525dd326ac61d4670
+    semanticName: Toggle auto reply for Complaints
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Complaints
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 583f9dfb19d238cca5d53282
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Complaints"]
+        id: 583f9dfb19d238cca5d53282
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.e5dbd0315975db820eaf0c50
+    semanticName: Appraisal
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Appraisal
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 3743392d9fd3d75fa7818f16
+    locators:
+      - strategy: css
+        value: div:nth-of-type(4) > div:nth-of-type(1) > h4
+        id: 3743392d9fd3d75fa7818f16
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.6503fda62c823612d5676957
+    semanticName: Toggle auto reply for Appraisal
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Appraisal
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 23678969566dc3356c7b2987
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Appraisal"]
+        id: 23678969566dc3356c7b2987
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.f70be542f8dfe4ffd02f6865
+    semanticName: General
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: General
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a0a75b52059ff16db141b931
+    locators:
+      - strategy: css
+        value: div:nth-of-type(5) > div:nth-of-type(1) > h4
+        id: a0a75b52059ff16db141b931
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.c7798baf8555128290ce9be4
+    semanticName: Toggle auto reply for General
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for General
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d484ce5a4d0e141ecc536dc1
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for General"]
+        id: d484ce5a4d0e141ecc536dc1
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.650f1acb3b483007bb71717e
+    semanticName: Quotation
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Quotation
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a0d8fdf0d32332e256e3d656
+    locators:
+      - strategy: css
+        value: div:nth-of-type(6) > div:nth-of-type(1) > h4
+        id: a0d8fdf0d32332e256e3d656
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.e15be0c95c0120c0ab664a09
+    semanticName: Toggle auto reply for Quotation
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Quotation
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 705fec9e66a94e0e6a94dc4f
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Quotation"]
+        id: 705fec9e66a94e0e6a94dc4f
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.72dd15d9cf09e41fa0039d22
+    semanticName: Parts
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Parts
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: f9ab62fda24cce56eb2b9976
+    locators:
+      - strategy: css
+        value: div:nth-of-type(7) > div:nth-of-type(1) > h4
+        id: f9ab62fda24cce56eb2b9976
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.c8779dfde96a03c34b866db1
+    semanticName: Toggle auto reply for Parts
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Parts
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 5037e6c6bec11cf07cd0ae0f
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Parts"]
+        id: 5037e6c6bec11cf07cd0ae0f
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.a953005e8b3aa5c920b0d006
+    semanticName: Unknown
+    role: h4
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h4
+      observedLabel: Unknown
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e417885f7b3ec85478faafe5
+    locators:
+      - strategy: css
+        value: div:nth-of-type(8) > div:nth-of-type(1) > h4
+        id: e417885f7b3ec85478faafe5
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.3e1d2b3b13a9450982470bef
+    semanticName: Toggle auto reply for Unknown
+    role: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      observedLabel: Toggle auto reply for Unknown
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 40d59cb54ec38116d7486935
+    locators:
+      - strategy: css
+        value: button[aria-label="Toggle auto reply for Unknown"]
+        id: 40d59cb54ec38116d7486935
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.6926bbdafcf5a46c4e0a1091
+    semanticName: Confidence Score Setting
+    role: h3
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: h3
+      observedLabel: Confidence Score Setting
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 484151b7d9bbeee46d7dd4f0
+    locators:
+      - strategy: css
+        value: div:nth-of-type(3) > div:nth-of-type(1) > h3
+        id: 484151b7d9bbeee46d7dd4f0
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.bc2372d4134ecc57f43aa707
+    semanticName: Increase Value
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      observedLabel: Increase Value
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 85cce157e445a44b3ff2d991
+    locators:
+      - strategy: css
+        value: span[aria-label="Increase Value"]
+        id: 85cce157e445a44b3ff2d991
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.7bd0f8e540044fc22d20ea9d
+    semanticName: Decrease Value
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      observedLabel: Decrease Value
+      positional: false
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 0ec6b6534634bb82fbdb5131
+    locators:
+      - strategy: css
+        value: span[aria-label="Decrease Value"]
+        id: 0ec6b6534634bb82fbdb5131
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+  - elementId: p-e8f189b7fc72f0e6c3966301.f4e84220719626d58d2c7e03.f6c901ab8e49de60128b29e4
+    semanticName: spinbutton
+    role: spinbutton
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      observedLabel: null
+      positional: true
+      sidebar: false
+      target: null
+      href: null
+      selected: null
+      expanded: null
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 4d55e830abaa4423fae50c0a
+    locators:
+      - strategy: css
+        value: div:nth-of-type(2) > input
+        id: 4d55e830abaa4423fae50c0a
+        status: VERIFIED
+        count: 1
+        identityMatch: true
+components: []

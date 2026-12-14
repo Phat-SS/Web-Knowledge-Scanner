@@ -1,0 +1,2131 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-f59bb0a2c9c768e87cbc61cb
+stateId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea
+fingerprint: cd15e929d4d39848d835b7ea
+observedAt: 2026-12-09T04:00:34.795Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.015656186dc70d4e60dea749
+    role: img
+    semanticName: right
+    accessibleName: right
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: right
+      legacyElementKey: 231a5ca5630f8d10c47ad317
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: bc5082c8e7b6393f1d1f9da3
+    locators:
+      - strategy: role
+        role: img
+        name: right
+        exact: true
+        id: 5328ab5b18042676dd7c01db
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: .ant-btn span[aria-label="right"]
+        id: bc5082c8e7b6393f1d1f9da3
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.02bbe748db6e3a105a5307be
+    role: presentation
+    semanticName: presentation
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 6e6075991c88ac2285f5132f
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.03d7f1b9685d5aa15fa1089d
+    role: switch
+    semanticName: switch
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      aria-checked: "true"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b537684671ba0800591c1604
+    locators:
+      - strategy: css
+        value: .header-page button
+        id: b537684671ba0800591c1604
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.06ddc2563f867903ec7137bb
+    role: menuitem
+    semanticName: Dashboard
+    accessibleName: appstore Dashboard
+    text: Dashboard
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 9558dfe71740bfd9910363d9
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Dashboard
+        exact: true
+        id: 97b9e7dd4fc4353ebe143024
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: appstoreDashboard
+        exact: true
+        id: e1203e6766138d3d1f6a64a0
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Dashboard
+        id: edbe1a73751c23625f3dab6d
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Dashboard"))
+        id: 9558dfe71740bfd9910363d9
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.071660a7b010150c03d01ba9
+    role: textbox
+    semanticName: textbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      required: false
+      readOnly: true
+      multiple: false
+      checked: false
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e357475feb278bfc6f5a1644
+    locators:
+      - strategy: css
+        value: .ant-calendar-picker input
+        id: e357475feb278bfc6f5a1644
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.10ee1f7ef6c52fbcc87c959a
+    role: presentation
+    semanticName: presentation
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 6e6075991c88ac2285f5132f
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.1ba5c85597e92491a0664bbf
+    role: img
+    semanticName: search
+    accessibleName: search
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: search
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: eab15c9f729a38d5c5070375
+    locators:
+      - strategy: role
+        role: img
+        name: search
+        exact: true
+        id: eab15c9f729a38d5c5070375
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.21046e0830ab29316f30be5f
+    role: img
+    semanticName: caret-down
+    accessibleName: caret-down
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: caret-down
+      legacyElementKey: d1c2739d7fed813f665d2109
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 61d4461be9769cc7811bf5e6
+    locators:
+      - strategy: role
+        role: img
+        name: caret-down
+        exact: true
+        id: 088226c056b3a083cde0f868
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: div.ant-dropdown-trigger span[role="img"]
+        id: 61d4461be9769cc7811bf5e6
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.2906a12cb10e43b5c3e5d655
+    role: img
+    semanticName: left
+    accessibleName: left
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: left
+      legacyElementKey: 322e4cdbb39624b2525cd904
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b9cd2a77a736134d90bcaae7
+    locators:
+      - strategy: role
+        role: img
+        name: left
+        exact: true
+        id: 5a78bfcd6fbb1438cd0c69f8
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: .ant-btn span[aria-label="left"]
+        id: b9cd2a77a736134d90bcaae7
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.2c21e4e406f6fb1800307b1a
+    role: img
+    semanticName: star
+    accessibleName: star
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: star
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 77e6dd1fa75a2acc94a9d844
+    locators:
+      - strategy: role
+        role: img
+        name: star
+        exact: true
+        id: 77e6dd1fa75a2acc94a9d844
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.2d8b9043e867a76331e2feaf
+    role: img
+    semanticName: apartment
+    accessibleName: apartment
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: apartment
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 339a5e143ab2877d3891dacb
+    locators:
+      - strategy: role
+        role: img
+        name: apartment
+        exact: true
+        id: 339a5e143ab2877d3891dacb
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.3c5556ae863e1335a3537645
+    role: button
+    semanticName: button
+    accessibleName: message
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      legacyElementKey: 2d16e6c6b328f571d7483151
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 687028e913ae987e078ae47c
+    locators:
+      - strategy: role
+        role: button
+        name: message
+        exact: true
+        id: 687028e913ae987e078ae47c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.44b2f0f3002c92e0444fd8f9
+    role: tab
+    semanticName: KPI leaderboard
+    accessibleName: KPI leaderboard
+    text: KPI leaderboard
+    aliases: []
+    attributes:
+      tag: div
+      aria-disabled: "false"
+      aria-selected: "true"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 9abd4aa54d4fada53b6d1d66
+    locators:
+      - strategy: role
+        role: tab
+        name: KPI leaderboard
+        exact: true
+        id: 9abd4aa54d4fada53b6d1d66
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: KPI leaderboard
+        id: 44378b5bb71d4f8573dc111f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.451283b6d9f595c616d67428
+    role: img
+    semanticName: right
+    accessibleName: right
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: right
+      legacyElementKey: 231a5ca5630f8d10c47ad317
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a24242ed26bef853a520d310
+    locators:
+      - strategy: role
+        role: img
+        name: right
+        exact: true
+        id: 5328ab5b18042676dd7c01db
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: .ant-tabs-tab-next-icon span[aria-label="right"]
+        id: a24242ed26bef853a520d310
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.4e94b8144ee8f35838e53552
+    role: menuitem
+    semanticName: Leads
+    accessibleName: filter Leads
+    text: Leads
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 245233b6f9cf46492b932968
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Leads
+        exact: true
+        id: 8a00b80872e1a99e115014d3
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: filterLeads
+        exact: true
+        id: 0bc597aee45720218f3fcab2
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Leads
+        id: a9366795c025e594d765cb56
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Leads"))
+        id: 245233b6f9cf46492b932968
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.51af6f9315347290dc05fe24
+    role: img
+    semanticName: customer-service
+    accessibleName: customer-service
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: customer-service
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 93b528d669dc043072c8f796
+    locators:
+      - strategy: role
+        role: img
+        name: customer-service
+        exact: true
+        id: 93b528d669dc043072c8f796
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.52a0dd9eb9c4b9869780cb44
+    role: tab
+    semanticName: Yearly
+    accessibleName: Yearly
+    text: Yearly
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      aria-selected: "false"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 17080b4b16d3f57d23b30878
+    locators:
+      - strategy: role
+        role: tab
+        name: Yearly
+        exact: true
+        id: 17080b4b16d3f57d23b30878
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Yearly
+        id: 8ad307698899dbb50df6b2e6
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.557e59c8ce8265b25d7585a7
+    role: table
+    semanticName: table
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: table
+      legacyElementKey: 122ca16be3ca70e497a5ffcf
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 0ce56ee8bc228573f78bfd52
+    locators:
+      - strategy: css
+        value: .ant-table-body table
+        id: 0ce56ee8bc228573f78bfd52
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.6284e069d1aa6c40917fd7f6
+    role: menuitem
+    semanticName: Task Management
+    accessibleName: snippets Task Management
+    text: Task Management
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 0ae011241f86768179a51012
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Task Management
+        exact: true
+        id: 25c08e15f27cd855d21fabfd
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: snippetsTask Management
+        exact: true
+        id: 331f4faab68459ba01119a20
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Task Management
+        id: 8449d7a4cfc9bdb648acfaf5
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Task Management"))
+        id: 0ae011241f86768179a51012
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.65e9a406a86e2538281f9038
+    role: header
+    semanticName: header
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: header
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 80eca8b649e36bbf0e86a430
+    locators:
+      - strategy: css
+        value: .ant-layout header
+        id: 80eca8b649e36bbf0e86a430
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.69330f7dc2be63b7997baf37
+    role: img
+    semanticName: calendar
+    accessibleName: calendar
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: calendar
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 098f6889bf27d80e66b2e10f
+    locators:
+      - strategy: role
+        role: img
+        name: calendar
+        exact: true
+        id: 098f6889bf27d80e66b2e10f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.6a480e81e736458d5091e3d8
+    role: menuitem
+    semanticName: Review Management
+    accessibleName: star Review Management
+    text: Review Management
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: afaa6e131df1332fadab973f
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Review Management
+        exact: true
+        id: 19acfb64aab3c48dc2e8f047
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: starReview Management
+        exact: true
+        id: ee6961e62793dfa002dd22d0
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Review Management
+        id: 0f2b355ea09e9c7ec9354127
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Review Management"))
+        id: afaa6e131df1332fadab973f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.6c166809bada81fdab33745a
+    role: menuitem
+    semanticName: Call Centre
+    accessibleName: customer-service Call Centre
+    text: Call Centre
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b1fbf9a50a066877d651e7d5
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Call Centre
+        exact: true
+        id: b9010fabb9f68d1a0b0004ba
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: customer-serviceCall Centre
+        exact: true
+        id: 138b17f288a40d70cb37bc31
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Call Centre
+        id: f8792fe3e9d6e214e0809316
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Call Centre"))
+        id: b1fbf9a50a066877d651e7d5
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.6c32af24bfe9a2f7df10908b
+    role: img
+    semanticName: file-text
+    accessibleName: file-text
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: file-text
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8b5182b4b441842dbfc71a9c
+    locators:
+      - strategy: role
+        role: img
+        name: file-text
+        exact: true
+        id: 8b5182b4b441842dbfc71a9c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.7039cb2ebcd2dbe208733d7a
+    role: img
+    semanticName: message
+    accessibleName: message
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: message
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 429532dbbb0e5b39dd3d92f5
+    locators:
+      - strategy: role
+        role: img
+        name: message
+        exact: true
+        id: 429532dbbb0e5b39dd3d92f5
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.744dddaf657d7b63592da364
+    role: img
+    semanticName: filter
+    accessibleName: filter
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: filter
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 703a826eac4f25fb7c88dd9d
+    locators:
+      - strategy: role
+        role: img
+        name: filter
+        exact: true
+        id: 703a826eac4f25fb7c88dd9d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.7460345deef82d5ece2fb8b4
+    role: img
+    semanticName: exclamation-circle
+    accessibleName: exclamation-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: exclamation-circle
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: c18829cb2afbbfb5b9008728
+    locators:
+      - strategy: role
+        role: img
+        name: exclamation-circle
+        exact: true
+        id: c18829cb2afbbfb5b9008728
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.747de8472f2051f6bff6b6a0
+    role: menuitem
+    semanticName: Customers
+    accessibleName: team Customers
+    text: Customers
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 791facfc5a7cf96fa56301cc
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Customers
+        exact: true
+        id: 960050e7b2a8638916ad8fe6
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: teamCustomers
+        exact: true
+        id: e4c40f23cb58f365e9bba37f
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Customers
+        id: 09d3741b333938de3350b9a2
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Customers"))
+        id: 791facfc5a7cf96fa56301cc
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.749c7ebc98d6eaf3d0d264dc
+    role: table
+    semanticName: table
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: table
+      legacyElementKey: 122ca16be3ca70e497a5ffcf
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e945de87d4bbf4133e45148a
+    locators:
+      - strategy: css
+        value: .ant-table-fixed-left table
+        id: e945de87d4bbf4133e45148a
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.7aa547ac589b79f9afd1599a
+    role: menuitem
+    semanticName: Settings
+    accessibleName: setting Settings
+    text: Settings
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 89c721b5901280b4892f9af3
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Settings
+        exact: true
+        id: f13362705bf70534e42351c0
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: settingSettings
+        exact: true
+        id: 4d923ef1df994f532b984da9
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Settings
+        id: e4c7b2b7f48af72af51619ac
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Settings"))
+        id: 89c721b5901280b4892f9af3
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.80d539588aa3b290ab14ba36
+    role: button
+    semanticName: button
+    accessibleName: right-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      legacyElementKey: 2d16e6c6b328f571d7483151
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 0938480289e25740fd657641
+    locators:
+      - strategy: role
+        role: button
+        name: right-circle
+        exact: true
+        id: 0938480289e25740fd657641
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.85f953f4a446ae5cf2aa747f
+    role: tablist
+    semanticName: tablist
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 3250f3238eaa0762ed544860
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 79af20e1dcfe1f10bc6be2a9
+    locators:
+      - strategy: css
+        value: .ant-tabs-line div.ant-tabs-bar
+        id: 79af20e1dcfe1f10bc6be2a9
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.890564b44f3d98676e42b796
+    role: tabpanel
+    semanticName: tabpanel
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: bcc28fdba9a7d2a32caa7c7b
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.894633a52b74440ec67d93c9
+    role: main
+    semanticName: main
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: main
+      legacyElementKey: 53448f42856dff7438578aa8
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8474aa9d06ab4cda0b8f27b7
+    locators:
+      - strategy: css
+        value: body > main
+        id: 8474aa9d06ab4cda0b8f27b7
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.8be06735e5e93a7e7231360a
+    role: img
+    semanticName: left
+    accessibleName: left
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: left
+      legacyElementKey: 322e4cdbb39624b2525cd904
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 4480d245c6eb97a6b8ea5940
+    locators:
+      - strategy: role
+        role: img
+        name: left
+        exact: true
+        id: 5a78bfcd6fbb1438cd0c69f8
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: .ant-tabs-tab-prev-icon span[aria-label="left"]
+        id: 4480d245c6eb97a6b8ea5940
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.94126fa8979272bd46a5cba1
+    role: separator
+    semanticName: separator
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 0613753e4cb69b5216ec5b82
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.96b339627b2417bb36e5f618
+    role: presentation
+    semanticName: presentation
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 6e6075991c88ac2285f5132f
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.9b93186043dc193d39afd222
+    role: tablist
+    semanticName: tablist
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 3250f3238eaa0762ed544860
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ad750eac1947a2f6fdfd0717
+    locators:
+      - strategy: css
+        value: div[role="tabpanel"] div[role="tablist"]
+        id: ad750eac1947a2f6fdfd0717
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.9c7435acfab15230e0aaf292
+    role: button
+    semanticName: Previous Period
+    accessibleName: left
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      title: Previous Period
+      type: button
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: fd9ad85178ddf57e67f18844
+    locators:
+      - strategy: role
+        role: button
+        name: Previous Period
+        exact: true
+        id: 222c4168ac9f5605470583d2
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: button
+        name: left
+        exact: true
+        id: fd9ad85178ddf57e67f18844
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.9ed7b14d1183c2e552f7bf17
+    role: img
+    semanticName: team
+    accessibleName: team
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: team
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 1e422caa8c253f8818e055a2
+    locators:
+      - strategy: role
+        role: img
+        name: team
+        exact: true
+        id: 1e422caa8c253f8818e055a2
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.a4c5b9ed6e45ef562ac0b833
+    role: menu
+    semanticName: menu
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: ul
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a247def88e0b4509d4859e8b
+    locators:
+      - strategy: css
+        value: .ant-layout-sider-children ul.ant-menu-dark
+        id: a247def88e0b4509d4859e8b
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.a956725375ba460e974e841d
+    role: sup
+    semanticName: "1676"
+    accessibleName: "1676"
+    text: ""
+    aliases: []
+    attributes:
+      tag: sup
+      title: "1676"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 078abc3ac73df96ffd181378
+    locators:
+      - strategy: css
+        value: .ant-badge sup
+        id: 078abc3ac73df96ffd181378
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.a98263ed8271b02a6656f7f5
+    role: button
+    semanticName: button
+    accessibleName: bell
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      legacyElementKey: 2d16e6c6b328f571d7483151
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 9b56977d70ef1f4386191642
+    locators:
+      - strategy: role
+        role: button
+        name: bell
+        exact: true
+        id: 9b56977d70ef1f4386191642
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.a9b235e42cb208dcd9dc44a0
+    role: tabpanel
+    semanticName: tabpanel
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: bcc28fdba9a7d2a32caa7c7b
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b23d69efbf76f62021976503
+    role: separator
+    semanticName: separator
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 0613753e4cb69b5216ec5b82
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b5d188477c02a3db3a41777c
+    role: table
+    semanticName: table
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: table
+      legacyElementKey: 122ca16be3ca70e497a5ffcf
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 1f8ec8f8cda513c2386f4d86
+    locators:
+      - strategy: css
+        value: .ant-table-fixed-right table
+        id: 1f8ec8f8cda513c2386f4d86
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b6d2b40819e6f08fda9e7190
+    role: presentation
+    semanticName: presentation
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 6e6075991c88ac2285f5132f
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b94ee9fd51494509da305799
+    role: tab
+    semanticName: Lead Allocation
+    accessibleName: Lead Allocation
+    text: Lead Allocation
+    aliases: []
+    attributes:
+      tag: div
+      aria-disabled: "false"
+      aria-selected: "false"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 99a634e77c891e2320b50da6
+    locators:
+      - strategy: role
+        role: tab
+        name: Lead Allocation
+        exact: true
+        id: 99a634e77c891e2320b50da6
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Lead Allocation
+        id: 0bcab8c34ca8c5ffac0b4477
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.bbd573e5fef1bce5dccda07c
+    role: button
+    semanticName: Next period
+    accessibleName: right
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      title: Next period
+      type: button
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: fcb7453198461b31470f66f8
+    locators:
+      - strategy: role
+        role: button
+        name: Next period
+        exact: true
+        id: 9e802ff592ef9626072ac7ae
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: button
+        name: right
+        exact: true
+        id: fcb7453198461b31470f66f8
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.be7373f1bf7b2b11239a681b
+    role: img
+    semanticName: bell
+    accessibleName: bell
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: bell
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 40128d8ea1e870e5ac696831
+    locators:
+      - strategy: role
+        role: img
+        name: bell
+        exact: true
+        id: 40128d8ea1e870e5ac696831
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.be912b7546ca6a51d0f3f774
+    role: img
+    semanticName: inbox
+    accessibleName: inbox
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: inbox
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e6327ea19e8966b34f34e7d0
+    locators:
+      - strategy: role
+        role: img
+        name: inbox
+        exact: true
+        id: e6327ea19e8966b34f34e7d0
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c1065ca3d705ccfc7ed33650
+    role: tab
+    semanticName: Monthly
+    accessibleName: Monthly
+    text: Monthly
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      aria-selected: "true"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ed3dbcab2e09a0632ac10d24
+    locators:
+      - strategy: role
+        role: tab
+        name: Monthly
+        exact: true
+        id: ed3dbcab2e09a0632ac10d24
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Monthly
+        id: e18c1a0e486d1bc26454ff6c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c1dcf90868fea0b495de5ad7
+    role: img
+    semanticName: setting
+    accessibleName: setting
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: setting
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: c93c7df936b8be64d1c989af
+    locators:
+      - strategy: role
+        role: img
+        name: setting
+        exact: true
+        id: c93c7df936b8be64d1c989af
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c1e7e0af52a6932cd568133f
+    role: menuitem
+    semanticName: Automations
+    accessibleName: apartment Automations
+    text: Automations
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8c5d9069c7da9dc012c91246
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Automations
+        exact: true
+        id: 7f1090ef89ef1f7a71f87f48
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: apartmentAutomations
+        exact: true
+        id: c18fa40abef41718a99a64a4
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Automations
+        id: 6f81b300bf9089df8867ce1a
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Automations"))
+        id: 8c5d9069c7da9dc012c91246
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c56958baec1ba453084bb003
+    role: menuitem
+    semanticName: Communication Hub
+    accessibleName: inbox Communication Hub
+    text: Communication Hub
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: dbe9c916a882a761699f7301
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Communication Hub
+        exact: true
+        id: 264af7bcdfc9b2c8b12d78d4
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: inboxCommunication Hub
+        exact: true
+        id: 9b123f02b2f9c8afc42689e4
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Communication Hub
+        id: 29ebc47cdf98fd168f0ec4ef
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Communication Hub"))
+        id: dbe9c916a882a761699f7301
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c5e8533173d152af3949c8b7
+    role: img
+    semanticName: close-circle
+    accessibleName: close-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: close-circle
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: bb0a31bce29d4f538accb7e6
+    locators:
+      - strategy: role
+        role: img
+        name: close-circle
+        exact: true
+        id: 8e3367382deb8c9f5b295b85
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: .ant-input-suffix span[aria-label="close-circle"]
+        id: bb0a31bce29d4f538accb7e6
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c6a5a97d73ee512baa648d56
+    role: menuitem
+    semanticName: Teleservice
+    accessibleName: Teleservice
+    text: Teleservice
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 2a0a505d445d87b820b37581
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Teleservice
+        exact: true
+        id: 2a0a505d445d87b820b37581
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Teleservice
+        id: e30967e29c1e6fcfe3973ef6
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.cc70effbdf9129611e35cc22
+    role: img
+    semanticName: appstore
+    accessibleName: appstore
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: appstore
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8c46ff739352d758e52e9f9f
+    locators:
+      - strategy: role
+        role: img
+        name: appstore
+        exact: true
+        id: 8c46ff739352d758e52e9f9f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.cd80c164a001166ded50e2ce
+    role: complementary
+    semanticName: complementary
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: aside
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d145e4703160c0fbf5e97c36
+    locators:
+      - strategy: css
+        value: .ant-layout aside
+        id: d145e4703160c0fbf5e97c36
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.d2677c7bab062864fe4404d0
+    role: main
+    semanticName: main
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: main
+      legacyElementKey: 53448f42856dff7438578aa8
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 96658937bbd4c06e88fd2bf3
+    locators:
+      - strategy: css
+        value: .ant-layout main
+        id: 96658937bbd4c06e88fd2bf3
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.d28e6c0bcd4832df7a10d5c1
+    role: menuitem
+    semanticName: Marketing
+    accessibleName: notification Marketing
+    text: Marketing
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b285c010b508c3ba1c2aa4d1
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Marketing
+        exact: true
+        id: 0d181a65696f67e5cb1f9a2f
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: notificationMarketing
+        exact: true
+        id: 224862651cd9d241623460ba
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Marketing
+        id: 2bcd88737b469ea5a4d9f00e
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Marketing"))
+        id: b285c010b508c3ba1c2aa4d1
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.d38d209a80b44f88bf351917
+    role: tab
+    semanticName: Lead Overall Report
+    accessibleName: Lead Overall Report
+    text: Lead Overall Report
+    aliases: []
+    attributes:
+      tag: div
+      aria-disabled: "false"
+      aria-selected: "false"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d0bcf8db74924c2259d3d909
+    locators:
+      - strategy: role
+        role: tab
+        name: Lead Overall Report
+        exact: true
+        id: d0bcf8db74924c2259d3d909
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Lead Overall Report
+        id: 0ff3c42b5fe33836c96f989f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.d931db9bc0df43afbbf70e00
+    role: separator
+    semanticName: separator
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 0613753e4cb69b5216ec5b82
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.dd018769b236ee8516fe1ada
+    role: textbox
+    semanticName: Search Customer
+    accessibleName: Search Customer
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      placeholder: Search Customer
+      type: text
+      maxlength: "255"
+      required: false
+      readOnly: false
+      multiple: false
+      checked: false
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a9e1385de664af7785342632
+    locators:
+      - strategy: role
+        role: textbox
+        name: Search Customer
+        exact: true
+        id: a9e1385de664af7785342632
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: placeholder
+        value: Search Customer
+        id: 704e079eeeca9c4e17b42a42
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.ddcfbf7b8b640a651cd4811d
+    role: img
+    semanticName: caret-down
+    accessibleName: caret-down
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: caret-down
+      legacyElementKey: d1c2739d7fed813f665d2109
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 750c9e1c025e2f7c8f245ce2
+    locators:
+      - strategy: role
+        role: img
+        name: caret-down
+        exact: true
+        id: 088226c056b3a083cde0f868
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+      - strategy: css
+        value: .ant-dropdown-link span[aria-label="caret-down"]
+        id: 750c9e1c025e2f7c8f245ce2
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.de899009eeb47f7d6938faa7
+    role: tab
+    semanticName: Quarterly
+    accessibleName: Quarterly
+    text: Quarterly
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      aria-selected: "false"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 43dceecefce3817ff8525dca
+    locators:
+      - strategy: role
+        role: tab
+        name: Quarterly
+        exact: true
+        id: 43dceecefce3817ff8525dca
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Quarterly
+        id: 91a65515c237a9a5d4c18613
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.e82ebc963b3982bd4a563c2c
+    role: img
+    semanticName: snippets
+    accessibleName: snippets
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: snippets
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8fbb8d65a0b589879096d4ea
+    locators:
+      - strategy: role
+        role: img
+        name: snippets
+        exact: true
+        id: 8fbb8d65a0b589879096d4ea
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.ead3a6e96a5664a1d9152532
+    role: tabpanel
+    semanticName: tabpanel
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: bcc28fdba9a7d2a32caa7c7b
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.ecbed3a9ce19d9ea36488a69
+    role: img
+    semanticName: notification
+    accessibleName: notification
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: notification
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: da5e588208ad6d68af4f0fde
+    locators:
+      - strategy: role
+        role: img
+        name: notification
+        exact: true
+        id: da5e588208ad6d68af4f0fde
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.f3b6487669669b2204e719cf
+    role: img
+    semanticName: right-circle
+    accessibleName: right-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: right-circle
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d5a2df72250e6c133f288f85
+    locators:
+      - strategy: role
+        role: img
+        name: right-circle
+        exact: true
+        id: d5a2df72250e6c133f288f85
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.f5c04f8ee5ab3b2f6ccd14c6
+    role: menuitem
+    semanticName: Reports
+    accessibleName: file-text Reports
+    text: Reports
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d9db2653ac9dd88ef007d85d
+    locators:
+      - strategy: role
+        role: menuitem
+        name: Reports
+        exact: true
+        id: 3ceb39b6677f08477c2589e8
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: file-textReports
+        exact: true
+        id: ed580483d96fd31998815091
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Reports
+        id: d3b8aec5aabcb9b28c7e6b13
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: li[role="menuitem"]:has(:text-is("Reports"))
+        id: d9db2653ac9dd88ef007d85d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.fd04740d0a18560ebf456ae5
+    role: separator
+    semanticName: separator
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      legacyElementKey: 0613753e4cb69b5216ec5b82
+      snapshotIdentityOnly: true
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+components:
+  - type: menu
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.a4c5b9ed6e45ef562ac0b833
+    coverage: unknown
+  - type: switch
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.03d7f1b9685d5aa15fa1089d
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.85f953f4a446ae5cf2aa747f
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.d38d209a80b44f88bf351917
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b94ee9fd51494509da305799
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.44b2f0f3002c92e0444fd8f9
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.9b93186043dc193d39afd222
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.c1065ca3d705ccfc7ed33650
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.de899009eeb47f7d6938faa7
+    coverage: unknown
+  - type: tabs
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.52a0dd9eb9c4b9869780cb44
+    coverage: unknown
+  - type: table
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.557e59c8ce8265b25d7585a7
+    columns:
+      - name: Rank
+        sortable: false
+      - name: Sales Owner
+        sortable: false
+      - name: New LeadWeight –%
+        sortable: false
+      - name: OpportunitiesWeight –%
+        sortable: false
+      - name: Test DriveWeight –%
+        sortable: false
+      - name: Overall KPI
+        sortable: false
+      - name: Result
+        sortable: false
+      - name: Target
+        sortable: false
+      - name: Actual
+        sortable: false
+      - name: KPI pts
+        sortable: false
+      - name: Target
+        sortable: false
+      - name: Actual
+        sortable: false
+      - name: KPI pts
+        sortable: false
+      - name: Target
+        sortable: false
+      - name: Actual
+        sortable: false
+      - name: KPI pts
+        sortable: false
+    rowCount: 0
+    rowActionTemplates: []
+  - type: table
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.749c7ebc98d6eaf3d0d264dc
+    columns:
+      - name: Rank
+        sortable: false
+      - name: Sales Owner
+        sortable: false
+    rowCount: 0
+    rowActionTemplates: []
+  - type: table
+    elementId: p-f59bb0a2c9c768e87cbc61cb.cd15e929d4d39848d835b7ea.b5d188477c02a3db3a41777c
+    columns:
+      - name: Overall KPI
+        sortable: false
+      - name: Result
+        sortable: false
+    rowCount: 0
+    rowActionTemplates: []

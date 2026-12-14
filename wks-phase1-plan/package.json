@@ -6,7 +6,8 @@
   "exports": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "wks": "./dist/cli/main.js"
+    "wks": "./dist/cli/main.js",
+    "wks-crawl": "./dist/crawler/cli.js"
   },
   "engines": {
     "node": ">=22.16.0"
@@ -18,7 +19,11 @@
     "test": "vitest run --exclude '**/*.e2e.test.ts'",
     "test:e2e": "vitest run --config vitest.e2e.config.ts",
     "generate:contracts": "node scripts/contracts.mjs",
-    "pretest:e2e": "npm run build"
+    "pretest:e2e": "npm run build",
+    "crawl": "node --env-file-if-exists=.env dist/crawler/cli.js scan --config crawler/config/crm-dev.yaml",
+    "crawl:fresh": "node --env-file-if-exists=.env dist/crawler/cli.js scan --config crawler/config/crm-dev.yaml --fresh",
+    "crawl:finalize": "node dist/crawler/cli.js finalize --config crawler/config/crm-dev.yaml",
+    "test:crawler": "vitest run --config vitest.e2e.config.ts tests/crawler.e2e.test.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
@@ -41,6 +46,7 @@
     "dist",
     "schemas",
     "config/scanner.example.yaml",
-    "config/mcp.example.json"
+    "config/mcp.example.json",
+    "crawler/config"
   ]
 }

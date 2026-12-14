@@ -1,0 +1,3099 @@
+{
+  "url": "https://crm.siliconstack.com.au/automations/touchpoints",
+  "state": {
+    "kind": "state",
+    "schemaVersion": "1.0.0",
+    "pageId": "p-c54e3fb1a32940380d35ba1c",
+    "stateId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04",
+    "fingerprint": "cacdf4457d1d72f85d1ddc04",
+    "observedAt": "2026-12-09T04:17:05.621Z",
+    "revision": 1,
+    "coverage": "partial",
+    "headings": [
+      "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+      "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+      "Automation to Complete the Calls",
+      "BMW M Performance Run-In Service Offer",
+      "BMW Teleservice Battery",
+      "BMW Teleservice Tyre",
+      "BMW/MINI Check Control Message (CCM)"
+    ],
+    "elements": [
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.03c2dc9795133864a17b4930",
+        "role": "heading",
+        "semanticName": "BMW M Performance Run-In Service Offer",
+        "accessibleName": "BMW M Performance Run-In Service Offer",
+        "text": "BMW M Performance Run-In Service Offer",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "7b7e3a3653d754f2d20458ae",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "BMW M Performance Run-In Service Offer",
+            "exact": true,
+            "id": "7b7e3a3653d754f2d20458ae",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "BMW M Performance Run-In Service Offer",
+            "id": "69a3d79ada05dd0d0716d8b5",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.06ddc2563f867903ec7137bb",
+        "role": "menuitem",
+        "semanticName": "Dashboard",
+        "accessibleName": "appstore Dashboard",
+        "text": "Dashboard",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9558dfe71740bfd9910363d9",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Dashboard",
+            "exact": true,
+            "id": "97b9e7dd4fc4353ebe143024",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "appstoreDashboard",
+            "exact": true,
+            "id": "e1203e6766138d3d1f6a64a0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Dashboard",
+            "id": "edbe1a73751c23625f3dab6d",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Dashboard\"))",
+            "id": "9558dfe71740bfd9910363d9",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.072f81de1a2e2575ec6d4bbb",
+        "role": "textbox",
+        "semanticName": "Search",
+        "accessibleName": "Search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Search",
+          "type": "text",
+          "maxlength": "150",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c1a7fb92cc4a6c310367ed38",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Search",
+            "exact": true,
+            "id": "c1a7fb92cc4a6c310367ed38",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Search",
+            "id": "36c0ddce262f5c06c9c5ebe6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.0cf5110dfa6cd9b85aa8c643",
+        "role": "img",
+        "semanticName": "menu",
+        "accessibleName": "menu",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "menu"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "75fd991d8a09e253ec2234ef",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "menu",
+            "exact": true,
+            "id": "75fd991d8a09e253ec2234ef",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.21046e0830ab29316f30be5f",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "61d4461be9769cc7811bf5e6",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "div.ant-dropdown-trigger span[role=\"img\"]",
+            "id": "61d4461be9769cc7811bf5e6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.2c21e4e406f6fb1800307b1a",
+        "role": "img",
+        "semanticName": "star",
+        "accessibleName": "star",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "star"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "77e6dd1fa75a2acc94a9d844",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "star",
+            "exact": true,
+            "id": "77e6dd1fa75a2acc94a9d844",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.2d8b9043e867a76331e2feaf",
+        "role": "img",
+        "semanticName": "apartment",
+        "accessibleName": "apartment",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "apartment"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "339a5e143ab2877d3891dacb",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "apartment",
+            "exact": true,
+            "id": "339a5e143ab2877d3891dacb",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.2e5c6825239e0c2de2c58c4e",
+        "role": "combobox",
+        "semanticName": "combobox",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "id": "rc_select_1",
+          "type": "search",
+          "aria-controls": "rc_select_1_list",
+          "aria-haspopup": "listbox",
+          "aria-owns": "rc_select_1_list",
+          "autocomplete": "off",
+          "required": false,
+          "readOnly": true,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": ".//input[@id=\"rc_select_1\"]",
+        "preferredLocatorId": "39cb9a6da28fcc0fa96995b6",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "input[id=\"rc_select_1\"]",
+            "id": "39cb9a6da28fcc0fa96995b6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "xpath",
+            "value": ".//input[@id=\"rc_select_1\"]",
+            "id": "c842c7f2ce3c59ef65dc17b6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.3296c82fc6f256d1c1f7e637",
+        "role": "img",
+        "semanticName": "appstore",
+        "accessibleName": "appstore",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "appstore",
+          "legacyElementKey": "cc70effbdf9129611e35cc22"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8b77741ce821744a1cea62db",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "appstore",
+            "exact": true,
+            "id": "8c46ff739352d758e52e9f9f",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-menu-item span[aria-label=\"appstore\"]",
+            "id": "8b77741ce821744a1cea62db",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.377631f4e6266a5f8603d6bc",
+        "role": "img",
+        "semanticName": "appstore",
+        "accessibleName": "appstore",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "appstore",
+          "legacyElementKey": "cc70effbdf9129611e35cc22"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "cdf9465f4031c0ff4a6dc1ab",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "appstore",
+            "exact": true,
+            "id": "8c46ff739352d758e52e9f9f",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-radio-button-wrapper span[aria-label=\"appstore\"]",
+            "id": "cdf9465f4031c0ff4a6dc1ab",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.383a93e56052c4a001e7a8c9",
+        "role": "span",
+        "semanticName": "Active",
+        "accessibleName": "Active",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "title": "Active"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b9cc9afd835a9d2c9b33a20a",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "span[title=\"Active\"]",
+            "id": "b9cc9afd835a9d2c9b33a20a",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.3b7458c3c0b50ea2b365016e",
+        "role": "heading",
+        "semanticName": "Automation to Complete the Calls",
+        "accessibleName": "Automation to Complete the Calls",
+        "text": "Automation to Complete the Calls",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "adc204794b7201485700a17c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "Automation to Complete the Calls",
+            "exact": true,
+            "id": "adc204794b7201485700a17c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automation to Complete the Calls",
+            "id": "7b70c0dc1a9928c7f663ca2b",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.3c5556ae863e1335a3537645",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "687028e913ae987e078ae47c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "message",
+            "exact": true,
+            "id": "687028e913ae987e078ae47c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.40a035015d3b958ae18e8ca4",
+        "role": "heading",
+        "semanticName": "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+        "accessibleName": "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+        "text": "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "df4ea3ab81285a73efaaa34c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+            "exact": true,
+            "id": "df4ea3ab81285a73efaaa34c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891",
+            "id": "27753ca6a9dfb15b2cecd809",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.4997753882cbde9d97b2f0e2",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "3a3ff255f1fbb9456e99bb03",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-spin-container span[aria-label=\"close-circle\"]",
+            "id": "3a3ff255f1fbb9456e99bb03",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.4af8373ed251b2d0f88c2ad1",
+        "role": "img",
+        "semanticName": "plus",
+        "accessibleName": "plus",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "plus"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "345ee4a21f7213695912d4f8",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "plus",
+            "exact": true,
+            "id": "345ee4a21f7213695912d4f8",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.4e94b8144ee8f35838e53552",
+        "role": "menuitem",
+        "semanticName": "Leads",
+        "accessibleName": "filter Leads",
+        "text": "Leads",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "245233b6f9cf46492b932968",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Leads",
+            "exact": true,
+            "id": "8a00b80872e1a99e115014d3",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "filterLeads",
+            "exact": true,
+            "id": "0bc597aee45720218f3fcab2",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Leads",
+            "id": "a9366795c025e594d765cb56",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Leads\"))",
+            "id": "245233b6f9cf46492b932968",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.51af6f9315347290dc05fe24",
+        "role": "img",
+        "semanticName": "customer-service",
+        "accessibleName": "customer-service",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "customer-service"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "93b528d669dc043072c8f796",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "customer-service",
+            "exact": true,
+            "id": "93b528d669dc043072c8f796",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.52f5f2642e73838eec9f21b7",
+        "role": "label",
+        "semanticName": "label",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "label",
+          "legacyElementKey": "baa1b102ee12d83e83d3cf03"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9196a767b8e593ffd1b844c8",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "label:has(svg[data-icon=\"appstore\"])",
+            "id": "9196a767b8e593ffd1b844c8",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.571c6e861591061f3c8daacf",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.5f0f0eac51f55c757c064926",
+        "role": "img",
+        "semanticName": "more",
+        "accessibleName": "more",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "more",
+          "legacyElementKey": "958d50a3aae8125fd8815ee3",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "more",
+            "exact": true,
+            "id": "ee46f4dbd85477ed1ba8d58e",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6284e069d1aa6c40917fd7f6",
+        "role": "menuitem",
+        "semanticName": "Task Management",
+        "accessibleName": "snippets Task Management",
+        "text": "Task Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0ae011241f86768179a51012",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Task Management",
+            "exact": true,
+            "id": "25c08e15f27cd855d21fabfd",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "snippetsTask Management",
+            "exact": true,
+            "id": "331f4faab68459ba01119a20",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Task Management",
+            "id": "8449d7a4cfc9bdb648acfaf5",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Task Management\"))",
+            "id": "0ae011241f86768179a51012",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6476ae16bec1d3950a665568",
+        "role": "link",
+        "semanticName": "SALE25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+        "accessibleName": "SALE25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+        "text": "SALE25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/22442"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SALE25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+            "exact": true,
+            "id": "3dc40486e4ed1dbc37c933cb",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SALEmore25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+            "exact": true,
+            "id": "238b610fea5ef920ce1a41ef",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SALE25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941PhoneEmail",
+            "id": "8d7220ba7db12b60b70a3611",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.65e9a406a86e2538281f9038",
+        "role": "header",
+        "semanticName": "header",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "header"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "80eca8b649e36bbf0e86a430",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout header",
+            "id": "80eca8b649e36bbf0e86a430",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6959070dfde72470dc307287",
+        "role": "link",
+        "semanticName": "SERVICE18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+        "accessibleName": "SERVICE18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+        "text": "SERVICE18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/22436"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICE18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+            "exact": true,
+            "id": "5ce4e682bb2138de0b211e80",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICEmore18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+            "exact": true,
+            "id": "ad1a6ed09df0d12739fd9a3c",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SERVICE18/06/2026 - Alex tests: https://siliconstack.atlassian.net/browse/WES-1891[AutoLeague] Hide Unneeded Org Accounts in WeCRM",
+            "id": "1d3e6103dc523fedfd025a6b",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6a480e81e736458d5091e3d8",
+        "role": "menuitem",
+        "semanticName": "Review Management",
+        "accessibleName": "star Review Management",
+        "text": "Review Management",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "afaa6e131df1332fadab973f",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Review Management",
+            "exact": true,
+            "id": "19acfb64aab3c48dc2e8f047",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "starReview Management",
+            "exact": true,
+            "id": "ee6961e62793dfa002dd22d0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Review Management",
+            "id": "0f2b355ea09e9c7ec9354127",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Review Management\"))",
+            "id": "afaa6e131df1332fadab973f",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6c166809bada81fdab33745a",
+        "role": "menuitem",
+        "semanticName": "Call Centre",
+        "accessibleName": "customer-service Call Centre",
+        "text": "Call Centre",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b1fbf9a50a066877d651e7d5",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Call Centre",
+            "exact": true,
+            "id": "b9010fabb9f68d1a0b0004ba",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "customer-serviceCall Centre",
+            "exact": true,
+            "id": "138b17f288a40d70cb37bc31",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Call Centre",
+            "id": "f8792fe3e9d6e214e0809316",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Call Centre\"))",
+            "id": "b1fbf9a50a066877d651e7d5",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6c32af24bfe9a2f7df10908b",
+        "role": "img",
+        "semanticName": "file-text",
+        "accessibleName": "file-text",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "file-text"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8b5182b4b441842dbfc71a9c",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "file-text",
+            "exact": true,
+            "id": "8b5182b4b441842dbfc71a9c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6eb0976a81ca12ab8280be9c",
+        "role": "heading",
+        "semanticName": "BMW/MINI Check Control Message (CCM)",
+        "accessibleName": "BMW/MINI Check Control Message (CCM)",
+        "text": "BMW/MINI Check Control Message (CCM)",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c305199c0832a9c662d17a05",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "BMW/MINI Check Control Message (CCM)",
+            "exact": true,
+            "id": "c305199c0832a9c662d17a05",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "BMW/MINI Check Control Message (CCM)",
+            "id": "f9b97f4594b5383bd8e9074b",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.6f195d29a84b54228adc9f9c",
+        "role": "link",
+        "semanticName": "SERVICEBMW Teleservice BatteryBMW Teleservice Battery",
+        "accessibleName": "SERVICEBMW Teleservice BatteryBMW Teleservice Battery",
+        "text": "SERVICEBMW Teleservice BatteryBMW Teleservice Battery",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/18808"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICEBMW Teleservice BatteryBMW Teleservice Battery",
+            "exact": true,
+            "id": "468901abfb9e07ef33ea30e7",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SERVICEBMW Teleservice BatteryBMW Teleservice Battery",
+            "id": "1d13ccfa8cc45f64f0d610b8",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.7039cb2ebcd2dbe208733d7a",
+        "role": "img",
+        "semanticName": "message",
+        "accessibleName": "message",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "message"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "429532dbbb0e5b39dd3d92f5",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "message",
+            "exact": true,
+            "id": "429532dbbb0e5b39dd3d92f5",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.744dddaf657d7b63592da364",
+        "role": "img",
+        "semanticName": "filter",
+        "accessibleName": "filter",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "filter"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "703a826eac4f25fb7c88dd9d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "filter",
+            "exact": true,
+            "id": "703a826eac4f25fb7c88dd9d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.747de8472f2051f6bff6b6a0",
+        "role": "menuitem",
+        "semanticName": "Customers",
+        "accessibleName": "team Customers",
+        "text": "Customers",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "791facfc5a7cf96fa56301cc",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Customers",
+            "exact": true,
+            "id": "960050e7b2a8638916ad8fe6",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "teamCustomers",
+            "exact": true,
+            "id": "e4c40f23cb58f365e9bba37f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Customers",
+            "id": "09d3741b333938de3350b9a2",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Customers\"))",
+            "id": "791facfc5a7cf96fa56301cc",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.77237d4e872f636ccdd35ffc",
+        "role": "img",
+        "semanticName": "down",
+        "accessibleName": "down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "down",
+          "legacyElementKey": "6223bd616d2a504de3bd5160",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "down",
+            "exact": true,
+            "id": "bbd64c2ba3011f9a1bcc6f6e",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.7aa547ac589b79f9afd1599a",
+        "role": "menuitem",
+        "semanticName": "Settings",
+        "accessibleName": "setting Settings",
+        "text": "Settings",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "89c721b5901280b4892f9af3",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Settings",
+            "exact": true,
+            "id": "f13362705bf70534e42351c0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "settingSettings",
+            "exact": true,
+            "id": "4d923ef1df994f532b984da9",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Settings",
+            "id": "e4c7b2b7f48af72af51619ac",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Settings\"))",
+            "id": "89c721b5901280b4892f9af3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.7cc4625256e22f695d890b31",
+        "role": "img",
+        "semanticName": "more",
+        "accessibleName": "more",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "more",
+          "legacyElementKey": "958d50a3aae8125fd8815ee3",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "more",
+            "exact": true,
+            "id": "ee46f4dbd85477ed1ba8d58e",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.80d539588aa3b290ab14ba36",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0938480289e25740fd657641",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "right-circle",
+            "exact": true,
+            "id": "0938480289e25740fd657641",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.894633a52b74440ec67d93c9",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8474aa9d06ab4cda0b8f27b7",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "body > main",
+            "id": "8474aa9d06ab4cda0b8f27b7",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.8aeb51cfe04069d0c3ab6a0e",
+        "role": "link",
+        "semanticName": "SERVICEBMW M Performance Run-In Service OfferBMW M Performance Run-In Service Offer",
+        "accessibleName": "SERVICEBMW M Performance Run-In Service OfferBMW M Performance Run-In Service Offer",
+        "text": "SERVICEBMW M Performance Run-In Service OfferBMW M Performance Run-In Service Offer",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/21097"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICEBMW M Performance Run-In Service OfferBMW M Performance Run-In Service Offer",
+            "exact": true,
+            "id": "4e186770f5da3a4ec16b35fc",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SERVICEBMW M Performance Run-In Service OfferBMW M Performance Run-In Service Offer",
+            "id": "01877e54fd00d02d9b34a2e8",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.94126fa8979272bd46a5cba1",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.9ed7b14d1183c2e552f7bf17",
+        "role": "img",
+        "semanticName": "team",
+        "accessibleName": "team",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "team"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "1e422caa8c253f8818e055a2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "team",
+            "exact": true,
+            "id": "1e422caa8c253f8818e055a2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a4c5b9ed6e45ef562ac0b833",
+        "role": "menu",
+        "semanticName": "menu",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "ul"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a247def88e0b4509d4859e8b",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout-sider-children ul.ant-menu-dark",
+            "id": "a247def88e0b4509d4859e8b",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a6c13c40b717427c234e20a7",
+        "role": "link",
+        "semanticName": "SERVICEBMW/MINI Check Control Message (CCM)BMW/MINI Check Control Message (CCM)",
+        "accessibleName": "SERVICEBMW/MINI Check Control Message (CCM)BMW/MINI Check Control Message (CCM)",
+        "text": "SERVICEBMW/MINI Check Control Message (CCM)BMW/MINI Check Control Message (CCM)",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/21238"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICEBMW/MINI Check Control Message (CCM)BMW/MINI Check Control Message (CCM)",
+            "exact": true,
+            "id": "972f46f4afaef975219a2a5e",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SERVICEBMW/MINI Check Control Message (CCM)BMW/MINI Check Control Message (CCM)",
+            "id": "67397d29f71c8ae7b006179b",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a74db25f168f6144fe9daa68",
+        "role": "link",
+        "semanticName": "SERVICEBMW Teleservice TyreBMW Teleservice Tyre",
+        "accessibleName": "SERVICEBMW Teleservice TyreBMW Teleservice Tyre",
+        "text": "SERVICEBMW Teleservice TyreBMW Teleservice Tyre",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/22368"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "SERVICEBMW Teleservice TyreBMW Teleservice Tyre",
+            "exact": true,
+            "id": "dbb9c23accdd20b1f8720de0",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "SERVICEBMW Teleservice TyreBMW Teleservice Tyre",
+            "id": "1de07a00a5a0f6102a098064",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a956725375ba460e974e841d",
+        "role": "sup",
+        "semanticName": "1676",
+        "accessibleName": "1676",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "sup",
+          "title": "1676"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "078abc3ac73df96ffd181378",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-badge sup",
+            "id": "078abc3ac73df96ffd181378",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a98263ed8271b02a6656f7f5",
+        "role": "button",
+        "semanticName": "button",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "legacyElementKey": "2d16e6c6b328f571d7483151"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "9b56977d70ef1f4386191642",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "bell",
+            "exact": true,
+            "id": "9b56977d70ef1f4386191642",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.b23d69efbf76f62021976503",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.b98a9391d4b1f4e901c6dad7",
+        "role": "heading",
+        "semanticName": "BMW Teleservice Tyre",
+        "accessibleName": "BMW Teleservice Tyre",
+        "text": "BMW Teleservice Tyre",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "03f60822bad6f6e922d33b0d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "BMW Teleservice Tyre",
+            "exact": true,
+            "id": "03f60822bad6f6e922d33b0d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "BMW Teleservice Tyre",
+            "id": "379e4f48ac73b9031dd06722",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.bd1e074857a067021c881b08",
+        "role": "span",
+        "semanticName": "Sort: A_Z",
+        "accessibleName": "Sort: A_Z",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "title": "Sort: A_Z"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.be7373f1bf7b2b11239a681b",
+        "role": "img",
+        "semanticName": "bell",
+        "accessibleName": "bell",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "bell"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "40128d8ea1e870e5ac696831",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "bell",
+            "exact": true,
+            "id": "40128d8ea1e870e5ac696831",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.be912b7546ca6a51d0f3f774",
+        "role": "img",
+        "semanticName": "inbox",
+        "accessibleName": "inbox",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "inbox"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "e6327ea19e8966b34f34e7d0",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "inbox",
+            "exact": true,
+            "id": "e6327ea19e8966b34f34e7d0",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.c0f8cc45e3166ccf461fb6ab",
+        "role": "img",
+        "semanticName": "close-circle",
+        "accessibleName": "close-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "close-circle",
+          "legacyElementKey": "c5e8533173d152af3949c8b7"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "72c99ccf9f02270967e3fd70",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "close-circle",
+            "exact": true,
+            "id": "8e3367382deb8c9f5b295b85",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "header span[aria-label=\"close-circle\"]",
+            "id": "72c99ccf9f02270967e3fd70",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.c1dcf90868fea0b495de5ad7",
+        "role": "img",
+        "semanticName": "setting",
+        "accessibleName": "setting",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "setting"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "c93c7df936b8be64d1c989af",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "setting",
+            "exact": true,
+            "id": "c93c7df936b8be64d1c989af",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.c1e7e0af52a6932cd568133f",
+        "role": "menuitem",
+        "semanticName": "Automations",
+        "accessibleName": "apartment Automations",
+        "text": "Automations",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8c5d9069c7da9dc012c91246",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Automations",
+            "exact": true,
+            "id": "7f1090ef89ef1f7a71f87f48",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "apartmentAutomations",
+            "exact": true,
+            "id": "c18fa40abef41718a99a64a4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Automations",
+            "id": "6f81b300bf9089df8867ce1a",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Automations\"))",
+            "id": "8c5d9069c7da9dc012c91246",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.c56958baec1ba453084bb003",
+        "role": "menuitem",
+        "semanticName": "Communication Hub",
+        "accessibleName": "inbox Communication Hub",
+        "text": "Communication Hub",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "dbe9c916a882a761699f7301",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Communication Hub",
+            "exact": true,
+            "id": "264af7bcdfc9b2c8b12d78d4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "inboxCommunication Hub",
+            "exact": true,
+            "id": "9b123f02b2f9c8afc42689e4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Communication Hub",
+            "id": "29ebc47cdf98fd168f0ec4ef",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Communication Hub\"))",
+            "id": "dbe9c916a882a761699f7301",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.c6a5a97d73ee512baa648d56",
+        "role": "menuitem",
+        "semanticName": "Teleservice",
+        "accessibleName": "Teleservice",
+        "text": "Teleservice",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "2a0a505d445d87b820b37581",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Teleservice",
+            "exact": true,
+            "id": "2a0a505d445d87b820b37581",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Teleservice",
+            "id": "e30967e29c1e6fcfe3973ef6",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.caf85124088737e704515148",
+        "role": "heading",
+        "semanticName": "BMW Teleservice Battery",
+        "accessibleName": "BMW Teleservice Battery",
+        "text": "BMW Teleservice Battery",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "02c079e4bf0396786e08c328",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "BMW Teleservice Battery",
+            "exact": true,
+            "id": "02c079e4bf0396786e08c328",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "BMW Teleservice Battery",
+            "id": "1f4d5f7b5199d207d870d7e5",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.cd80c164a001166ded50e2ce",
+        "role": "complementary",
+        "semanticName": "complementary",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "aside"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d145e4703160c0fbf5e97c36",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout aside",
+            "id": "d145e4703160c0fbf5e97c36",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.d2677c7bab062864fe4404d0",
+        "role": "main",
+        "semanticName": "main",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "main",
+          "legacyElementKey": "53448f42856dff7438578aa8"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "96658937bbd4c06e88fd2bf3",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-layout main",
+            "id": "96658937bbd4c06e88fd2bf3",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.d28e6c0bcd4832df7a10d5c1",
+        "role": "menuitem",
+        "semanticName": "Marketing",
+        "accessibleName": "notification Marketing",
+        "text": "Marketing",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "b285c010b508c3ba1c2aa4d1",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Marketing",
+            "exact": true,
+            "id": "0d181a65696f67e5cb1f9a2f",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "notificationMarketing",
+            "exact": true,
+            "id": "224862651cd9d241623460ba",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Marketing",
+            "id": "2bcd88737b469ea5a4d9f00e",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Marketing\"))",
+            "id": "b285c010b508c3ba1c2aa4d1",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.d4f4beff93de378006fa1102",
+        "role": "img",
+        "semanticName": "search",
+        "accessibleName": "search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "search",
+          "legacyElementKey": "1ba5c85597e92491a0664bbf"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "cb93b8e49dea667bbff9dde6",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "search",
+            "exact": true,
+            "id": "eab15c9f729a38d5c5070375",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-spin-container span[aria-label=\"search\"]",
+            "id": "cb93b8e49dea667bbff9dde6",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.d6b4fddc6829830ca9f1fe5f",
+        "role": "label",
+        "semanticName": "label",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "label",
+          "legacyElementKey": "baa1b102ee12d83e83d3cf03"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "6f600453bb4dc781076fbc66",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "label:has(svg[data-icon=\"menu\"])",
+            "id": "6f600453bb4dc781076fbc66",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.d931db9bc0df43afbbf70e00",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.dd018769b236ee8516fe1ada",
+        "role": "textbox",
+        "semanticName": "Search Customer",
+        "accessibleName": "Search Customer",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "placeholder": "Search Customer",
+          "type": "text",
+          "maxlength": "255",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "a9e1385de664af7785342632",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "textbox",
+            "name": "Search Customer",
+            "exact": true,
+            "id": "a9e1385de664af7785342632",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "placeholder",
+            "value": "Search Customer",
+            "id": "704e079eeeca9c4e17b42a42",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ddcfbf7b8b640a651cd4811d",
+        "role": "img",
+        "semanticName": "caret-down",
+        "accessibleName": "caret-down",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "caret-down",
+          "legacyElementKey": "d1c2739d7fed813f665d2109"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "750c9e1c025e2f7c8f245ce2",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "caret-down",
+            "exact": true,
+            "id": "088226c056b3a083cde0f868",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": ".ant-dropdown-link span[aria-label=\"caret-down\"]",
+            "id": "750c9e1c025e2f7c8f245ce2",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.de996e9d917e2cc455328bd1",
+        "role": "img",
+        "semanticName": "search",
+        "accessibleName": "search",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "search",
+          "legacyElementKey": "1ba5c85597e92491a0664bbf"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "0e5b59f2d76a1336b125e7df",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "search",
+            "exact": true,
+            "id": "eab15c9f729a38d5c5070375",
+            "count": 2,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          },
+          {
+            "strategy": "css",
+            "value": "header span[aria-label=\"search\"]",
+            "id": "0e5b59f2d76a1336b125e7df",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.dfacfe19bdd651c77d443776",
+        "role": "radio",
+        "semanticName": "radio",
+        "accessibleName": "appstore",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "type": "radio",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": true,
+          "legacyElementKey": "5b4201fdd32301246794be20"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "142d9b2b71ac4777534307e7",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "label:has(svg[data-icon=\"appstore\"]) input[type=\"radio\"]",
+            "id": "142d9b2b71ac4777534307e7",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.e39f99106be7a47975a41409",
+        "role": "link",
+        "semanticName": "CUSTOMAutomation to Complete the Calls",
+        "accessibleName": "CUSTOMAutomation to Complete the Calls",
+        "text": "CUSTOMAutomation to Complete the Calls",
+        "aliases": [],
+        "attributes": {
+          "tag": "a",
+          "href": "https://crm.siliconstack.com.au/automations/touchpoints/17184"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "CUSTOMAutomation to Complete the Calls",
+            "exact": true,
+            "id": "31e12e5316970ace6378c6c9",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "link",
+            "name": "CUSTOMmoreAutomation to Complete the Calls",
+            "exact": true,
+            "id": "d9a642961a97fa4ca81248a4",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "CUSTOMAutomation to Complete the Calls",
+            "id": "a48f84465f0105f51d6d3403",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.e82ebc963b3982bd4a563c2c",
+        "role": "img",
+        "semanticName": "snippets",
+        "accessibleName": "snippets",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "snippets"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "8fbb8d65a0b589879096d4ea",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "snippets",
+            "exact": true,
+            "id": "8fbb8d65a0b589879096d4ea",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ea10709df8cc2fbd43c8c65f",
+        "role": "combobox",
+        "semanticName": "combobox",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "id": "rc_select_0",
+          "type": "search",
+          "aria-controls": "rc_select_0_list",
+          "aria-haspopup": "listbox",
+          "aria-owns": "rc_select_0_list",
+          "autocomplete": "off",
+          "required": false,
+          "readOnly": true,
+          "multiple": false,
+          "checked": false
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": ".//input[@id=\"rc_select_0\"]",
+        "preferredLocatorId": "ab1003860c7f62ceea8e90d1",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "input[id=\"rc_select_0\"]",
+            "id": "ab1003860c7f62ceea8e90d1",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "xpath",
+            "value": ".//input[@id=\"rc_select_0\"]",
+            "id": "098a7c4f224c4d0b4ad1b2df",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ea8228939a052b62569880a4",
+        "role": "img",
+        "semanticName": "more",
+        "accessibleName": "more",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "more",
+          "legacyElementKey": "958d50a3aae8125fd8815ee3",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "more",
+            "exact": true,
+            "id": "ee46f4dbd85477ed1ba8d58e",
+            "count": 3,
+            "identityMatch": false,
+            "status": "AMBIGUOUS"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ecbed3a9ce19d9ea36488a69",
+        "role": "img",
+        "semanticName": "notification",
+        "accessibleName": "notification",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "notification"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "da5e588208ad6d68af4f0fde",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "notification",
+            "exact": true,
+            "id": "da5e588208ad6d68af4f0fde",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.f222a5d0ec388974b53882c2",
+        "role": "radio",
+        "semanticName": "radio",
+        "accessibleName": "menu",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "input",
+          "type": "radio",
+          "required": false,
+          "readOnly": false,
+          "multiple": false,
+          "checked": false,
+          "legacyElementKey": "5b4201fdd32301246794be20"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "79bb3e7141489f805389299e",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": "label:has(svg[data-icon=\"menu\"]) input[type=\"radio\"]",
+            "id": "79bb3e7141489f805389299e",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.f3b6487669669b2204e719cf",
+        "role": "img",
+        "semanticName": "right-circle",
+        "accessibleName": "right-circle",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "span",
+          "aria-label": "right-circle"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d5a2df72250e6c133f288f85",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "img",
+            "name": "right-circle",
+            "exact": true,
+            "id": "d5a2df72250e6c133f288f85",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.f53e1cd9670b413a9498af57",
+        "role": "heading",
+        "semanticName": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+        "accessibleName": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+        "text": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+        "aliases": [],
+        "attributes": {
+          "tag": "h6"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "72101f49a68faedc5b66fbe5",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "heading",
+            "name": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+            "exact": true,
+            "id": "72101f49a68faedc5b66fbe5",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "25-06-2026: Alex tests: https://siliconstack.atlassian.net/browse/WES-1941",
+            "id": "8a1b53790b0d6a283767c47c",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.f5c04f8ee5ab3b2f6ccd14c6",
+        "role": "menuitem",
+        "semanticName": "Reports",
+        "accessibleName": "file-text Reports",
+        "text": "Reports",
+        "aliases": [],
+        "attributes": {
+          "tag": "li"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "d9db2653ac9dd88ef007d85d",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "Reports",
+            "exact": true,
+            "id": "3ceb39b6677f08477c2589e8",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "role",
+            "role": "menuitem",
+            "name": "file-textReports",
+            "exact": true,
+            "id": "ed580483d96fd31998815091",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Reports",
+            "id": "d3b8aec5aabcb9b28c7e6b13",
+            "count": 1,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "css",
+            "value": "li[role=\"menuitem\"]:has(:text-is(\"Reports\"))",
+            "id": "d9db2653ac9dd88ef007d85d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.fb57c7e01fab128fda196a09",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "30da8251efbdd36c2bd0db6d",
+        "locators": [
+          {
+            "strategy": "css",
+            "value": ".ant-spin-container div.ant-divider",
+            "id": "30da8251efbdd36c2bd0db6d",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.fd04740d0a18560ebf456ae5",
+        "role": "separator",
+        "semanticName": "separator",
+        "accessibleName": "",
+        "text": "",
+        "aliases": [],
+        "attributes": {
+          "tag": "div",
+          "legacyElementKey": "0613753e4cb69b5216ec5b82",
+          "snapshotIdentityOnly": true
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": true,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": null,
+        "locators": []
+      },
+      {
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ff8b40aa84387f8458eaedaa",
+        "role": "button",
+        "semanticName": "Retry",
+        "accessibleName": "Retry",
+        "text": "Retry",
+        "aliases": [],
+        "attributes": {
+          "tag": "button"
+        },
+        "scope": {
+          "frameChain": [],
+          "containerChain": []
+        },
+        "visible": false,
+        "enabled": true,
+        "xpath": null,
+        "preferredLocatorId": "45b4155d10eb380edfaf3b29",
+        "locators": [
+          {
+            "strategy": "role",
+            "role": "button",
+            "name": "Retry",
+            "exact": true,
+            "id": "36d2dd61efc0ce1327441bff",
+            "count": 0,
+            "identityMatch": false,
+            "status": "UNVERIFIED"
+          },
+          {
+            "strategy": "text",
+            "value": "Retry",
+            "id": "45b4155d10eb380edfaf3b29",
+            "count": 1,
+            "identityMatch": true,
+            "status": "VERIFIED"
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "menu",
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.a4c5b9ed6e45ef562ac0b833",
+        "coverage": "unknown"
+      },
+      {
+        "type": "dropdown",
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.ea10709df8cc2fbd43c8c65f",
+        "coverage": "partial",
+        "reason": "rendered_options_only",
+        "observedOptionCount": 0,
+        "options": []
+      },
+      {
+        "type": "dropdown",
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.2e5c6825239e0c2de2c58c4e",
+        "coverage": "partial",
+        "reason": "rendered_options_only",
+        "observedOptionCount": 0,
+        "options": []
+      },
+      {
+        "type": "radio",
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.dfacfe19bdd651c77d443776",
+        "coverage": "unknown"
+      },
+      {
+        "type": "radio",
+        "elementId": "p-c54e3fb1a32940380d35ba1c.cacdf4457d1d72f85d1ddc04.f222a5d0ec388974b53882c2",
+        "coverage": "unknown"
+      }
+    ]
+  },
+  "limitations": [
+    "opaque_custom_element",
+    "remote_options_not_exhaustive",
+    "indistinguishable_elements",
+    "readiness_timeout"
+  ],
+  "links": [
+    "https://crm.siliconstack.com.au/automations/touchpoints/22436",
+    "https://crm.siliconstack.com.au/automations/touchpoints/22442",
+    "https://crm.siliconstack.com.au/automations/touchpoints/17184",
+    "https://crm.siliconstack.com.au/automations/touchpoints/21097",
+    "https://crm.siliconstack.com.au/automations/touchpoints/18808",
+    "https://crm.siliconstack.com.au/automations/touchpoints/22368",
+    "https://crm.siliconstack.com.au/automations/touchpoints/21238"
+  ]
+}

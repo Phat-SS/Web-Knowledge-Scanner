@@ -1,0 +1,3316 @@
+[
+ {
+  "key": "menuitem:dashboard@sidebar",
+  "role": "menuitem",
+  "name": "Dashboard",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "appstore Dashboard",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"appstore Dashboard\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Dashboard",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Dashboard\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Dashboard",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Dashboard\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Dashboard",
+  "icons": [
+   "appstore"
+  ]
+ },
+ {
+  "key": "menuitem:communication_hub@sidebar",
+  "role": "menuitem",
+  "name": "Communication Hub",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "inbox Communication Hub",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"inbox Communication Hub\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Communication Hub",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Communication Hub\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Communication Hub",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Communication Hub\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Communication Hub",
+  "icons": [
+   "inbox"
+  ]
+ },
+ {
+  "key": "menuitem:customers@sidebar",
+  "role": "menuitem",
+  "name": "Customers",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "team Customers",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"team Customers\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Customers",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Customers\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Customers",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Customers\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Customers",
+  "icons": [
+   "team"
+  ]
+ },
+ {
+  "key": "menuitem:marketing@sidebar",
+  "role": "menuitem",
+  "name": "Marketing",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "notification Marketing",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"notification Marketing\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Marketing",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Marketing\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Marketing",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Marketing\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Marketing",
+  "icons": [
+   "notification"
+  ]
+ },
+ {
+  "key": "menuitem:automations@sidebar",
+  "role": "menuitem",
+  "name": "Automations",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "apartment Automations",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"apartment Automations\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Automations",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Automations\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Automations",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Automations\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Automations",
+  "icons": [
+   "apartment"
+  ]
+ },
+ {
+  "key": "menuitem:leads@sidebar",
+  "role": "menuitem",
+  "name": "Leads",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "filter Leads",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"filter Leads\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Leads",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Leads\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Leads",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Leads\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Leads",
+  "icons": [
+   "filter"
+  ]
+ },
+ {
+  "key": "menuitem:teleservice@sidebar",
+  "role": "menuitem",
+  "name": "Teleservice",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "Teleservice",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"Teleservice\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Teleservice",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Teleservice\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "[role=\"menuitem\"]:has(:text-is(\"Teleservice\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"[role=\\\"menuitem\\\"]:has(:text-is(\\\"Teleservice\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Teleservice"
+ },
+ {
+  "key": "menuitem:task_management@sidebar",
+  "role": "menuitem",
+  "name": "Task Management",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "snippets Task Management",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"snippets Task Management\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Task Management",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Task Management\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Task Management",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Task Management\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Task Management",
+  "icons": [
+   "snippets"
+  ]
+ },
+ {
+  "key": "menuitem:review_management@sidebar",
+  "role": "menuitem",
+  "name": "Review Management",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "star Review Management",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"star Review Management\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Review Management",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Review Management\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Review Management",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Review Management\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Review Management",
+  "icons": [
+   "star"
+  ]
+ },
+ {
+  "key": "menuitem:reports@sidebar",
+  "role": "menuitem",
+  "name": "Reports",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "file-text Reports",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"file-text Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Reports",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Reports\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Reports",
+  "icons": [
+   "file-text"
+  ]
+ },
+ {
+  "key": "menuitem:call_centre@sidebar",
+  "role": "menuitem",
+  "name": "Call Centre",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "customer-service Call Centre",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"customer-service Call Centre\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Call Centre",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Call Centre\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Call Centre",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Call Centre\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Call Centre",
+  "icons": [
+   "customer-service"
+  ]
+ },
+ {
+  "key": "menuitem:settings@sidebar",
+  "role": "menuitem",
+  "name": "Settings",
+  "tag": "li",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "menuitem",
+    "name": "setting Settings",
+    "exact": true,
+    "code": "page.getByRole(\"menuitem\", { name: \"setting Settings\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Settings",
+     "exact": false,
+     "code": "page.getByRole(\"menuitem\", { name: \"Settings\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "menuitem",
+     "name": "Settings",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"menuitem\", { name: \"Settings\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Settings",
+  "icons": [
+   "setting"
+  ]
+ },
+ {
+  "key": "textbox:search_customer@header",
+  "role": "textbox",
+  "name": "Search Customer",
+  "tag": "input",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "header",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "placeholder",
+    "stability": "medium",
+    "placeholder": "Search Customer",
+    "code": "page.getByPlaceholder(\"Search Customer\", { exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": "input:not([type=hidden])",
+     "scope": "header",
+     "code": "page.locator(\"header\").locator(\"input:not([type=hidden])\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 2
+  },
+  "verified": true,
+  "stability": "medium",
+  "placeholder": "Search Customer",
+  "field": {
+   "kind": "text",
+   "required": false,
+   "help": null,
+   "maxLength": "255"
+  }
+ },
+ {
+  "key": "button:message@header",
+  "role": "button",
+  "name": "message",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "header",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "message",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"message\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "message",
+     "exact": false,
+     "scope": "header",
+     "code": "page.locator(\"header\").getByRole(\"button\", { name: \"message\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "message"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:bell@header",
+  "role": "button",
+  "name": "bell",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "header",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "bell",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"bell\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "bell",
+     "exact": false,
+     "scope": "header",
+     "code": "page.locator(\"header\").getByRole(\"button\", { name: \"bell\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "bell"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:test@sidebar",
+  "role": "button",
+  "name": "Test",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Test",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Test\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Test",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Test\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Test\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Test\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Test",
+  "variant": "primary"
+ },
+ {
+  "key": "switch:button@sidebar",
+  "role": "switch",
+  "name": "",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "fallback-structural",
+    "stability": "low",
+    "css": ".ant-switch",
+    "scope": "aside",
+    "code": "page.locator(\"aside\").locator(\".ant-switch\")",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [],
+   "tried": 1
+  },
+  "verified": true,
+  "stability": "low",
+  "widget": "ant-switch",
+  "variant": "default",
+  "field": {
+   "kind": "switch",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": true
+  }
+ },
+ {
+  "key": "button:execute_trigger@sidebar",
+  "role": "button",
+  "name": "Execute Trigger",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Execute Trigger",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Execute Trigger\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Execute Trigger",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Execute Trigger\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Execute Trigger\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Execute Trigger\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Execute Trigger",
+  "variant": "default"
+ },
+ {
+  "key": "link:ordered_list@sidebar",
+  "role": "link",
+  "name": "ordered-list",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "link",
+    "name": "ordered-list",
+    "exact": false,
+    "code": "page.getByRole(\"link\", { name: \"ordered-list\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "ordered-list",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"ordered-list\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 6
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "ordered-list"
+  ],
+  "href": "/marketing/list-builder/25013"
+ },
+ {
+  "key": "link:cluster@sidebar",
+  "role": "link",
+  "name": "cluster",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "link",
+    "name": "cluster",
+    "exact": false,
+    "code": "page.getByRole(\"link\", { name: \"cluster\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "cluster",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"cluster\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 6
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "cluster"
+  ],
+  "href": "/workflows/acac1ade41cb4457a856948c39819997?triggerId=22436&triggerWfid=20086"
+ },
+ {
+  "key": "link:call_centre@sidebar",
+  "role": "link",
+  "name": "Call Centre",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "link",
+    "name": "left Call Centre",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"left Call Centre\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "link",
+     "name": "Call Centre",
+     "exact": false,
+     "code": "page.getByRole(\"link\", { name: \"Call Centre\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Call Centre",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Call Centre\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Call Centre",
+  "icons": [
+   "left"
+  ],
+  "href": "/call-centre"
+ },
+ {
+  "key": "textbox:start_date@sidebar",
+  "role": "textbox",
+  "name": "Start date",
+  "tag": "input",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 2,
+   "positional": {
+    "candidate": {
+     "strategy": "placeholder",
+     "stability": "medium",
+     "placeholder": "Start date",
+     "code": "page.getByPlaceholder(\"Start date\", { exact: true })",
+     "count": 2
+    },
+    "nth": 0,
+    "of": 2
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "placeholder": "Start date",
+  "field": {
+   "kind": "text",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  }
+ },
+ {
+  "key": "textbox:end_date@sidebar",
+  "role": "textbox",
+  "name": "End date",
+  "tag": "input",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 2,
+   "positional": {
+    "candidate": {
+     "strategy": "placeholder",
+     "stability": "medium",
+     "placeholder": "End date",
+     "code": "page.getByPlaceholder(\"End date\", { exact: true })",
+     "count": 2
+    },
+    "nth": 0,
+    "of": 2
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "placeholder": "End date",
+  "field": {
+   "kind": "text",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  }
+ },
+ {
+  "key": "textbox:search@sidebar",
+  "role": "textbox",
+  "name": "Search",
+  "tag": "input",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "placeholder",
+    "stability": "medium",
+    "placeholder": "Search",
+    "code": "page.getByPlaceholder(\"Search\", { exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": "input:not([type=hidden])",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"input:not([type=hidden])\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 2
+  },
+  "verified": true,
+  "stability": "medium",
+  "placeholder": "Search",
+  "field": {
+   "kind": "text",
+   "required": false,
+   "help": null,
+   "maxLength": "150"
+  }
+ },
+ {
+  "key": "button:left@sidebar",
+  "role": "button",
+  "name": "left",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "left",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"left\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "left",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"left\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "left"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:edit@sidebar",
+  "role": "button",
+  "name": "edit",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "edit",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"edit\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "edit",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"edit\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "edit"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:sync@sidebar",
+  "role": "button",
+  "name": "sync",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "sync",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"sync\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "sync",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"sync\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "sync"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:phone@sidebar",
+  "role": "button",
+  "name": "phone",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "phone",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"phone\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "phone",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"phone\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "phone"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:mail@sidebar",
+  "role": "button",
+  "name": "mail",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "mail",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"mail\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "mail",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"mail\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "mail"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:message@sidebar",
+  "role": "button",
+  "name": "message",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "scoped-role-name",
+    "stability": "medium",
+    "role": "button",
+    "name": "message",
+    "exact": false,
+    "scope": "aside",
+    "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"message\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "message"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:clock_circle@sidebar",
+  "role": "button",
+  "name": "clock-circle",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "clock-circle",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"clock-circle\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "clock-circle",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"clock-circle\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "clock-circle"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "button:calendar@sidebar",
+  "role": "button",
+  "name": "calendar",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "calendar",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"calendar\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "calendar",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"calendar\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "calendar"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "switch:button@sidebar#2",
+  "role": "switch",
+  "name": "",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 1,
+   "positional": {
+    "candidate": {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": ".ant-switch",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\".ant-switch\")",
+     "count": 5
+    },
+    "nth": 1,
+    "of": 5
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "widget": "ant-switch",
+  "variant": "default",
+  "field": {
+   "kind": "switch",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": false
+  }
+ },
+ {
+  "key": "switch:button@sidebar#3",
+  "role": "switch",
+  "name": "",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 1,
+   "positional": {
+    "candidate": {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": ".ant-switch",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\".ant-switch\")",
+     "count": 5
+    },
+    "nth": 2,
+    "of": 5
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "widget": "ant-switch",
+  "variant": "default",
+  "field": {
+   "kind": "switch",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": false
+  }
+ },
+ {
+  "key": "switch:button@sidebar#4",
+  "role": "switch",
+  "name": "",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 1,
+   "positional": {
+    "candidate": {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": ".ant-switch",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\".ant-switch\")",
+     "count": 5
+    },
+    "nth": 3,
+    "of": 5
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "widget": "ant-switch",
+  "variant": "default",
+  "field": {
+   "kind": "switch",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": false
+  }
+ },
+ {
+  "key": "switch:button@sidebar#5",
+  "role": "switch",
+  "name": "",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": null,
+   "alternatives": [],
+   "tried": 1,
+   "positional": {
+    "candidate": {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": ".ant-switch",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\".ant-switch\")",
+     "count": 5
+    },
+    "nth": 4,
+    "of": 5
+   }
+  },
+  "verified": false,
+  "stability": null,
+  "widget": "ant-switch",
+  "variant": "default",
+  "field": {
+   "kind": "switch",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": false
+  }
+ },
+ {
+  "key": "button:build_list@sidebar",
+  "role": "button",
+  "name": "Build List",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Build List",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Build List\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Build List",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Build List\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Build List\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Build List\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Build List",
+  "variant": "primary"
+ },
+ {
+  "key": "link:campaign_roi@sidebar",
+  "role": "link",
+  "name": "Campaign ROI",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-full",
+    "stability": "high",
+    "role": "link",
+    "name": "left Campaign ROI",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"left Campaign ROI\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name-contains",
+     "stability": "medium",
+     "role": "link",
+     "name": "Campaign ROI",
+     "exact": false,
+     "code": "page.getByRole(\"link\", { name: \"Campaign ROI\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Campaign ROI",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Campaign ROI\" })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Campaign ROI",
+  "icons": [
+   "left"
+  ],
+  "href": "/reports/campaign-roi"
+ },
+ {
+  "key": "button:eye@sidebar",
+  "role": "button",
+  "name": "eye",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name-contains",
+    "stability": "medium",
+    "role": "button",
+    "name": "eye",
+    "exact": false,
+    "code": "page.getByRole(\"button\", { name: \"eye\" })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "eye",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"eye\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "fallback-structural",
+     "stability": "low",
+     "css": "[role=\"button\"],button",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"[role=\\\"button\\\"],button\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 8
+  },
+  "verified": true,
+  "stability": "medium",
+  "icons": [
+   "eye"
+  ],
+  "variant": "default"
+ },
+ {
+  "key": "link:marketing_reports@sidebar",
+  "role": "link",
+  "name": "Marketing Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Marketing Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Marketing Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Marketing Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Marketing Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Marketing Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Marketing Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Marketing Reports",
+  "href": ""
+ },
+ {
+  "key": "link:lms_report@sidebar",
+  "role": "link",
+  "name": "LMS Report",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "LMS Report",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"LMS Report\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "LMS Report",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"LMS Report\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"LMS Report\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"LMS Report\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "LMS Report",
+  "href": ""
+ },
+ {
+  "key": "link:campaign_reports@sidebar",
+  "role": "link",
+  "name": "Campaign Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Campaign Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Campaign Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Campaign Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Campaign Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Campaign Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Campaign Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Campaign Reports",
+  "href": ""
+ },
+ {
+  "key": "link:data_integration_reports@sidebar",
+  "role": "link",
+  "name": "Data Integration Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Data Integration Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Data Integration Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Data Integration Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Data Integration Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Data Integration Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Data Integration Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Data Integration Reports",
+  "href": ""
+ },
+ {
+  "key": "link:investment_reports@sidebar",
+  "role": "link",
+  "name": "Investment Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Investment Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Investment Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Investment Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Investment Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Investment Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Investment Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Investment Reports",
+  "href": ""
+ },
+ {
+  "key": "link:operational_reports@sidebar",
+  "role": "link",
+  "name": "Operational Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Operational Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Operational Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Operational Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Operational Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Operational Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Operational Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Operational Reports",
+  "href": ""
+ },
+ {
+  "key": "link:system_reports@sidebar",
+  "role": "link",
+  "name": "System Reports",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "System Reports",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"System Reports\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "System Reports",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"System Reports\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"System Reports\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"System Reports\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "System Reports",
+  "href": ""
+ },
+ {
+  "key": "link:vehicle_ownership_report@sidebar",
+  "role": "link",
+  "name": "Vehicle Ownership Report",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Vehicle Ownership Report",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Vehicle Ownership Report\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Vehicle Ownership Report",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Vehicle Ownership Report\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Vehicle Ownership Report\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Vehicle Ownership Report\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Vehicle Ownership Report",
+  "href": ""
+ },
+ {
+  "key": "link:installations@sidebar",
+  "role": "link",
+  "name": "Installations",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Installations",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Installations\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Installations",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Installations\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Installations\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Installations\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Installations",
+  "href": ""
+ },
+ {
+  "key": "link:vehicle_settings@sidebar",
+  "role": "link",
+  "name": "Vehicle Settings",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Vehicle Settings",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Vehicle Settings\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Vehicle Settings",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Vehicle Settings\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Vehicle Settings\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Vehicle Settings\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Vehicle Settings",
+  "href": ""
+ },
+ {
+  "key": "link:system_configuration@sidebar",
+  "role": "link",
+  "name": "System Configuration",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "System Configuration",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"System Configuration\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "System Configuration",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"System Configuration\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"System Configuration\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"System Configuration\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "System Configuration",
+  "href": ""
+ },
+ {
+  "key": "link:templates@sidebar",
+  "role": "link",
+  "name": "Templates",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Templates",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Templates\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Templates",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Templates\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Templates\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Templates\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Templates",
+  "href": ""
+ },
+ {
+  "key": "link:automation@sidebar",
+  "role": "link",
+  "name": "Automation",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Automation",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Automation\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Automation",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Automation\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Automation\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Automation\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Automation",
+  "href": ""
+ },
+ {
+  "key": "button:add_make@sidebar",
+  "role": "button",
+  "name": "Add Make",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Add Make",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Add Make\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Add Make",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Add Make\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Add Make\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Add Make\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Add Make",
+  "variant": "default"
+ },
+ {
+  "key": "link:organisation@sidebar",
+  "role": "link",
+  "name": "Organisation",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Organisation",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Organisation\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Organisation",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Organisation\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Organisation\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Organisation\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Organisation",
+  "href": ""
+ },
+ {
+  "key": "link:loyalty_program@sidebar",
+  "role": "link",
+  "name": "Loyalty Program",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Loyalty Program",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Loyalty Program\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Loyalty Program",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Loyalty Program\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Loyalty Program\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Loyalty Program\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Loyalty Program",
+  "href": ""
+ },
+ {
+  "key": "link:customer_relationship_centre@sidebar",
+  "role": "link",
+  "name": "Customer Relationship Centre",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Customer Relationship Centre",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Customer Relationship Centre\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Customer Relationship Centre",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Customer Relationship Centre\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Customer Relationship Centre\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Customer Relationship Centre\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Customer Relationship Centre",
+  "href": ""
+ },
+ {
+  "key": "link:online_booking@sidebar",
+  "role": "link",
+  "name": "Online Booking",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Online Booking",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Online Booking\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Online Booking",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Online Booking\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Online Booking\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Online Booking\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Online Booking",
+  "href": ""
+ },
+ {
+  "key": "link:integration@sidebar",
+  "role": "link",
+  "name": "Integration",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Integration",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Integration\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Integration",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Integration\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Integration\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Integration\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Integration",
+  "href": ""
+ },
+ {
+  "key": "link:lms@sidebar",
+  "role": "link",
+  "name": "LMS",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "LMS",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"LMS\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "LMS",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"LMS\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"LMS\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"LMS\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "LMS",
+  "href": ""
+ },
+ {
+  "key": "link:reviews@sidebar",
+  "role": "link",
+  "name": "Reviews",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Reviews",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Reviews\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Reviews",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Reviews\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Reviews\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Reviews\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Reviews",
+  "href": ""
+ },
+ {
+  "key": "link:pre_delivery@sidebar",
+  "role": "link",
+  "name": "Pre-Delivery",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Pre-Delivery",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Pre-Delivery\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Pre-Delivery",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Pre-Delivery\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Pre-Delivery\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Pre-Delivery\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Pre-Delivery",
+  "href": ""
+ },
+ {
+  "key": "link:communication_hub@sidebar",
+  "role": "link",
+  "name": "Communication Hub",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "Communication Hub",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"Communication Hub\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "Communication Hub",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"Communication Hub\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"Communication Hub\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"Communication Hub\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Communication Hub",
+  "href": ""
+ },
+ {
+  "key": "link:ai_set_up@sidebar",
+  "role": "link",
+  "name": "AI Set Up",
+  "tag": "a",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "link",
+    "name": "AI Set Up",
+    "exact": true,
+    "code": "page.getByRole(\"link\", { name: \"AI Set Up\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "link",
+     "name": "AI Set Up",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"link\", { name: \"AI Set Up\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-is",
+     "stability": "medium",
+     "css": "a:text-is(\"AI Set Up\")",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"a:text-is(\\\"AI Set Up\\\")\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 4
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "AI Set Up",
+  "href": ""
+ },
+ {
+  "key": "checkbox:points_expiration_after_0_month_s@sidebar",
+  "role": "checkbox",
+  "name": "Points Expiration After 0 month(s)",
+  "tag": "input",
+  "disabled": true,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "label",
+    "stability": "medium",
+    "label": "Points Expiration After 0 month(s)",
+    "code": "page.getByLabel(\"Points Expiration After 0 month(s)\", { exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name",
+     "stability": "medium",
+     "role": "checkbox",
+     "name": "Points Expiration After 0 month(s)",
+     "exact": true,
+     "code": "page.getByRole(\"checkbox\", { name: \"Points Expiration After 0 month(s)\", exact: true })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "medium",
+  "label": "Points Expiration After 0 month(s)",
+  "field": {
+   "kind": "checkbox",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": true
+  }
+ },
+ {
+  "key": "checkbox:retire_account_from_last_activity_after_0_month_s@sidebar",
+  "role": "checkbox",
+  "name": "Retire Account From Last Activity After 0 month(s)",
+  "tag": "input",
+  "disabled": true,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "label",
+    "stability": "medium",
+    "label": "Retire Account From Last Activity After 0 month(s)",
+    "code": "page.getByLabel(\"Retire Account From Last Activity After 0 month(s)\", { exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "role-name",
+     "stability": "medium",
+     "role": "checkbox",
+     "name": "Retire Account From Last Activity After 0 month(s)",
+     "exact": true,
+     "code": "page.getByRole(\"checkbox\", { name: \"Retire Account From Last Activity After 0 month(s)\", exact: true })",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 3
+  },
+  "verified": true,
+  "stability": "medium",
+  "label": "Retire Account From Last Activity After 0 month(s)",
+  "field": {
+   "kind": "checkbox",
+   "required": false,
+   "help": null,
+   "maxLength": null
+  },
+  "state": {
+   "checked": true
+  }
+ },
+ {
+  "key": "button:enrol_all_customers@sidebar",
+  "role": "button",
+  "name": "Enrol All Customers",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Enrol All Customers",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Enrol All Customers\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Enrol All Customers",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Enrol All Customers\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Enrol All Customers\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Enrol All Customers\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Enrol All Customers",
+  "variant": "primary"
+ },
+ {
+  "key": "button:clear_all_customer_points@sidebar",
+  "role": "button",
+  "name": "Clear All Customer Points",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Clear All Customer Points",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Clear All Customer Points\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Clear All Customer Points",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Clear All Customer Points\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Clear All Customer Points\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Clear All Customer Points\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Clear All Customer Points",
+  "variant": "primary"
+ },
+ {
+  "key": "button:update_customers_points_balance@sidebar",
+  "role": "button",
+  "name": "Update Customers Points Balance",
+  "tag": "button",
+  "disabled": false,
+  "interactive": true,
+  "container": {
+   "kind": "sidebar",
+   "title": null
+  },
+  "locator": {
+   "preferred": {
+    "strategy": "role-name",
+    "stability": "high",
+    "role": "button",
+    "name": "Update Customers Points Balance",
+    "exact": true,
+    "code": "page.getByRole(\"button\", { name: \"Update Customers Points Balance\", exact: true })",
+    "count": 1,
+    "verified": true
+   },
+   "alternatives": [
+    {
+     "strategy": "scoped-role-name",
+     "stability": "medium",
+     "role": "button",
+     "name": "Update Customers Points Balance",
+     "exact": false,
+     "scope": "aside",
+     "code": "page.locator(\"aside\").getByRole(\"button\", { name: \"Update Customers Points Balance\" })",
+     "count": 1,
+     "verified": true
+    },
+    {
+     "strategy": "text-in",
+     "stability": "medium",
+     "css": "button:has(:text-is(\"Update Customers Points Balance\"))",
+     "scope": "aside",
+     "code": "page.locator(\"aside\").locator(\"button:has(:text-is(\\\"Update Customers Points Balance\\\"))\")",
+     "count": 1,
+     "verified": true
+    }
+   ],
+   "tried": 5
+  },
+  "verified": true,
+  "stability": "high",
+  "text": "Update Customers Points Balance",
+  "variant": "primary"
+ }
+]
