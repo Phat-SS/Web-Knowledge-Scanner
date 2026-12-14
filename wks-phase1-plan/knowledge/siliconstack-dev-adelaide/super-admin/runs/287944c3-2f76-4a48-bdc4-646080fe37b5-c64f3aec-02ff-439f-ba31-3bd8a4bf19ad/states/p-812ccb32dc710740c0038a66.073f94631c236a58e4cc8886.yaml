@@ -1,0 +1,77 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-812ccb32dc710740c0038a66
+stateId: p-812ccb32dc710740c0038a66.073f94631c236a58e4cc8886
+fingerprint: 073f94631c236a58e4cc8886
+revision: 1
+observedAt: 2026-12-08T13:43:36.280Z
+headings: []
+coverage: partial
+elements:
+  - elementId: p-812ccb32dc710740c0038a66.073f94631c236a58e4cc8886.6c03e1e9eb8531fd35c87b3b
+    role: header
+    semanticName: header
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: header
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b0753bbf9f4a345903042d9d
+    locators:
+      - strategy: css
+        value: header
+        id: b0753bbf9f4a345903042d9d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-812ccb32dc710740c0038a66.073f94631c236a58e4cc8886.f30947a287c17f90fc7482a6
+    role: tablist
+    semanticName: "[role=tablist]"
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 95c24e8a047c3d42b5ce0302
+    locators:
+      - strategy: css
+        value: "[role=tablist]"
+        id: 95c24e8a047c3d42b5ce0302
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-812ccb32dc710740c0038a66.073f94631c236a58e4cc8886.b5e89f74a6257dbb738248a0
+    role: textarea
+    semanticName: textarea
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: textarea
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 90c94e2851e3bc41ab59ec94
+    locators:
+      - strategy: css
+        value: textarea
+        id: 90c94e2851e3bc41ab59ec94
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+components: []

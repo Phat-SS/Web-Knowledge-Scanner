@@ -1,0 +1,81 @@
+kind: state
+schemaVersion: 1.0.0
+stateId: p-72e5f4cefff2cf8ca3ce96d6.5043e6f3aa73ed5636d39fa4
+pageId: p-72e5f4cefff2cf8ca3ce96d6
+fingerprint: 5043e6f3aa73ed5636d39fa4
+observedAt: 2026-12-08T13:33:59.775Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.5043e6f3aa73ed5636d39fa4.39aa200c9e311c331c28a5eb
+    semanticName: Grouping
+    role: combobox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: c9abff36823626a3406f748c
+    locators:
+      - strategy: css
+        value: .ant-form-item:has(label :text-is("Grouping")) [role=combobox]
+        id: c9abff36823626a3406f748c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.5043e6f3aa73ed5636d39fa4.8227804a7353df0c2e2f883b
+    semanticName: Grouping dropdown
+    role: listbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 6e34c610eaf98f4bc0697523
+    locators:
+      - strategy: css
+        value: .ant-select-dropdown:visible
+        id: 6e34c610eaf98f4bc0697523
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+components:
+  - type: dropdown
+    elementId: p-72e5f4cefff2cf8ca3ce96d6.5043e6f3aa73ed5636d39fa4.39aa200c9e311c331c28a5eb
+    coverage: partial
+    reason: rendered_options_only
+    observedOptionCount: 10
+    options:
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false

@@ -1,0 +1,30 @@
+kind: report
+schemaVersion: 1.0.0
+runId: fde7878c-29ca-485b-81d1-29c3d848cf94
+status: partial
+counts:
+  captureP50Ms: 1611
+  captureP95Ms: 1936
+  processPeakRssKiB: 162636
+  optionalModelCalls: 0
+  pages: 78
+  states: 79
+  elements: 3648
+  blockedActions: 5
+  actions: 0
+  visited: 2
+  observedPages: 2
+  observedElements: 96
+  verifiedLocatorCandidates: 65
+  targetPages: 2
+  navigationFailures: 0
+  menuNavigationClicks: 0
+  businessActions: 0
+  scanDurationMs: 24923
+limitations:
+  - frame_blocked_or_unresolved
+  - indistinguishable_elements
+  - opaque_custom_element
+  - remote_options_not_exhaustive
+  - retained_not_observed
+errors: []

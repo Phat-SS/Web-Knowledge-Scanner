@@ -1,0 +1,26 @@
+kind: report
+schemaVersion: 1.0.0
+runId: d22af177-2e67-404f-8148-4126cf09456a
+status: partial
+counts:
+  captureP50Ms: 6731
+  captureP95Ms: 16563
+  processPeakRssKiB: 430388
+  optionalModelCalls: 0
+  pages: 101
+  states: 273
+  elements: 23599
+  blockedActions: 99
+  actions: 0
+  visited: 2
+limitations:
+  - detached_or_changed
+  - indistinguishable_elements
+  - opaque_custom_element
+  - readiness_timeout
+  - remote_options_not_exhaustive
+  - request_blocked
+  - route_blocked
+  - retained_not_observed
+errors:
+  - detached_or_changed

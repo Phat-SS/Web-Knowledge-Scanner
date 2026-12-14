@@ -1,0 +1,25 @@
+kind: report
+schemaVersion: 1.0.0
+runId: 244d1903-fe3f-4b5c-8e2c-2edf7b01190e
+status: partial
+counts:
+  captureP50Ms: 2594
+  captureP95Ms: 3338
+  processPeakRssKiB: 242056
+  optionalModelCalls: 0
+  pages: 92
+  states: 138
+  elements: 9178
+  blockedActions: 5
+  actions: 3
+  visited: 3
+limitations:
+  - bounded_view_navigation
+  - canvas_unsupported
+  - frame_blocked_or_unresolved
+  - indistinguishable_elements
+  - opaque_custom_element
+  - remote_options_not_exhaustive
+  - route_blocked
+  - retained_not_observed
+errors: []

@@ -1,0 +1,2428 @@
+kind: state
+schemaVersion: 1.0.0
+pageId: p-df3766255f24cce7378286c8
+stateId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6
+fingerprint: acd69537ba1879207e240cb6
+observedAt: 2026-12-08T12:58:10.647Z
+revision: 1
+coverage: partial
+headings:
+  - Installations
+  - Vehicle Settings
+  - System Configuration
+  - Templates
+  - Automation
+elements:
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.02e2190c7c1613250c1d9b48
+    role: textbox
+    semanticName: textbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: textarea
+      id: g-recaptcha-response
+      name: g-recaptcha-response
+      required: false
+      readOnly: false
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: .//textarea[@id="g-recaptcha-response"]
+    preferredLocatorId: 8dfe43b6f37e21ff57607259
+    locators:
+      - strategy: css
+        value: textarea[id="g-recaptcha-response"]
+        id: 8dfe43b6f37e21ff57607259
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: css
+        value: textarea[name="g-recaptcha-response"]
+        id: 359568cae7f0b7062c6ad963
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: xpath
+        value: .//textarea[@id="g-recaptcha-response"]
+        id: 5c7fe54a6a3e813f27df587f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.02f002ed34d825539443d096
+    role: link
+    semanticName: Automation ConfigurationManage and configure the touchpoints
+    accessibleName: Automation ConfigurationManage and configure the touchpoints
+    text: Automation ConfigurationManage and configure the touchpoints
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/automations
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Automation ConfigurationManage and configure the touchpoints
+        exact: true
+        id: a0a86e9c3f2b695e58044ebc
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Automation ConfigurationManage and configure the touchpoints
+        id: 74414cf0e3f2ee47b742eac7
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.048bec32b6f9ff6ebfd3bc81
+    role: img
+    semanticName: usergroup-add
+    accessibleName: usergroup-add
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: usergroup-add
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 043d88824d68f532c845c74d
+    locators:
+      - strategy: role
+        role: img
+        name: usergroup-add
+        exact: true
+        id: 043d88824d68f532c845c74d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.05a63a9cc19fb3536460cbbc
+    role: menuitem
+    semanticName: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+      indistinguishableCount: 14
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.05aac37f5988eb04773dad21
+    role: img
+    semanticName: user
+    accessibleName: user
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: user
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: user
+        exact: true
+        id: 40490fd87c9088eb96d9272b
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.0613753e4cb69b5216ec5b82
+    role: separator
+    semanticName: separator
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      indistinguishableCount: 4
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.072f81de1a2e2575ec6d4bbb
+    role: textbox
+    semanticName: Search
+    accessibleName: Search
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      placeholder: Search
+      type: text
+      maxlength: "150"
+      required: false
+      readOnly: false
+      multiple: false
+      checked: false
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: c1a7fb92cc4a6c310367ed38
+    locators:
+      - strategy: role
+        role: textbox
+        name: Search
+        exact: true
+        id: c1a7fb92cc4a6c310367ed38
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: placeholder
+        value: Search
+        id: 36c0ddce262f5c06c9c5ebe6
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.07865122445b55dd8b54619b
+    role: presentation
+    semanticName: reCAPTCHA
+    accessibleName: reCAPTCHA
+    text: ""
+    aliases: []
+    attributes:
+      tag: iframe
+      name: a-lli7ooq2tf2a
+      title: reCAPTCHA
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: 9fd8812114db8ab0327901bd
+    locators:
+      - strategy: role
+        role: presentation
+        name: reCAPTCHA
+        exact: true
+        id: 9d0c133f9299f2378722508f
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: css
+        value: iframe[name="a-lli7ooq2tf2a"]
+        id: 9fd8812114db8ab0327901bd
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.07eb226e730afedef46a472c
+    role: img
+    semanticName: safety
+    accessibleName: safety
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: safety
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: safety
+        exact: true
+        id: 906973a9c2fe2e1a26abe530
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.0826a075b828e01f12e507d5
+    role: link
+    semanticName: AccessoriesConfigure the Accessories
+    accessibleName: AccessoriesConfigure the Accessories
+    text: AccessoriesConfigure the Accessories
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/accessories
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: AccessoriesConfigure the Accessories
+        exact: true
+        id: 64d2b72375f777754efaad1a
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: AccessoriesConfigure the Accessories
+        id: e532a4612f7a6dc8e84a93ba
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.0e1ef6559c9afff3f0f6c5f9
+    role: img
+    semanticName: picture
+    accessibleName: picture
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: picture
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: picture
+        exact: true
+        id: ea5ae2bdd34cb19dafe3de5a
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.105e512d0ac7f433410bbc15
+    role: img
+    semanticName: car
+    accessibleName: car
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: car
+      indistinguishableCount: 4
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: car
+        exact: true
+        id: be97d709ba167e733d258d5d
+        count: 4
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1139280281cd27c233e57268
+    role: img
+    semanticName: tag
+    accessibleName: tag
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: tag
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 5b6ed1efde584068197e2430
+    locators:
+      - strategy: role
+        role: img
+        name: tag
+        exact: true
+        id: 5b6ed1efde584068197e2430
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.12ebeeb33567ed7fbc7d8c51
+    role: img
+    semanticName: api
+    accessibleName: api
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: api
+      indistinguishableCount: 4
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: api
+        exact: true
+        id: 5df206727cef9abfa5bdd9e5
+        count: 4
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.16ba76b68cd5a1ecdde7118b
+    role: img
+    semanticName: left-circle
+    accessibleName: left-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: left-circle
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ef7ff8e8e201b76bb98aa401
+    locators:
+      - strategy: role
+        role: img
+        name: left-circle
+        exact: true
+        id: ef7ff8e8e201b76bb98aa401
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1980a1d30282581990ef9992
+    role: link
+    semanticName: Global Template Assets (Images)Manage Global Template Assets
+    accessibleName: Global Template Assets (Images)Manage Global Template Assets
+    text: Global Template Assets (Images)Manage Global Template Assets
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/global-assets
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Global Template Assets (Images)Manage Global Template Assets
+        exact: true
+        id: 95ca421116ef379bea3b4248
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Global Template Assets (Images)Manage Global Template Assets
+        id: b08b665d5fa927f48ef3a08b
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1ad46a819936bb73351857d2
+    role: link
+    semanticName: Automation MonitoringMonitoring daily automation batch generation and delivery failures
+    accessibleName: Automation MonitoringMonitoring daily automation batch generation and delivery failures
+    text: Automation MonitoringMonitoring daily automation batch generation and delivery failures
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/automation-monitoring
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Automation MonitoringMonitoring daily automation batch generation and delivery failures
+        exact: true
+        id: 103b50fa959fb20a08456af0
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Automation MonitoringMonitoring daily automation batch generation and delivery failures
+        id: 9d6deca52d95cfe3f98e2c5e
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1ba5c85597e92491a0664bbf
+    role: img
+    semanticName: search
+    accessibleName: search
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: search
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: search
+        exact: true
+        id: eab15c9f729a38d5c5070375
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1f40bd36628230941c7036eb
+    role: link
+    semanticName: Task PermissionsManage who can access each task type.
+    accessibleName: Task PermissionsManage who can access each task type.
+    text: Task PermissionsManage who can access each task type.
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/task-permissions
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Task PermissionsManage who can access each task type.
+        exact: true
+        id: 609e4594121c250f78395549
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Task PermissionsManage who can access each task type.
+        id: 6166aa36e1fe8da40f840bf6
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.1f61e707e282721a86844549
+    role: link
+    semanticName: Organisation Group SettingsConfigure Organisation Group Settings
+    accessibleName: Organisation Group SettingsConfigure Organisation Group Settings
+    text: Organisation Group SettingsConfigure Organisation Group Settings
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/organisation-groups
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Organisation Group SettingsConfigure Organisation Group Settings
+        exact: true
+        id: 0254105dee740c9e4a152f9a
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Organisation Group SettingsConfigure Organisation Group Settings
+        id: 5cf29c55f9a48b8a9278d19a
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.246619e8a974a538d5f69cdb
+    role: link
+    semanticName: Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List
+    accessibleName: Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List
+    text: Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/banner-settings
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List
+        exact: true
+        id: baf00cfc92c85cae074c6461
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Banner SettingsUpload the image banner for the Campaign Gallery & Touchpoint List
+        id: c858c5339c118f9631553e4d
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.27505effb3c47c6b37664bd9
+    role: link
+    semanticName: Master Call Centre Disposition
+    accessibleName: Master Call Centre Disposition
+    text: Master Call Centre Disposition
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/crc-disposition
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Master Call Centre Disposition
+        exact: true
+        id: fbea747a84ffb345975aa979
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Master Call Centre Disposition
+        id: 3586462d1eb6e7161e3ff6d8
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.2c21e4e406f6fb1800307b1a
+    role: img
+    semanticName: star
+    accessibleName: star
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: star
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 77e6dd1fa75a2acc94a9d844
+    locators:
+      - strategy: role
+        role: img
+        name: star
+        exact: true
+        id: 77e6dd1fa75a2acc94a9d844
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.2d16e6c6b328f571d7483151
+    role: button
+    semanticName: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+      type: button
+      indistinguishableCount: 3
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.2d8b9043e867a76331e2feaf
+    role: img
+    semanticName: apartment
+    accessibleName: apartment
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: apartment
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 339a5e143ab2877d3891dacb
+    locators:
+      - strategy: role
+        role: img
+        name: apartment
+        exact: true
+        id: 339a5e143ab2877d3891dacb
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.33634bedf1ab5ae9138b4678
+    role: link
+    semanticName: Automation
+    accessibleName: Automation
+    text: Automation
+    aliases: []
+    attributes:
+      tag: a
+      title: Automation
+      href: https://crm.siliconstack.com.au/settings/global-settings#anchor-automation
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ea94a9b995e52b1a668e7935
+    locators:
+      - strategy: role
+        role: link
+        name: Automation
+        exact: true
+        id: ea94a9b995e52b1a668e7935
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Automation
+        id: de85e3f56e1e5cc6a999319a
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.3f1247b3560d6acb453ab197
+    role: img
+    semanticName: export
+    accessibleName: export
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: export
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 27d72d7a6b3668340f345121
+    locators:
+      - strategy: role
+        role: img
+        name: export
+        exact: true
+        id: 27d72d7a6b3668340f345121
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.401f8ff8f9490bb61b6c4332
+    role: heading
+    semanticName: Automation
+    accessibleName: Automation
+    text: Automation
+    aliases: []
+    attributes:
+      tag: h6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 69b9e7fc36f78ecc954fe262
+    locators:
+      - strategy: role
+        role: heading
+        name: Automation
+        exact: true
+        id: 69b9e7fc36f78ecc954fe262
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Automation
+        id: de85e3f56e1e5cc6a999319a
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.43841328b7a53e3a1435c536
+    role: img
+    semanticName: smile
+    accessibleName: smile
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: smile
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 32ba2be56132760f12775870
+    locators:
+      - strategy: role
+        role: img
+        name: smile
+        exact: true
+        id: 32ba2be56132760f12775870
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.4a138704849af8014dc49c1a
+    role: link
+    semanticName: Global User Management
+    accessibleName: Global User Management
+    text: Global User Management
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/add-remove-user
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Global User Management
+        exact: true
+        id: 82818208e542a9eb86a965b2
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Global User Management
+        id: 4a5472840547a52ffa40e3d5
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.4f1b6666fc436a00daebfb84
+    role: iframe
+    semanticName: iframe
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: iframe
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.4fbdfdf172769c4b1e74910e
+    role: heading
+    semanticName: System Configuration
+    accessibleName: System Configuration
+    text: System Configuration
+    aliases: []
+    attributes:
+      tag: h6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8e3c5248cffc264540df056d
+    locators:
+      - strategy: role
+        role: heading
+        name: System Configuration
+        exact: true
+        id: 8e3c5248cffc264540df056d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: System Configuration
+        id: 435bd9c86f4b627b30fcaa2d
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.509af3e3a9434695a3527c08
+    role: link
+    semanticName: Tag ManagementManage all Campaign tags
+    accessibleName: Tag ManagementManage all Campaign tags
+    text: Tag ManagementManage all Campaign tags
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/tag-management
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Tag ManagementManage all Campaign tags
+        exact: true
+        id: 9e97ac6583f34bedde0a696b
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Tag ManagementManage all Campaign tags
+        id: 86ddd09ceacf407d826ae5d8
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.51af6f9315347290dc05fe24
+    role: img
+    semanticName: customer-service
+    accessibleName: customer-service
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: customer-service
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 93b528d669dc043072c8f796
+    locators:
+      - strategy: role
+        role: img
+        name: customer-service
+        exact: true
+        id: 93b528d669dc043072c8f796
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.52e376118c9679e9917fbc90
+    role: link
+    semanticName: Service PlansConfigure the MSPs for scheduled maintenance recommendations
+    accessibleName: Service PlansConfigure the MSPs for scheduled maintenance recommendations
+    text: Service PlansConfigure the MSPs for scheduled maintenance recommendations
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/service-plans
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Service PlansConfigure the MSPs for scheduled maintenance recommendations
+        exact: true
+        id: bac11e4714d5289be23d97b2
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Service PlansConfigure the MSPs for scheduled maintenance recommendations
+        id: 7f0ec874292f36cfc2bd64a0
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.53448f42856dff7438578aa8
+    role: main
+    semanticName: main
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: main
+      indistinguishableCount: 3
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.56f97fb4f4efd4c5af8f0586
+    role: img
+    semanticName: gift
+    accessibleName: gift
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: gift
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: c3129be84890a023c26af7de
+    locators:
+      - strategy: role
+        role: img
+        name: gift
+        exact: true
+        id: c3129be84890a023c26af7de
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.5d4114c136f842750fffabbc
+    role: link
+    semanticName: Automation List Approval QueueManage the batches that are generated and require Approval queue
+    accessibleName: Automation List Approval QueueManage the batches that are generated and require Approval queue
+    text: Automation List Approval QueueManage the batches that are generated and require Approval queue
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/automation-list-approval-queue
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Automation List Approval QueueManage the batches that are generated and require Approval queue
+        exact: true
+        id: fb13c97df3c077c9d2cfd8a7
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Automation List Approval QueueManage the batches that are generated and require Approval queue
+        id: 90bae158b060931ed2306fea
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.5f167085c2767d6617a3e31e
+    role: link
+    semanticName: Global WeblinksManage and create new weblinks
+    accessibleName: Global WeblinksManage and create new weblinks
+    text: Global WeblinksManage and create new weblinks
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/global-weblinks
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Global WeblinksManage and create new weblinks
+        exact: true
+        id: 62416f627ef3cad3cf1e3974
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Global WeblinksManage and create new weblinks
+        id: b3de76255f4f459048bda7bc
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.652230a72f8e87de422be00c
+    role: link
+    semanticName: Organisation ManagementManage and create new organisation via Setup Wizard
+    accessibleName: Organisation ManagementManage and create new organisation via Setup Wizard
+    text: Organisation ManagementManage and create new organisation via Setup Wizard
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/organisation-management
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Organisation ManagementManage and create new organisation via Setup Wizard
+        exact: true
+        id: 91f10a7fc2d6b36ee2bfd3b7
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Organisation ManagementManage and create new organisation via Setup Wizard
+        id: 2a5e640d9bd09038d1a33749
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.65e9a406a86e2538281f9038
+    role: header
+    semanticName: header
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: header
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.67f70641427018628a2b5faa
+    role: link
+    semanticName: Role Customisation
+    accessibleName: Role Customisation
+    text: Role Customisation
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/role-customisation
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Role Customisation
+        exact: true
+        id: 82db9a31eef879678d452c2b
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Role Customisation
+        id: 28c38433287078d6ed69ca01
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.6a1c45291b2c1e379f7c51fa
+    role: heading
+    semanticName: Installations
+    accessibleName: Installations
+    text: Installations
+    aliases: []
+    attributes:
+      tag: h6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 416c30f2e2caa4be3d55f3b2
+    locators:
+      - strategy: role
+        role: heading
+        name: Installations
+        exact: true
+        id: 416c30f2e2caa4be3d55f3b2
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Installations
+        id: b6cb7b80170b26d09ddc0cc4
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.6c32af24bfe9a2f7df10908b
+    role: img
+    semanticName: file-text
+    accessibleName: file-text
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: file-text
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8b5182b4b441842dbfc71a9c
+    locators:
+      - strategy: role
+        role: img
+        name: file-text
+        exact: true
+        id: 8b5182b4b441842dbfc71a9c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.7039cb2ebcd2dbe208733d7a
+    role: img
+    semanticName: message
+    accessibleName: message
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: message
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: message
+        exact: true
+        id: 429532dbbb0e5b39dd3d92f5
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.744dddaf657d7b63592da364
+    role: img
+    semanticName: filter
+    accessibleName: filter
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: filter
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 703a826eac4f25fb7c88dd9d
+    locators:
+      - strategy: role
+        role: img
+        name: filter
+        exact: true
+        id: 703a826eac4f25fb7c88dd9d
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.7551abb2174348f6a26e5804
+    role: link
+    semanticName: Survey QuestionsManage Survey Questions
+    accessibleName: Survey QuestionsManage Survey Questions
+    text: Survey QuestionsManage Survey Questions
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/survey-questions
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Survey QuestionsManage Survey Questions
+        exact: true
+        id: e37efba340352928ac72c480
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Survey QuestionsManage Survey Questions
+        id: 3adf494e234ffee85af8a101
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.7791fd61c317286fd88cbba7
+    role: sup
+    semanticName: "1645"
+    accessibleName: "1645"
+    text: ""
+    aliases: []
+    attributes:
+      tag: sup
+      title: "1645"
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: sup
+        name: "1645"
+        exact: true
+        id: 7f18d15b54fbe79b2dd7814d
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.7a0630b2f6c9a76687d10fd4
+    role: link
+    semanticName: Notification PermissionsManage notification subscribers and delivery.
+    accessibleName: Notification PermissionsManage notification subscribers and delivery.
+    text: Notification PermissionsManage notification subscribers and delivery.
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/notification-permissions
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Notification PermissionsManage notification subscribers and delivery.
+        exact: true
+        id: 83c29a524d8a75bcb0e6b2b6
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Notification PermissionsManage notification subscribers and delivery.
+        id: a03587c941b02a5f4a86ba7a
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.7f2d25e4ba17d4a81e47ce11
+    role: link
+    semanticName: Templates
+    accessibleName: Templates
+    text: Templates
+    aliases: []
+    attributes:
+      tag: a
+      title: Templates
+      href: https://crm.siliconstack.com.au/settings/global-settings#anchor-templates
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 4a7d4ee8623e7fec894b0a9a
+    locators:
+      - strategy: role
+        role: link
+        name: Templates
+        exact: true
+        id: 4a7d4ee8623e7fec894b0a9a
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Templates
+        id: 1bb336d53ce758a1660097a4
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.8da992484a878874030065d6
+    role: img
+    semanticName: line-chart
+    accessibleName: line-chart
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: line-chart
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: eceaddd07a5ebf6e6967e3df
+    locators:
+      - strategy: role
+        role: img
+        name: line-chart
+        exact: true
+        id: eceaddd07a5ebf6e6967e3df
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.921e0cb41dfc8540a2087d86
+    role: img
+    semanticName: link
+    accessibleName: link
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: link
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 271d8a61f5662f55467f704c
+    locators:
+      - strategy: role
+        role: img
+        name: link
+        exact: true
+        id: 271d8a61f5662f55467f704c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.94d01a99d4546537147a668e
+    role: img
+    semanticName: cluster
+    accessibleName: cluster
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: cluster
+      indistinguishableCount: 3
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: cluster
+        exact: true
+        id: 5fe4f0fc641e4011fec673fd
+        count: 3
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.9ac9c9dcf7e74a961b9547f4
+    role: img
+    semanticName: database
+    accessibleName: database
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: database
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 2bba81f1b5038e74a6810a08
+    locators:
+      - strategy: role
+        role: img
+        name: database
+        exact: true
+        id: 2bba81f1b5038e74a6810a08
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.9ed7b14d1183c2e552f7bf17
+    role: img
+    semanticName: team
+    accessibleName: team
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: team
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 1e422caa8c253f8818e055a2
+    locators:
+      - strategy: role
+        role: img
+        name: team
+        exact: true
+        id: 1e422caa8c253f8818e055a2
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.a1105371697a7bbb9f169cee
+    role: link
+    semanticName: Service Unsatisfaction Reason
+    accessibleName: Service Unsatisfaction Reason
+    text: Service Unsatisfaction Reason
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/unsatisfaction-reason
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b1df916ba292253ffb268164
+    locators:
+      - strategy: role
+        role: link
+        name: Service Unsatisfaction Reason
+        exact: true
+        id: b1df916ba292253ffb268164
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Service Unsatisfaction Reason
+        id: 1be2281f1d868232df386495
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.a46a7f13efa1068d6281b4e2
+    role: link
+    semanticName: VehiclesConfigure the MSPs for scheduled maintenance recommendations
+    accessibleName: VehiclesConfigure the MSPs for scheduled maintenance recommendations
+    text: VehiclesConfigure the MSPs for scheduled maintenance recommendations
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/vehicles
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: VehiclesConfigure the MSPs for scheduled maintenance recommendations
+        exact: true
+        id: 3fede3c720d444a06bf1575f
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: VehiclesConfigure the MSPs for scheduled maintenance recommendations
+        id: 81bad2cd4e0877096b40710a
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.a4c5b9ed6e45ef562ac0b833
+    role: menu
+    semanticName: menu
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: ul
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.a751b2cce90c31ed41747612
+    role: img
+    semanticName: laptop
+    accessibleName: laptop
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: laptop
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 69769924ee1a196dc8490d86
+    locators:
+      - strategy: role
+        role: img
+        name: laptop
+        exact: true
+        id: 69769924ee1a196dc8490d86
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.ae104c8f67fb1bdeb828d7b0
+    role: link
+    semanticName: Campaign Launch BlackoutsBlackout Period Management
+    accessibleName: Campaign Launch BlackoutsBlackout Period Management
+    text: Campaign Launch BlackoutsBlackout Period Management
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/campaign-launch-blackouts
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Campaign Launch BlackoutsBlackout Period Management
+        exact: true
+        id: 28470ace32eb91ea032a688d
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Campaign Launch BlackoutsBlackout Period Management
+        id: 40599c9112d5a34db1b92432
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.afa9e420a4707b415ad97bf3
+    role: div
+    semanticName: div
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+      aria-expanded: "false"
+      aria-haspopup: "true"
+      indistinguishableCount: 6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.b481037dbf06ef07cfffe7da
+    role: link
+    semanticName: Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface
+    accessibleName: Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface
+    text: Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/teleservice-ticket
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface
+        exact: true
+        id: cf4f6cc7c851145fc8ad6cd7
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Teleservice Ticket Visibility ConfigurationSet the display period for TS tickets shown on the interface
+        id: d62e95e5afe7ad329a692e62
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.bdb93e8c15d726f522488633
+    role: heading
+    semanticName: Vehicle Settings
+    accessibleName: Vehicle Settings
+    text: Vehicle Settings
+    aliases: []
+    attributes:
+      tag: h6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 0ca9e554bb1733f573fef4b9
+    locators:
+      - strategy: role
+        role: heading
+        name: Vehicle Settings
+        exact: true
+        id: 0ca9e554bb1733f573fef4b9
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Vehicle Settings
+        id: 027d77bf4facc2904dc65e6d
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.bdbab22a2e680f4a2993216e
+    role: link
+    semanticName: Emergency Plan
+    accessibleName: Emergency Plan
+    text: Emergency Plan
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/emergency-plan
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Emergency Plan
+        exact: true
+        id: 7ae9f31402208878e2a26b57
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Emergency Plan
+        id: 40e82f2a466cedd2568ed6e7
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.be7373f1bf7b2b11239a681b
+    role: img
+    semanticName: bell
+    accessibleName: bell
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: bell
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: bell
+        exact: true
+        id: 40128d8ea1e870e5ac696831
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.be912b7546ca6a51d0f3f774
+    role: img
+    semanticName: inbox
+    accessibleName: inbox
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: inbox
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: e6327ea19e8966b34f34e7d0
+    locators:
+      - strategy: role
+        role: img
+        name: inbox
+        exact: true
+        id: e6327ea19e8966b34f34e7d0
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.c1dcf90868fea0b495de5ad7
+    role: img
+    semanticName: setting
+    accessibleName: setting
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: setting
+      indistinguishableCount: 8
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: setting
+        exact: true
+        id: c93c7df936b8be64d1c989af
+        count: 8
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.c2d521fc278c74a1bc435ad8
+    role: link
+    semanticName: Global Coupon ManagementGlobal Coupon Management
+    accessibleName: Global Coupon ManagementGlobal Coupon Management
+    text: Global Coupon ManagementGlobal Coupon Management
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/coupon
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Global Coupon ManagementGlobal Coupon Management
+        exact: true
+        id: cf608e22f09e905c74666887
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Global Coupon ManagementGlobal Coupon Management
+        id: aea1d9f7ba18468394d51057
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.c5e8533173d152af3949c8b7
+    role: img
+    semanticName: close-circle
+    accessibleName: close-circle
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: close-circle
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: close-circle
+        exact: true
+        id: 8e3367382deb8c9f5b295b85
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.c7470d251088cdf7c3af6f4e
+    role: heading
+    semanticName: Templates
+    accessibleName: Templates
+    text: Templates
+    aliases: []
+    attributes:
+      tag: h6
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 72714b825463116c8619eb67
+    locators:
+      - strategy: role
+        role: heading
+        name: Templates
+        exact: true
+        id: 72714b825463116c8619eb67
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Templates
+        id: 1bb336d53ce758a1660097a4
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.c797cc73ed87b9c3327407d4
+    role: link
+    semanticName: Installations
+    accessibleName: Installations
+    text: Installations
+    aliases: []
+    attributes:
+      tag: a
+      title: Installations
+      href: https://crm.siliconstack.com.au/settings/global-settings#anchor-installations
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 781f0efa9da64a691f122c41
+    locators:
+      - strategy: role
+        role: link
+        name: Installations
+        exact: true
+        id: 781f0efa9da64a691f122c41
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Installations
+        id: b6cb7b80170b26d09ddc0cc4
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cbb2e201e74f96bbb01a66c9
+    role: link
+    semanticName: Variable ManagementConfigure Variable Management
+    accessibleName: Variable ManagementConfigure Variable Management
+    text: Variable ManagementConfigure Variable Management
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/variable-management
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Variable ManagementConfigure Variable Management
+        exact: true
+        id: cfcfccde7a65083ed70d1b9f
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Variable ManagementConfigure Variable Management
+        id: 48864320805476fb60166530
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cbdd55d2aae7ff94481a7b93
+    role: link
+    semanticName: List Builder Component ControlModify and manage presets from List Builder Component for dealer list
+    accessibleName: List Builder Component ControlModify and manage presets from List Builder Component for dealer list
+    text: List Builder Component ControlModify and manage presets from List Builder Component for dealer list
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/list-builder-components
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: List Builder Component ControlModify and manage presets from List Builder Component for dealer list
+        exact: true
+        id: 54509e96138d46be6a396014
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: List Builder Component ControlModify and manage presets from List Builder Component for dealer list
+        id: 970dda015532463bde36e79f
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cc70effbdf9129611e35cc22
+    role: img
+    semanticName: appstore
+    accessibleName: appstore
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: appstore
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8c46ff739352d758e52e9f9f
+    locators:
+      - strategy: role
+        role: img
+        name: appstore
+        exact: true
+        id: 8c46ff739352d758e52e9f9f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cd80c164a001166ded50e2ce
+    role: complementary
+    semanticName: complementary
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: aside
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators: []
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cf66efab56cabe062deec26d
+    role: link
+    semanticName: Survey Metric ThresholdsConfigure survey metric thresholds
+    accessibleName: Survey Metric ThresholdsConfigure survey metric thresholds
+    text: Survey Metric ThresholdsConfigure survey metric thresholds
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/survey-metric-thresholds
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Survey Metric ThresholdsConfigure survey metric thresholds
+        exact: true
+        id: 8761bfd61447518bc3ae11aa
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Survey Metric ThresholdsConfigure survey metric thresholds
+        id: 1e9a1e184f09496fd6ba3ce6
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.cf7952d28d71c1ba9e315e11
+    role: link
+    semanticName: Master Call Centre Call Types
+    accessibleName: Master Call Centre Call Types
+    text: Master Call Centre Call Types
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/crc-call-type
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Master Call Centre Call Types
+        exact: true
+        id: 3263acfc0d33e601fc025603
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Master Call Centre Call Types
+        id: eb324c7db7eea8f5e90817c3
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.d1c2739d7fed813f665d2109
+    role: img
+    semanticName: caret-down
+    accessibleName: caret-down
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: caret-down
+      indistinguishableCount: 2
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: img
+        name: caret-down
+        exact: true
+        id: 088226c056b3a083cde0f868
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.d22109681f632ce8d83da9e0
+    role: link
+    semanticName: Exclusion Customers
+    accessibleName: Exclusion Customers
+    text: Exclusion Customers
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/exclusion-customers
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Exclusion Customers
+        exact: true
+        id: e46a51aece148f8f489a4d92
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Exclusion Customers
+        id: 927dcba6f4d9b39f66368e60
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.d81925dbd65070db34c20ec7
+    role: link
+    semanticName: Global AmenitiesManage Global Ammenities
+    accessibleName: Global AmenitiesManage Global Ammenities
+    text: Global AmenitiesManage Global Ammenities
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/global-amenities
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Global AmenitiesManage Global Ammenities
+        exact: true
+        id: 2735b4aefc88d25fc4be6152
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Global AmenitiesManage Global Ammenities
+        id: ed24976a33833081aa25913c
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.dd018769b236ee8516fe1ada
+    role: textbox
+    semanticName: Search Customer
+    accessibleName: Search Customer
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+      placeholder: Search Customer
+      type: text
+      maxlength: "255"
+      required: false
+      readOnly: false
+      multiple: false
+      checked: false
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a9e1385de664af7785342632
+    locators:
+      - strategy: role
+        role: textbox
+        name: Search Customer
+        exact: true
+        id: a9e1385de664af7785342632
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: placeholder
+        value: Search Customer
+        id: 704e079eeeca9c4e17b42a42
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.deb79adcf538387edcb818e7
+    role: link
+    semanticName: Lead Appointment Event Type
+    accessibleName: Lead Appointment Event Type
+    text: Lead Appointment Event Type
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/lead-appointment-type
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: ece8a489fc958e76f3a3ff6c
+    locators:
+      - strategy: role
+        role: link
+        name: Lead Appointment Event Type
+        exact: true
+        id: ece8a489fc958e76f3a3ff6c
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Lead Appointment Event Type
+        id: 7a9d2ce07942afef7d03e71f
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.e36ba7e613bf530144eb8102
+    role: link
+    semanticName: System Configuration
+    accessibleName: System Configuration
+    text: System Configuration
+    aliases: []
+    attributes:
+      tag: a
+      title: System Configuration
+      href: https://crm.siliconstack.com.au/settings/global-settings#anchor-system-configuration
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 3eb7cae65c15063bb83b401f
+    locators:
+      - strategy: role
+        role: link
+        name: System Configuration
+        exact: true
+        id: 3eb7cae65c15063bb83b401f
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: System Configuration
+        id: 435bd9c86f4b627b30fcaa2d
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.e5a302ae90cd667af46d90ab
+    role: link
+    semanticName: Vehicle Settings
+    accessibleName: Vehicle Settings
+    text: Vehicle Settings
+    aliases: []
+    attributes:
+      tag: a
+      title: Vehicle Settings
+      href: https://crm.siliconstack.com.au/settings/global-settings#anchor-vehicle-settings
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 88c48d48d4ed88baebb180c0
+    locators:
+      - strategy: role
+        role: link
+        name: Vehicle Settings
+        exact: true
+        id: 88c48d48d4ed88baebb180c0
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+      - strategy: text
+        value: Vehicle Settings
+        id: 027d77bf4facc2904dc65e6d
+        count: 2
+        identityMatch: false
+        status: AMBIGUOUS
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.e82ebc963b3982bd4a563c2c
+    role: img
+    semanticName: snippets
+    accessibleName: snippets
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: snippets
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8fbb8d65a0b589879096d4ea
+    locators:
+      - strategy: role
+        role: img
+        name: snippets
+        exact: true
+        id: 8fbb8d65a0b589879096d4ea
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.ecbed3a9ce19d9ea36488a69
+    role: img
+    semanticName: notification
+    accessibleName: notification
+    text: ""
+    aliases: []
+    attributes:
+      tag: span
+      aria-label: notification
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: da5e588208ad6d68af4f0fde
+    locators:
+      - strategy: role
+        role: img
+        name: notification
+        exact: true
+        id: da5e588208ad6d68af4f0fde
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.ee64b73b66fed114835011bd
+    role: link
+    semanticName: Vehicle PricingConfigure the Vehicle Pricing
+    accessibleName: Vehicle PricingConfigure the Vehicle Pricing
+    text: Vehicle PricingConfigure the Vehicle Pricing
+    aliases: []
+    attributes:
+      tag: a
+      href: https://crm.siliconstack.com.au/settings/global-settings/vehicle-pricing
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: role
+        role: link
+        name: Vehicle PricingConfigure the Vehicle Pricing
+        exact: true
+        id: 57834d40f6af7e1ee7497cec
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: text
+        value: Vehicle PricingConfigure the Vehicle Pricing
+        id: e1f5e4abbd5dc0956b451f5d
+        count: 1
+        identityMatch: false
+        status: UNVERIFIED
+components:
+  - type: menu
+    elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.a4c5b9ed6e45ef562ac0b833
+    coverage: unknown
+  - type: accordion
+    elementId: p-df3766255f24cce7378286c8.acd69537ba1879207e240cb6.afa9e420a4707b415ad97bf3
+    coverage: unknown

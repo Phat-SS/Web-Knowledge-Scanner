@@ -1,0 +1,119 @@
+kind: state
+schemaVersion: 1.0.0
+stateId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c
+pageId: p-46a2d7f9a516a5dc475e6474
+fingerprint: f830be50b2eb5814e426822c
+observedAt: 2026-12-08T13:32:46.659Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c.68338d6905725ac89dfc95cf
+    semanticName: Open preset menu
+    role: button
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: button
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8ed56e10a0905315a21e85ff
+    locators:
+      - strategy: css
+        value: .list-builder-preset .preset-item button.ant-dropdown-trigger.ant-dropdown-open
+        id: 8ed56e10a0905315a21e85ff
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c.8e25154a839deb0eba146737
+    semanticName: Preset menu
+    role: menu
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: d47af485e5debd009b516041
+    locators:
+      - strategy: css
+        value: .ant-dropdown:visible
+        id: d47af485e5debd009b516041
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c.b468853cc4e8675771990e31
+    semanticName: Rename
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: css
+        value: .ant-dropdown:visible .ant-dropdown-menu-item:visible:text-is("Rename")
+        id: e0fedb1b1510517d7fd80953
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: Rename
+        exact: true
+        id: 93051ccde5e53ea075f0a84b
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+  - elementId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c.e7b0bbeb49c099e6d9ab7df7
+    semanticName: Delete
+    role: menuitem
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: li
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: null
+    locators:
+      - strategy: css
+        value: .ant-dropdown:visible .ant-dropdown-menu-item:visible:text-is("Delete")
+        id: 87e8d3f0589db36513218aa4
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+      - strategy: role
+        role: menuitem
+        name: Delete
+        exact: true
+        id: ed4c0c0c2be2f848dca6653b
+        count: 0
+        identityMatch: false
+        status: UNVERIFIED
+components:
+  - type: menu
+    elementId: p-46a2d7f9a516a5dc475e6474.f830be50b2eb5814e426822c.8e25154a839deb0eba146737
+    coverage: partial
+    reason: rendered_menu_items

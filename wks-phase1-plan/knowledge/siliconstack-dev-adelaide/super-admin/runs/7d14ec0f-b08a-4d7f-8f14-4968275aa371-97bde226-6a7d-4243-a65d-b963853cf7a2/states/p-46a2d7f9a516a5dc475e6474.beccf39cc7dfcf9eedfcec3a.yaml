@@ -1,0 +1,55 @@
+kind: state
+schemaVersion: 1.0.0
+stateId: p-46a2d7f9a516a5dc475e6474.beccf39cc7dfcf9eedfcec3a
+pageId: p-46a2d7f9a516a5dc475e6474
+fingerprint: beccf39cc7dfcf9eedfcec3a
+observedAt: 2026-12-08T13:32:46.354Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-46a2d7f9a516a5dc475e6474.beccf39cc7dfcf9eedfcec3a.d9c41e24592fcccf6f5e3c1c
+    semanticName: reCAPTCHA
+    role: iframe
+    accessibleName: reCAPTCHA
+    text: ""
+    aliases: []
+    attributes:
+      tag: iframe
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: 8beb7b7e9bfa6cbb78c2fa64
+    locators:
+      - strategy: css
+        value: iframe[title="reCAPTCHA"]
+        id: 8beb7b7e9bfa6cbb78c2fa64
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-46a2d7f9a516a5dc475e6474.beccf39cc7dfcf9eedfcec3a.3481c07a7095bf2722af93e5
+    semanticName: Blank iframe
+    role: iframe
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: iframe
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: false
+    enabled: true
+    xpath: null
+    preferredLocatorId: 5c75335b13147b1e5bb8415e
+    locators:
+      - strategy: css
+        value: iframe:not([src]):not([title])
+        id: 5c75335b13147b1e5bb8415e
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+components: []

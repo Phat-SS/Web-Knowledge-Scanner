@@ -1,0 +1,38 @@
+kind: report
+schemaVersion: 1.0.0
+runId: a1296530-1711-4a78-b168-e11e6ce0a020
+status: partial
+counts:
+  captureP50Ms: 1384
+  captureP95Ms: 3331
+  processPeakRssKiB: 280700
+  optionalModelCalls: 0
+  pages: 76
+  states: 77
+  elements: 3552
+  blockedActions: 5
+  actions: 29
+  visited: 76
+  observedPages: 76
+  observedElements: 3495
+  verifiedLocatorCandidates: 2244
+  elementsWithVerifiedPreferredLocator: 1826
+  menuNavigationClicks: 29
+  restoredSources: 5
+  businessActions: 0
+  navigationFailures: 2
+  frontierRemaining: 0
+  scanDurationMs: 1173495
+limitations:
+  - canvas_unsupported
+  - deferred_candidates
+  - detached_or_changed
+  - frame_blocked_or_unresolved
+  - indistinguishable_elements
+  - navigation_unresolved
+  - opaque_custom_element
+  - remote_options_not_exhaustive
+  - route_blocked
+  - retained_not_observed
+errors:
+  - detached_or_changed

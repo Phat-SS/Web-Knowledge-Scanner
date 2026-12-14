@@ -1,0 +1,25 @@
+kind: report
+schemaVersion: 1.0.0
+runId: 297f0257-e22e-4026-af9c-35f3392550af
+status: partial
+counts:
+  captureP50Ms: 555
+  captureP95Ms: 2401
+  processPeakRssKiB: 378984
+  optionalModelCalls: 0
+  pages: 101
+  states: 271
+  elements: 23204
+  blockedActions: 99
+  actions: 0
+  visited: 2
+limitations:
+  - detached_or_changed
+  - indistinguishable_elements
+  - opaque_custom_element
+  - request_blocked
+  - request_failed
+  - retained_not_observed
+errors:
+  - detached_or_changed
+  - request_failed

@@ -1,0 +1,109 @@
+kind: state
+schemaVersion: 1.0.0
+stateId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd
+pageId: p-72e5f4cefff2cf8ca3ce96d6
+fingerprint: 28e14550a17edfc7574966bd
+observedAt: 2026-12-08T13:33:58.653Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd.6ca7190690cdba1828337455
+    semanticName: Campaign Type
+    role: combobox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: a1638cbe2b033f59705099b5
+    locators:
+      - strategy: css
+        value: .ant-form-item:has(label :text-is("Campaign Type")) [role=combobox]
+        id: a1638cbe2b033f59705099b5
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd.a2d51b4b67a9f1be0b5b171a
+    semanticName: Campaign Type dropdown
+    role: listbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 6e34c610eaf98f4bc0697523
+    locators:
+      - strategy: css
+        value: .ant-select-dropdown:visible
+        id: 6e34c610eaf98f4bc0697523
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd.2b50ce72470c5ce88e122a0e
+    semanticName: Sales
+    role: option
+    accessibleName: Sales
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: f8da0cf0f97507dfbb71cbc0
+    locators:
+      - strategy: css
+        value: .ant-select-dropdown:visible .ant-select-item-option:visible:has-text("Sales")
+        id: f8da0cf0f97507dfbb71cbc0
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd.ad540bca0cc9ac169a4eec04
+    semanticName: Service
+    role: option
+    accessibleName: Service
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: b0f071dfe36dc4df23f0f8c0
+    locators:
+      - strategy: css
+        value: .ant-select-dropdown:visible .ant-select-item-option:visible:has-text("Service")
+        id: b0f071dfe36dc4df23f0f8c0
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+components:
+  - type: dropdown
+    elementId: p-72e5f4cefff2cf8ca3ce96d6.28e14550a17edfc7574966bd.6ca7190690cdba1828337455
+    coverage: partial
+    reason: rendered_options_only
+    observedOptionCount: 2
+    options:
+      - label: Sales
+        disabled: false
+      - label: Service
+        disabled: false

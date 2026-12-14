@@ -1,0 +1,30 @@
+kind: report
+schemaVersion: 1.0.0
+runId: 8c903a35-4197-4f14-9879-02a9614f65da
+status: partial
+counts:
+  captureP50Ms: 1526
+  captureP95Ms: 1526
+  processPeakRssKiB: 149124
+  optionalModelCalls: 0
+  pages: 77
+  states: 78
+  elements: 3602
+  blockedActions: 5
+  actions: 1
+  visited: 1
+  observedPages: 1
+  observedElements: 50
+  verifiedLocatorCandidates: 35
+  targetPages: 2
+  navigationFailures: 1
+  menuNavigationClicks: 1
+  businessActions: 0
+  scanDurationMs: 29420
+limitations:
+  - indistinguishable_elements
+  - navigation_unresolved
+  - opaque_custom_element
+  - remote_options_not_exhaustive
+  - retained_not_observed
+errors: []

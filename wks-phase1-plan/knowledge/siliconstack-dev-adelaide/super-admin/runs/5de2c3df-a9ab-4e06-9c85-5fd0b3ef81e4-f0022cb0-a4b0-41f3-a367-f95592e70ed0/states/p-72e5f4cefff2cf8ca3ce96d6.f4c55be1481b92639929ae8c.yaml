@@ -1,0 +1,75 @@
+kind: state
+schemaVersion: 1.0.0
+stateId: p-72e5f4cefff2cf8ca3ce96d6.f4c55be1481b92639929ae8c
+pageId: p-72e5f4cefff2cf8ca3ce96d6
+fingerprint: f4c55be1481b92639929ae8c
+observedAt: 2026-12-08T13:33:59.194Z
+revision: 1
+coverage: partial
+headings: []
+elements:
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.f4c55be1481b92639929ae8c.2c1ca94b6287bc870c53176f
+    semanticName: Campaign Categories
+    role: combobox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: input
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 66c0742b2b9b7400e566f2b3
+    locators:
+      - strategy: css
+        value: .ant-form-item:has(label :text-is("Campaign Categories")) [role=combobox]
+        id: 66c0742b2b9b7400e566f2b3
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+  - elementId: p-72e5f4cefff2cf8ca3ce96d6.f4c55be1481b92639929ae8c.0b01993686b8f74adf436add
+    semanticName: Campaign Categories dropdown
+    role: listbox
+    accessibleName: ""
+    text: ""
+    aliases: []
+    attributes:
+      tag: div
+    scope:
+      frameChain: []
+      containerChain: []
+    visible: true
+    enabled: true
+    xpath: null
+    preferredLocatorId: 6e34c610eaf98f4bc0697523
+    locators:
+      - strategy: css
+        value: .ant-select-dropdown:visible
+        id: 6e34c610eaf98f4bc0697523
+        count: 1
+        identityMatch: true
+        status: VERIFIED
+components:
+  - type: dropdown
+    elementId: p-72e5f4cefff2cf8ca3ce96d6.f4c55be1481b92639929ae8c.2c1ca94b6287bc870c53176f
+    coverage: partial
+    reason: rendered_options_only
+    observedOptionCount: 7
+    options:
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
+      - label: ""
+        disabled: false
