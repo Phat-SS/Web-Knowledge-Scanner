@@ -1,0 +1,39 @@
+{
+  "route": "/settings/global-settings/tag-management",
+  "resolved": "/settings/global-settings/tag-management",
+  "observedAt": "2026-12-13T17:57:22.696Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ]
+}

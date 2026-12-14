@@ -1,0 +1,302 @@
+{
+  "route": "/settings/global-settings/variable-management/create",
+  "observedAt": "2026-12-14T00:25:20.935Z",
+  "source": "/settings/global-settings/variable-management/create",
+  "steps": [
+    {
+      "field": "Group",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Group\")) .ant-select-selector:visible",
+        "id": "9a6dc2ea07ac8d47b3fd364a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "1111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 13,
+      "disabled": 0,
+      "labels": [
+        "Other"
+      ],
+      "redacted": 12,
+      "reachedEnd": true,
+      "steps": 2,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/variable-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "27b59bf99659873767280891814bfac7",
+            "enabled": true
+          },
+          {
+            "ref": "9638deda46a675385c11a597deb65836",
+            "enabled": true
+          },
+          {
+            "ref": "12dc965ba740eb59ffca52b3b929e5d1",
+            "enabled": true
+          },
+          {
+            "ref": "03508e669f6f8b92b38bcc5ad3bdacbd",
+            "enabled": true
+          },
+          {
+            "ref": "735aa8a74680a557a633bbf969c594ed",
+            "enabled": true
+          },
+          {
+            "ref": "0b5820e803a276a5afaa30ba786e23dc",
+            "enabled": true
+          },
+          {
+            "ref": "27efd7d2c397db5e9fbeba663104aca8",
+            "enabled": true
+          },
+          {
+            "ref": "1289a5ce7b8b6a9fc8df53ab4a726041",
+            "enabled": true
+          },
+          {
+            "ref": "e3b301fcac0f5096384cc804138e7874",
+            "enabled": true
+          },
+          {
+            "ref": "de9f514d132f4ccd2a59e28be71273bc",
+            "enabled": true
+          },
+          {
+            "ref": "4b6982c9446ffb3167d158121e6520c8",
+            "enabled": true
+          },
+          {
+            "ref": "f1eb9f351b475d83aab693616f97338e",
+            "enabled": true
+          },
+          {
+            "ref": "6433c458a7d461e70aa172ae820a826d",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 10,
+      "selection": "clicked",
+      "option": {
+        "ref": "de9f514d132f4ccd2a59e28be71273bc",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Mapping Field",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Mapping Field\")) .ant-select-selector:visible",
+        "id": "619dc6a79c42507a9782abf9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "1111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 25,
+      "disabled": 0,
+      "labels": [
+        "Parts",
+        "Sales",
+        "Service"
+      ],
+      "redacted": 22,
+      "reachedEnd": true,
+      "steps": 4,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/variable-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "6306a850b5dc37a9a5b79111f3d8dd53",
+            "enabled": true
+          },
+          {
+            "ref": "fd55ae8eb7611fa5d44e9b60ff599096",
+            "enabled": true
+          },
+          {
+            "ref": "31a9a4267ccfa377eb74226a0b081769",
+            "enabled": true
+          },
+          {
+            "ref": "3485296cc5a598db02326b39d2eaeda0",
+            "enabled": true
+          },
+          {
+            "ref": "bc64d17edd02b309cb93d5a256958f12",
+            "enabled": true
+          },
+          {
+            "ref": "75949112fc17912cba0c3e84bddaaa12",
+            "enabled": true
+          },
+          {
+            "ref": "af273ebf01e3eb4c3ce933918eb1f387",
+            "enabled": true
+          },
+          {
+            "ref": "2baeb567a894190de8760500c6fb2422",
+            "enabled": true
+          },
+          {
+            "ref": "03508e669f6f8b92b38bcc5ad3bdacbd",
+            "enabled": true
+          },
+          {
+            "ref": "bff55c5024b33089e2753694665f725e",
+            "enabled": true
+          },
+          {
+            "ref": "e4841f9b6a1df9907b658378033b6acb",
+            "enabled": true
+          },
+          {
+            "ref": "c60d86732d13e2fed12ed39c52a90e08",
+            "enabled": true
+          },
+          {
+            "ref": "aa85a3a91c4cd5d3a902811897516a4d",
+            "enabled": true
+          },
+          {
+            "ref": "8946c1659733208e7bee90e3885b71af",
+            "enabled": true
+          },
+          {
+            "ref": "cbf93009f57d116d55987d5bda4629f8",
+            "enabled": true
+          },
+          {
+            "ref": "ec9c7d48f75d9cc64ac7d397f6a12f34",
+            "enabled": true
+          },
+          {
+            "ref": "3cabc4a874bec2d4ed8a87caff524be9",
+            "enabled": true
+          },
+          {
+            "ref": "d9063705f6db55f254a0036388cd403f",
+            "enabled": true
+          },
+          {
+            "ref": "bbf5f8232e7114e0883afe1cdf691e7a",
+            "enabled": true
+          },
+          {
+            "ref": "229cd6d699f3fa8cfc8eb5eee4b1080e",
+            "enabled": true
+          },
+          {
+            "ref": "3c8031b0660faa27195f7b4391a1c283",
+            "enabled": true
+          },
+          {
+            "ref": "d17b3ca11725c96fba7dd1bd440f20bc",
+            "enabled": true
+          },
+          {
+            "ref": "9c9c10e3511efaecc9cffd6da1f256eb",
+            "enabled": true
+          },
+          {
+            "ref": "5d5531d83581cb4ac29b478153faab72",
+            "enabled": true
+          },
+          {
+            "ref": "1abba1a8bdc346e854354d2e8b445e4b",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"all\")):visible",
+        "id": "aab732d1deb885041cf36fa0",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".grouping-filter .ant-select-selector:visible",
+        "id": "e968bb2ec3bb03a71d91ff44",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination .ant-select-selector:visible",
+        "id": "4d9ce4335577bad634811b18",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Group\")) .ant-select-selector:visible",
+        "id": "9a6dc2ea07ac8d47b3fd364a",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Mapping Field\")) .ant-select-selector:visible",
+        "id": "619dc6a79c42507a9782abf9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

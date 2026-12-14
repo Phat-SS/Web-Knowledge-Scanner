@@ -7,6 +7,10 @@ import { fail, codeOf } from "./errors.js";
 export async function checkPage(page: Page, { config: c }: Settings) {
   if (!routeUrl(c, page.url()) || page.url() === c.auth.loginUrl)
     fail("AUTH_REQUIRED");
+  await checkAuthMarkers(page, c);
+}
+// Record adapters check exact, private URL bindings before checking UI markers.
+export async function checkAuthMarkers(page: Page, c: Settings["config"]) {
   const success = locate(page, c.auth.successMarker),
     login = locate(page, c.auth.loginMarker);
   if (

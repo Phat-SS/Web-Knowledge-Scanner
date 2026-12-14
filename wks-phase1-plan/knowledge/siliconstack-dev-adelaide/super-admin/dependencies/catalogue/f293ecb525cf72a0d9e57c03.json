@@ -1,0 +1,80 @@
+{
+  "route": "/marketing/templates/email/{id}",
+  "observedAt": "2026-12-13T23:47:00.507Z",
+  "source": "/marketing/templates/email/:recordId",
+  "controls": [
+    {
+      "field": "Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Type\")) .ant-select-selector:visible",
+        "id": "b0b93936b810566533ee60d7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "Campaign"
+      ],
+      "redacted": 3,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Touchpoint",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Touchpoint\")) .ant-select-selector:visible",
+        "id": "239ce738988f3477bcc22135",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "disabled"
+    },
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 396,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 396,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "route": "/teleservice/teleservice-report",
+  "openings": [],
+  "resolved": "/teleservice/teleservice-report",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:42:20.328Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Export",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".header-page button.ant-btn-primary",
+          "id": "185b9144fa1e278c9cd5008c",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

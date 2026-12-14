@@ -1,0 +1,204 @@
+{
+  "route": "/settings/global-settings/variable-management",
+  "observedAt": "2026-12-14T00:21:24.665Z",
+  "source": "/settings/global-settings/variable-management",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"all\")):visible",
+        "id": "aab732d1deb885041cf36fa0",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [
+        "All Statuses",
+        "Active",
+        "Inactive"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/variable-management",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "36d35931fe846215eba9bab55b8fd42f",
+            "enabled": true
+          },
+          {
+            "ref": "b52c1bfeb648f8c014e5c6520b2193ea",
+            "enabled": true
+          },
+          {
+            "ref": "98e77ca32a05434774739ef1be68ff26",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-show-search div",
+        "id": "00f130418ec1dd3ed354a11f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 14,
+      "disabled": 0,
+      "labels": [
+        "Other"
+      ],
+      "redacted": 13,
+      "reachedEnd": true,
+      "steps": 2,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/variable-management",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "5e23a79ecb2cc008c44f5d14e6045a78",
+            "enabled": true
+          },
+          {
+            "ref": "c8cea52b196bbca603cb523deb6d5bfd",
+            "enabled": true
+          },
+          {
+            "ref": "e50f355a3828dd726ccd9a751fa8f914",
+            "enabled": true
+          },
+          {
+            "ref": "ff6c4e26b13c8088c6aa743484a88520",
+            "enabled": true
+          },
+          {
+            "ref": "daf8d88648bdae4e9424771ef11a2aa7",
+            "enabled": true
+          },
+          {
+            "ref": "1dfa36af5da28a0ec73da2a806060aaf",
+            "enabled": true
+          },
+          {
+            "ref": "6ba48014b49039f1440cf0db9eae0358",
+            "enabled": true
+          },
+          {
+            "ref": "a3d1a92742f4fc0968a503ee75173fc8",
+            "enabled": true
+          },
+          {
+            "ref": "c5ea7cb37efc2c498e2ccb669b81dc91",
+            "enabled": true
+          },
+          {
+            "ref": "077047c562ee309fcd7dafbb30f55303",
+            "enabled": true
+          },
+          {
+            "ref": "c88ea1eca804b590e1d0d041531d8a11",
+            "enabled": true
+          },
+          {
+            "ref": "b40b56eaa9a53f571ac4e238bab48750",
+            "enabled": true
+          },
+          {
+            "ref": "66874040024b2c97198ab8a5b5545cdb",
+            "enabled": true
+          },
+          {
+            "ref": "0f211368d5abb5e889eb35852f76a757",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination-options div.ant-select-selector",
+        "id": "74ce1ffe91b0387df27ef328",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/variable-management",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "9ec99739bb0a70990c1fa53da740ffbd",
+            "enabled": true
+          },
+          {
+            "ref": "a500a6fc1d32106d5d07f546cf0d0e7f",
+            "enabled": true
+          },
+          {
+            "ref": "4618cc7d93c3f6d37155c42a3ba585e6",
+            "enabled": true
+          },
+          {
+            "ref": "24dc754c4ee762d68e84c267408660b8",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

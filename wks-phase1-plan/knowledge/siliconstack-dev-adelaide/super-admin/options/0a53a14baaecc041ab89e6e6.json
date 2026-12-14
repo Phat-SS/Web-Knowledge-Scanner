@@ -1,0 +1,62 @@
+{
+  "route": "/settings/global-settings/coupon/add",
+  "resolved": "/settings/global-settings/coupon/add",
+  "observedAt": "2026-12-13T18:04:52.776Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector",
+        "id": "3bb50acfa6c85dd36e32eb53",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 396,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 396,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Coupon Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Coupon Type\")) .ant-select-selector",
+        "id": "e0d419d644d921a43d9e95e7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

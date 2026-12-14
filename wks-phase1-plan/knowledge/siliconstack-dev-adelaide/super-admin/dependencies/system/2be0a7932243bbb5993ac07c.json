@@ -1,0 +1,67 @@
+{
+  "route": "/settings/organisation-settings/appearance-settings",
+  "observedAt": "2026-12-14T00:21:32.959Z",
+  "source": "/settings/organisation-settings/appearance-settings",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 6,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/appearance-settings",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "9ebd336ebdf121235b1ca33f7744acb1",
+            "enabled": true
+          },
+          {
+            "ref": "1350f043e8e549e2632cceaf45c9cdab",
+            "enabled": true
+          },
+          {
+            "ref": "9319606e0719ddee492c46505233db42",
+            "enabled": true
+          },
+          {
+            "ref": "584786f974ba2d90c74382bff3d64517",
+            "enabled": true
+          },
+          {
+            "ref": "2ec79b29c21ae4c297cd2902fe0b2c61",
+            "enabled": true
+          },
+          {
+            "ref": "f89be603eadcf7f2cabac1a1220f65b5",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

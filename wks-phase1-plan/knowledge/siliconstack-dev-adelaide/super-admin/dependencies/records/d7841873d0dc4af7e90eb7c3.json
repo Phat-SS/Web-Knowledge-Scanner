@@ -1,0 +1,37 @@
+{
+  "route": "/customers/customer-list/{id}/history",
+  "observedAt": "2026-12-13T23:53:00.795Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".select-input-simple .ant-select-selector:visible",
+        "id": "b64492287c6389927aaeae28",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "disabled"
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-show-search div",
+        "id": "00f130418ec1dd3ed354a11f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "disabled"
+    }
+  ]
+}

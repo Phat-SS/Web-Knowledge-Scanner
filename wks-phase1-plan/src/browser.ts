@@ -65,7 +65,7 @@ export async function openBrowser(
     };
     const nativeNetwork = c.browser.networkMode === "native";
     const contextOptions = {
-      serviceWorkers: nativeNetwork ? ("allow" as const) : ("block" as const),
+      serviceWorkers: nativeNetwork && !settings.blockServiceWorkers ? ("allow" as const) : ("block" as const),
       acceptDownloads: false,
       locale: c.application.locale,
     };

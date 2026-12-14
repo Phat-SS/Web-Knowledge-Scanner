@@ -1,0 +1,168 @@
+{
+  "route": "/settings/organisation-settings/store-management/create",
+  "observedAt": "2026-12-14T00:22:01.943Z",
+  "source": "/settings/organisation-settings/store-management/create",
+  "controls": [
+    {
+      "field": "Country",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div:has(> .ant-select-selection-item)",
+        "id": "1bafd9ea24f66f1a1c83dfda",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "disabled"
+    },
+    {
+      "field": "State",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State\")) .ant-select-selector:visible",
+        "id": "63d643fb1cec20e0a82df762",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 8,
+      "disabled": 0,
+      "labels": [
+        "Australian Capital Territory",
+        "New South Wales",
+        "Northern Territory",
+        "Queensland",
+        "South Australia",
+        "Tasmania",
+        "Victoria",
+        "Western Australia"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/store-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "1b43b5543a5be90cf1e9d8e85b5dd081",
+            "enabled": true
+          },
+          {
+            "ref": "34912969a8b9a018ed9f72162f726f6a",
+            "enabled": true
+          },
+          {
+            "ref": "8d056f8e36647652e8fde5c99b8a0418",
+            "enabled": true
+          },
+          {
+            "ref": "79410dc521269d09f1f5a49f908a2d40",
+            "enabled": true
+          },
+          {
+            "ref": "531c0a475178b17140c0ae1417f48c50",
+            "enabled": true
+          },
+          {
+            "ref": "a5e295923700f659c6912451f4a69850",
+            "enabled": true
+          },
+          {
+            "ref": "1563920caa76d0ccbee5705e132c0d2e",
+            "enabled": true
+          },
+          {
+            "ref": "5384f50cb90cb6ea9a0e76e515e8bffd",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "Suburb",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Postcode",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

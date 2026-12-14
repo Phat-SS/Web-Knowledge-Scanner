@@ -1,0 +1,742 @@
+{
+  "route": "/settings/organisation-settings/loyalty-settings/tiers/create",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/loyalty-settings/tiers/create",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:43:17.303Z",
+    "elements": [
+      {
+        "tag": "button",
+        "role": "switch",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".header-page button",
+          "id": "b537684671ba0800591c1604",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "name": "Points Expiration After 0 month(s)",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "checkbox",
+        "placeholder": "",
+        "checked": true,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "checkbox",
+          "name": "Points Expiration After 0 month(s)",
+          "exact": true,
+          "id": "e968005f40110e1139f2e114",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "name": "Retire Account From Last Activity After 0 month(s)",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "checkbox",
+        "placeholder": "",
+        "checked": true,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "checkbox",
+          "name": "Retire Account From Last Activity After 0 month(s)",
+          "exact": true,
+          "id": "3bec79da67f0d88ac334f964",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Enrol All Customers",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Enrol All Customers",
+          "exact": true,
+          "id": "eddc34c919286e4982c6d12d",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Clear All Customer Points",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Clear All Customer Points",
+          "exact": true,
+          "id": "3c409274fcc34edfc75237ba",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Update Customers Points Balance",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Update Customers Points Balance",
+          "exact": true,
+          "id": "2d0ea3a0c9601d8bb844a1a0",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Tier",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Tier",
+          "exact": true,
+          "id": "3f19aa654bc4f451075d3b04",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Name",
+            "sortable": false
+          },
+          {
+            "name": "Point Threshold",
+            "sortable": false
+          },
+          {
+            "name": "Tier Ranking",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": "table:has(svg[data-icon=\"caret-up\"])",
+          "id": "b73a982fae85e989c4b1a5ea",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Award",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Award",
+          "exact": true,
+          "id": "f597b1d35f8e29ea984799f0",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Award Name",
+            "sortable": false
+          },
+          {
+            "name": "Description",
+            "sortable": false
+          },
+          {
+            "name": "Point",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Redemption",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Redemption",
+          "exact": true,
+          "id": "3de99911edbd06dd601c7600",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Redemption Name",
+            "sortable": false
+          },
+          {
+            "name": "Description",
+            "sortable": false
+          },
+          {
+            "name": "Point",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Benifit",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Benifit",
+          "exact": true,
+          "id": "8e26dc4c356d7dddd9242fc5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Name",
+            "sortable": false
+          },
+          {
+            "name": "Description",
+            "sortable": false
+          },
+          {
+            "name": "Tier",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add Event",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add Event",
+          "exact": true,
+          "id": "a2d9d859907aa513a9960e89",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "",
+            "sortable": false
+          },
+          {
+            "name": "Name",
+            "sortable": false
+          },
+          {
+            "name": "Start Date",
+            "sortable": false
+          },
+          {
+            "name": "End Date",
+            "sortable": false
+          },
+          {
+            "name": "Points Multiplier",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-scroll-position-right table.ant-table-fixed",
+          "id": "987cdf23e9ec85c196b71350",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Close",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Close",
+          "exact": true,
+          "id": "606cc5ff21e025ada32129f5",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "span",
+        "role": "button",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-upload span.ant-upload",
+          "id": "a7bfdbb8604c07ec67443176",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Name",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Name",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Name",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label label:text-is(\"Name\")) input",
+          "id": "a13e9594bbe7d58f397be58f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "Point Threshold",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Point Threshold",
+        "required": true,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Point Threshold",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label label:text-is(\"Point Threshold\")) input",
+          "id": "22f278e57d0a336680573057",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Cancel",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Cancel",
+          "exact": true,
+          "id": "54d11111f8722c83f3c28b1f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Add",
+        "required": false,
+        "disabled": false,
+        "overlay": true,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Add",
+          "exact": true,
+          "id": "6d158c9323c5e99003a5e2d9",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

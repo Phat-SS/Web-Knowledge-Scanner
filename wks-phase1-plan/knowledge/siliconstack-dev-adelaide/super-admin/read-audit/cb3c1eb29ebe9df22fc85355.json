@@ -1,0 +1,117 @@
+{
+  "route": "/settings/organisation-settings/wep-email-configuration",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/wep-email-configuration",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:42:17.472Z",
+    "elements": [
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Cancel",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Cancel",
+          "exact": true,
+          "id": "54d11111f8722c83f3c28b1f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Save",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Save",
+          "exact": true,
+          "id": "3645036ff75ecf51328c3c15",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

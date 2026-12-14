@@ -1,0 +1,51 @@
+{
+  "route": "/reports/agent-leaderboard-report",
+  "observedAt": "2026-12-14T00:20:20.648Z",
+  "source": "/reports/agent-leaderboard-report",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/agent-leaderboard-report",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "9f5afd4db4552040ae857cc845cd18ed",
+            "enabled": true
+          },
+          {
+            "ref": "30bb620190fcaf2212bc2b0068406510",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

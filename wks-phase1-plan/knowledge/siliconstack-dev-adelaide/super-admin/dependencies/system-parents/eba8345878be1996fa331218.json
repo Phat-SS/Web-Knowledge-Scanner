@@ -1,0 +1,1106 @@
+{
+  "route": "/lead-management/create-by-vn",
+  "observedAt": "2026-12-14T00:24:57.595Z",
+  "source": "/lead-management/create-by-vn",
+  "steps": [
+    {
+      "field": "Country",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Country\")) .ant-select-selector",
+        "id": "0cb2613312c8b96d1778fb81",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "Singapore",
+        "New Zealand",
+        "Jordan",
+        "Indonesia",
+        "Australia"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "e28feaff5d45968de79841d3aedddbf5",
+            "enabled": true
+          },
+          {
+            "ref": "aa4c39d6c2dbb2bc3312e6a71c3382a0",
+            "enabled": true
+          },
+          {
+            "ref": "6a0a265b63d9878e32439e7fdba582af",
+            "enabled": true
+          },
+          {
+            "ref": "7b6ff55c6e0492550061f83848911fa5",
+            "enabled": true
+          },
+          {
+            "ref": "1817b0d45d2ef2c846c931794ca718e3",
+            "enabled": true
+          },
+          {
+            "ref": "cc83c664c9bfc24ecdb265992e8d3425",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 6,
+      "selection": "clicked",
+      "option": {
+        "ref": "cc83c664c9bfc24ecdb265992e8d3425",
+        "label": "Australia",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "State/ Territory",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector",
+        "id": "80f5d17e9617314e0ad05a9b",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "11111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 8,
+      "disabled": 0,
+      "labels": [
+        "Australian Capital Territory",
+        "New South Wales",
+        "Northern Territory",
+        "Queensland",
+        "South Australia",
+        "Tasmania",
+        "Victoria",
+        "Western Australia"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "bf0cd863e583028e0329d3ed97591c26",
+            "enabled": true
+          },
+          {
+            "ref": "85b93a6949b79f8bdf509eb241c99f12",
+            "enabled": true
+          },
+          {
+            "ref": "2ad15a2c49e2cc89f930c2a178fe574c",
+            "enabled": true
+          },
+          {
+            "ref": "ce455ba5319aff3fa5f1aca4c6636f37",
+            "enabled": true
+          },
+          {
+            "ref": "4c092205c8726038c7e810f92ce8cd31",
+            "enabled": true
+          },
+          {
+            "ref": "e4a3c9320d431925821a76840a55acb3",
+            "enabled": true
+          },
+          {
+            "ref": "1a7e11b89025087548bcddd87a90b88e",
+            "enabled": true
+          },
+          {
+            "ref": "ad25777531dd839932ac07f00bd9265c",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": true,
+      "candidates": 8,
+      "selection": "clicked",
+      "option": {
+        "ref": "4c092205c8726038c7e810f92ce8cd31",
+        "label": "South Australia",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Suburb",
+      "search": "Ade",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector",
+        "id": "00d468ac21ead02b55533b60",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "searchInput": {
+        "strategy": "css",
+        "value": ".ant-select-open .ant-select-selector input:not([readonly]):not([disabled]):visible",
+        "id": "09c6af860af58a5d89faf543",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "40726865e364755e29184b1d001a0c92",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "e53d9b6c2342b621c130ad327dd1f807",
+            "enabled": true
+          },
+          {
+            "ref": "f83cf521e794aaea85f05ef2034530cf",
+            "enabled": true
+          },
+          {
+            "ref": "b57bdcbbcfa1a6aa947a14ebc9f05c2e",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 8,
+      "selection": "clicked",
+      "option": {
+        "ref": "b57bdcbbcfa1a6aa947a14ebc9f05c2e",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Classification Type",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Classification Type\")) .ant-select-selector",
+        "id": "5ad2063ea28632c6a18e3676",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "9e51d782d8a277d5073e345874b61859",
+            "enabled": true
+          },
+          {
+            "ref": "57b9c9e32e84ac821d6510d815ad5697",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 2,
+      "selection": "clicked",
+      "option": {
+        "ref": "9e51d782d8a277d5073e345874b61859",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Make",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Make\")) .ant-select-selector",
+        "id": "ada76f5e13084c677028fb60",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [
+        "MINI"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "a15dfb7952328921132faf87d5ac5dc6",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": true,
+      "candidates": 1,
+      "selection": "clicked",
+      "option": {
+        "ref": "a15dfb7952328921132faf87d5ac5dc6",
+        "label": "MINI",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Series / Model",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Series / Model\")) .ant-select-selector",
+        "id": "e4c9708b20bcb140b6a46ac9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 69,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 69,
+      "reachedEnd": true,
+      "steps": 12,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "da4ca9d8b92e014c966bd1f9189100de",
+            "enabled": true
+          },
+          {
+            "ref": "1b6b34a2ea469969ba620ce76d3f22d6",
+            "enabled": true
+          },
+          {
+            "ref": "75056767a7a2fb616d35caca1632f15c",
+            "enabled": true
+          },
+          {
+            "ref": "f5e1a60fc6e4c5dd9da5b36d966e4d26",
+            "enabled": true
+          },
+          {
+            "ref": "7167b88b50e236bf738988e3557f8d02",
+            "enabled": true
+          },
+          {
+            "ref": "0e0f54e77ef10c2df647ffb5133851f4",
+            "enabled": true
+          },
+          {
+            "ref": "4ddb4dab00d0a2fd51a2ab6e75d2a039",
+            "enabled": true
+          },
+          {
+            "ref": "d21cb2f3587f4e2897b0939a15d1e265",
+            "enabled": true
+          },
+          {
+            "ref": "fb6afe266d17f09e511f1cec171f4f2a",
+            "enabled": true
+          },
+          {
+            "ref": "1b86bebde6cc4b76513fed94d2472a75",
+            "enabled": true
+          },
+          {
+            "ref": "c37f42406654bad523943d4a14d758ef",
+            "enabled": true
+          },
+          {
+            "ref": "76ef82042569e22f02cb1fc677483b7d",
+            "enabled": true
+          },
+          {
+            "ref": "781c7a1beeba444d5c7943067df656b0",
+            "enabled": true
+          },
+          {
+            "ref": "fdaf3a73efa219c559fd1fc904ad758b",
+            "enabled": true
+          },
+          {
+            "ref": "14aab25dd0977671408cd672ce105e7e",
+            "enabled": true
+          },
+          {
+            "ref": "76fed2f7654ed2f7e26f05d4b2e69a2f",
+            "enabled": true
+          },
+          {
+            "ref": "e74afcbfc3124f5e1aef758a6b5a2796",
+            "enabled": true
+          },
+          {
+            "ref": "f4fb297150e0572436a3194fe874d7ef",
+            "enabled": true
+          },
+          {
+            "ref": "fcfd1a5180c171f8dd94cd8b508fc9d3",
+            "enabled": true
+          },
+          {
+            "ref": "3d70252c4f8134273be9a3a2da5c73c2",
+            "enabled": true
+          },
+          {
+            "ref": "100d3827daae9f5baf7ef39d75a8ebee",
+            "enabled": true
+          },
+          {
+            "ref": "d6a207f4b5476175b157a2b8fcce7e82",
+            "enabled": true
+          },
+          {
+            "ref": "30b73f5f3f5688a4c9e7071a0100cd87",
+            "enabled": true
+          },
+          {
+            "ref": "723e832fae8e06b4499c23ce1d69a629",
+            "enabled": true
+          },
+          {
+            "ref": "7843f6a1ca0beb505bf0335e189f4ac7",
+            "enabled": true
+          },
+          {
+            "ref": "c002bbee002db8cd485742e37338b8a5",
+            "enabled": true
+          },
+          {
+            "ref": "35daca98cd6a8ac915792ce1edbe2036",
+            "enabled": true
+          },
+          {
+            "ref": "6c2a77858f78a4c91030f3ad2692011b",
+            "enabled": true
+          },
+          {
+            "ref": "f487f3dcc1754f80b03ec3f53813c61a",
+            "enabled": true
+          },
+          {
+            "ref": "c72c6cbe9eaf7e1a78c1f4afe24fe2a6",
+            "enabled": true
+          },
+          {
+            "ref": "b5b5d85b0e7f6d87c8fc2fd339953eac",
+            "enabled": true
+          },
+          {
+            "ref": "c07363b041ab3013b2dab17c4a1da1f6",
+            "enabled": true
+          },
+          {
+            "ref": "6a1956331c9555c29b65cad18937ee49",
+            "enabled": true
+          },
+          {
+            "ref": "71f8913b5b3b8433535cd6cfde89a58a",
+            "enabled": true
+          },
+          {
+            "ref": "4f6c25cd5b45908150b016d343135bcc",
+            "enabled": true
+          },
+          {
+            "ref": "797d391c33492a420d71a477d50d3185",
+            "enabled": true
+          },
+          {
+            "ref": "66417234016897236acf7ed707d386ed",
+            "enabled": true
+          },
+          {
+            "ref": "9a53020cecdd7936880ba719d09d5101",
+            "enabled": true
+          },
+          {
+            "ref": "e7d7d085dc5fb72cb8380999c6d2cbf7",
+            "enabled": true
+          },
+          {
+            "ref": "091173a8840c8960ebd28ec4fed3b276",
+            "enabled": true
+          },
+          {
+            "ref": "061160c74430da2b5bdf14862eaa0870",
+            "enabled": true
+          },
+          {
+            "ref": "6e88c3ccf4ff86c71ace0800d89c957e",
+            "enabled": true
+          },
+          {
+            "ref": "37a3195aa80499ad68ca0a5f170661eb",
+            "enabled": true
+          },
+          {
+            "ref": "6941b2f28ddafe16a43b2a44fb062dc4",
+            "enabled": true
+          },
+          {
+            "ref": "662b9d4cbe2bc2ffb026dd5fd1674980",
+            "enabled": true
+          },
+          {
+            "ref": "544bca0ab9d96137b885d871dd939854",
+            "enabled": true
+          },
+          {
+            "ref": "c69cf970108517b451c4b4e13be111b5",
+            "enabled": true
+          },
+          {
+            "ref": "90be021f846c55e1c534d3bfaf27a98b",
+            "enabled": true
+          },
+          {
+            "ref": "d012bd2f82ef440b5db335d24d76f077",
+            "enabled": true
+          },
+          {
+            "ref": "65e7442bd7ab733b014b7c05f050912b",
+            "enabled": true
+          },
+          {
+            "ref": "ef85b52d105b05c4da8c922672e97114",
+            "enabled": true
+          },
+          {
+            "ref": "bf6f3acfcb521efcbe55adb2f058f550",
+            "enabled": true
+          },
+          {
+            "ref": "6a4f1aa13f9967b2682b1080619b7255",
+            "enabled": true
+          },
+          {
+            "ref": "e5b464f4099e9953c83dbadbfdbcccbf",
+            "enabled": true
+          },
+          {
+            "ref": "0086bf991293121047b968a75edd97b1",
+            "enabled": true
+          },
+          {
+            "ref": "8986af45cd71aae1df2f1c36443fff48",
+            "enabled": true
+          },
+          {
+            "ref": "430833a8c67b97a631c9cccc802f709c",
+            "enabled": true
+          },
+          {
+            "ref": "7fb8808101293d1faa2f8c1c6b323fc0",
+            "enabled": true
+          },
+          {
+            "ref": "f60769ba4cd4d04d1f74e7d5b0a1da92",
+            "enabled": true
+          },
+          {
+            "ref": "481289e700ff8b3d7e689519293a5f96",
+            "enabled": true
+          },
+          {
+            "ref": "08a023283f0211c2d163900f21ba8137",
+            "enabled": true
+          },
+          {
+            "ref": "bc501d68b57a8ead5e86ff8988e63294",
+            "enabled": true
+          },
+          {
+            "ref": "295214f60f9dcafc93b6cd8894fdd287",
+            "enabled": true
+          },
+          {
+            "ref": "ad3499e116f6dd6ea4168ba14ec3b170",
+            "enabled": true
+          },
+          {
+            "ref": "009a16fe863a47ed9a9f5a8559285e50",
+            "enabled": true
+          },
+          {
+            "ref": "5b74d0392d54737d3ff1785577c2cdaf",
+            "enabled": true
+          },
+          {
+            "ref": "dfa7d1425940dab6257889b92016ce8a",
+            "enabled": true
+          },
+          {
+            "ref": "ae9b0ddd3a6e53e70b19b6980411aee2",
+            "enabled": true
+          },
+          {
+            "ref": "8a78fd03e4bf6f395ab65ae5adcb2634",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 9,
+      "selection": "clicked",
+      "option": {
+        "ref": "fb6afe266d17f09e511f1cec171f4f2a",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Year",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Year\")) .ant-select-selector",
+        "id": "bb5952f48487452ee2e24750",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 15,
+      "disabled": 0,
+      "labels": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "redacted": 8,
+      "reachedEnd": true,
+      "steps": 2,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "8ea23a3f9ae4e4a2dcb5209fa80a2587",
+            "enabled": true
+          },
+          {
+            "ref": "6057d1aa8f9528151f3c813bcc4d6c8a",
+            "enabled": true
+          },
+          {
+            "ref": "4e94762ddd10dfceeaa8ec361decd77c",
+            "enabled": true
+          },
+          {
+            "ref": "c7c47d2e0edbe822663008e642601d59",
+            "enabled": true
+          },
+          {
+            "ref": "175bcb3bb998e3f0f71be52070d50fc9",
+            "enabled": true
+          },
+          {
+            "ref": "42d6dcc6617677c22ab0aa4b5ff70359",
+            "enabled": true
+          },
+          {
+            "ref": "b54b7d89a3d5527f9176407e9ba29c15",
+            "enabled": true
+          },
+          {
+            "ref": "f54b8c71b49cf45a702437109ff31323",
+            "enabled": true
+          },
+          {
+            "ref": "42ef7d8261729e953c7019039e85b299",
+            "enabled": true
+          },
+          {
+            "ref": "5bc22abf1c52aefe41fe05f6745a4228",
+            "enabled": true
+          },
+          {
+            "ref": "3303ffc744e70dc49697b9224c239945",
+            "enabled": true
+          },
+          {
+            "ref": "d79031d8e542170dcacad126d096cfe7",
+            "enabled": true
+          },
+          {
+            "ref": "0c9c8f2993d624f6dbe76308a27b292d",
+            "enabled": true
+          },
+          {
+            "ref": "5e94057b4e68d448759e64cdfd6f3d05",
+            "enabled": true
+          },
+          {
+            "ref": "f33a08efec10c98e0e0ce81465a021f2",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 9,
+      "selection": "clicked",
+      "option": {
+        "ref": "42ef7d8261729e953c7019039e85b299",
+        "label": "2010",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Vehicle Interior Color",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Interior Color\")) .ant-select-selector",
+        "id": "068e956753028311c7419960",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Vehicle Exterior Color",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Exterior Color\")) .ant-select-selector",
+        "id": "6f77deb4971ab43a9db7b444",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Lead Type",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Type\")) .ant-select-selector",
+        "id": "5ef8f1a5d811502bd2e7da22",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Lead Score",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Score\")) .ant-select-selector",
+        "id": "f01d8c115327fb0b8b248d94",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Payment Method",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Payment Method\")) .ant-select-selector",
+        "id": "e2af4473cb42c0fa769efa37",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "Credit Card",
+        "Cash"
+      ],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/lead-management/create-by-vn",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "319a801d5af0f634988b08cf70a59a3e",
+            "enabled": true
+          },
+          {
+            "ref": "1e36bf1d5bf2438074e585ba4852a2c2",
+            "enabled": true
+          },
+          {
+            "ref": "b05f9bfe31a13eae81cb722d1ea6d7c7",
+            "enabled": true
+          },
+          {
+            "ref": "9b235d686c94217bc3011e4c4aefdb5a",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Preferred Contact Method\")) .ant-select-selector:visible",
+        "id": "d10509acab64450ccd73a599",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Gender\")) .ant-select-selector:visible",
+        "id": "c94fddaff345d219533ba30e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Classification Type\")) .ant-select-selector:visible",
+        "id": "bcda76a4cd5a6723cb6df846",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Country\")) .ant-select-selector:visible",
+        "id": "54a76309c7b71055119cb327",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector:visible",
+        "id": "9ee5225fe7400ba7b52bce29",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Make\")) .ant-select-selector:visible",
+        "id": "e01b68d57c50dd2adb50d6b4",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Series / Model\")) .ant-select-selector:visible",
+        "id": "5a100f9592ec797289c21218",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Exterior Color\")) .ant-select-selector:visible",
+        "id": "95fc699217a2b1375ba94a11",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Vehicle Interior Color\")) .ant-select-selector:visible",
+        "id": "014ba9c90c23c6941aed9bd4",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Year\")) .ant-select-selector:visible",
+        "id": "b349852ad3e1fd9b968a81d6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Type\")) .ant-select-selector:visible",
+        "id": "b64700a77066f77bb8a44270",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Lead Score\")) .ant-select-selector:visible",
+        "id": "cf83cc0116ecfc0d2c0a4a45",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Payment Method\")) .ant-select-selector:visible",
+        "id": "486229b26d6da0d1b63e0835",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

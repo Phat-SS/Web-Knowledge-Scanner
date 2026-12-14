@@ -1,0 +1,59 @@
+{
+  "route": "/settings/global-settings/automation-monitoring",
+  "observedAt": "2026-12-13T23:51:29.654Z",
+  "source": "/settings/global-settings/automation-monitoring",
+  "inventory": [
+    {
+      "visible": true,
+      "disabled": false,
+      "pageSize": true,
+      "inTable": false,
+      "inFilter": false
+    },
+    {
+      "visible": true,
+      "disabled": false,
+      "pageSize": true,
+      "inTable": false,
+      "inFilter": false
+    },
+    {
+      "visible": true,
+      "disabled": false,
+      "pageSize": true,
+      "inTable": false,
+      "inFilter": false
+    }
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": true,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "10 / page",
+        "20 / page",
+        "30 / page",
+        "40 / page"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": true
+    }
+  ],
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ]
+}

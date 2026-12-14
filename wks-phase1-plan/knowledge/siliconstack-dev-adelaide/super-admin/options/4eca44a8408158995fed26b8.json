@@ -1,0 +1,25 @@
+{
+  "route": "/settings/global-settings/vehicles/model",
+  "resolved": "/settings/global-settings/vehicles/model",
+  "observedAt": "2026-12-13T18:06:52.034Z",
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "behind_overlay"
+    }
+  ]
+}

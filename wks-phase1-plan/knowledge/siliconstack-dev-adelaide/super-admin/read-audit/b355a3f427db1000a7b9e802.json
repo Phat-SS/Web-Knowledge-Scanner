@@ -1,0 +1,234 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/reports/lms-report",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "dropdown",
+      "rendered": 8,
+      "disabled": 0,
+      "labels": [],
+      "exhaustive": false
+    }
+  ],
+  "resolved": "/reports/lms-report",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:45:13.981Z",
+    "elements": [
+      {
+        "tag": "h3",
+        "role": "heading",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "h3:has(> .anticon-down)",
+          "id": "d68203f73894419fd2d65ebb",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "h3",
+        "role": "heading",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "h3",
+        "role": "heading",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Rank",
+            "sortable": false
+          },
+          {
+            "name": "Sales Representative",
+            "sortable": false
+          },
+          {
+            "name": "Lead Count",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Rank",
+            "sortable": false
+          },
+          {
+            "name": "Sales Representative",
+            "sortable": false
+          },
+          {
+            "name": "Revenue",
+            "sortable": false
+          },
+          {
+            "name": "Dealership",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Model",
+            "sortable": false
+          },
+          {
+            "name": "Leads",
+            "sortable": false
+          },
+          {
+            "name": "Converted",
+            "sortable": false
+          },
+          {
+            "name": "Conversion Rate",
+            "sortable": false
+          },
+          {
+            "name": "Trend",
+            "sortable": false
+          }
+        ],
+        "rowCount": 0,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table.ant-table-fixed",
+          "id": "5d9102d71643464c0a1f759b",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

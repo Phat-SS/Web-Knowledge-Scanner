@@ -1,0 +1,145 @@
+{
+  "route": "/reports/global-reports/dials-per-hour-report",
+  "observedAt": "2026-12-14T00:20:46.592Z",
+  "source": "/reports/global-reports/dials-per-hour-report",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".dealer-select-input .ant-select-selector:visible",
+        "id": "8612cfc83f13b32e3c01f517",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/global-reports/dials-per-hour-report",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "79fc7c076468854e55d6c8d6f7de7bf7",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": true
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "11111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 17,
+      "disabled": 0,
+      "labels": [
+        "All"
+      ],
+      "redacted": 16,
+      "reachedEnd": true,
+      "steps": 3,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/global-reports/dials-per-hour-report",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "79fc7c076468854e55d6c8d6f7de7bf7",
+            "enabled": true
+          },
+          {
+            "ref": "f8c334eac236755d970037ae0117b063",
+            "enabled": true
+          },
+          {
+            "ref": "5364d8d1395e32a5edb879f7090d30d8",
+            "enabled": true
+          },
+          {
+            "ref": "b65590fea85d68b90b39000657efe37a",
+            "enabled": true
+          },
+          {
+            "ref": "590bdf112f70e49bcdd3bec8d2edc130",
+            "enabled": true
+          },
+          {
+            "ref": "8e5593e76d8fb56ad63d208d15fb78fc",
+            "enabled": true
+          },
+          {
+            "ref": "9119a1eb99688cdf4012869178c22cc6",
+            "enabled": true
+          },
+          {
+            "ref": "038fe3c2d9e5f83ff194fcf9a3a5acff",
+            "enabled": true
+          },
+          {
+            "ref": "0b1b1dc83703b384fa3491e5f817c684",
+            "enabled": true
+          },
+          {
+            "ref": "8764e101e48bcdfca288b71ef2b42b90",
+            "enabled": true
+          },
+          {
+            "ref": "8ca01989ce21acac3ba6b78524019b7a",
+            "enabled": true
+          },
+          {
+            "ref": "eed5a773bab8c142acd5aebb3eaab132",
+            "enabled": true
+          },
+          {
+            "ref": "4c7430f644ec9e9172a724ed62ce2cf1",
+            "enabled": true
+          },
+          {
+            "ref": "942626f6298f62ebf327176bb9496ea0",
+            "enabled": true
+          },
+          {
+            "ref": "36236174f8d384a33d4fb325d86b6d28",
+            "enabled": true
+          },
+          {
+            "ref": "e7e3338837b1049677d1231955b2ab01",
+            "enabled": true
+          },
+          {
+            "ref": "ebc3f0e25390c0eb35cd57b85abfa261",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

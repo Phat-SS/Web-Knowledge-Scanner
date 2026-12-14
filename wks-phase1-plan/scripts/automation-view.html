@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adelaide · Automation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f35;background:#f6f8f8;font:15px/1.5 "Segoe UI",sans-serif}
+header{padding:20px 3vw;color:white;background:#113d43;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1,h2,h3,p{margin:0 0 8px}h1{font-size:22px}h2{font-size:20px;overflow-wrap:anywhere}small{font-size:13px;color:#526972}header small{color:#bce7d8}
+main{display:grid;grid-template-columns:minmax(270px,26vw) minmax(0,1fr)}aside{background:white;border-right:1px solid #d2dddd;padding:18px;position:sticky;top:0;height:100vh;overflow:auto}section{padding:26px 3vw}
+input,select,button{font:inherit;color:inherit;border-radius:6px;border:1px solid #b6c9ca;padding:8px;background:white}input,select{width:100%;margin-bottom:8px}button{cursor:pointer;text-align:left}button:hover,button[aria-current=true]{background:#def1ed;color:#075746}nav button{font-size:14px;display:block;width:100%;border:0;padding:8px;overflow-wrap:anywhere;margin:3px 0}nav button[aria-current=true]{font-weight:600}
+a{color:#036e68}code{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere}article{background:white;border:1px solid #d9e3e4;border-radius:10px;margin:16px 0;padding:16px}table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:10px 6px;text-align:left;vertical-align:top;border-top:1px solid #e0e9e9;overflow-wrap:anywhere}th{font-size:13px;color:#436468}th:first-child{width:26%}th:nth-child(2){width:25%}td button{max-width:100%;background:#f1f7f5;color:#095c52;border:0}details{margin:14px 0}summary{cursor:pointer;color:#296465}.warn{color:#8b4c08;background:#fff2dd;padding:10px 14px;border-radius:6px;font-size:14px}#status{color:#a9ffdc} @media(max-width:800px){main{display:block}aside{position:static;height:270px}section{padding:14px}article{padding:8px}td,th{font-size:13px}}
+</style>
+<header><div><h1>Adelaide Mini Garage · Automation</h1><small>CRM-Dev &nbsp; / &nbsp; Super Admin &nbsp; / &nbsp; Quét một phần</small></div><div id="stats"></div><span id="status" role="status"></span></header>
+<main><aside><input id="search" type="search" aria-label="Tìm kiếm" placeholder="Tìm URL, tên trường, nút…"><select id="filter" aria-label="Phạm vi"><option value="">Tất cả URL</option><option value="system">Đợt quét 66 URL</option><option value="indexed">Đã lập chỉ mục riêng</option><option value="context_required">Cần điều kiện khi chạy</option><option value="ambiguous">Có nhãn trùng</option><option value="group_only">Chỉ xác nhận theo nhóm</option><option value="missing_values">Dropdown còn thiếu dữ liệu</option><option value="live">Đã quét lại</option><option value="open">Có thao tác mở</option><option value="bound">Mẫu URL đã mở bằng bản ghi hoặc đường dẫn thật</option><option value="options">Kết quả quét dropdown</option><option value="partial">Thiếu lựa chọn</option><option value="states">Thiếu trạng thái</option><option value="gap">Chưa có dữ liệu mới</option><option value="retry">Trang trống, chuyển hướng hoặc chờ quá hạn</option></select><small id="count"></small><nav></nav></aside><section></section></main>
+<script>
+const {index,detail,optionsByRoute}=/*DATA*/null;
+const $=s=>document.querySelector(s), make=(tag,text,parent)=>{const el=document.createElement(tag);el.textContent=text;parent.append(el);return el};
+const {live,verified,openings}=index.counts;
+$('#stats').textContent=live+' URL quét lại · '+openings+' thao tác mở · '+verified.toLocaleString('vi-VN')+' lượt xác minh locator';
+const quote=JSON.stringify;
+function code(l){
+ if(l.strategy==='role')return 'page.getByRole('+quote(l.role)+', { name: '+quote(l.name)+', exact: true })';
+ const method={testId:'getByTestId',text:'getByText',placeholder:'getByPlaceholder',label:'getByLabel',css:'locator'}[l.strategy];
+ return 'page.'+method+'('+quote(l.value)+(['label','placeholder','text'].includes(l.strategy)?', { exact: true }':'')+')'
+}
+function snippet(l,box){
+ const b=make('button','',box);b.title='Sao chép locator';const text=code(l);make('code',text,b);
+ b.onclick=async()=>{try{await navigator.clipboard.writeText(text);$('#status').textContent='Đã sao chép'}catch{getSelection().selectAllChildren(b);$('#status').textContent='Nhấn Ctrl+C'}}
+}
+function showState(parent,state){
+ const table=make('table','',parent),head=table.createTHead().insertRow();
+ for(const t of ['Phần tử','Thuộc tính','Playwright · bấm để sao chép'])make('th',t,head);
+ const body=table.createTBody();let rows=0;
+ for(const e of state.elements){
+  if(e.rowScoped){rows++;continue}
+  const tr=body.insertRow(),name=tr.insertCell();
+  make('div',e.field||e.name||e.placeholder||'—',name);make('small',e.kind||e.role||e.tag,name);
+  const notes=[e.type,e.required&&'bắt buộc',e.disabled&&'vô hiệu',e.readOnly&&'chỉ đọc',e.maxLength&&'tối đa '+e.maxLength,e.selected==='true'&&'đang chọn',e.overlay&&'lớp nổi',e.columns?.map(c=>c.name).join(' · ')].filter(Boolean);
+  tr.insertCell().textContent=notes.join(' · ')||'—';
+  const cell=tr.insertCell();if(e.locator)snippet(e.locator,cell);else make('small','Chưa xác minh',cell)
+ }
+ if(rows)make('p',rows+' phần tử trong dòng cần khóa bản ghi khi chạy test.',parent)
+}
+let current;
+function display(r){
+ current=r;const s=$('section');s.replaceChildren();
+ make('h2',r.route,s);const d=detail[r.route];
+ if(d){
+ make('p',new Date(r.observedAt).toLocaleString('vi-VN')+' · '+r.verified+'/'+r.controls+' lượt phần tử có locator · '+r.openings+' thao tác mở',s);
+ if(r.route!==r.resolved)make('p','Đích thực tế → '+r.resolved,s).className='warn';
+ }else make('p','Chưa có kết quả quét lại cho URL này.',s);
+ if(r.gaps.length)make('p',r.gaps.join(' · '),s).className='warn';
+ if(r.diagnostic)make('a','Kiểm tra truy cập',s).href='automation-diagnostics.json';
+ const refs=make('details','',s);make('summary','Nguồn dữ liệu và điều kiện chờ',refs);
+ if(r.file)make('a','JSON lần quét này',refs).href=r.file;
+ make('br','',refs);make('a','Đối chiếu 116 URL và 9 mẫu',refs).href='followup.json';
+ make('br','',refs);make('a','Trường phụ thuộc và hộp thoại trên 61 URL',refs).href='dependency-report.json';
+ if(r.deepScanPage!==undefined){make('p','Dữ liệu cũ · pages['+r.deepScanPage+']',refs);make('a','Atlas quét sâu',refs).href='../published/atlas/deep-scan.json'}
+ for(const f of r.atlas){make('br','',refs);make('a',f.endsWith('.yaml')?'QA · '+f.split('/').pop():f,refs).href='../published/atlas/'+f}
+ if(r.readiness?.length)make('p','API chờ tham khảo từ atlas cũ · '+r.readiness.join(' · '),refs);
+ if(r.system){
+   const box=make('article','',s);make('h3','Kiểm tra toàn hệ thống · Super Admin',box);
+   make('a','Báo cáo 66 URL',box).href='system-report.json';
+   make("br","",box);make("a","Hướng dẫn dùng mã nhãn trong Playwright",box).href="SYSTEM-SCAN.md";
+   for(const obs of r.system.observations){
+     const el=make('details','',box);
+     const name=({'system':'Khi vào trang','system-close':'Sau khi đóng hộp thoại','system-retry':'Kiểm tra lại danh sách','system-parents':'Sau khi chọn trường cha','system-records':'Chi tiết bản ghi','system-scope':'Đối chiếu bộ lọc của bản ghi','system-filtered':'Kiểm tra sau khi tab tự áp dụng bộ lọc','system-settled':'Xác nhận trên bản ghi khác','system-fragments':'Tab trên cùng đường dẫn','focus-form':'Danh sách trong biểu mẫu','focus-close':'Danh sách sau khi đóng','system-views':'Xác nhận tab cùng bản ghi','system-tabs':'Kiểm tra lại tab','stable-retry':'Đối chiếu nhãn khi cuộn','stable-close':'Đối chiếu sau khi đóng hộp thoại','stable-parents':'Đối chiếu sau khi đổi trường cha'})[obs.stage]||obs.stage;
+     make('summary',name+' · '+obs.indexed+'/'+obs.count+' danh sách có mã đối chiếu đến cuối',el);
+     make('a','Mở JSON của lần quét',el).href=obs.file;
+     make('p',obs.refs+' lượt nhãn · '+obs.redacted+' nhãn ẩn · '+obs.ambiguous+' danh sách có nhãn trùng',el);
+   }
+   for(const t of r.system.tabs){
+     const el=make('details','',box);
+     make('summary',(t.name||'Tab cần xác định khi chạy')+' · '+(t.status==='selected'?'Đã xác nhận':t.status),el);
+     if(t.trigger)snippet(t.trigger,el);
+     if(t.destination)make('p',t.destination+' · '+t.controls+' phần tử',el);
+   }
+   if(r.system.runtimeGroup)make("p",r.system.runtimeGroup.offsets.length+" dropdown chỉ được đối chiếu theo nhóm trong phiên. Không ghép theo thứ tự.",box);
+   for(const c of r.system.lists){
+     const el=make('details','',box);
+     make('summary',(c.pageSize?'Phân trang':c.field||'Dropdown')+' · '+(c.file?c.rendered+' nhãn phân biệt':c.emptyObservations?.length?'Không có kết quả trong trạng thái đã thử':'Chưa liên kết riêng'),el);
+     if(c.emptyObservations?.length)make('p',c.emptyObservations.length+' lần quan sát giao diện rỗng',el);
+     if(c.file){
+       make('a','Mở bằng chứng JSON',el).href=c.file;
+       make('p',(c.conditional?'steps':'controls')+'['+c.offset+'].local · '+c.hidden+' nhãn ẩn'+(c.filtered?' · Chỉ sau lọc':'')+(c.duplicate?' · Có nhãn trùng':'') ,el);
+     }
+     if(c.verifiedTrigger||c.trigger)snippet(c.verifiedTrigger||c.trigger,el);
+   }
+   make('small','Dùng fixtureRef để đối chiếu nhãn bằng khóa trên máy quét. Vị trí trong JSON chỉ để tra cứu bằng chứng. Luôn xác minh lại dropdown và lựa chọn khi chạy.',box);
+ }
+ if(!d)return;
+ make('small','Chờ đúng trang và phần tử hiển thị. Kiểm tra lại số kết quả bằng 1 trước khi thao tác. Các lần mở bên dưới có thể chỉ hiển thị một phần dữ liệu.',s);
+ if(d.source)make('p','Nguồn định tuyến · '+d.source,s);
+ const sweep=optionsByRoute[r.route]||d.recordOptions;
+ if(sweep?.dependencies){
+   const box=make('article','',s);
+   make('h3','Lần quét bổ sung',box);
+   for(const [key,snapshot] of Object.entries(sweep.dependencies)){
+     const part=make('details','',box);part.open=!!snapshot.steps||!!snapshot.close;
+     make('summary',({catalogue:'Khi vào trang',reverse:'Kiểm tra từ cuối biểu mẫu',parents:'Trường cha và trường phụ thuộc',variants:'Lựa chọn khác',alternate:'Đổi dữ liệu trường cha',country:'Kiểm tra quốc gia và dữ liệu tìm kiếm',vehicle:'Kiểm tra theo năm xe',overlays:'Đóng hộp thoại',recheck:'Kiểm tra lại'})[key]+' · '+new Date(snapshot.observedAt).toLocaleString('vi-VN'),part);
+     make('a','JSON',part).href=snapshot.path;
+     if(snapshot.close){make('p','Sau khi đóng → '+snapshot.destination,part);snippet(snapshot.close,part)}
+     for(const c of snapshot.steps||snapshot.controls||[]){
+       const it=make('details','',part);
+       make('summary',(c.field||(c.pageSize?'Số dòng mỗi trang':'Dropdown'))+' · '+c.status+(c.rendered?' · '+c.rendered+' mục':'')+(c.selection?' · '+c.selection:''),it);
+       if(c.search)make('p','Tìm theo '+c.search,it);
+       if(c.trigger)snippet(c.trigger,it);
+       if(c.option)make('p','Lựa chọn · '+(c.option.label||'Xác định lại bằng dữ liệu test')+' · '+c.option.policy,it);
+       if(c.labels?.length)make('code',c.labels.join(' · '),it);
+       if(c.redacted)make('small',c.redacted+' nhãn đã ẩn',it);
+       if(c.error)make('small',c.error,it);
+     }
+   }
+ }
+ if(sweep){
+   const block=make('article','',s);make('h3','Dropdown · '+new Date(sweep.observedAt).toLocaleString('vi-VN'),block);
+   make('a','JSON ban đầu',block).href=r.optionsFile||r.recordOptions;
+   const statuses={end_observed:'Đã tới cuối danh sách hiển thị',not_opened:'Chưa mở được',empty:'Không thấy lựa chọn',partial:'Chưa xác nhận điểm cuối',unresolved:'Chưa có locator duy nhất',behind_overlay:'Bị hộp thoại che',disabled:'Đang bị vô hiệu',duplicate:'Trùng locator'};
+   for(const opt of sweep.controls){
+     const el=make('details','',block);el.open=true;
+     make('summary',(opt.pageSize?'Số dòng mỗi trang':opt.field||'Dropdown')+' · '+(statuses[opt.status]||opt.status),el);
+     if(opt.afterClose)make('p','Chỉ sau khi đóng hộp thoại → '+opt.context,el);
+     if(opt.trigger)snippet(opt.trigger,el);
+     if(opt.runtimeOnly)make('small','Đã xác minh trong phiên này. Chưa có locator dùng lại.',el);
+     if(opt.rendered!==undefined){
+       make('p',opt.rendered+(opt.distinctLabels?' nhãn phân biệt':' mục quan sát')+' · '+opt.disabled+' bị vô hiệu · '+opt.redacted+' nhãn đã ẩn',el);
+       if(opt.labels.length)make('code',opt.labels.join(' · '),el);
+       if(opt.duplicate)make('small',' Có nhãn trùng. Kiểm tra lại bằng dữ liệu test.',el);
+     }
+   }
+ }
+ const initial=make('article','',s);make('h3','Khi vào trang',initial);showState(initial,d.state);
+ for(const o of d.openings){const box=make('article','',s);make('h3',({open:'Sau khi bấm',tab:'Tab',dropdown:'Dropdown · lần quan sát ban đầu'})[o.kind],box);snippet(o.trigger,box);
+ if(o.state){make('p',(o.from?o.from+' → ':'')+o.resolved,box);showState(box,o.state)}
+ else make('p',o.rendered+' lựa chọn hiển thị · '+o.disabled+' bị vô hiệu · Nhãn phân loại giữ lại '+(o.labels.join(', ')||'—'),box)}
+}
+const terms=index.pages.map(r=>[r,[r.route,...(optionsByRoute[r.route]?.controls||[]).flatMap(o=>[o.field,...(o.labels||[])]),...[detail[r.route]?.state,...(detail[r.route]?.openings||[]).map(o=>o.state)].flatMap(s=>s?.elements.map(e=>[e.name,e.field,e.placeholder].join(' '))||[])].join(' ').toLowerCase()]);
+function list(){
+ const nav=$('nav');nav.replaceChildren();
+ const q=$('#search').value.toLowerCase().trim(),f=$('#filter').value;
+ const matches=terms.filter(([r,t])=>t.includes(q)&&(!f||({system:r.system,indexed:r.system?.indexCoverage==="indexed",context_required:r.system?.indexCoverage==="context_required",ambiguous:r.system?.indexCoverage==="ambiguous",group_only:r.system?.indexCoverage==="group_only",missing_values:r.system?.indexCoverage==="missing_values",live:r.file,bound:r.file?.startsWith('bindings/'),options:r.optionsFile,partial:r.gaps.includes('options_partial'),states:r.gaps.includes('more_states'),gap:!r.file,open:r.openings,retry:r.gaps.some(g=>['no_content','redirect','readiness_timeout'].includes(g))})[f]));
+ $('#count').textContent=matches.length+' URL';
+ if(!matches.length){$('section').textContent='Không có kết quả';current=null;return}
+ if(!matches.some(([r])=>r===current))display(matches[0][0]);
+ for(const [r] of matches){const b=make('button',(r.file?'':'○ ')+r.route,nav);b.setAttribute('aria-current',r===current);b.onclick=()=>{display(r);list();window.scrollTo(0,0)}}
+}
+$('#search').oninput=list;$('#filter').onchange=list;display(index.pages.find(r=>r.route==='/lead-management'&&r.file)||index.pages.find(r=>r.file));list();
+</script></html>

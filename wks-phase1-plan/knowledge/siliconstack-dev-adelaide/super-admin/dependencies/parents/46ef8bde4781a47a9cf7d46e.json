@@ -1,0 +1,96 @@
+{
+  "route": "/settings/organisation-settings/satisfaction-service-link/create",
+  "observedAt": "2026-12-13T23:50:35.079Z",
+  "source": "/settings/organisation-settings/satisfaction-service-link/create",
+  "steps": [
+    {
+      "field": "Make",
+      "search": "MINI",
+      "status": "no_search",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false
+    },
+    {
+      "field": "Dealership",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Dealership\")) .ant-select-selector:visible",
+        "id": "4d305ad875746887718aa3a6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination .ant-select-selector:visible",
+        "id": "4d9ce4335577bad634811b18",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Make\")) .ant-select-selector:visible",
+        "id": "e01b68d57c50dd2adb50d6b4",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Dealership\")) .ant-select-selector:visible",
+        "id": "4d305ad875746887718aa3a6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

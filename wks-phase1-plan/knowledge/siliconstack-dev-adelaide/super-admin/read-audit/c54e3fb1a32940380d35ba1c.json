@@ -1,0 +1,140 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/automations/touchpoints",
+  "openings": [],
+  "resolved": "/automations/touchpoints",
+  "issues": [
+    "request_blocked",
+    "readiness_timeout",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:45:08.902Z",
+    "elements": [
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      }
+    ],
+    "coverage": "partial"
+  }
+}

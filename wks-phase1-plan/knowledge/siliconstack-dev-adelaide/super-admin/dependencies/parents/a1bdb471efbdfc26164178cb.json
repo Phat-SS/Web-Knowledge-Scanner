@@ -1,0 +1,180 @@
+{
+  "route": "/settings/organisation-settings/setup-wizard/information",
+  "observedAt": "2026-12-13T23:50:38.326Z",
+  "source": "/settings/organisation-settings/setup-wizard/information",
+  "steps": [
+    {
+      "field": "Country",
+      "status": "ambiguous_or_absent"
+    },
+    {
+      "field": "Timezone",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Timezone\")) .ant-select-selector:visible",
+        "id": "852fd85207a6e36381200af6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Name",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) .ant-select-selector:visible",
+        "id": "ee03f9f1132ed50525cf1cdf",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "State/ Territory",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector:visible",
+        "id": "9ee5225fe7400ba7b52bce29",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "Suburb",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-show-search div",
+        "id": "00f130418ec1dd3ed354a11f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "Postcode",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector:visible",
+        "id": "7dbb982dbee1b29ff9f1db93",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "runtimeOnly": true
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Timezone\")) .ant-select-selector:visible",
+        "id": "852fd85207a6e36381200af6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) .ant-select-selector:visible",
+        "id": "ee03f9f1132ed50525cf1cdf",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "runtimeOnly": true
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State/ Territory\")) .ant-select-selector:visible",
+        "id": "9ee5225fe7400ba7b52bce29",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

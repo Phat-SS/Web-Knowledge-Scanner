@@ -1,0 +1,192 @@
+{
+  "route": "/settings/organisation-settings/cc-alert-email-configuration",
+  "openings": [],
+  "resolved": "/settings/organisation-settings/cc-alert-email-configuration",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:41:31.350Z",
+    "elements": [
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "table",
+        "role": "table",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "columns": [
+          {
+            "name": "Template Name",
+            "sortable": false
+          },
+          {
+            "name": "Status",
+            "sortable": false
+          },
+          {
+            "name": "To Email Setting",
+            "sortable": false
+          },
+          {
+            "name": "CC Email Setting",
+            "sortable": false
+          },
+          {
+            "name": "Action",
+            "sortable": false
+          }
+        ],
+        "rowCount": 7,
+        "totalRows": null,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-table-body table",
+          "id": "0ce56ee8bc228573f78bfd52",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "ul",
+        "role": "ul",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "pagination",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-spin-container ul",
+          "id": "9dcb6ba938aedcd382281077",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": "dropdown",
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select div",
+          "id": "e4a049eb8c4dde761283c08e",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "search",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": true,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-select-selection-search input",
+          "id": "58b496a61b5c231b87b657bc",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

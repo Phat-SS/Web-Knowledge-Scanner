@@ -1,0 +1,270 @@
+{
+  "route": "/automations/touchpoints/{id}",
+  "observedAt": "2026-12-13T23:53:18.001Z",
+  "source": "/automations/touchpoints/:recordId?tab=Settings",
+  "steps": [
+    {
+      "field": "Department",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Department\")) .ant-select-selector",
+        "id": "eebe893f9be9a33bde77dd80",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 7,
+      "disabled": 0,
+      "labels": [
+        "Service",
+        "Custom",
+        "Marketing"
+      ],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 7,
+      "selection": "already_selected",
+      "option": {
+        "label": "Service",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Amenity Category",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Amenity Category\")) .ant-select-selector",
+        "id": "c798426b148295428ee5839f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "field": "Campaign Category",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Campaign Category\")) .ant-select-selector",
+        "id": "c3bfee1e5b9aeb1a956f72b5",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 10,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 10,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 9,
+      "selection": "clicked",
+      "option": {
+        "policy": "enabled_unique_visible_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Subcategory",
+      "status": "ambiguous_or_absent"
+    },
+    {
+      "field": "Zalo OA",
+      "status": "partial",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Zalo OA\")) .ant-select-selector",
+        "id": "6c6b181ea4e28da5242294bd",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false
+    },
+    {
+      "field": "Send email to",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Send email to\")) .ant-select-selector",
+        "id": "b142b67b729c1587fa4617f2",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Department\")) .ant-select-selector:visible",
+        "id": "424e66c726089c25d5345063",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Amenity Category\")) .ant-select-selector:visible",
+        "id": "f13699bfa0e672ca68e3a36e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Frequency\")) .ant-select-selector:visible",
+        "id": "814dad33aba57d54c4aed47b",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Campaign Category\")) .ant-select-selector:visible",
+        "id": "2114791c09ecbb6a3d53513f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Subcategory\")) .ant-select-selector:visible",
+        "id": "1b409a9f21ba2fb784d6810f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Parts Family Code\")) .ant-select-selector:visible",
+        "id": "e549e95cd4a50e7ad41c7faf",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Send email to\")) .ant-select-selector:visible",
+        "id": "17349a6ebf74b3acab2005ad",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"SMS Brandname\")) .ant-select-selector:visible",
+        "id": "a012511b29cb558d64d4e9ae",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Zalo OA\")) .ant-select-selector:visible",
+        "id": "172a05bcd802edfc12decbef",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "runtimeOnly": true
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"Week\")):visible",
+        "id": "caa09518fca0cfd52ed4ef79",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

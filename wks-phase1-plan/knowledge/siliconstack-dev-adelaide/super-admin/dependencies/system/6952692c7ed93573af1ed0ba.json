@@ -1,0 +1,94 @@
+{
+  "route": "/settings/global-settings/coupon/{id}",
+  "observedAt": "2026-12-14T00:21:02.467Z",
+  "source": "/settings/global-settings/coupon/:recordId",
+  "controls": [
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector",
+        "id": "3bb50acfa6c85dd36e32eb53",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "availability": "",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "partial",
+      "exhaustive": false
+    },
+    {
+      "field": "Coupon Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Coupon Type\")) .ant-select-selector",
+        "id": "e0d419d644d921a43d9e95e7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/coupon/:recordId",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "64fd7458beca81e13b9c4e8953ce880b",
+            "enabled": true
+          },
+          {
+            "ref": "b2ef97016c2f8fb2c6294b748e29b47b",
+            "enabled": true
+          },
+          {
+            "ref": "282516a02e77d524a1ed6465e49bdbb8",
+            "enabled": true
+          },
+          {
+            "ref": "245fb1adb672db45f0e5ab681ced2b89",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

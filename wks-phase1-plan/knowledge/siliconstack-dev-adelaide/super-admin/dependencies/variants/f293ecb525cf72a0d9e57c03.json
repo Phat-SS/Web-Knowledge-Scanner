@@ -1,0 +1,96 @@
+{
+  "route": "/marketing/templates/email/{id}",
+  "observedAt": "2026-12-13T23:53:18.014Z",
+  "source": "/marketing/templates/email/:recordId",
+  "steps": [
+    {
+      "field": "Type",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Type\")) .ant-select-selector:visible",
+        "id": "b0b93936b810566533ee60d7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [
+        "Campaign"
+      ],
+      "redacted": 3,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 4,
+      "selection": "clicked",
+      "option": {
+        "label": "Campaign",
+        "policy": "enabled_unique_visible_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Touchpoint",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Touchpoint\")) .ant-select-selector:visible",
+        "id": "239ce738988f3477bcc22135",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Type\")) .ant-select-selector:visible",
+        "id": "b0b93936b810566533ee60d7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Touchpoint\")) .ant-select-selector:visible",
+        "id": "239ce738988f3477bcc22135",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector:visible",
+        "id": "7dbb982dbee1b29ff9f1db93",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

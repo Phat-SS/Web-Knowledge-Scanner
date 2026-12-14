@@ -1,0 +1,2058 @@
+{
+  "schema": "wks-read-audit/1",
+  "route": "/settings/global-settings/organisation-groups/:recordId",
+  "openings": [],
+  "resolved": "/settings/global-settings/organisation-groups/:recordId",
+  "issues": [
+    "request_blocked",
+    "unresolved"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:45:50.559Z",
+    "elements": [
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": true,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "Name",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) .ant-form-item-label",
+          "id": "904684f0d4aae4b2ea47a1dd",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Name",
+        "required": true,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Name",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Name\")) input",
+          "id": "e2c542ff731bb373ddc803c2",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "div",
+        "name": "",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "Parent Group",
+        "type": "",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Parent Group\")) .ant-form-item-label",
+          "id": "69ffe98dd396407749f11f0a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Parent Group",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "Parent Group",
+        "type": "text",
+        "placeholder": "",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "css",
+          "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Parent Group\")) input",
+          "id": "5e47da491d763bb570b2d426",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search here",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "Search here",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "right",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-right)",
+          "id": "b4e1c6ef0f97a733fd1db11c",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "left",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "css",
+          "value": "button:has(> .anticon-left)",
+          "id": "24a98a397907aea6dd49ae0a",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search here",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "text",
+        "placeholder": "Search here",
+        "checked": false,
+        "readOnly": false
+      },
+      {
+        "tag": "input",
+        "role": "checkbox",
+        "disabled": false,
+        "rowScoped": true
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Cancel",
+        "required": false,
+        "disabled": true,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Cancel",
+          "exact": true,
+          "id": "54d11111f8722c83f3c28b1f",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "name": "Save",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "button",
+        "placeholder": "",
+        "locator": {
+          "strategy": "role",
+          "role": "button",
+          "name": "Save",
+          "exact": true,
+          "id": "3645036ff75ecf51328c3c15",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

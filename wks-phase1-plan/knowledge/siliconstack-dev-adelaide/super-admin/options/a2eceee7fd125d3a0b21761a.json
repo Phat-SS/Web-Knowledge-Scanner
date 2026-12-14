@@ -1,0 +1,45 @@
+{
+  "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+  "resolved": "/settings/organisation-settings/loyalty-settings/benefits/create",
+  "observedAt": "2026-12-13T18:02:54.149Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "Tier",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 0,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "empty",
+      "exhaustive": false,
+      "shape": {
+        "listbox": true,
+        "menuItems": 0,
+        "textPresent": true,
+        "search": false,
+        "emptyState": true,
+        "checkboxes": 0
+      },
+      "observedAt": "2026-12-13T18:13:54.903Z"
+    }
+  ]
+}

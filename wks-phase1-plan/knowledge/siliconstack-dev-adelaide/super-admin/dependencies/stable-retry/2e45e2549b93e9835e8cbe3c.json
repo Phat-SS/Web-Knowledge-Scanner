@@ -1,0 +1,144 @@
+{
+  "route": "/reports/opt-out/add",
+  "observedAt": "2026-12-14T00:31:04.657Z",
+  "source": "/reports/opt-out/add",
+  "controls": [
+    {
+      "field": "Medium",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Medium\")) .ant-select-selector",
+        "id": "629c79fd6ff67a67a43dbd4e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "deduplication": "batch-overlap-v2",
+      "availability": "111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 6,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Email",
+        "SMS",
+        "Mail",
+        "WhatsApp"
+      ],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/opt-out/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "94d829ae64877f3de1ec862bcfffdd3c",
+            "enabled": true
+          },
+          {
+            "ref": "5d93d46efecae0cea2554d74b1f78489",
+            "enabled": true
+          },
+          {
+            "ref": "3e4f4bd6d5ef21ca20dd116cb70feeb4",
+            "enabled": true
+          },
+          {
+            "ref": "ed29d4bc20cb27b0bd08e73cd73a389d",
+            "enabled": true
+          },
+          {
+            "ref": "7a35c74f2ff4ec90e42e5374a4b5b2e3",
+            "enabled": true
+          },
+          {
+            "ref": "9c89251f7e64be8faa90626edabadbce",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Category",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Category\")) .ant-select-selector",
+        "id": "aa66de5e54f0e6df893aecee",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "deduplication": "batch-overlap-v2",
+      "availability": "111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 9,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 9,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/opt-out/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "c805e5e2f5a5931e4958902c27b8e83f",
+            "enabled": true
+          },
+          {
+            "ref": "aef9ed41b7b8c1e248a7f2797f349bd4",
+            "enabled": true
+          },
+          {
+            "ref": "ac8f584f8c4ad0614d53af0091f19744",
+            "enabled": true
+          },
+          {
+            "ref": "d300e620888639e0200fada3592d4944",
+            "enabled": true
+          },
+          {
+            "ref": "c2f73f3dda25c356efa0fa58d3884555",
+            "enabled": true
+          },
+          {
+            "ref": "d7d621b49dd11a2fbfe43c2c5bc25fc7",
+            "enabled": true
+          },
+          {
+            "ref": "cef0ea561c5d565df2e38e25de378be4",
+            "enabled": true
+          },
+          {
+            "ref": "f735a6f6ccbc4c9ef70ec7c9a76ab09e",
+            "enabled": true
+          },
+          {
+            "ref": "75b62f525e523ce2d10945287ae00602",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

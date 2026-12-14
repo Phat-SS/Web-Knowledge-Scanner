@@ -1,0 +1,63 @@
+{
+  "route": "/settings/global-settings/banner-settings/add",
+  "resolved": "/settings/global-settings/banner-settings/add",
+  "observedAt": "2026-12-13T18:02:08.382Z",
+  "issues": [
+    "request_blocked",
+    "timeout"
+  ],
+  "controls": [
+    {
+      "field": "Position",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Position\")) .ant-select-selector",
+        "id": "03252a0cc8ca5a9d08e7ded9",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 3,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 3,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector",
+        "id": "3bb50acfa6c85dd36e32eb53",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": true,
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 397,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 397,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

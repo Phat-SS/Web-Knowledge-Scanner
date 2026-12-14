@@ -1,0 +1,63 @@
+{
+  "route": "/reports/campaign-roi/{id}",
+  "observedAt": "2026-12-14T00:20:21.509Z",
+  "source": "/reports/campaign-roi/:recordId",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "11111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 5,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 5,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/reports/campaign-roi/:recordId",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "3b0e1cf56bc915a376900bc37a8cb4f8",
+            "enabled": true
+          },
+          {
+            "ref": "824fc0e6703e899dc2e5881780f41958",
+            "enabled": true
+          },
+          {
+            "ref": "cee8ca951224cbaef4ff50a90a559d71",
+            "enabled": true
+          },
+          {
+            "ref": "dff93771d9be1488f456b4eac1808773",
+            "enabled": true
+          },
+          {
+            "ref": "6e69dc6d9e707b81ff9ecd1afd362df2",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

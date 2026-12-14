@@ -1,0 +1,38 @@
+{
+  "route": "/reports/survey-results",
+  "resolved": "/reports/survey-results",
+  "observedAt": "2026-12-13T18:03:56.560Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 62,
+      "disabled": 0,
+      "labels": [
+        "Custom"
+      ],
+      "redacted": 61,
+      "reachedEnd": true,
+      "steps": 11,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ]
+}

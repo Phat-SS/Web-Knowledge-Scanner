@@ -1,0 +1,262 @@
+{
+  "route": "/call-centre/manage-reps?tab=settings",
+  "openings": [
+    {
+      "trigger": {
+        "strategy": "role",
+        "role": "tab",
+        "name": "Schedules",
+        "exact": true,
+        "id": "8494bd0fb8ef58650ea65001",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "kind": "tab",
+      "resolved": "/call-centre/manage-reps",
+      "state": {
+        "observedAt": "2026-12-13T17:38:57.717Z",
+        "elements": [
+          {
+            "tag": "a",
+            "role": "link",
+            "rowScoped": true,
+            "disabled": false
+          },
+          {
+            "tag": "a",
+            "role": "link",
+            "rowScoped": true,
+            "disabled": false
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Schedules",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "true",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Schedules",
+              "exact": true,
+              "id": "8494bd0fb8ef58650ea65001",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "div",
+            "role": "tab",
+            "name": "Settings",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "selected": "false",
+            "locator": {
+              "strategy": "role",
+              "role": "tab",
+              "name": "Settings",
+              "exact": true,
+              "id": "8c32c4874d82fb8b733692eb",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "input",
+            "role": "textbox",
+            "name": "Search Rep",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": "150",
+            "field": "",
+            "type": "text",
+            "placeholder": "Search Rep",
+            "checked": false,
+            "readOnly": false,
+            "locator": {
+              "strategy": "role",
+              "role": "textbox",
+              "name": "Search Rep",
+              "exact": true,
+              "id": "fed07156856f7e8445de310d",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          },
+          {
+            "tag": "table",
+            "role": "table",
+            "name": "",
+            "required": false,
+            "disabled": false,
+            "overlay": false,
+            "kind": null,
+            "maxLength": null,
+            "field": "",
+            "type": "",
+            "placeholder": "",
+            "columns": [
+              {
+                "name": "Name",
+                "sortable": false
+              },
+              {
+                "name": "Monday",
+                "sortable": false
+              },
+              {
+                "name": "Tuesday",
+                "sortable": false
+              },
+              {
+                "name": "Wednesday",
+                "sortable": false
+              },
+              {
+                "name": "Thursday",
+                "sortable": false
+              },
+              {
+                "name": "Friday",
+                "sortable": false
+              },
+              {
+                "name": "Saturday",
+                "sortable": false
+              },
+              {
+                "name": "Sunday",
+                "sortable": false
+              }
+            ],
+            "rowCount": 27,
+            "totalRows": null,
+            "locator": {
+              "strategy": "css",
+              "value": ".ant-table-body table",
+              "id": "0ce56ee8bc228573f78bfd52",
+              "count": 1,
+              "identityMatch": true,
+              "status": "VERIFIED"
+            }
+          }
+        ]
+      },
+      "issues": []
+    }
+  ],
+  "resolved": "/call-centre/manage-reps?tab=settings",
+  "issues": [
+    "request_blocked"
+  ],
+  "state": {
+    "observedAt": "2026-12-13T17:38:55.188Z",
+    "elements": [
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "rowScoped": true,
+        "disabled": false
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Schedules",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "false",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Schedules",
+          "exact": true,
+          "id": "8494bd0fb8ef58650ea65001",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "div",
+        "role": "tab",
+        "name": "Settings",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": null,
+        "field": "",
+        "type": "",
+        "placeholder": "",
+        "selected": "true",
+        "locator": {
+          "strategy": "role",
+          "role": "tab",
+          "name": "Settings",
+          "exact": true,
+          "id": "8c32c4874d82fb8b733692eb",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "name": "Search",
+        "required": false,
+        "disabled": false,
+        "overlay": false,
+        "kind": null,
+        "maxLength": "150",
+        "field": "",
+        "type": "text",
+        "placeholder": "Search",
+        "checked": false,
+        "readOnly": false,
+        "locator": {
+          "strategy": "role",
+          "role": "textbox",
+          "name": "Search",
+          "exact": true,
+          "id": "c1a7fb92cc4a6c310367ed38",
+          "count": 1,
+          "identityMatch": true,
+          "status": "VERIFIED"
+        }
+      }
+    ],
+    "coverage": "partial"
+  }
+}

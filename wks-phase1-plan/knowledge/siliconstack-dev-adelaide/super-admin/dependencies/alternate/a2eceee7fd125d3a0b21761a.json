@@ -1,0 +1,38 @@
+{
+  "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+  "observedAt": "2026-12-13T23:55:42.082Z",
+  "source": "/settings/organisation-settings/loyalty-settings/benefits/create",
+  "steps": [
+    {
+      "field": "Tier",
+      "search": "Gold",
+      "status": "no_search",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select div",
+        "id": "e4a049eb8c4dde761283c08e",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select:not(.ant-pagination-options-size-changer) .ant-select-selector:visible",
+        "id": "10fbb20cd20bef147898bee3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

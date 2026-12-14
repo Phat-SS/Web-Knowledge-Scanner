@@ -1,0 +1,52 @@
+{
+  "route": "/settings/global-settings/add-remove-user/{id}",
+  "observedAt": "2026-12-13T23:52:38.518Z",
+  "issues": [
+    "request_blocked"
+  ],
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Job Title\")) .ant-select-selector:visible",
+        "id": "e380ecd6f7c5b009f101603d",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 58,
+      "disabled": 0,
+      "labels": [
+        "Administration"
+      ],
+      "redacted": 57,
+      "reachedEnd": true,
+      "steps": 9,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Access Level\")) .ant-select-selector:visible",
+        "id": "7bc23c32ebea785239f2d0c0",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "status": "disabled"
+    }
+  ]
+}

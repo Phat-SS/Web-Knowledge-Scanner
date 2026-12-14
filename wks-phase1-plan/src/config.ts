@@ -135,5 +135,6 @@ export async function loadConfig(file: string, root = process.cwd()) {
   };
 }
 export type Settings = Awaited<ReturnType<typeof loadConfig>> & {
+  blockServiceWorkers?: boolean;
   allowApiRead?: (url: URL, method: string) => boolean;
 };

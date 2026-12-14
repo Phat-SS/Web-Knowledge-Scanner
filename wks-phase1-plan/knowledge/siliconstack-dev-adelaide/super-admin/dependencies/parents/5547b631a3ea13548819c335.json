@@ -1,0 +1,60 @@
+{
+  "route": "/settings/organisation-settings/sss-alert-email-configuration",
+  "observedAt": "2026-12-13T23:50:45.647Z",
+  "source": "/settings/organisation-settings/sss-alert-email-configuration",
+  "steps": [
+    {
+      "field": "filter",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": "div:has(> .ant-select-selection-item)",
+        "id": "1bafd9ea24f66f1a1c83dfda",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "availability": "11",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 2,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 2,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "selection": "no_match"
+    },
+    {
+      "field": "dependent",
+      "status": "ambiguous_or_absent"
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": "div.ant-select.ant-select-multiple.ant-select-allow-clear div:has(svg[data-icon=\"close\"])",
+        "id": "e96c9f2cb685d9af9b86698c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "runtimeOnly": true
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

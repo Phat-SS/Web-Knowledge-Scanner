@@ -1,0 +1,90 @@
+{
+  "route": "/reports/global-reports/full-roi",
+  "observedAt": "2026-12-13T23:47:42.026Z",
+  "source": "/reports/global-reports/full-roi",
+  "controls": [
+    {
+      "field": "",
+      "pageSize": false,
+      "runtimeOnly": true,
+      "overlay": false,
+      "availability": "1111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 7,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 7,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 297,
+      "disabled": 0,
+      "labels": [
+        "All Organisations"
+      ],
+      "redacted": 296,
+      "reachedEnd": true,
+      "steps": 52,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-selector:has(.ant-select-selection-item:text-is(\"All\")):visible",
+        "id": "42355f8b305406986b9da69c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "availability": "1111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 61,
+      "disabled": 0,
+      "labels": [
+        "All",
+        "Campaign",
+        "Custom"
+      ],
+      "redacted": 58,
+      "reachedEnd": true,
+      "steps": 11,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

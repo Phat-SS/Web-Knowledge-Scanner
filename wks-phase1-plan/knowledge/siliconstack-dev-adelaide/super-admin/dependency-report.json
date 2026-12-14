@@ -1,0 +1,2516 @@
+{
+  "status": "partial",
+  "summary": {
+    "targets": 61,
+    "revisited": 61,
+    "dialogs": 18,
+    "parentClicks": 35,
+    "afterClose": 26,
+    "conditional": 10,
+    "more_states": {
+      "initial": 29,
+      "remaining": 4
+    },
+    "options_partial": {
+      "initial": 46,
+      "remaining": 46
+    }
+  },
+  "system": {
+    "routes": 194,
+    "more_states": [
+      "/automations/touchpoints/{id}",
+      "/automations/touchpoints/{id}?tab=Settings",
+      "/lead-management/create-by-vn",
+      "/settings/organisation-settings/satisfaction-service-link/create"
+    ],
+    "options_partial": [
+      "/automations/touchpoints",
+      "/automations/touchpoints/{id}",
+      "/automations/touchpoints/{id}?tab=Settings",
+      "/lead-management/create-by-vn",
+      "/marketing/campaign-calendar",
+      "/marketing/list-builder/{id}",
+      "/marketing/setup-campaign",
+      "/marketing/setup-campaign-quick",
+      "/marketing/templates/call-script/{id}",
+      "/marketing/templates/email/{id}",
+      "/marketing/templates/internal/{id}",
+      "/marketing/templates/sms/{id}",
+      "/marketing/templates/whats-app/{id}",
+      "/reports/agent-leaderboard-report",
+      "/reports/campaign-roi/{id}",
+      "/reports/click-through",
+      "/reports/click-through-dashboard",
+      "/reports/customer-recovery",
+      "/reports/declined-repair",
+      "/reports/dials-per-hour",
+      "/reports/full-roi",
+      "/reports/global-reports/agent-leaderboard-report",
+      "/reports/global-reports/click-through-dashboard",
+      "/reports/global-reports/dials-per-hour-report",
+      "/reports/global-reports/full-roi",
+      "/reports/global-reports/outstanding-cases",
+      "/reports/opt-out/add",
+      "/reports/survey-results",
+      "/settings/global-settings/add-remove-user/add-user",
+      "/settings/global-settings/banner-settings/add",
+      "/settings/global-settings/coupon/{id}",
+      "/settings/global-settings/coupon/add",
+      "/settings/global-settings/global-assets",
+      "/settings/global-settings/global-assets/upload",
+      "/settings/global-settings/organisation-management/create",
+      "/settings/global-settings/survey-questions/{id}",
+      "/settings/global-settings/survey-questions/create",
+      "/settings/global-settings/variable-management",
+      "/settings/global-settings/variable-management/create",
+      "/settings/organisation-settings/appearance-settings",
+      "/settings/organisation-settings/dealers-amenities",
+      "/settings/organisation-settings/dealers-amenities/create",
+      "/settings/organisation-settings/dealers-weblinks/create",
+      "/settings/organisation-settings/kpi-setup/create",
+      "/settings/organisation-settings/loyalty-settings/benefits/create",
+      "/settings/organisation-settings/organisation-template-assets",
+      "/settings/organisation-settings/organisation-template-assets/upload",
+      "/settings/organisation-settings/satisfaction-service-link/create",
+      "/settings/organisation-settings/setup-default-sale-owner",
+      "/settings/organisation-settings/setup-wizard",
+      "/settings/organisation-settings/setup-wizard/information",
+      "/settings/organisation-settings/sss-alert-email-configuration",
+      "/settings/organisation-settings/store-management/create",
+      "/settings/organisation-settings/task-outcome/create",
+      "/settings/organisation-settings/user-management/add-user",
+      "/settings/organisation-settings/wep-email-configuration",
+      "/task-management",
+      "/task-management?tab=board"
+    ]
+  },
+  "rows": [
+    {
+      "route": "/automations/touchpoints/{id}",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial",
+        "more_states"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/e2ae15cb4d6643674a2b66b8.json",
+        "parents": "dependencies/parents/e2ae15cb4d6643674a2b66b8.json",
+        "variants": "dependencies/variants/e2ae15cb4d6643674a2b66b8.json",
+        "alternate": "dependencies/alternate/e2ae15cb4d6643674a2b66b8.json"
+      },
+      "original": 11,
+      "observed": 11,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "status": "disabled"
+        },
+        {
+          "field": "Zalo OA",
+          "triggerId": "6c6b181ea4e28da5242294bd",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "SMS Brandname",
+          "triggerId": "83ae6169c689532e2f9b044d",
+          "status": "end_observed",
+          "redacted": 1
+        },
+        {
+          "field": "Send email to",
+          "triggerId": "b142b67b729c1587fa4617f2",
+          "status": "disabled"
+        },
+        {
+          "field": "Parts Family Code",
+          "triggerId": "0b11df52e4e05186f36937a2",
+          "status": "end_observed",
+          "redacted": 2528
+        },
+        {
+          "field": "Subcategory",
+          "triggerId": "730fe573a79dded9965c5ee3",
+          "status": "end_observed",
+          "redacted": 13,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 3,
+              "rendered": 13,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Campaign Category",
+          "triggerId": "c3bfee1e5b9aeb1a956f72b5",
+          "status": "end_observed",
+          "redacted": 10,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 2,
+              "rendered": 10,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 2,
+              "rendered": 10,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Frequency",
+          "triggerId": "f2221c7c79df98abc9758099",
+          "status": "end_observed",
+          "redacted": 3
+        },
+        {
+          "field": "Amenity Category",
+          "triggerId": "c798426b148295428ee5839f",
+          "status": "disabled"
+        },
+        {
+          "field": "Department",
+          "triggerId": "eebe893f9be9a33bde77dd80",
+          "status": "end_observed",
+          "redacted": 4,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/automations/touchpoints/{id}?tab=Settings",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial",
+        "more_states"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/812ccb32dc710740c0038a66.json",
+        "parents": "dependencies/parents/812ccb32dc710740c0038a66.json",
+        "variants": "dependencies/variants/812ccb32dc710740c0038a66.json",
+        "alternate": "dependencies/alternate/812ccb32dc710740c0038a66.json"
+      },
+      "original": 11,
+      "observed": 11,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "status": "disabled"
+        },
+        {
+          "field": "Zalo OA",
+          "triggerId": "6c6b181ea4e28da5242294bd",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "SMS Brandname",
+          "triggerId": "83ae6169c689532e2f9b044d",
+          "status": "end_observed",
+          "redacted": 1
+        },
+        {
+          "field": "Send email to",
+          "triggerId": "b142b67b729c1587fa4617f2",
+          "status": "disabled"
+        },
+        {
+          "field": "Parts Family Code",
+          "triggerId": "0b11df52e4e05186f36937a2",
+          "status": "end_observed",
+          "redacted": 2528
+        },
+        {
+          "field": "Subcategory",
+          "triggerId": "730fe573a79dded9965c5ee3",
+          "status": "end_observed",
+          "redacted": 13,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 3,
+              "rendered": 13,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Campaign Category",
+          "triggerId": "c3bfee1e5b9aeb1a956f72b5",
+          "status": "end_observed",
+          "redacted": 10,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 2,
+              "rendered": 10,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 2,
+              "rendered": 10,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Frequency",
+          "triggerId": "f2221c7c79df98abc9758099",
+          "status": "end_observed",
+          "redacted": 3
+        },
+        {
+          "field": "Amenity Category",
+          "triggerId": "c798426b148295428ee5839f",
+          "status": "disabled"
+        },
+        {
+          "field": "Department",
+          "triggerId": "eebe893f9be9a33bde77dd80",
+          "status": "end_observed",
+          "redacted": 4,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 0,
+              "rendered": 7,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/lead-management/create-by-vn",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial",
+        "more_states"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/eba8345878be1996fa331218.json",
+        "reverse": "dependencies/reverse/eba8345878be1996fa331218.json",
+        "parents": "dependencies/parents/eba8345878be1996fa331218.json",
+        "variants": "dependencies/variants/eba8345878be1996fa331218.json",
+        "alternate": "dependencies/alternate/eba8345878be1996fa331218.json",
+        "vehicle": "dependencies/vehicle/eba8345878be1996fa331218.json"
+      },
+      "original": 14,
+      "observed": 6,
+      "parentClicks": 14,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 3,
+      "blockers": [
+        {
+          "field": "Classification Type",
+          "triggerId": "5ad2063ea28632c6a18e3676",
+          "status": "end_observed",
+          "redacted": 2,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 8,
+              "rendered": 2,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 8,
+              "rendered": 2,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 0,
+              "rendered": 2,
+              "filtered": false
+            },
+            {
+              "stage": "vehicle",
+              "step": 0,
+              "rendered": 2,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Country",
+          "triggerId": "0cb2613312c8b96d1778fb81",
+          "status": "end_observed",
+          "redacted": 1,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 6,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 6,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "State/ Territory",
+          "triggerId": "80f5d17e9617314e0ad05a9b",
+          "status": "end_observed",
+          "redacted": 34,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 1,
+              "rendered": 34,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 1,
+              "rendered": 8,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Suburb",
+          "triggerId": "00d468ac21ead02b55533b60",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 2,
+              "rendered": 4,
+              "filtered": true
+            }
+          ]
+        },
+        {
+          "field": "Make",
+          "triggerId": "ada76f5e13084c677028fb60",
+          "status": "end_observed",
+          "redacted": 1,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 3,
+              "rendered": 1,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 3,
+              "rendered": 1,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 1,
+              "rendered": 1,
+              "filtered": false
+            },
+            {
+              "stage": "vehicle",
+              "step": 2,
+              "rendered": 1,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Payment Method",
+          "triggerId": "e2af4473cb42c0fa769efa37",
+          "status": "end_observed",
+          "redacted": 2,
+          "samples": [
+            {
+              "stage": "vehicle",
+              "step": 1,
+              "rendered": 4,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Lead Score",
+          "triggerId": "f01d8c115327fb0b8b248d94",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "Lead Type",
+          "triggerId": "5ef8f1a5d811502bd2e7da22",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "Year",
+          "triggerId": "bb5952f48487452ee2e24750",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 5,
+              "rendered": 15,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 3,
+              "rendered": 15,
+              "filtered": false
+            },
+            {
+              "stage": "vehicle",
+              "step": 4,
+              "rendered": 15,
+              "filtered": false
+            },
+            {
+              "stage": "vehicle",
+              "step": 7,
+              "rendered": 15,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Vehicle Interior Color",
+          "triggerId": "068e956753028311c7419960",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "Vehicle Exterior Color",
+          "triggerId": "6f77deb4971ab43a9db7b444",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "Series / Model",
+          "triggerId": "e4c9708b20bcb140b6a46ac9",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 4,
+              "rendered": 69,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 2,
+              "rendered": 69,
+              "filtered": false
+            },
+            {
+              "stage": "vehicle",
+              "step": 3,
+              "rendered": 69,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/marketing/list-builder/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/c6f5ddebeb6f85b965259d06.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "",
+          "triggerId": "02e3a2a7e3514a5c71b2f087",
+          "status": "end_observed",
+          "redacted": 1
+        }
+      ]
+    },
+    {
+      "route": "/marketing/list-builder/new-list",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/9c90bc6c86a010ad921cc14c.json",
+        "overlays": "dependencies/overlays/9c90bc6c86a010ad921cc14c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/marketing/setup-campaign-quick",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/72e5f4cefff2cf8ca3ce96d6.json"
+      },
+      "original": 4,
+      "observed": 4,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Campaign Categories",
+          "triggerId": "faa5de130e6b4e338c414066",
+          "status": "end_observed",
+          "redacted": 10
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "1bafd9ea24f66f1a1c83dfda",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Tags",
+          "triggerId": "7d2fb5d436378b2f2d74e099",
+          "status": "end_observed",
+          "redacted": 10
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/call-script/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/e0ecb5401a710314a0ff526c.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Touchpoint",
+          "triggerId": "27f97e3e36ead00944b232ca",
+          "status": "end_observed",
+          "redacted": 60
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 396
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/email/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/f293ecb525cf72a0d9e57c03.json",
+        "parents": "dependencies/parents/f293ecb525cf72a0d9e57c03.json",
+        "variants": "dependencies/variants/f293ecb525cf72a0d9e57c03.json",
+        "alternate": "dependencies/alternate/f293ecb525cf72a0d9e57c03.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 3,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Type",
+          "triggerId": "b0b93936b810566533ee60d7",
+          "status": "end_observed",
+          "redacted": 3,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 4,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 4,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 0,
+              "rendered": 4,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Touchpoint",
+          "triggerId": "239ce738988f3477bcc22135",
+          "status": "disabled"
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 396
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/internal/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/0b7982d2a057b79e179790b0.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Merge Tag Category",
+          "triggerId": "24862a433ad18ae172252ce8",
+          "status": "end_observed",
+          "redacted": 1
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Dispositions",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "end_observed",
+          "redacted": 168
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/sms/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/b27479964eec66bb80c99ca2.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Touchpoint",
+          "triggerId": "8878f8b7339f342d7c277af0",
+          "status": "end_observed",
+          "redacted": 60
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 396
+        }
+      ]
+    },
+    {
+      "route": "/marketing/templates/whats-app/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/6e4edeb43151d09733c8ddb6.json",
+        "parents": "dependencies/parents/6e4edeb43151d09733c8ddb6.json",
+        "variants": "dependencies/variants/6e4edeb43151d09733c8ddb6.json",
+        "alternate": "dependencies/alternate/6e4edeb43151d09733c8ddb6.json"
+      },
+      "original": 6,
+      "observed": 6,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 1,
+      "blockers": [
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 5
+        },
+        {
+          "field": "Language",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "end_observed",
+          "redacted": 12
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Touchpoint",
+          "triggerId": "239ce738988f3477bcc22135",
+          "status": "disabled",
+          "samples": [
+            {
+              "stage": "alternate",
+              "step": 1,
+              "rendered": 62,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Type",
+          "triggerId": "b0b93936b810566533ee60d7",
+          "status": "end_observed",
+          "redacted": 2,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 3,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 3,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 0,
+              "rendered": 3,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/reports/agent-leaderboard-report",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/0b443ea867ea541a2ca55658.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 2
+        }
+      ]
+    },
+    {
+      "route": "/reports/campaign-roi/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/0c8eb1329df788b9ad9826a8.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 5
+        }
+      ]
+    },
+    {
+      "route": "/reports/click-through",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/6ec07b2650000a11dff4ffd6.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 58
+        }
+      ]
+    },
+    {
+      "route": "/reports/click-through-dashboard",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/c5a1816547aa8a1505f0e4d5.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 58
+        }
+      ]
+    },
+    {
+      "route": "/reports/declined-repair",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/59c9b1f2835544243f6bc6c7.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 7
+        }
+      ]
+    },
+    {
+      "route": "/reports/dials-per-hour",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/edb333d5af7dd87b020edb0c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 2
+        }
+      ]
+    },
+    {
+      "route": "/reports/full-roi",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/1186d42be70a660c237d9dfc.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 7
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/click-through-dashboard",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/2cabfc54ea6cbcbece3147da.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 296
+        },
+        {
+          "field": "",
+          "triggerId": "8878f8b7339f342d7c277af0",
+          "status": "end_observed",
+          "redacted": 58
+        }
+      ]
+    },
+    {
+      "route": "/reports/global-reports/full-roi",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/7bdbfa76bdbed57d872398c8.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "42355f8b305406986b9da69c",
+          "status": "end_observed",
+          "redacted": 58
+        },
+        {
+          "field": "",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 296
+        },
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 7
+        }
+      ]
+    },
+    {
+      "route": "/reports/opt-out/add",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/2e45e2549b93e9835e8cbe3c.json",
+        "reverse": "dependencies/reverse/2e45e2549b93e9835e8cbe3c.json",
+        "overlays": "dependencies/overlays/2e45e2549b93e9835e8cbe3c.json"
+      },
+      "original": 4,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Category",
+          "triggerId": "aa66de5e54f0e6df893aecee",
+          "status": "end_observed",
+          "redacted": 9
+        },
+        {
+          "field": "Medium",
+          "triggerId": "629c79fd6ff67a67a43dbd4e",
+          "status": "end_observed",
+          "redacted": 1
+        }
+      ]
+    },
+    {
+      "route": "/reports/opt-out/upload",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/0cfe8cb6228419af6146317b.json",
+        "overlays": "dependencies/overlays/0cfe8cb6228419af6146317b.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/reports/survey-results",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/222f85a2c26e8166b3d90ab0.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 61
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/add-remove-user/add-user",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/d84e416426cb81be2c849144.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Job Title",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "end_observed",
+          "redacted": 57
+        },
+        {
+          "field": "Access Level",
+          "triggerId": "7bc23c32ebea785239f2d0c0",
+          "status": "end_observed",
+          "redacted": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/automation-monitoring",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/e8629c98b231dba18bff2608.json",
+        "recheck": "dependencies/recheck/e8629c98b231dba18bff2608.json",
+        "variants": "dependencies/variants/e8629c98b231dba18bff2608.json",
+        "alternate": "dependencies/alternate/e8629c98b231dba18bff2608.json"
+      },
+      "original": 1,
+      "observed": 0,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/banner-settings/add",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/758d39dafdb38f6162dd4034.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Position",
+          "triggerId": "03252a0cc8ca5a9d08e7ded9",
+          "status": "end_observed",
+          "redacted": 3
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 397
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/coupon/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/6952692c7ed93573af1ed0ba.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Coupon Type",
+          "triggerId": "e0d419d644d921a43d9e95e7",
+          "status": "end_observed",
+          "redacted": 4
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/coupon/add",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/0a53a14baaecc041ab89e6e6.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Coupon Type",
+          "triggerId": "e0d419d644d921a43d9e95e7",
+          "status": "end_observed",
+          "redacted": 4
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/crc-call-type/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/9a347a5cee300d8ba6d45030.json",
+        "overlays": "dependencies/overlays/9a347a5cee300d8ba6d45030.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/global-amenities/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/ecd9a1367901f039295bbb2d.json",
+        "overlays": "dependencies/overlays/ecd9a1367901f039295bbb2d.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/global-assets",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/8f9e3b9b9547d19cefbad7a0.json",
+        "parents": "dependencies/parents/8f9e3b9b9547d19cefbad7a0.json",
+        "variants": "dependencies/variants/8f9e3b9b9547d19cefbad7a0.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 1,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 1,
+              "rendered": 397,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 1,
+              "rendered": 397,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "",
+          "triggerId": "34b0dfe723ac965d49f4a365",
+          "status": "end_observed",
+          "redacted": 4,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 4,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 4,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/global-assets/upload",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/474f43347fec1b300c588bd8.json",
+        "reverse": "dependencies/reverse/474f43347fec1b300c588bd8.json",
+        "overlays": "dependencies/overlays/474f43347fec1b300c588bd8.json",
+        "recheck": "dependencies/recheck/474f43347fec1b300c588bd8.json"
+      },
+      "original": 5,
+      "observed": 4,
+      "parentClicks": 0,
+      "afterClose": 3,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "435d4573f132a88c34279084",
+          "status": "end_observed",
+          "redacted": 397
+        },
+        {
+          "field": "",
+          "triggerId": "34b0dfe723ac965d49f4a365",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "Variable",
+          "triggerId": "c483d4c28effe3b0b738958d",
+          "status": "end_observed",
+          "redacted": 42
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "7dbb982dbee1b29ff9f1db93",
+          "status": "end_observed",
+          "redacted": 397
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/global-weblinks/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/b0cf0944a74b98eeb7382b7c.json",
+        "overlays": "dependencies/overlays/b0cf0944a74b98eeb7382b7c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/lead-appointment-type/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/6f9c26a62a9f3a32b11197a0.json",
+        "overlays": "dependencies/overlays/6f9c26a62a9f3a32b11197a0.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 2,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/organisation-management/create",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/41292976bd3584e1007d68b4.json",
+        "recheck": "dependencies/recheck/41292976bd3584e1007d68b4.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 297
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/service-plans/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/e16360784da23da77ef0f8af.json",
+        "overlays": "dependencies/overlays/e16360784da23da77ef0f8af.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/survey-questions/{id}",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/250608cc70f0c4b83a047ad9.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Touchpoint Type",
+          "triggerId": "bb18fe8c6c8154d08c7cbc08",
+          "status": "end_observed",
+          "redacted": 60
+        },
+        {
+          "field": "Survey Template Layout",
+          "triggerId": "5834be8b6a9e48c28e16bace",
+          "status": "end_observed",
+          "redacted": 72
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/survey-questions/create",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/46e6ccf31722322275f6dc3c.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Grouping",
+          "triggerId": "3bb50acfa6c85dd36e32eb53",
+          "status": "end_observed",
+          "redacted": 396
+        },
+        {
+          "field": "Touchpoint Type",
+          "triggerId": "bb18fe8c6c8154d08c7cbc08",
+          "status": "end_observed",
+          "redacted": 60
+        },
+        {
+          "field": "Survey Template Layout",
+          "triggerId": "5834be8b6a9e48c28e16bace",
+          "status": "end_observed",
+          "redacted": 72
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/unsatisfaction-reason/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/0c648cd27d9733331473d9f7.json",
+        "overlays": "dependencies/overlays/0c648cd27d9733331473d9f7.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/global-settings/variable-management",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/914fe37f99641e2549bb5481.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "end_observed",
+          "redacted": 13
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/variable-management/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/2f383f70586b4e4d01c249c1.json",
+        "overlays": "dependencies/overlays/2f383f70586b4e4d01c249c1.json",
+        "recheck": "dependencies/recheck/2f383f70586b4e4d01c249c1.json",
+        "parents": "dependencies/parents/2f383f70586b4e4d01c249c1.json",
+        "variants": "dependencies/variants/2f383f70586b4e4d01c249c1.json"
+      },
+      "original": 5,
+      "observed": 5,
+      "parentClicks": 2,
+      "afterClose": 3,
+      "runtimeSearches": 0,
+      "conditional": 1,
+      "blockers": [
+        {
+          "field": "Mapping Field",
+          "triggerId": "619dc6a79c42507a9782abf9",
+          "status": "disabled",
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 1,
+              "rendered": 4,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 1,
+              "rendered": 4,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Group",
+          "triggerId": "9a6dc2ea07ac8d47b3fd364a",
+          "status": "end_observed",
+          "redacted": 12,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 13,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 13,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "",
+          "triggerId": "e968bb2ec3bb03a71d91ff44",
+          "status": "end_observed",
+          "redacted": 13
+        }
+      ]
+    },
+    {
+      "route": "/settings/global-settings/vehicles/model",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/4eca44a8408158995fed26b8.json",
+        "overlays": "dependencies/overlays/4eca44a8408158995fed26b8.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/organisation-settings/appearance-settings",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/2be0a7932243bbb5993ac07c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 6
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-amenities",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/7ddbd4c5e246d96c10c477c8.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "02e3a2a7e3514a5c71b2f087",
+          "status": "end_observed",
+          "redacted": 2
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-amenities/create",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/bdf4e7661866005d0bf6dbda.json",
+        "overlays": "dependencies/overlays/bdf4e7661866005d0bf6dbda.json",
+        "recheck": "dependencies/recheck/bdf4e7661866005d0bf6dbda.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 2,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "7f4373fc9d6cb564683120c5",
+          "status": "end_observed",
+          "redacted": 2
+        },
+        {
+          "field": "",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "end_observed",
+          "redacted": 19
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/dealers-weblinks/create",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/bc94a776035b14542916ab27.json",
+        "overlays": "dependencies/overlays/bc94a776035b14542916ab27.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Name",
+          "triggerId": "23a8e988bc470352654c773d",
+          "status": "end_observed",
+          "redacted": 104
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/kpi-setup/create",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/34270c0c6f735d6f2031244c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Period",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 12
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/loyalty-settings/benefits/create",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/a2eceee7fd125d3a0b21761a.json",
+        "parents": "dependencies/parents/a2eceee7fd125d3a0b21761a.json",
+        "variants": "dependencies/variants/a2eceee7fd125d3a0b21761a.json",
+        "alternate": "dependencies/alternate/a2eceee7fd125d3a0b21761a.json",
+        "country": "dependencies/country/a2eceee7fd125d3a0b21761a.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Tier",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "empty",
+          "redacted": 0
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/organisation-template-assets/upload",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/20d4a1a7ffe67aabf826a116.json",
+        "overlays": "dependencies/overlays/20d4a1a7ffe67aabf826a116.json",
+        "recheck": "dependencies/recheck/20d4a1a7ffe67aabf826a116.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 0,
+      "afterClose": 2,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "34b0dfe723ac965d49f4a365",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "Variable",
+          "triggerId": "c483d4c28effe3b0b738958d",
+          "status": "end_observed",
+          "redacted": 42
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/reason-management/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/0eece378a947be11646c9cde.json",
+        "overlays": "dependencies/overlays/0eece378a947be11646c9cde.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/organisation-settings/reviews-template/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/fd11910c99de56858e8f706d.json",
+        "overlays": "dependencies/overlays/fd11910c99de56858e8f706d.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": []
+    },
+    {
+      "route": "/settings/organisation-settings/satisfaction-service-link/create",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial",
+        "more_states"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/46ef8bde4781a47a9cf7d46e.json",
+        "overlays": "dependencies/overlays/46ef8bde4781a47a9cf7d46e.json",
+        "parents": "dependencies/parents/46ef8bde4781a47a9cf7d46e.json",
+        "variants": "dependencies/variants/46ef8bde4781a47a9cf7d46e.json",
+        "alternate": "dependencies/alternate/46ef8bde4781a47a9cf7d46e.json",
+        "country": "dependencies/country/46ef8bde4781a47a9cf7d46e.json"
+      },
+      "original": 3,
+      "observed": 3,
+      "parentClicks": 2,
+      "afterClose": 1,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Make",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 138,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 176,
+              "filtered": false
+            },
+            {
+              "stage": "alternate",
+              "step": 1,
+              "rendered": 176,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "Dealership",
+          "triggerId": "4d305ad875746887718aa3a6",
+          "status": "empty",
+          "redacted": 0
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/setup-default-sale-owner",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/ce91543dfd04190333dc8099.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 8
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/setup-wizard",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/c19899808bc8f95f953af9f6.json",
+        "reverse": "dependencies/reverse/c19899808bc8f95f953af9f6.json",
+        "parents": "dependencies/parents/c19899808bc8f95f953af9f6.json",
+        "variants": "dependencies/variants/c19899808bc8f95f953af9f6.json",
+        "alternate": "dependencies/alternate/c19899808bc8f95f953af9f6.json",
+        "country": "dependencies/country/c19899808bc8f95f953af9f6.json"
+      },
+      "original": 8,
+      "observed": 2,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 1,
+      "blockers": [
+        {
+          "field": "Postcode",
+          "triggerId": "ba02a4517a0677935896844c",
+          "status": "disabled"
+        },
+        {
+          "field": "Suburb",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "disabled"
+        },
+        {
+          "field": "State/ Territory",
+          "triggerId": "9ee5225fe7400ba7b52bce29",
+          "status": "disabled"
+        },
+        {
+          "field": "",
+          "status": "disabled"
+        },
+        {
+          "field": "Name",
+          "triggerId": "ee03f9f1132ed50525cf1cdf",
+          "status": "disabled"
+        },
+        {
+          "field": "Timezone",
+          "triggerId": "852fd85207a6e36381200af6",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "country",
+              "step": 1,
+              "rendered": 1,
+              "filtered": false
+            },
+            {
+              "stage": "country",
+              "step": 3,
+              "rendered": 12,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 99
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/setup-wizard/information",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/a1bdb471efbdfc26164178cb.json",
+        "reverse": "dependencies/reverse/a1bdb471efbdfc26164178cb.json",
+        "parents": "dependencies/parents/a1bdb471efbdfc26164178cb.json",
+        "variants": "dependencies/variants/a1bdb471efbdfc26164178cb.json",
+        "alternate": "dependencies/alternate/a1bdb471efbdfc26164178cb.json",
+        "country": "dependencies/country/a1bdb471efbdfc26164178cb.json"
+      },
+      "original": 8,
+      "observed": 2,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 1,
+      "blockers": [
+        {
+          "field": "Postcode",
+          "triggerId": "ba02a4517a0677935896844c",
+          "status": "disabled"
+        },
+        {
+          "field": "Suburb",
+          "triggerId": "00f130418ec1dd3ed354a11f",
+          "status": "disabled"
+        },
+        {
+          "field": "State/ Territory",
+          "triggerId": "9ee5225fe7400ba7b52bce29",
+          "status": "disabled"
+        },
+        {
+          "field": "",
+          "status": "disabled"
+        },
+        {
+          "field": "Name",
+          "triggerId": "ee03f9f1132ed50525cf1cdf",
+          "status": "disabled"
+        },
+        {
+          "field": "Timezone",
+          "triggerId": "852fd85207a6e36381200af6",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "country",
+              "step": 1,
+              "rendered": 1,
+              "filtered": false
+            },
+            {
+              "stage": "country",
+              "step": 3,
+              "rendered": 12,
+              "filtered": false
+            }
+          ]
+        },
+        {
+          "field": "",
+          "status": "end_observed",
+          "redacted": 4
+        },
+        {
+          "field": "Grouping",
+          "triggerId": "d4ab922608c8f6828e92032f",
+          "status": "end_observed",
+          "redacted": 99
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/sss-alert-email-configuration",
+      "initial": [
+        "options_partial",
+        "more_states"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/5547b631a3ea13548819c335.json",
+        "parents": "dependencies/parents/5547b631a3ea13548819c335.json",
+        "variants": "dependencies/variants/5547b631a3ea13548819c335.json",
+        "alternate": "dependencies/alternate/5547b631a3ea13548819c335.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 1,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "",
+          "triggerId": "1bafd9ea24f66f1a1c83dfda",
+          "status": "end_observed",
+          "redacted": 2,
+          "samples": [
+            {
+              "stage": "parents",
+              "step": 0,
+              "rendered": 2,
+              "filtered": false
+            },
+            {
+              "stage": "variants",
+              "step": 0,
+              "rendered": 2,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/store-management/create",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/2cdf092bed33bc0b939b61a3.json",
+        "parents": "dependencies/parents/2cdf092bed33bc0b939b61a3.json",
+        "variants": "dependencies/variants/2cdf092bed33bc0b939b61a3.json"
+      },
+      "original": 4,
+      "observed": 4,
+      "parentClicks": 2,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 2,
+      "blockers": [
+        {
+          "field": "Country",
+          "triggerId": "1bafd9ea24f66f1a1c83dfda",
+          "status": "disabled"
+        },
+        {
+          "field": "Suburb",
+          "triggerId": "c3bb264c7d4c1d23636950d3",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 1,
+              "rendered": 4,
+              "filtered": true
+            }
+          ]
+        },
+        {
+          "field": "Postcode",
+          "triggerId": "ba02a4517a0677935896844c",
+          "status": "empty",
+          "redacted": 0,
+          "samples": [
+            {
+              "stage": "variants",
+              "step": 2,
+              "rendered": 1,
+              "filtered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/user-management/add-user",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/c3974837ba062f5c8d59b521.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "Job Title",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 57
+        }
+      ]
+    },
+    {
+      "route": "/settings/organisation-settings/wep-email-configuration",
+      "initial": [
+        "more_states"
+      ],
+      "remaining": [],
+      "files": {
+        "catalogue": "dependencies/catalogue/cb3c1eb29ebe9df22fc85355.json",
+        "parents": "dependencies/parents/cb3c1eb29ebe9df22fc85355.json",
+        "variants": "dependencies/variants/cb3c1eb29ebe9df22fc85355.json",
+        "alternate": "dependencies/alternate/cb3c1eb29ebe9df22fc85355.json"
+      },
+      "original": 2,
+      "observed": 2,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 2,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "status": "empty",
+          "redacted": 0
+        },
+        {
+          "field": "",
+          "status": "empty",
+          "redacted": 0
+        }
+      ]
+    },
+    {
+      "route": "/task-management",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/8df3e1890cb17c8362530098.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 3
+        }
+      ]
+    },
+    {
+      "route": "/task-management?tab=board",
+      "initial": [
+        "options_partial"
+      ],
+      "remaining": [
+        "options_partial"
+      ],
+      "files": {
+        "catalogue": "dependencies/catalogue/5a725687f03219c9cca8356c.json"
+      },
+      "original": 1,
+      "observed": 1,
+      "parentClicks": 0,
+      "afterClose": 0,
+      "runtimeSearches": 0,
+      "conditional": 0,
+      "blockers": [
+        {
+          "field": "",
+          "triggerId": "e4a049eb8c4dde761283c08e",
+          "status": "end_observed",
+          "redacted": 2
+        }
+      ]
+    }
+  ]
+}

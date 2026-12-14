@@ -1,0 +1,247 @@
+{
+  "route": "/settings/organisation-settings/store-management/create",
+  "observedAt": "2026-12-14T00:32:00.351Z",
+  "source": "/settings/organisation-settings/store-management/create",
+  "steps": [
+    {
+      "field": "State",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State\")) .ant-select-selector:visible",
+        "id": "63d643fb1cec20e0a82df762",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "deduplication": "batch-overlap-v2",
+      "availability": "11111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 8,
+      "disabled": 0,
+      "labels": [
+        "Australian Capital Territory",
+        "New South Wales",
+        "Northern Territory",
+        "Queensland",
+        "South Australia",
+        "Tasmania",
+        "Victoria",
+        "Western Australia"
+      ],
+      "redacted": 0,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/store-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "1b43b5543a5be90cf1e9d8e85b5dd081",
+            "enabled": true
+          },
+          {
+            "ref": "34912969a8b9a018ed9f72162f726f6a",
+            "enabled": true
+          },
+          {
+            "ref": "8d056f8e36647652e8fde5c99b8a0418",
+            "enabled": true
+          },
+          {
+            "ref": "79410dc521269d09f1f5a49f908a2d40",
+            "enabled": true
+          },
+          {
+            "ref": "531c0a475178b17140c0ae1417f48c50",
+            "enabled": true
+          },
+          {
+            "ref": "a5e295923700f659c6912451f4a69850",
+            "enabled": true
+          },
+          {
+            "ref": "1563920caa76d0ccbee5705e132c0d2e",
+            "enabled": true
+          },
+          {
+            "ref": "5384f50cb90cb6ea9a0e76e515e8bffd",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": true,
+      "candidates": 8,
+      "selection": "clicked",
+      "option": {
+        "ref": "531c0a475178b17140c0ae1417f48c50",
+        "label": "South Australia",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Suburb",
+      "search": "Ade",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "searchInput": {
+        "strategy": "css",
+        "value": ".ant-select-open .ant-select-selector input:not([readonly]):not([disabled]):visible",
+        "id": "09c6af860af58a5d89faf543",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 1,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/store-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "15881711e953e2f2c926c5220900e24f",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "b622692f1c7c4dfafd4e7c57157aad63",
+            "enabled": true
+          },
+          {
+            "ref": "cc401d9d27c370f4564ecb5ecfd6ef9e",
+            "enabled": true
+          },
+          {
+            "ref": "1dc1c3f96dba5398cdf9f9e7d3e2092f",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false,
+      "candidates": 12,
+      "selection": "clicked",
+      "option": {
+        "ref": "1dc1c3f96dba5398cdf9f9e7d3e2092f",
+        "policy": "enabled_unique_visible_reverse_alphabetical",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Postcode",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": true,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 1,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 1,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/organisation-settings/store-management/create",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "69cea13fe0059631c9e7aa0893be3eb9",
+            "enabled": true
+          }
+        ]
+      },
+      "exhaustive": false
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": true,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Country\")) .ant-select-selector:visible",
+        "id": "54a76309c7b71055119cb327",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"State\")) .ant-select-selector:visible",
+        "id": "63d643fb1cec20e0a82df762",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Suburb\")) .ant-select-selector:visible",
+        "id": "c3bb264c7d4c1d23636950d3",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Postcode\")) .ant-select-selector:visible",
+        "id": "ba02a4517a0677935896844c",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

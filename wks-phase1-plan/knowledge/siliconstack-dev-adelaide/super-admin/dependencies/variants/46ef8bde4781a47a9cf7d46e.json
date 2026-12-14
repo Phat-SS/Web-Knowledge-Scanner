@@ -1,0 +1,133 @@
+{
+  "route": "/settings/organisation-settings/satisfaction-service-link/create",
+  "observedAt": "2026-12-13T23:53:57.556Z",
+  "source": "/settings/organisation-settings/satisfaction-service-link/create",
+  "steps": [
+    {
+      "field": "Make",
+      "status": "end_observed",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-select-multiple div",
+        "id": "d4ab922608c8f6828e92032f",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "searchable": false,
+      "availability": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 176,
+      "disabled": 0,
+      "labels": [
+        "Toyota",
+        "Nissan",
+        "RENAULT",
+        "Audi",
+        "BMW",
+        "KIA",
+        "HONDA",
+        "VOLVO",
+        "SUZUKI",
+        "FERRARI",
+        "TESLA",
+        "JEEP",
+        "SUBARU",
+        "DODGE",
+        "MITSUBISHI",
+        "ISUZU",
+        "UNKNOWN",
+        "VOLKSWAGEN",
+        "MINI",
+        "CHEVROLET",
+        "PORSCHE",
+        "MAZDA",
+        "MERCEDES-BENZ",
+        "JAGUAR",
+        "FIAT",
+        "CHRYSLER",
+        "BENTLEY",
+        "HOLDEN",
+        "FORD",
+        "PEUGEOT",
+        "SKODA",
+        "HYUNDAI",
+        "LEXUS",
+        "1",
+        "LAND ROVER",
+        "ASTON MARTIN",
+        "STANDARD",
+        "ALFA ROMEO"
+      ],
+      "redacted": 138,
+      "reachedEnd": true,
+      "steps": 31,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "exhaustive": false,
+      "candidates": 9,
+      "selection": "clicked",
+      "option": {
+        "label": "MINI",
+        "policy": "exact",
+        "count": 1,
+        "identityMatch": true
+      }
+    },
+    {
+      "field": "Dealership",
+      "status": "disabled",
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Dealership\")) .ant-select-selector:visible",
+        "id": "4d305ad875746887718aa3a6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "disabled": false,
+      "overlay": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-pagination .ant-select-selector:visible",
+        "id": "4d9ce4335577bad634811b18",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Make\")) .ant-select-selector:visible",
+        "id": "e01b68d57c50dd2adb50d6b4",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "disabled": false,
+      "overlay": true,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Dealership\")) .ant-select-selector:visible",
+        "id": "4d305ad875746887718aa3a6",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      }
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}

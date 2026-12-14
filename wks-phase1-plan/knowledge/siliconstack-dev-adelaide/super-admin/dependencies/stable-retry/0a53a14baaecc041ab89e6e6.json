@@ -1,0 +1,1679 @@
+{
+  "route": "/settings/global-settings/coupon/add",
+  "observedAt": "2026-12-14T00:31:19.589Z",
+  "source": "/settings/global-settings/coupon/add",
+  "controls": [
+    {
+      "field": "Coupon Type",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Coupon Type\")) .ant-select-selector",
+        "id": "e0d419d644d921a43d9e95e7",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "deduplication": "batch-overlap-v2",
+      "availability": "1111",
+      "distinctLabels": true,
+      "duplicate": false,
+      "rendered": 4,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 4,
+      "reachedEnd": true,
+      "steps": 0,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/coupon/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "a154f57b306f544140597f4cd9507e6f",
+            "enabled": true
+          },
+          {
+            "ref": "5ad20f9816b0c07789f1674df46c6203",
+            "enabled": true
+          },
+          {
+            "ref": "ef0cfdba47a6e1f9d9c4e8a0f921f4fc",
+            "enabled": true
+          },
+          {
+            "ref": "eec8e73903791124f1deb45611f0a09b",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    },
+    {
+      "field": "Grouping",
+      "pageSize": false,
+      "trigger": {
+        "strategy": "css",
+        "value": ".ant-form-item:has(.ant-form-item-label:has-text(\"Grouping\")) .ant-select-selector",
+        "id": "3bb50acfa6c85dd36e32eb53",
+        "count": 1,
+        "identityMatch": true,
+        "status": "VERIFIED"
+      },
+      "overlay": false,
+      "deduplication": "batch-overlap-v2",
+      "availability": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "distinctLabels": true,
+      "duplicate": true,
+      "rendered": 396,
+      "disabled": 0,
+      "labels": [],
+      "redacted": 396,
+      "reachedEnd": true,
+      "steps": 66,
+      "stalled": false,
+      "loading": false,
+      "empty": false,
+      "local": {
+        "scope": "/settings/global-settings/coupon/add",
+        "keyId": "70ab8f36ab557fcaa4ef0fb02d34ae45",
+        "refs": [
+          {
+            "ref": "e42836a9a2cd5c1b505c9730f168fa02",
+            "enabled": true
+          },
+          {
+            "ref": "0e3af7dddba4250ed52a997ba9e7f5af",
+            "enabled": true
+          },
+          {
+            "ref": "c72745b0c62182e8a52980300240e61d",
+            "enabled": true
+          },
+          {
+            "ref": "9da84c731e600b0689627a50e3ceb481",
+            "enabled": true
+          },
+          {
+            "ref": "a321341b03ccae9779ebd9c08b74c69b",
+            "enabled": true
+          },
+          {
+            "ref": "08e0ba2798b1994108d83c88e4b0ebec",
+            "enabled": true
+          },
+          {
+            "ref": "f078ecdb5c54b7814debe54107e7ea67",
+            "enabled": true
+          },
+          {
+            "ref": "887c2cb2afc91fa4c4463bacecfa410a",
+            "enabled": true
+          },
+          {
+            "ref": "bb0919c25005b813a41a9722426dfe51",
+            "enabled": true
+          },
+          {
+            "ref": "c7d1387f0dc68de237e9a1913e1f3d19",
+            "enabled": true
+          },
+          {
+            "ref": "f7163660cd27114f55198cdfdf3ca45a",
+            "enabled": true
+          },
+          {
+            "ref": "1c3a94961a1fbc06c71b04a75083b607",
+            "enabled": true
+          },
+          {
+            "ref": "538cd9d758843aac9673311fffe244b4",
+            "enabled": true
+          },
+          {
+            "ref": "2360aeeb963bc1ed035d870d79490f86",
+            "enabled": true
+          },
+          {
+            "ref": "49887cb58eb1872b82bb6b994016cc14",
+            "enabled": true
+          },
+          {
+            "ref": "ebea92a5f67cdd90748be27f3aa76bc3",
+            "enabled": true
+          },
+          {
+            "ref": "a0d009decbfa55ae3b199b6e1c77c75c",
+            "enabled": true
+          },
+          {
+            "ref": "a9c401b1d02e09aa6d4df2f6d7fc1bd9",
+            "enabled": true
+          },
+          {
+            "ref": "dc363d9a49a5e9d583cbe9e22ff93f20",
+            "enabled": true
+          },
+          {
+            "ref": "27c872b5eee771d7c6c68a2c53ba50c3",
+            "enabled": true
+          },
+          {
+            "ref": "9ec54a0b82e9e07b0222a2243ac3623e",
+            "enabled": true
+          },
+          {
+            "ref": "985d185966089c88e320e0fb3a457952",
+            "enabled": true
+          },
+          {
+            "ref": "82df01b4e5896ab849f412a1c8218064",
+            "enabled": true
+          },
+          {
+            "ref": "2f55a40703d6778cf7791a4859fa37c9",
+            "enabled": true
+          },
+          {
+            "ref": "a6941cd449f1bed9e4db7b4ceba78f74",
+            "enabled": true
+          },
+          {
+            "ref": "2cf35c1582459e4ad00f8a8ec9a429b3",
+            "enabled": true
+          },
+          {
+            "ref": "487b5d89e5a307a7b69efbd053f9b266",
+            "enabled": true
+          },
+          {
+            "ref": "d7612dee4512b315a6d64dfe57a085b2",
+            "enabled": true
+          },
+          {
+            "ref": "9fc4cb3119168221a01a59aab35ad9fe",
+            "enabled": true
+          },
+          {
+            "ref": "b1cac4d46b22cce5d1ca41b4eb765aee",
+            "enabled": true
+          },
+          {
+            "ref": "dc7345772355f55132a81f76d979071d",
+            "enabled": true
+          },
+          {
+            "ref": "fcde7a5ba4881fa20a731a19e237d736",
+            "enabled": true
+          },
+          {
+            "ref": "ce37a86e7656e421ba45ceabbbddae35",
+            "enabled": true
+          },
+          {
+            "ref": "01f0041c92bad85fd88b04692feda49a",
+            "enabled": true
+          },
+          {
+            "ref": "3521939aef35fa184d13be0109e111d3",
+            "enabled": true
+          },
+          {
+            "ref": "b42f490745cfce2d4fcbbfbb786f42db",
+            "enabled": true
+          },
+          {
+            "ref": "94c5189faebda40d451aed68a044e09b",
+            "enabled": true
+          },
+          {
+            "ref": "aa327595edcb08a6ccb3acc2f279071a",
+            "enabled": true
+          },
+          {
+            "ref": "c6fc0aacb8ed123c572e5784d0fef1bf",
+            "enabled": true
+          },
+          {
+            "ref": "e70f97d9fbb3c0bbdb6c3a094d053f7a",
+            "enabled": true
+          },
+          {
+            "ref": "a1f77023a658a9c263e3888cbf3adcff",
+            "enabled": true
+          },
+          {
+            "ref": "b4e8baf377d1b97edb93ea6e12448033",
+            "enabled": true
+          },
+          {
+            "ref": "49966d9a10eec6cab07b16fe0d0d7fc4",
+            "enabled": true
+          },
+          {
+            "ref": "1e14d0e2289ea3911342e4a1a4f7fe4c",
+            "enabled": true
+          },
+          {
+            "ref": "9778a845258b7abaf755b5aed0f3e693",
+            "enabled": true
+          },
+          {
+            "ref": "f11d931a6b82a4f4e6117b8608456d2e",
+            "enabled": true
+          },
+          {
+            "ref": "ba4330ed24d91cf7b197a74540a1965a",
+            "enabled": true
+          },
+          {
+            "ref": "ea7d3bb8f9083dc10a398ae33c8f75d6",
+            "enabled": true
+          },
+          {
+            "ref": "fc5777f3d837a6dab9b5ce390b170d5c",
+            "enabled": true
+          },
+          {
+            "ref": "f17d2f95ca5370eaad0e52f2106ecc23",
+            "enabled": true
+          },
+          {
+            "ref": "230fb9270b5b0b4df8daaeb35ba1a7c9",
+            "enabled": true
+          },
+          {
+            "ref": "80febe5fdfe132389a4ec167b957798f",
+            "enabled": true
+          },
+          {
+            "ref": "c5cc06b19b104e780102aaf277d5f8a9",
+            "enabled": true
+          },
+          {
+            "ref": "157eeaa7749f7e081a24726b54369395",
+            "enabled": true
+          },
+          {
+            "ref": "ad320c0ccb7665ca7fa5f95c298ae012",
+            "enabled": true
+          },
+          {
+            "ref": "4e6c92a175433c37f4a4d2cb3fdea75e",
+            "enabled": true
+          },
+          {
+            "ref": "2ee22132d2c2e952bcba57bf9a133978",
+            "enabled": true
+          },
+          {
+            "ref": "08636fe45e3d186a7b107afa68736317",
+            "enabled": true
+          },
+          {
+            "ref": "137978d05b1423ba4afd50098461ccd0",
+            "enabled": true
+          },
+          {
+            "ref": "e2f32add3961ec49dda3c28f4c70a26b",
+            "enabled": true
+          },
+          {
+            "ref": "1ee19b8fd89c7424efe5d07688251c0e",
+            "enabled": true
+          },
+          {
+            "ref": "9c0edbda8ed0d49c5de61f1b2b79dce5",
+            "enabled": true
+          },
+          {
+            "ref": "83ef21593e53066ef1c0b9ef899bcf29",
+            "enabled": true
+          },
+          {
+            "ref": "976e70d5d9436352260d641385dc26af",
+            "enabled": true
+          },
+          {
+            "ref": "78143caf5f9142ac0dc0e1b50e497162",
+            "enabled": true
+          },
+          {
+            "ref": "503cebbecc69f64681be9784399a1663",
+            "enabled": true
+          },
+          {
+            "ref": "c6b88ddb8a33d16756b6763b2994251e",
+            "enabled": true
+          },
+          {
+            "ref": "f50bb65a43408321a5f6a523f783f90d",
+            "enabled": true
+          },
+          {
+            "ref": "f6d2647468d0d47d8f978028d7773d5a",
+            "enabled": true
+          },
+          {
+            "ref": "a78563e088fd4a4026b247ecdf9284e7",
+            "enabled": true
+          },
+          {
+            "ref": "49ccbf8edc6d25185b3ff92a6c9ac794",
+            "enabled": true
+          },
+          {
+            "ref": "f5835f255875205dffbec05274ef71f7",
+            "enabled": true
+          },
+          {
+            "ref": "7a22e8e84debf64b4e7cd143298d5a88",
+            "enabled": true
+          },
+          {
+            "ref": "db020d3d98f205d9dc7e0884ae3448f9",
+            "enabled": true
+          },
+          {
+            "ref": "730208ec0b90766ca4ca7ea09ff83c5d",
+            "enabled": true
+          },
+          {
+            "ref": "8d5472d7aeb594321275344c18924ff9",
+            "enabled": true
+          },
+          {
+            "ref": "d96b21cabfa99da9a3f73cca8bac11d6",
+            "enabled": true
+          },
+          {
+            "ref": "fd6e925ca137afe76908238ad9210fa3",
+            "enabled": true
+          },
+          {
+            "ref": "9f16202695ac5165f803f1952ae2869a",
+            "enabled": true
+          },
+          {
+            "ref": "4264aed78a7b092d53a92875ce151d5a",
+            "enabled": true
+          },
+          {
+            "ref": "f216bb0b1d63cf6d2fe308cf43a974de",
+            "enabled": true
+          },
+          {
+            "ref": "67bfec7bc309e4b521370d9857baec46",
+            "enabled": true
+          },
+          {
+            "ref": "b459e91514c8926d4d011917adf8baf2",
+            "enabled": true
+          },
+          {
+            "ref": "11e1040b37197e6fb068413e7861e368",
+            "enabled": true
+          },
+          {
+            "ref": "ebc59e0507d5a163737b0e46a3637d4d",
+            "enabled": true
+          },
+          {
+            "ref": "f8b82032053553c56dee24c7032171c3",
+            "enabled": true
+          },
+          {
+            "ref": "46b07a4d7c460ea1d373a53fbc5ac906",
+            "enabled": true
+          },
+          {
+            "ref": "8784bd8fc63bc2cf2f2eec8b299d9716",
+            "enabled": true
+          },
+          {
+            "ref": "79f3c69889e5a632cc56f5e54c79fda1",
+            "enabled": true
+          },
+          {
+            "ref": "2626648eb75738a103b59f5773a57b17",
+            "enabled": true
+          },
+          {
+            "ref": "08bfc5ff12434594a1ead893c7272bcb",
+            "enabled": true
+          },
+          {
+            "ref": "045947dfe26f3cd6dfcf49aeb617ae6e",
+            "enabled": true
+          },
+          {
+            "ref": "7045a3002c068950792fba2f83338fe3",
+            "enabled": true
+          },
+          {
+            "ref": "2a5b4cf640c76a64260a6c888e76cff9",
+            "enabled": true
+          },
+          {
+            "ref": "012251ffb1718073d2255d2c8613135c",
+            "enabled": true
+          },
+          {
+            "ref": "1bd7192283b5e59b51a5a67e1ac72a5c",
+            "enabled": true
+          },
+          {
+            "ref": "221d5787ba42c31722da0bc84792ecd1",
+            "enabled": true
+          },
+          {
+            "ref": "b3968001cf12433a2efc23e6c9414912",
+            "enabled": true
+          },
+          {
+            "ref": "4e4ccdc3209857af0c97baa812ebe0bc",
+            "enabled": true
+          },
+          {
+            "ref": "65407dbc0018db3c2e594d68f6966f62",
+            "enabled": true
+          },
+          {
+            "ref": "1582e7725ec3cad28505eb7367326a51",
+            "enabled": true
+          },
+          {
+            "ref": "9a30ef40716ec122c26241e088972855",
+            "enabled": true
+          },
+          {
+            "ref": "e7110de1c9a1d9698596fb7b0381da27",
+            "enabled": true
+          },
+          {
+            "ref": "db76110b776a5b9e02afca37898a3336",
+            "enabled": true
+          },
+          {
+            "ref": "f9b0479292df7a5ba4e0c3a2403598cb",
+            "enabled": true
+          },
+          {
+            "ref": "8cc5df8c80480086307ae88f427e53b8",
+            "enabled": true
+          },
+          {
+            "ref": "35f0f55d445542c015b7b5b213c70f5d",
+            "enabled": true
+          },
+          {
+            "ref": "a8144298fe80c457425ebb34d65a449c",
+            "enabled": true
+          },
+          {
+            "ref": "e6bb20ddeb935452806f9a8930dee9e6",
+            "enabled": true
+          },
+          {
+            "ref": "5ae5a6c39c301adc94df3a822f82df13",
+            "enabled": true
+          },
+          {
+            "ref": "2de748eeb6ed86192904578990b2071f",
+            "enabled": true
+          },
+          {
+            "ref": "7e41762de7e817fbe24647a347e89ae7",
+            "enabled": true
+          },
+          {
+            "ref": "52780dd18b9d14fcfb57eb5947c90bf2",
+            "enabled": true
+          },
+          {
+            "ref": "127179861878714f68a40f98e7c9d2aa",
+            "enabled": true
+          },
+          {
+            "ref": "d82f986c640d3a32031fd18b0b46f00f",
+            "enabled": true
+          },
+          {
+            "ref": "9821f394d9bc96cc7e5e22a971f380f7",
+            "enabled": true
+          },
+          {
+            "ref": "677a5630e974b8d86acb2b5e12e3927d",
+            "enabled": true
+          },
+          {
+            "ref": "6036f963163130f74e2ee3e043c6037e",
+            "enabled": true
+          },
+          {
+            "ref": "47049025ad6034280be487e1caebb901",
+            "enabled": true
+          },
+          {
+            "ref": "6e0aa00afe06f01422c660d3e7880cae",
+            "enabled": true
+          },
+          {
+            "ref": "03787456093ae88d6c6ed36dcbfd072f",
+            "enabled": true
+          },
+          {
+            "ref": "6b46de9226aaece329fc45503dea2f6c",
+            "enabled": true
+          },
+          {
+            "ref": "a149e641bab8bcd779116087d4b7627c",
+            "enabled": true
+          },
+          {
+            "ref": "6bee94516e55ee6fd605e422c00affc1",
+            "enabled": true
+          },
+          {
+            "ref": "5eb29718d6427de9859c7a69ac3751d8",
+            "enabled": true
+          },
+          {
+            "ref": "8695f2cfb5aebd54f7d44d8df7ab5dc9",
+            "enabled": true
+          },
+          {
+            "ref": "2f3611a01a5b02f4af511206ed962f4b",
+            "enabled": true
+          },
+          {
+            "ref": "05e1149f535a74327a202ac513342495",
+            "enabled": true
+          },
+          {
+            "ref": "90d846ff713144e7bbb03c978c5be836",
+            "enabled": true
+          },
+          {
+            "ref": "c75dd95ad09beb1dcf67864975d33ab8",
+            "enabled": true
+          },
+          {
+            "ref": "c6f3e05afaa81e842caa811a6f3811f1",
+            "enabled": true
+          },
+          {
+            "ref": "f30ba5a2354031d6388d9c3aa5cd33f0",
+            "enabled": true
+          },
+          {
+            "ref": "09bdd7fd610696d6ffa021eb65a9a6b7",
+            "enabled": true
+          },
+          {
+            "ref": "85954ed22d75ce9e5b26467c2c71c725",
+            "enabled": true
+          },
+          {
+            "ref": "c361636a9990c47a288d1d4117849667",
+            "enabled": true
+          },
+          {
+            "ref": "e5c2b75541fcc1be0ee848144c7b98f4",
+            "enabled": true
+          },
+          {
+            "ref": "252c2665a2e71b3df3fb1e1ee459fe18",
+            "enabled": true
+          },
+          {
+            "ref": "1be1a809ec8b977c2869d27e356617e0",
+            "enabled": true
+          },
+          {
+            "ref": "477e442d105bf86c5125c3e6dab9f810",
+            "enabled": true
+          },
+          {
+            "ref": "a403952c4de37defca60953db0ceb7db",
+            "enabled": true
+          },
+          {
+            "ref": "36c6eab125e7a31a79b53593d5724d87",
+            "enabled": true
+          },
+          {
+            "ref": "79cd1d9f1a51190da2863dad597bb946",
+            "enabled": true
+          },
+          {
+            "ref": "6f9bd7b41fab45f2a3e95d4751f6398f",
+            "enabled": true
+          },
+          {
+            "ref": "1b0e9ad625ef78b03ad384c127306c4f",
+            "enabled": true
+          },
+          {
+            "ref": "95732633d2452c9fc2267845d7914d49",
+            "enabled": true
+          },
+          {
+            "ref": "bb5c19643b5cb8d06716b8e19a0e4eed",
+            "enabled": true
+          },
+          {
+            "ref": "75e443791f5557253d02365d97811960",
+            "enabled": true
+          },
+          {
+            "ref": "457926bb2d70b9df42c1b2979f88d0ee",
+            "enabled": true
+          },
+          {
+            "ref": "a0f6534b77bc77aa08edb19bdabae6c4",
+            "enabled": true
+          },
+          {
+            "ref": "c16941ec41e867c7f914584fb3290b78",
+            "enabled": true
+          },
+          {
+            "ref": "df16a1181d21243c3a4545525e944763",
+            "enabled": true
+          },
+          {
+            "ref": "1c895fe478fd93a55675b0ab14b94306",
+            "enabled": true
+          },
+          {
+            "ref": "5fe6b04f96003b262cd915e6ddf7e623",
+            "enabled": true
+          },
+          {
+            "ref": "f345c7575a45097e6dc5737f62c08b82",
+            "enabled": true
+          },
+          {
+            "ref": "77263c87d8376de35c0fe694abd4fc68",
+            "enabled": true
+          },
+          {
+            "ref": "ec9c9d20cd40b740456c97f3fea3e8c4",
+            "enabled": true
+          },
+          {
+            "ref": "7a4754bf025afe7fe292005a36527852",
+            "enabled": true
+          },
+          {
+            "ref": "2b3af4562e8017bc0bdc2bed4c8e123e",
+            "enabled": true
+          },
+          {
+            "ref": "28409569390b0a79d29150a07c0db547",
+            "enabled": true
+          },
+          {
+            "ref": "417f87038105400b82855e4fbcf98af9",
+            "enabled": true
+          },
+          {
+            "ref": "d4e0d77137ea1b798763f7eefa383f1b",
+            "enabled": true
+          },
+          {
+            "ref": "aee4d432c34465f88c68cf33103b5007",
+            "enabled": true
+          },
+          {
+            "ref": "4e88eb1c670a80bb217fca9aa086473f",
+            "enabled": true
+          },
+          {
+            "ref": "9df9d87d874f7f3fd5c757e24ce8dd31",
+            "enabled": true
+          },
+          {
+            "ref": "f24223f8ec9e84451cd71c23220d9a77",
+            "enabled": true
+          },
+          {
+            "ref": "03d27969f32c8519af6c917156cf412f",
+            "enabled": true
+          },
+          {
+            "ref": "2952d6ecf0a3a2dafbca1facee63e05d",
+            "enabled": true
+          },
+          {
+            "ref": "9ed32cd11c31b5d5462537fbe3f6a86c",
+            "enabled": true
+          },
+          {
+            "ref": "d482df93d323f8471d5a55f4566df686",
+            "enabled": true
+          },
+          {
+            "ref": "bf3bc7862d768f1f20b62d526eeb5630",
+            "enabled": true
+          },
+          {
+            "ref": "4e1ca8aeb4be53b9642706f4f926e75b",
+            "enabled": true
+          },
+          {
+            "ref": "0a9d70c94eac51552b52c3b701589b27",
+            "enabled": true
+          },
+          {
+            "ref": "fb0ebe4d954b49f2018ec421a068ffc7",
+            "enabled": true
+          },
+          {
+            "ref": "b4635249dc9c16314a231128b1cfcb2d",
+            "enabled": true
+          },
+          {
+            "ref": "1b33bcad3ae6ebbd52a25e2c93f87ee9",
+            "enabled": true
+          },
+          {
+            "ref": "1661e29cbf70545e3a7f34e1fa1d3fa2",
+            "enabled": true
+          },
+          {
+            "ref": "c9efe71abfe3a41a91e54bcbf606890a",
+            "enabled": true
+          },
+          {
+            "ref": "db52c9cb5e97e7c1b558e3037cd6d008",
+            "enabled": true
+          },
+          {
+            "ref": "5fed7dddc33b86b4a6abf31149a12d42",
+            "enabled": true
+          },
+          {
+            "ref": "49adfa7a0aa4b8bd769f0edcbc4b2192",
+            "enabled": true
+          },
+          {
+            "ref": "3dcce0be6a5b88fca333e9d1f717a9d1",
+            "enabled": true
+          },
+          {
+            "ref": "b2856e896695fa04f555721bff2d6b58",
+            "ambiguous": true,
+            "enabled": true
+          },
+          {
+            "ref": "567a92102d3f2fdd69a61a7208b1725f",
+            "enabled": true
+          },
+          {
+            "ref": "2051a4798d8b3d13ce919b3b92040f86",
+            "enabled": true
+          },
+          {
+            "ref": "13e22cf0e1340238e9e6e21e33d4c464",
+            "enabled": true
+          },
+          {
+            "ref": "aaffaf6c1eed1a4b85eebc58068117d0",
+            "enabled": true
+          },
+          {
+            "ref": "83a9a6326d67954b1f6275e247111c9e",
+            "enabled": true
+          },
+          {
+            "ref": "f17f3eb83c3eadfdd204e8e3729b6646",
+            "enabled": true
+          },
+          {
+            "ref": "ccf2113d13918990fec3fa381bf32212",
+            "enabled": true
+          },
+          {
+            "ref": "ff9d4149e9f38f37382a3f12bed4037b",
+            "enabled": true
+          },
+          {
+            "ref": "1d01d6f2a0c184e2405335bb449de4b9",
+            "enabled": true
+          },
+          {
+            "ref": "b7d09c59ccd9a83772b923618a826cf1",
+            "enabled": true
+          },
+          {
+            "ref": "978c7e5d81a770c7e8dff6540a0c0247",
+            "enabled": true
+          },
+          {
+            "ref": "f3ea169304986ba04fc8966ca59a8b4f",
+            "enabled": true
+          },
+          {
+            "ref": "239abf4dc45fde97a96d167adbce1c6a",
+            "enabled": true
+          },
+          {
+            "ref": "06c11182313fd88874d5b7cf6ac4d1f5",
+            "enabled": true
+          },
+          {
+            "ref": "fa8d61a1a8bacfc17d75a5e4f0aef5a4",
+            "enabled": true
+          },
+          {
+            "ref": "1770d5da28d4fb1f07d24457de180b11",
+            "enabled": true
+          },
+          {
+            "ref": "e9b09e18e3830d01fc6a7fe58880651f",
+            "enabled": true
+          },
+          {
+            "ref": "58666189344c1232baa021a94173c486",
+            "enabled": true
+          },
+          {
+            "ref": "0565286e0833d4373fda40f82c3e97b8",
+            "enabled": true
+          },
+          {
+            "ref": "9430c46105e9d14971da193c1bae0f43",
+            "enabled": true
+          },
+          {
+            "ref": "238433e9d3ca9cd9ed621424649de66d",
+            "enabled": true
+          },
+          {
+            "ref": "c13a084619eb6785c87b00d20877ad1b",
+            "enabled": true
+          },
+          {
+            "ref": "160cab67caa830e498299a571a2ec7b8",
+            "enabled": true
+          },
+          {
+            "ref": "4fdee57a9f32d9dc572cd4a0d8bfceca",
+            "enabled": true
+          },
+          {
+            "ref": "067ac335c4515043aec2348b5398b6b2",
+            "enabled": true
+          },
+          {
+            "ref": "1f575abcccc73acbfd0c4ebcb8351c5f",
+            "enabled": true
+          },
+          {
+            "ref": "40217007f47e65de9bbd36eae31b730f",
+            "enabled": true
+          },
+          {
+            "ref": "e36615df86f61516d164d34c3a84bf9a",
+            "enabled": true
+          },
+          {
+            "ref": "6612c61dbb4249505e4d25b627bb6354",
+            "enabled": true
+          },
+          {
+            "ref": "2769c390a5b18dcca18b4bc64c8e1a3e",
+            "enabled": true
+          },
+          {
+            "ref": "b705f2d49ce608b5ce57b0203331e38b",
+            "enabled": true
+          },
+          {
+            "ref": "f48e267ec89e66224753825873975879",
+            "enabled": true
+          },
+          {
+            "ref": "43068ad266bc35675a1eb9cb0cf56eab",
+            "enabled": true
+          },
+          {
+            "ref": "500245a2c6a5802bb81415efc378939b",
+            "enabled": true
+          },
+          {
+            "ref": "7823e0f806a172cc0081f884defcd843",
+            "enabled": true
+          },
+          {
+            "ref": "6fed5a77b7d77c4d09feab409d845b6a",
+            "enabled": true
+          },
+          {
+            "ref": "e35f3bcb84f4e3ccaa9f2ce275481030",
+            "enabled": true
+          },
+          {
+            "ref": "29548007362306d75d010603cab64922",
+            "enabled": true
+          },
+          {
+            "ref": "1aa2cdbbc437f9c76627308bb0a93585",
+            "enabled": true
+          },
+          {
+            "ref": "4b871d294d5f955c3df5c8c2e785308d",
+            "enabled": true
+          },
+          {
+            "ref": "3c75fcf6a294a2eb4ce4065c732a1d42",
+            "enabled": true
+          },
+          {
+            "ref": "cca0f7f8ed641109817dd2ea39a1ff1e",
+            "enabled": true
+          },
+          {
+            "ref": "350232f0088ffb9e8afb1e64381bf5e8",
+            "enabled": true
+          },
+          {
+            "ref": "6482480366667c6ba0f98a526e3ab994",
+            "enabled": true
+          },
+          {
+            "ref": "a11b55f551d53eeb5c38a95ec8e99d7e",
+            "enabled": true
+          },
+          {
+            "ref": "4d3fde64f1dfcf8a71aa5023400715b6",
+            "enabled": true
+          },
+          {
+            "ref": "7a33d269bef2a3929dabe4a0e5e9994a",
+            "enabled": true
+          },
+          {
+            "ref": "578f1f57debc0b49dc35d6da4bf878e7",
+            "enabled": true
+          },
+          {
+            "ref": "125cc49ca00d213e08d433d06d32aeb0",
+            "enabled": true
+          },
+          {
+            "ref": "2fe0fd8f662ed91bb370dd4b4c9c890d",
+            "enabled": true
+          },
+          {
+            "ref": "e5a7e26c847833e274a042e8edc344b4",
+            "enabled": true
+          },
+          {
+            "ref": "d296405e2af3db89b52c4356691ed74d",
+            "enabled": true
+          },
+          {
+            "ref": "1a3b70e24abe7507272037589296c1a9",
+            "enabled": true
+          },
+          {
+            "ref": "6e152f3d033eaf56481941a27e93c042",
+            "enabled": true
+          },
+          {
+            "ref": "f2fff0f30b2212f0901bf08b3f72aee3",
+            "enabled": true
+          },
+          {
+            "ref": "ec0756eec5acde4853e13fce0fe27f85",
+            "enabled": true
+          },
+          {
+            "ref": "01194c612001b54236d7267e8a2b6728",
+            "enabled": true
+          },
+          {
+            "ref": "869360ab4a013ed006611018a34f81aa",
+            "enabled": true
+          },
+          {
+            "ref": "b5b800b404881f6749a4e90fadd1d333",
+            "enabled": true
+          },
+          {
+            "ref": "d0c5b37aa595485212ec037d9d0d37a6",
+            "enabled": true
+          },
+          {
+            "ref": "37f1c9e92606f538a344cd461c276518",
+            "enabled": true
+          },
+          {
+            "ref": "5cb872a265a3063960f5824eb4c3c63e",
+            "enabled": true
+          },
+          {
+            "ref": "1c2e443b234de0020fb720cb39179372",
+            "enabled": true
+          },
+          {
+            "ref": "c196e9d05ee1c2ff9a3f75b2c96b8685",
+            "enabled": true
+          },
+          {
+            "ref": "b3d0931201f23b421ac52f6af05c32a5",
+            "enabled": true
+          },
+          {
+            "ref": "be174003e3bd9ccc8228c4afc2b6c3f8",
+            "enabled": true
+          },
+          {
+            "ref": "25f199e62877b02fc8e431983e955315",
+            "enabled": true
+          },
+          {
+            "ref": "9519e2f4603f81fa321dd3d8a93657a9",
+            "enabled": true
+          },
+          {
+            "ref": "94c3b12d2d7e657a8e2565de309797ac",
+            "enabled": true
+          },
+          {
+            "ref": "5469177c72ef4426f09e40b29686f95e",
+            "enabled": true
+          },
+          {
+            "ref": "c0a7d8fd3b592c57204aea707de9abef",
+            "enabled": true
+          },
+          {
+            "ref": "fe6529061e7bb7bd21b57e6a3d74ee7a",
+            "enabled": true
+          },
+          {
+            "ref": "b6e720060ce9e97c5b545a059f1067eb",
+            "enabled": true
+          },
+          {
+            "ref": "1d550e50fce87de59675a221a4f3c45b",
+            "enabled": true
+          },
+          {
+            "ref": "0ea9b26b701c62bc1a38ba6b83538c6f",
+            "enabled": true
+          },
+          {
+            "ref": "cb9afb6f76a3e68360cedfe40634546c",
+            "enabled": true
+          },
+          {
+            "ref": "c221a50a2c59204b752dc05a1c8470eb",
+            "enabled": true
+          },
+          {
+            "ref": "06b1ae66e9bb15f9c85aabf8565bc20c",
+            "enabled": true
+          },
+          {
+            "ref": "11c8b0e58163815d18eed104d723b495",
+            "enabled": true
+          },
+          {
+            "ref": "7a5b86ca3e66ec859d854d4255529b26",
+            "enabled": true
+          },
+          {
+            "ref": "6e7de9b228ec46655e0a35e457568d9c",
+            "enabled": true
+          },
+          {
+            "ref": "9cdce651395f78c890bf6cfc45557424",
+            "enabled": true
+          },
+          {
+            "ref": "a4cbb39eca9e478c9d07b46ef1004365",
+            "enabled": true
+          },
+          {
+            "ref": "5a18177bae5d58b50f2cbdddb706e4eb",
+            "enabled": true
+          },
+          {
+            "ref": "6e6f568620a2b6f5b87d2325d65951e5",
+            "enabled": true
+          },
+          {
+            "ref": "27406fdedc546e556b64056d9d4e9983",
+            "enabled": true
+          },
+          {
+            "ref": "393a6cb1708166494e934b195649160f",
+            "enabled": true
+          },
+          {
+            "ref": "e0c0d48ab3a9f1a45ba3f3c420c4fdbf",
+            "enabled": true
+          },
+          {
+            "ref": "defdd339946ebcd49db7dbbc4871ce5c",
+            "enabled": true
+          },
+          {
+            "ref": "418900057d3a2dbfafe7fc8a2d5e26e2",
+            "enabled": true
+          },
+          {
+            "ref": "19b6768b35142b169cd9a67b0ad26dab",
+            "enabled": true
+          },
+          {
+            "ref": "e113bf15757557768c0af4ca9bbd9ae2",
+            "enabled": true
+          },
+          {
+            "ref": "edcd6ba44a7adc562fe9cf7c358fad5f",
+            "enabled": true
+          },
+          {
+            "ref": "0365114dea5179072ed9670c83e4c641",
+            "enabled": true
+          },
+          {
+            "ref": "de9c04bd556bc4f429ff45889b7bc744",
+            "enabled": true
+          },
+          {
+            "ref": "c07fdf194227410d0f82b6a4a4b59e2c",
+            "enabled": true
+          },
+          {
+            "ref": "00de603e75821ce6f9739b6d987cc1e9",
+            "enabled": true
+          },
+          {
+            "ref": "d1f0bb72b1e9546b5254aec210552862",
+            "enabled": true
+          },
+          {
+            "ref": "014409335bb493ae73a72d86d4d05628",
+            "enabled": true
+          },
+          {
+            "ref": "86328da284ba899c5f0582f6e0d86754",
+            "enabled": true
+          },
+          {
+            "ref": "81cdfe789ac5474881ad4b060fe1b561",
+            "enabled": true
+          },
+          {
+            "ref": "2ddbcf556d5f3161ecbec77578733485",
+            "enabled": true
+          },
+          {
+            "ref": "832487309a199be3bbaaaa70fe3c2dea",
+            "enabled": true
+          },
+          {
+            "ref": "37290e01431a40513603aaccf3a9ad40",
+            "enabled": true
+          },
+          {
+            "ref": "66a04c3e0cac982b0be1e118bb2fdbc8",
+            "enabled": true
+          },
+          {
+            "ref": "f4d99c2106cce1ebfe503e39c2ecc2ee",
+            "enabled": true
+          },
+          {
+            "ref": "22591f3ea2b58e06d7a9320e75d6d7a2",
+            "enabled": true
+          },
+          {
+            "ref": "f3f2893d6ab67cb068df2c8caf24ecbc",
+            "enabled": true
+          },
+          {
+            "ref": "bf3bd99eb261ff77b720dca697ed4957",
+            "enabled": true
+          },
+          {
+            "ref": "d6890e3ea5c05d2807bc017fe2ae36b5",
+            "enabled": true
+          },
+          {
+            "ref": "0e013682a07779d75ed82bced70b5b3a",
+            "enabled": true
+          },
+          {
+            "ref": "32fac51276eecb5f78bd58a6e1c8e1bc",
+            "enabled": true
+          },
+          {
+            "ref": "4de637d07850b6f30e70bf9982bbfafa",
+            "enabled": true
+          },
+          {
+            "ref": "4be2694f4e67ea83dc4cbbd1b5194391",
+            "enabled": true
+          },
+          {
+            "ref": "0e191456a8f8a2964b79e54c63278c19",
+            "enabled": true
+          },
+          {
+            "ref": "17a31aa9250d7b6f5014d756ec5e16d9",
+            "enabled": true
+          },
+          {
+            "ref": "90f9537f7545678eb396b20d80f37b93",
+            "enabled": true
+          },
+          {
+            "ref": "d667ce37b659c1b50f1bfc80559760e3",
+            "enabled": true
+          },
+          {
+            "ref": "9833f2282d1875eca097922419c87f21",
+            "enabled": true
+          },
+          {
+            "ref": "691be5d493035edaeae6a5b87de9174c",
+            "enabled": true
+          },
+          {
+            "ref": "5caf39c0fd213c39b0c5628c183836c2",
+            "enabled": true
+          },
+          {
+            "ref": "2020c57cb635039ddfb216535649ae00",
+            "enabled": true
+          },
+          {
+            "ref": "d32d112d08548db87d88a11a7c119be0",
+            "enabled": true
+          },
+          {
+            "ref": "0d7ce0df2cd2f33f8756874823084aad",
+            "enabled": true
+          },
+          {
+            "ref": "e504f9cb0c04e33fbbd56059cb7cda56",
+            "enabled": true
+          },
+          {
+            "ref": "07112b80a1d8a762a5a27a1b3fbe2d85",
+            "enabled": true
+          },
+          {
+            "ref": "70eb53303e66f847b5bf5a7906764158",
+            "enabled": true
+          },
+          {
+            "ref": "f3d2b51faadbe90c8b50deb5b29348ff",
+            "enabled": true
+          },
+          {
+            "ref": "929d39ec8f4759aee7739add469bcec8",
+            "enabled": true
+          },
+          {
+            "ref": "06183ed66dd2f04928387c5ac1e5d97a",
+            "enabled": true
+          },
+          {
+            "ref": "2acaa9c44b1c9d4f9107b7416e64d481",
+            "enabled": true
+          },
+          {
+            "ref": "e02af211ebfa799ba563611062d52c3c",
+            "enabled": true
+          },
+          {
+            "ref": "84cdfa6ea4f712b3dd367349f5d84a8e",
+            "enabled": true
+          },
+          {
+            "ref": "f4fe50a676dae4fb68feb54d8ff63fc6",
+            "enabled": true
+          },
+          {
+            "ref": "b14272f567bcfd5549cce7bde06aa5c9",
+            "enabled": true
+          },
+          {
+            "ref": "d945e127807b5247026a22af59c609bd",
+            "enabled": true
+          },
+          {
+            "ref": "12bd33d853fea9ccbd842ae662ecd461",
+            "enabled": true
+          },
+          {
+            "ref": "8a14dbdf9df91ca3604dfd0698aa30b4",
+            "enabled": true
+          },
+          {
+            "ref": "bb96dc4eea95cf46bb3fc37bc5a21352",
+            "enabled": true
+          },
+          {
+            "ref": "6512dbce24b95df1319e060da42f6028",
+            "enabled": true
+          },
+          {
+            "ref": "325e39fe66658940348cf06ddfa156f7",
+            "enabled": true
+          },
+          {
+            "ref": "a6e79d8dfa3d5a6a3f84bbc3311f1515",
+            "enabled": true
+          },
+          {
+            "ref": "42fad733a169aac8043ca9ce384275ec",
+            "enabled": true
+          },
+          {
+            "ref": "f6f8b76a89b8d99f3613eefda9436882",
+            "enabled": true
+          },
+          {
+            "ref": "a34edf0769c68abb47807577416766d2",
+            "enabled": true
+          },
+          {
+            "ref": "5205dd66e0a87603ecbde1ccce537126",
+            "enabled": true
+          },
+          {
+            "ref": "1a0e8802a6e4ca516289e6b5bc4e9b5f",
+            "enabled": true
+          },
+          {
+            "ref": "c25c5c6371a71c9a411ca6dc1f62fa93",
+            "enabled": true
+          },
+          {
+            "ref": "1e40c90295c2799f40bad3161eb71497",
+            "enabled": true
+          },
+          {
+            "ref": "d3a84517cbf14dc7024fc18be24964e9",
+            "enabled": true
+          },
+          {
+            "ref": "3275b0019f9516dd5077ab31ed3c90aa",
+            "enabled": true
+          },
+          {
+            "ref": "b21699730cceeff844e55f73de6bd2f4",
+            "enabled": true
+          },
+          {
+            "ref": "70934df21dca98e2200d8666001eb0a5",
+            "enabled": true
+          },
+          {
+            "ref": "eb3604d12df98965a2ba93b5b3d445c9",
+            "enabled": true
+          },
+          {
+            "ref": "fcc060ad6e510366835c44cf928a629f",
+            "enabled": true
+          },
+          {
+            "ref": "b3c04721d8b19efdb3268b65c3f49667",
+            "enabled": true
+          },
+          {
+            "ref": "80d5648bf9ce5361301d222a1fba7fb1",
+            "enabled": true
+          },
+          {
+            "ref": "48d46ded75015c2f5bf27c6d68f2bbfc",
+            "enabled": true
+          },
+          {
+            "ref": "3661b9ba1cdfa4f1dea0f22cbfc59622",
+            "enabled": true
+          },
+          {
+            "ref": "1793d653018754d28c1a5beb10ab363e",
+            "enabled": true
+          },
+          {
+            "ref": "c69f98264d3b2daed9fd2129e25ad28f",
+            "enabled": true
+          },
+          {
+            "ref": "8f9e69630f27e42b1c57c3b6903c3ed9",
+            "enabled": true
+          },
+          {
+            "ref": "3b6655e56ffa931f794106e5b1b039ea",
+            "enabled": true
+          },
+          {
+            "ref": "bbd646ee4ec55225969572b3b7049d92",
+            "enabled": true
+          },
+          {
+            "ref": "86549aac45dde60f776af9c0c6994f3e",
+            "enabled": true
+          },
+          {
+            "ref": "d92e40ff757c90c9a5654b3488c99903",
+            "enabled": true
+          },
+          {
+            "ref": "09fe708ef2c0004d5bbc2e500de4831d",
+            "enabled": true
+          },
+          {
+            "ref": "c595c64cff7db6a5407c63601b0aba5f",
+            "enabled": true
+          },
+          {
+            "ref": "ee5d0c751e2e74e82e9d0df4c9e9e3b1",
+            "enabled": true
+          },
+          {
+            "ref": "6b6e9c51fbc0af28578312db3b93b1ac",
+            "enabled": true
+          },
+          {
+            "ref": "0b45f4d195c09ed222e7e3297acec7e8",
+            "enabled": true
+          },
+          {
+            "ref": "8686ffe4525aac5ae1d8113d33095c0f",
+            "enabled": true
+          },
+          {
+            "ref": "c643dc00e5afddab4f1c3f4198f9f1ef",
+            "enabled": true
+          },
+          {
+            "ref": "e9970e2b90430b2b78efc1381bf36524",
+            "enabled": true
+          },
+          {
+            "ref": "5c2dc2f1b25029f8721ce28be85afcd6",
+            "enabled": true
+          },
+          {
+            "ref": "6c8a6ad794b64fc3055a4a29b0a8b013",
+            "enabled": true
+          },
+          {
+            "ref": "48b1cd535bf6b5dc01c4435b0db2bbbb",
+            "enabled": true
+          },
+          {
+            "ref": "af0e335c951b1cc92215315e0bd9e80d",
+            "enabled": true
+          },
+          {
+            "ref": "5573927031ad7c2ab2f3447804e124f5",
+            "enabled": true
+          },
+          {
+            "ref": "fffc213d2a1f10de7b96c5dd5de38f20",
+            "enabled": true
+          },
+          {
+            "ref": "aab3cff786e12ef2a88f7abe8e102363",
+            "enabled": true
+          },
+          {
+            "ref": "bb076fa80668fcc531e7af99a82a8a7c",
+            "enabled": true
+          },
+          {
+            "ref": "5925b8dc8b14503f017743c4f0004a29",
+            "enabled": true
+          },
+          {
+            "ref": "c58bc8d9ff9aec4d1305b458e3444dc2",
+            "enabled": true
+          },
+          {
+            "ref": "87be2565c008391ff7b5dbaeabb68466",
+            "enabled": true
+          },
+          {
+            "ref": "f299a3b078764c262f49faa8436b7954",
+            "enabled": true
+          },
+          {
+            "ref": "a88269c70adef7f59278d8639b1732bf",
+            "enabled": true
+          },
+          {
+            "ref": "28535e79fb8aab3112bdfba10db50dc8",
+            "enabled": true
+          },
+          {
+            "ref": "fc7e257297d7fa1ce0c59be3d1e8d07c",
+            "enabled": true
+          },
+          {
+            "ref": "ef7fc06dfe69096162caeea307402314",
+            "enabled": true
+          },
+          {
+            "ref": "523948fbc80fe391567ff81fd36abb74",
+            "enabled": true
+          },
+          {
+            "ref": "d3915031022c7d55aa6f855051992583",
+            "enabled": true
+          },
+          {
+            "ref": "e8725c0ec0180a06c428106b36049d38",
+            "enabled": true
+          },
+          {
+            "ref": "c6dbce528d4cddcbc0dd82e73efa65f4",
+            "enabled": true
+          },
+          {
+            "ref": "ea06e0e74cb294d9c18355e1791ad99e",
+            "enabled": true
+          },
+          {
+            "ref": "dc0f588886e5d393f1a4c292cfd59295",
+            "enabled": true
+          },
+          {
+            "ref": "237c33f6df2e29eaad6decbb0bb15cf9",
+            "enabled": true
+          },
+          {
+            "ref": "767972b92d99d4e796140083203363f6",
+            "enabled": true
+          },
+          {
+            "ref": "a3e5cb83e3a38264996b8e7d21cedef5",
+            "enabled": true
+          },
+          {
+            "ref": "f3d222fe8ef3db5f5f1adced19851ec7",
+            "enabled": true
+          },
+          {
+            "ref": "b3492543c80c22596030eb458c6bab96",
+            "enabled": true
+          },
+          {
+            "ref": "4837798bd1c495c77e2e18deb0a6b6d2",
+            "enabled": true
+          },
+          {
+            "ref": "349b154745ca30d2c3fcd95acbf69547",
+            "enabled": true
+          },
+          {
+            "ref": "9e3f7aa92c85c849ac3a4cccbfb0c655",
+            "enabled": true
+          },
+          {
+            "ref": "09667a389804abff2f738fa086f3ef79",
+            "enabled": true
+          },
+          {
+            "ref": "a56759854562529ba821b39a1dca04c4",
+            "enabled": true
+          },
+          {
+            "ref": "67e5498a05df781082f719a97cd2ce80",
+            "enabled": true
+          },
+          {
+            "ref": "b546c8d3441ff99d08c8f9eb59aa9c74",
+            "enabled": true
+          },
+          {
+            "ref": "9b800c94428aee7a5517f94f59aa8c42",
+            "enabled": true
+          },
+          {
+            "ref": "43ad8840906dc1de8e3b4ba1891afac8",
+            "enabled": true
+          },
+          {
+            "ref": "d8c95a5e149b4b91edafcc2473fa3837",
+            "enabled": true
+          },
+          {
+            "ref": "fcc02872bb108ac449fffcf4f2cc8de5",
+            "enabled": true
+          },
+          {
+            "ref": "19a7d7cb67f603c4baf7372555ac17bb",
+            "enabled": true
+          },
+          {
+            "ref": "3a6988f86709d40e79eea0bca757d6f2",
+            "enabled": true
+          }
+        ]
+      },
+      "status": "end_observed",
+      "exhaustive": false
+    }
+  ],
+  "issues": [
+    "request_blocked"
+  ]
+}
